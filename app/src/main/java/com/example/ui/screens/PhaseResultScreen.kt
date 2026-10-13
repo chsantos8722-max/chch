@@ -1,0 +1,390 @@
+package com.example.ui.screens
+
+import androidx.activity.compose.BackHandler
+import androidx.compose.foundation.BorderStroke
+import androidx.compose.foundation.background
+import androidx.compose.foundation.layout.Arrangement
+import androidx.compose.foundation.layout.Box
+import androidx.compose.foundation.layout.Column
+import androidx.compose.foundation.layout.PaddingValues
+import androidx.compose.foundation.layout.Row
+import androidx.compose.foundation.layout.Spacer
+import androidx.compose.foundation.layout.defaultMinSize
+import androidx.compose.foundation.layout.fillMaxSize
+import androidx.compose.foundation.layout.fillMaxWidth
+import androidx.compose.foundation.layout.height
+import androidx.compose.foundation.layout.padding
+import androidx.compose.foundation.layout.size
+import androidx.compose.foundation.lazy.LazyColumn
+import androidx.compose.foundation.shape.CircleShape
+import androidx.compose.foundation.shape.RoundedCornerShape
+import androidx.compose.material.icons.Icons
+import androidx.compose.material.icons.automirrored.filled.ArrowForward
+import androidx.compose.material.icons.filled.CheckCircle
+import androidx.compose.material.icons.filled.Close
+import androidx.compose.material.icons.filled.Home
+import androidx.compose.material.icons.filled.LockOpen
+import androidx.compose.material.icons.filled.Refresh
+import androidx.compose.material.icons.filled.Speed
+import androidx.compose.material.icons.filled.Timer
+import androidx.compose.material3.Button
+import androidx.compose.material3.ButtonDefaults
+import androidx.compose.material3.Card
+import androidx.compose.material3.CardDefaults
+import androidx.compose.material3.Icon
+import androidx.compose.material3.MaterialTheme
+import androidx.compose.material3.OutlinedButton
+import androidx.compose.material3.Surface
+import androidx.compose.material3.Text
+import androidx.compose.runtime.Composable
+import androidx.compose.ui.Alignment
+import androidx.compose.ui.Modifier
+import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.platform.testTag
+import androidx.compose.ui.text.font.FontWeight
+import androidx.compose.ui.unit.dp
+import androidx.compose.ui.unit.sp
+import com.example.model.PhaseSummary
+import com.example.ui.theme.PoliceBlue
+import com.example.ui.theme.PoliceError
+import com.example.ui.theme.PoliceGold
+import com.example.ui.theme.PoliceSuccess
+import com.example.ui.theme.TacticalBorder
+import com.example.ui.theme.TacticalDarkBg
+import com.example.ui.theme.TacticalSurface
+import com.example.ui.theme.TacticalSurfaceVariant
+import com.example.ui.theme.TextMuted
+import com.example.ui.theme.TextPrimary
+import com.example.ui.theme.TextSecondary
+
+@Composable
+fun PhaseResultScreen(
+    summary: PhaseSummary,
+    onNextPhase: (String) -> Unit,
+    onRetry: () -> Unit,
+    onBackToPhaseMap: () -> Unit,
+    onBackToHome: () -> Unit,
+    modifier: Modifier = Modifier
+) {
+    BackHandler {
+        onBackToPhaseMap()
+    }
+
+    val isApproved = summary.isApproved
+    val minutes = summary.durationSeconds / 60
+    val seconds = summary.durationSeconds % 60
+    val formattedDuration = String.format("%02d:%02d", minutes, seconds)
+    val avgPerQuestion = if (summary.totalQuestions > 0) {
+        summary.durationSeconds / summary.totalQuestions
+    } else 0L
+
+    LazyColumn(
+        modifier = modifier
+            .fillMaxSize()
+            .background(MaterialTheme.colorScheme.background)
+            .testTag("phase_result_screen"),
+        contentPadding = PaddingValues(horizontal = 20.dp, vertical = 24.dp),
+        horizontalAlignment = Alignment.CenterHorizontally,
+        verticalArrangement = Arrangement.spacedBy(16.dp)
+    ) {
+        // Result Status Card
+        item {
+            Card(
+                modifier = Modifier
+                    .fillMaxWidth()
+                    .testTag("result_status_card"),
+                shape = RoundedCornerShape(24.dp),
+                colors = CardDefaults.cardColors(
+                    containerColor = TacticalSurface
+                ),
+                border = BorderStroke(
+                    width = 2.dp,
+                    color = if (isApproved) PoliceSuccess else PoliceError
+                )
+            ) {
+                Column(
+                    modifier = Modifier
+                        .fillMaxWidth()
+                        .padding(24.dp),
+                    horizontalAlignment = Alignment.CenterHorizontally,
+                    verticalArrangement = Arrangement.spacedBy(14.dp)
+                ) {
+                    // Result Ring Icon
+                    Surface(
+                        modifier = Modifier.size(90.dp),
+                        shape = CircleShape,
+                        color = if (isApproved) PoliceSuccess.copy(alpha = 0.15f) else PoliceError.copy(alpha = 0.15f)
+                    ) {
+                        Box(contentAlignment = Alignment.Center) {
+                            Icon(
+                                imageVector = if (isApproved) Icons.Default.CheckCircle else Icons.Default.Close,
+                                contentDescription = if (isApproved) "Aprovado" else "Reprovado",
+                                tint = if (isApproved) PoliceSuccess else PoliceError,
+                                modifier = Modifier.size(52.dp)
+                            )
+                        }
+                    }
+
+                    // Score Percentage
+                    Text(
+                        text = "${summary.scorePercent}%",
+                        style = MaterialTheme.typography.headlineLarge.copy(
+                            fontSize = 44.sp,
+                            fontWeight = FontWeight.ExtraBold,
+                            color = if (isApproved) PoliceSuccess else PoliceError
+                        )
+                    )
+
+                    // Approval Text
+                    Text(
+                        text = if (isApproved) "APROVADO NA FASE!" else "REPROVADO - TENTE NOVAMENTE",
+                        style = MaterialTheme.typography.titleLarge.copy(
+                            fontWeight = FontWeight.Bold,
+                            color = if (isApproved) PoliceSuccess else PoliceError,
+                            letterSpacing = 0.5.sp
+                        )
+                    )
+
+                    Text(
+                        text = if (isApproved) {
+                            "Parabéns! Você superou a meta de 70% e destravou a próxima etapa desta matéria."
+                        } else {
+                            "A regra dos 70% exige pelo menos 70% de acerto para liberar a próxima fase tática. Revise os erros e tente de novo."
+                        },
+                        style = MaterialTheme.typography.bodyMedium.copy(
+                            color = TextSecondary,
+                            lineHeight = 20.sp
+                        ),
+                        modifier = Modifier.padding(horizontal = 8.dp)
+                    )
+                }
+            }
+        }
+
+        // Metrics Grid (Acertos & Tempo de Estudo)
+        item {
+            Row(
+                modifier = Modifier.fillMaxWidth(),
+                horizontalArrangement = Arrangement.spacedBy(12.dp)
+            ) {
+                // Score Box
+                Card(
+                    modifier = Modifier.weight(1f),
+                    shape = RoundedCornerShape(16.dp),
+                    colors = CardDefaults.cardColors(containerColor = TacticalSurfaceVariant),
+                    border = BorderStroke(1.dp, TacticalBorder)
+                ) {
+                    Column(
+                        modifier = Modifier.padding(16.dp),
+                        verticalArrangement = Arrangement.spacedBy(4.dp)
+                    ) {
+                        Text(
+                            text = "Acertos",
+                            style = MaterialTheme.typography.labelMedium.copy(color = TextMuted)
+                        )
+                        Text(
+                            text = "${summary.correctCount} de ${summary.totalQuestions}",
+                            style = MaterialTheme.typography.titleMedium.copy(
+                                fontWeight = FontWeight.Bold,
+                                color = TextPrimary
+                            )
+                        )
+                    }
+                }
+
+                // Time Box
+                Card(
+                    modifier = Modifier.weight(1f),
+                    shape = RoundedCornerShape(16.dp),
+                    colors = CardDefaults.cardColors(containerColor = TacticalSurfaceVariant),
+                    border = BorderStroke(1.dp, TacticalBorder)
+                ) {
+                    Column(
+                        modifier = Modifier.padding(16.dp),
+                        verticalArrangement = Arrangement.spacedBy(4.dp)
+                    ) {
+                        Row(
+                            verticalAlignment = Alignment.CenterVertically,
+                            horizontalArrangement = Arrangement.spacedBy(4.dp)
+                        ) {
+                            Icon(
+                                imageVector = Icons.Default.Timer,
+                                contentDescription = null,
+                                tint = PoliceGold,
+                                modifier = Modifier.size(14.dp)
+                            )
+                            Text(
+                                text = "Tempo Total",
+                                style = MaterialTheme.typography.labelMedium.copy(color = TextMuted)
+                            )
+                        }
+                        Text(
+                            text = formattedDuration,
+                            style = MaterialTheme.typography.titleMedium.copy(
+                                fontWeight = FontWeight.Bold,
+                                color = PoliceGold
+                            )
+                        )
+                    }
+                }
+            }
+        }
+
+        // Average Pace Card
+        item {
+            Card(
+                modifier = Modifier.fillMaxWidth(),
+                shape = RoundedCornerShape(16.dp),
+                colors = CardDefaults.cardColors(containerColor = TacticalSurfaceVariant),
+                border = BorderStroke(1.dp, TacticalBorder)
+            ) {
+                Row(
+                    modifier = Modifier
+                        .fillMaxWidth()
+                        .padding(16.dp),
+                    verticalAlignment = Alignment.CenterVertically,
+                    horizontalArrangement = Arrangement.spacedBy(12.dp)
+                ) {
+                    Icon(
+                        imageVector = Icons.Default.Speed,
+                        contentDescription = "Velocidade",
+                        tint = PoliceBlue,
+                        modifier = Modifier.size(24.dp)
+                    )
+                    Column {
+                        Text(
+                            text = "Ritmo de Resolução (Pacing)",
+                            style = MaterialTheme.typography.labelMedium.copy(color = TextMuted)
+                        )
+                        Text(
+                            text = "${avgPerQuestion}s por questão em média",
+                            style = MaterialTheme.typography.titleSmall.copy(
+                                fontWeight = FontWeight.SemiBold,
+                                color = TextPrimary
+                            )
+                        )
+                    }
+                }
+            }
+        }
+
+        // Action Buttons
+        item {
+            Column(
+                modifier = Modifier
+                    .fillMaxWidth()
+                    .padding(top = 10.dp),
+                verticalArrangement = Arrangement.spacedBy(10.dp)
+            ) {
+                // Next Phase button (if approved and next phase exists)
+                if (isApproved && summary.nextPhaseId != null) {
+                    Button(
+                        onClick = { onNextPhase(summary.nextPhaseId) },
+                        modifier = Modifier
+                            .fillMaxWidth()
+                            .defaultMinSize(minHeight = 56.dp)
+                            .testTag("next_phase_button"),
+                        shape = RoundedCornerShape(14.dp),
+                        colors = ButtonDefaults.buttonColors(
+                            containerColor = PoliceSuccess,
+                            contentColor = Color.Black
+                        )
+                    ) {
+                        Row(
+                            verticalAlignment = Alignment.CenterVertically,
+                            horizontalArrangement = Arrangement.spacedBy(8.dp)
+                        ) {
+                            Icon(imageVector = Icons.Default.LockOpen, contentDescription = null)
+                            Text(
+                                text = "Avançar para a Próxima Fase",
+                                style = MaterialTheme.typography.titleMedium.copy(
+                                    fontWeight = FontWeight.Bold
+                                )
+                            )
+                        }
+                    }
+                }
+
+                // Retry Button
+                Button(
+                    onClick = onRetry,
+                    modifier = Modifier
+                        .fillMaxWidth()
+                        .defaultMinSize(minHeight = 52.dp)
+                        .testTag("retry_phase_button"),
+                    shape = RoundedCornerShape(14.dp),
+                    colors = ButtonDefaults.buttonColors(
+                        containerColor = if (isApproved) TacticalSurfaceVariant else PoliceGold,
+                        contentColor = if (isApproved) TextPrimary else Color.Black
+                    ),
+                    border = BorderStroke(1.dp, TacticalBorder)
+                ) {
+                    Row(
+                        verticalAlignment = Alignment.CenterVertically,
+                        horizontalArrangement = Arrangement.spacedBy(8.dp)
+                    ) {
+                        Icon(imageVector = Icons.Default.Refresh, contentDescription = null)
+                        Text(
+                            text = "Tentar Novamente",
+                            style = MaterialTheme.typography.titleSmall.copy(
+                                fontWeight = FontWeight.Bold
+                            )
+                        )
+                    }
+                }
+
+                // Back to Phase Map Button
+                OutlinedButton(
+                    onClick = onBackToPhaseMap,
+                    modifier = Modifier
+                        .fillMaxWidth()
+                        .defaultMinSize(minHeight = 48.dp)
+                        .testTag("back_to_phase_map_button"),
+                    shape = RoundedCornerShape(14.dp),
+                    colors = ButtonDefaults.outlinedButtonColors(
+                        contentColor = PoliceGold
+                    ),
+                    border = BorderStroke(1.dp, PoliceGold.copy(alpha = 0.6f))
+                ) {
+                    Text(
+                        text = "Voltar ao Mapa de Fases",
+                        style = MaterialTheme.typography.titleSmall.copy(
+                            fontWeight = FontWeight.SemiBold
+                        )
+                    )
+                }
+
+                // Back to Home Button
+                OutlinedButton(
+                    onClick = onBackToHome,
+                    modifier = Modifier
+                        .fillMaxWidth()
+                        .defaultMinSize(minHeight = 48.dp)
+                        .testTag("back_to_home_button_result"),
+                    shape = RoundedCornerShape(14.dp),
+                    colors = ButtonDefaults.outlinedButtonColors(
+                        contentColor = TextSecondary
+                    ),
+                    border = BorderStroke(1.dp, TacticalBorder)
+                ) {
+                    Row(
+                        verticalAlignment = Alignment.CenterVertically,
+                        horizontalArrangement = Arrangement.spacedBy(6.dp)
+                    ) {
+                        Icon(imageVector = Icons.Default.Home, contentDescription = null, modifier = Modifier.size(16.dp))
+                        Text(
+                            text = "Voltar ao Menu Principal",
+                            style = MaterialTheme.typography.titleSmall.copy(
+                                fontWeight = FontWeight.Normal
+                            )
+                        )
+                    }
+                }
+            }
+        }
+
+        item {
+            Spacer(modifier = Modifier.height(20.dp))
+        }
+    }
+}

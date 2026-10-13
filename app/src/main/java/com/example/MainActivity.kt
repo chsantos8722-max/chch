@@ -1,0 +1,193 @@
+package com.example
+
+import android.os.Bundle
+import androidx.activity.ComponentActivity
+import androidx.activity.compose.setContent
+import androidx.activity.enableEdgeToEdge
+import androidx.activity.viewModels
+import androidx.compose.animation.AnimatedContent
+import androidx.compose.animation.fadeIn
+import androidx.compose.animation.fadeOut
+import androidx.compose.animation.togetherWith
+import androidx.compose.foundation.layout.fillMaxSize
+import androidx.compose.material3.Surface
+import androidx.compose.runtime.Composable
+import androidx.compose.runtime.getValue
+import androidx.compose.ui.Modifier
+import androidx.lifecycle.compose.collectAsStateWithLifecycle
+import com.example.data.QuestionRepository
+import com.example.data.db.AppDatabase
+import com.example.model.Screen
+import com.example.ui.screens.CadernoDeErrosScreen
+import com.example.ui.screens.ErrorFlashcardsScreen
+import com.example.ui.screens.ErrorReviewCompletedScreen
+import com.example.ui.screens.HomeScreen
+import com.example.ui.screens.PhaseResultScreen
+import com.example.ui.screens.PhaseSelectionScreen
+import com.example.ui.screens.QuizPlayScreen
+import com.example.ui.theme.FasePolicialTheme
+import com.example.ui.theme.TacticalDarkBg
+import com.example.viewmodel.QuizViewModel
+import com.example.viewmodel.QuizViewModelFactory
+
+class MainActivity : ComponentActivity() {
+
+    override fun onCreate(savedInstanceState: Bundle?) {
+        super.onCreate(savedInstanceState)
+        enableEdgeToEdge()
+
+        val repository = (application as? FasePolicialApplication)?.repository
+            ?: QuestionRepository(AppDatabase.buildDatabase(applicationContext))
+
+        setContent {
+            val viewModel: QuizViewModel = androidx.lifecycle.viewmodel.compose.viewModel(
+                factory = QuizViewModelFactory(repository)
+            )
+            val uiState by viewModel.uiState.collectAsStateWithLifecycle()
+
+            val isDarkMode = uiState.isDarkMode
+
+            FasePolicialTheme(darkTheme = isDarkMode) {
+                Surface(
+                    modifier = Modifier.fillMaxSize(),
+                    color = androidx.compose.material3.MaterialTheme.colorScheme.background
+                ) {
+                    AnimatedContent(
+                        targetState = uiState.screen,
+                        transitionSpec = { fadeIn() togetherWith fadeOut() },
+                        label = "screen_transition"
+                    ) { targetScreen ->
+                        when (targetScreen) {
+                            is Screen.Home -> {
+                                HomeScreen(
+                                    disciplines = uiState.disciplines,
+                                    editalStats = uiState.editalStats,
+                                    allPhases = uiState.allPhases,
+                                    wrongQuestionsCount = uiState.wrongQuestionsCount,
+                                    isDarkMode = isDarkMode,
+                                    onToggleTheme = { viewModel.toggleTheme() },
+                                    onSetDarkMode = { isDark -> viewModel.setDarkMode(isDark) },
+                                    onSelectDiscipline = { disciplineId ->
+                                        viewModel.selectDiscipline(disciplineId)
+                                    },
+                                    onOpenErrorFlashcards = {
+                                        viewModel.startErrorFlashcards()
+                                    },
+                                    onOpenCadernoDeErros = {
+                                        viewModel.openCadernoDeErros()
+                                    }
+                                )
+                            }
+
+                            is Screen.PhaseSelection -> {
+                                PhaseSelectionScreen(
+                                    discipline = uiState.selectedDiscipline,
+                                    phases = uiState.phases,
+                                    onSelectPhase = { phaseId ->
+                                        viewModel.startPhase(phaseId)
+                                    },
+                                    onBackClick = {
+                                        viewModel.backToHome()
+                                    }
+                                )
+                            }
+
+                            is Screen.Playing -> {
+                                QuizPlayScreen(
+                                    discipline = uiState.selectedDiscipline,
+                                    phase = uiState.selectedPhase,
+                                    question = uiState.currentQuestion,
+                                    currentIndex = uiState.currentQuestionIndex,
+                                    totalQuestions = uiState.currentQuestions.size,
+                                    selectedAlternative = uiState.selectedAlternative,
+                                    hasAnswered = uiState.hasAnswered,
+                                    correctCount = uiState.correctAnswersCount,
+                                    elapsedSeconds = uiState.elapsedSeconds,
+                                    onSelectAlternative = { letter ->
+                                        viewModel.selectAlternative(letter)
+                                    },
+                                    onNextQuestion = {
+                                        viewModel.nextQuestion()
+                                    },
+                                    onBackClick = {
+                                        viewModel.backToPhaseSelection()
+                                    }
+                                )
+                            }
+
+                            is Screen.PhaseResult -> {
+                                PhaseResultScreen(
+                                    summary = targetScreen.summary,
+                                    onNextPhase = { nextPhaseId ->
+                                        viewModel.startNextPhase(nextPhaseId)
+                                    },
+                                    onRetry = {
+                                        viewModel.retryCurrentPhase()
+                                    },
+                                    onBackToPhaseMap = {
+                                        viewModel.backToPhaseSelection()
+                                    },
+                                    onBackToHome = {
+                                        viewModel.backToHome()
+                                    }
+                                )
+                            }
+
+                            is Screen.ErrorFlashcards -> {
+                                ErrorFlashcardsScreen(
+                                    currentQuestion = uiState.currentWrongQuestion,
+                                    currentIndex = uiState.currentWrongQuestionIndex,
+                                    totalErrors = uiState.wrongQuestions.size,
+                                    isFlipped = uiState.isFlashcardFlipped,
+                                    onFlip = {
+                                        viewModel.flipFlashcard()
+                                    },
+                                    onMastered = { questionId ->
+                                        viewModel.markErrorAsMastered(questionId)
+                                    },
+                                    onKeepForReview = {
+                                        viewModel.keepErrorForReview()
+                                    },
+                                    onBackToHome = {
+                                        viewModel.backToHome()
+                                    }
+                                )
+                            }
+
+                            is Screen.ErrorReviewCompleted -> {
+                                ErrorReviewCompletedScreen(
+                                    totalReviewed = targetScreen.totalReviewed,
+                                    masteredCount = targetScreen.masteredCount,
+                                    remainingErrors = targetScreen.remainingErrors,
+                                    onBackToHome = {
+                                        viewModel.backToHome()
+                                    }
+                                )
+                            }
+
+                            is Screen.CadernoDeErros -> {
+                                CadernoDeErrosScreen(
+                                    mistakes = uiState.cadernoDeErrosList,
+                                    disciplines = uiState.disciplines,
+                                    isDarkMode = isDarkMode,
+                                    onDeleteMistake = { item ->
+                                        viewModel.deleteCadernoErro(item)
+                                    },
+                                    onClearAll = {
+                                        viewModel.clearAllCadernoDeErros()
+                                    },
+                                    onStartFlashcards = {
+                                        viewModel.startErrorFlashcards()
+                                    },
+                                    onBackToHome = {
+                                        viewModel.backToHome()
+                                    }
+                                )
+                            }
+                        }
+                    }
+                }
+            }
+        }
+    }
+}

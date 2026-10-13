@@ -1,0 +1,47 @@
+package com.example.model
+
+import com.squareup.moshi.JsonClass
+
+@JsonClass(generateAdapter = true)
+data class Alternative(
+    val letter: String,
+    val text: String
+)
+
+data class PhaseSummary(
+    val disciplineId: String,
+    val disciplineTitle: String,
+    val phaseId: String,
+    val phaseNumber: Int,
+    val phaseTitle: String,
+    val totalQuestions: Int,
+    val correctCount: Int,
+    val scorePercent: Int,
+    val isApproved: Boolean,
+    val durationSeconds: Long,
+    val nextPhaseId: String?
+)
+
+data class EditalProgressStats(
+    val totalPhases: Int = 0,
+    val completedPhases: Int = 0,
+    val unlockedPhases: Int = 0,
+    val progressFraction: Float = 0f,
+    val percentage: Int = 0,
+    val totalDisciplines: Int = 0,
+    val masteredDisciplines: Int = 0
+)
+
+sealed class Screen {
+    data object Home : Screen()
+    data class PhaseSelection(val disciplineId: String) : Screen()
+    data class Playing(val disciplineId: String, val phaseId: String) : Screen()
+    data class PhaseResult(val summary: PhaseSummary) : Screen()
+    data object ErrorFlashcards : Screen()
+    data object CadernoDeErros : Screen()
+    data class ErrorReviewCompleted(
+        val totalReviewed: Int,
+        val masteredCount: Int,
+        val remainingErrors: Int
+    ) : Screen()
+}

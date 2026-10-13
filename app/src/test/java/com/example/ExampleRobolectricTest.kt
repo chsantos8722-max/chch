@@ -1,0 +1,332 @@
+package com.example
+
+import android.content.Context
+import androidx.room.Room
+import androidx.test.core.app.ApplicationProvider
+import com.example.data.QuestionRepository
+import com.example.data.db.AppDatabase
+import com.example.data.db.CadernoDeErrosDatabase
+import com.example.data.db.entity.CadernoDeErros
+import kotlinx.coroutines.flow.first
+import kotlinx.coroutines.runBlocking
+import org.junit.After
+import org.junit.Assert.assertEquals
+import org.junit.Assert.assertFalse
+import org.junit.Assert.assertNotNull
+import org.junit.Assert.assertTrue
+import org.junit.Before
+import org.junit.Test
+import org.junit.runner.RunWith
+import org.robolectric.RobolectricTestRunner
+import org.robolectric.annotation.Config
+
+@RunWith(RobolectricTestRunner::class)
+@Config(sdk = [36])
+class ExampleRobolectricTest {
+
+    private lateinit var database: AppDatabase
+    private lateinit var repository: QuestionRepository
+
+    @Before
+    fun setup() {
+        val context = ApplicationProvider.getApplicationContext<Context>()
+        database = Room.inMemoryDatabaseBuilder(context, AppDatabase::class.java)
+            .allowMainThreadQueries()
+            .build()
+        repository = QuestionRepository(database)
+    }
+
+    @After
+    fun tearDown() {
+        database.close()
+    }
+
+    @Test
+    fun readStringFromContext() {
+        val context = ApplicationProvider.getApplicationContext<Context>()
+        val appName = context.getString(R.string.app_name)
+        assertEquals("Futuro Policial", appName)
+    }
+
+    @Test
+    fun databaseSeedingIntegrity() = runBlocking {
+        repository.ensureSeeded()
+
+        val disciplines = repository.getAllDisciplines().first()
+        assertEquals(11, disciplines.size)
+
+        // Verify Direito Penal phases
+        val penalPhases = repository.getPhasesByDiscipline("direito_penal").first()
+        assertTrue(penalPhases.isNotEmpty())
+        val fase1 = penalPhases.first { it.phaseNumber == 1 }
+        val fase2 = penalPhases.first { it.phaseNumber == 2 }
+
+        // Phase 1 must be unlocked by default
+        assertTrue("Fase 1 deve iniciar liberada", fase1.isUnlocked)
+        // Phase 2 must be locked by default (requires 70% rule)
+        assertFalse("Fase 2 deve iniciar bloqueada", fase2.isUnlocked)
+
+        // Verify questions for phase 1
+        val questions = repository.getQuestionsByPhase("penal_fase_1").first()
+        assertTrue("Fase 1 deve ter questões cadastradas", questions.size >= 3)
+        val q1 = questions.first()
+        assertEquals("C", q1.correctLetter)
+        assertTrue(q1.legalBasis.isNotEmpty())
+        assertTrue(q1.wrongAlternativesReasons.isNotEmpty())
+    }
+
+    @Test
+    fun ruleOf70PercentProgression() = runBlocking {
+        repository.ensureSeeded()
+
+        // Attempt 1: Failed with 50% (< 70%)
+        val (passed1, _) = repository.savePhaseResult(
+            disciplineId = "direito_penal",
+            phaseId = "penal_fase_1",
+            scorePercent = 50,
+            durationSeconds = 60,
+            totalQuestions = 4,
+            correctCount = 2
+        )
+        assertFalse("Não deve ser aprovado com 50%", passed1)
+
+        var penalPhases = repository.getPhasesByDiscipline("direito_penal").first()
+        var fase2 = penalPhases.first { it.phaseNumber == 2 }
+        assertFalse("Fase 2 deve continuar bloqueada após 50%", fase2.isUnlocked)
+
+        // Attempt 2: Passed with 75% (>= 70%)
+        val (passed2, nextPhaseId) = repository.savePhaseResult(
+            disciplineId = "direito_penal",
+            phaseId = "penal_fase_1",
+            scorePercent = 75,
+            durationSeconds = 95,
+            totalQuestions = 4,
+            correctCount = 3
+        )
+        assertTrue("Deve ser aprovado com 75%", passed2)
+        assertEquals("penal_fase_2", nextPhaseId)
+
+        penalPhases = repository.getPhasesByDiscipline("direito_penal").first()
+        fase2 = penalPhases.first { it.phaseNumber == 2 }
+        assertTrue("Fase 2 deve ter sido desbloqueada após 75% na fase 1", fase2.isUnlocked)
+    }
+
+    @Test
+    fun errorNotebookTracking() = runBlocking {
+        repository.ensureSeeded()
+
+        val questions = repository.getQuestionsByPhase("penal_fase_1").first()
+        val q = questions.first()
+
+        // Initially no errors
+        val initialErrors = repository.getWrongQuestions().first()
+        assertTrue(initialErrors.none { it.questionId == q.questionId })
+
+        // Record wrong answer
+        repository.recordWrongAnswer(q.questionId)
+        val errorsAfterWrong = repository.getWrongQuestions().first()
+        assertTrue(errorsAfterWrong.any { it.questionId == q.questionId })
+
+        // Master and remove error
+        repository.removeWrongAnswer(q.questionId)
+        val errorsAfterMastered = repository.getWrongQuestions().first()
+        assertTrue(errorsAfterMastered.none { it.questionId == q.questionId })
+    }
+
+    @Test
+    fun userMistakesEntityTracking() = runBlocking {
+        repository.ensureSeeded()
+
+        val questions = repository.getQuestionsByPhase("penal_fase_1").first()
+        val q = questions.first()
+
+        // Record mistake with full entity details
+        repository.recordWrongAnswer(
+            questionId = q.questionId,
+            chosenLetter = "A",
+            correctLetter = q.correctLetter,
+            disciplineId = q.disciplineId,
+            phaseId = q.phaseId
+        )
+
+        // Verify mistake is stored in user_mistakes table
+        val unresolved = repository.getUnresolvedMistakes().first()
+        assertEquals(1, unresolved.size)
+        val mistake = unresolved.first()
+        assertEquals(q.questionId, mistake.questionId)
+        assertEquals("A", mistake.chosenLetter)
+        assertEquals("C", mistake.correctLetter)
+        assertFalse(mistake.isResolved)
+
+        // Mark resolved (e.g. after studying flashcard)
+        repository.removeWrongAnswer(q.questionId)
+        val unresolvedAfter = repository.getUnresolvedMistakes().first()
+        assertEquals(0, unresolvedAfter.size)
+
+        val allMistakes = repository.getAllMistakes().first()
+        assertEquals(1, allMistakes.size)
+        assertTrue(allMistakes.first().isResolved)
+    }
+
+    @Test
+    fun cadernoDeErrosEntityVerification() = runBlocking {
+        repository.ensureSeeded()
+
+        val questions = repository.getQuestionsByPhase("penal_fase_1").first()
+        val q = questions.first()
+
+        // Registra erro com alternativa incorreta "A"
+        repository.recordWrongAnswer(
+            questionId = q.questionId,
+            chosenLetter = "A",
+            correctLetter = q.correctLetter,
+            disciplineId = q.disciplineId,
+            phaseId = q.phaseId
+        )
+
+        // Verifica entidade CadernoDeErros
+        val itensCaderno = repository.getCadernoDeErros().first()
+        assertEquals(1, itensCaderno.size)
+        val item = itensCaderno.first()
+
+        assertEquals(q.questionId, item.questionId)
+        assertEquals(q.statement, item.statement)
+        assertEquals("A", item.chosenLetter)
+        assertEquals(q.correctLetter, item.correctLetter)
+        assertFalse(item.isResolved)
+
+        // Comentário explicativo e fundamentação jurídica associada salvos
+        assertTrue("Comentário explicativo deve estar preenchido", item.comentarioExplicativo.isNotBlank())
+        assertTrue("Fundamentação jurídica deve estar preenchida", item.fundamentacaoJuridica.isNotBlank())
+        assertEquals(q.legalBasis, item.fundamentacaoJuridica)
+
+        // Resolver questão no Caderno de Erros
+        repository.removeWrongAnswer(q.questionId)
+        val itensAposResolver = repository.getCadernoDeErros().first()
+        assertEquals(0, itensAposResolver.size)
+
+        val todosItens = repository.getAllCadernoDeErros().first()
+        assertEquals(1, todosItens.size)
+        assertTrue(todosItens.first().isResolved)
+    }
+
+    @Test
+    fun portugueseQuestionsIntegrity() = runBlocking {
+        repository.ensureSeeded()
+
+        val phases = repository.getPhasesByDiscipline("lingua_portuguesa").first()
+        assertEquals("Língua Portuguesa deve ter 4 fases", 4, phases.size)
+
+        // Fase 1 deve estar liberada, as demais bloqueadas (regra dos 70%)
+        assertTrue(phases[0].isUnlocked)
+        assertFalse(phases[1].isUnlocked)
+        assertFalse(phases[2].isUnlocked)
+        assertFalse(phases[3].isUnlocked)
+
+        val qFase1 = repository.getQuestionsByPhase("portugues_fase_1").first()
+        val qFase2 = repository.getQuestionsByPhase("portugues_fase_2").first()
+        val qFase3 = repository.getQuestionsByPhase("portugues_fase_3").first()
+        val qFase4 = repository.getQuestionsByPhase("portugues_fase_4").first()
+
+        assertEquals(20, qFase1.size)
+        assertEquals(20, qFase2.size)
+        assertEquals(20, qFase3.size)
+        assertEquals(5, qFase4.size)
+
+        val totalPortuguese = qFase1.size + qFase2.size + qFase3.size + qFase4.size
+        assertEquals(65, totalPortuguese)
+
+        // Verificar alternativas e fundamentação legal de uma questão
+        val q1 = qFase1.first()
+        assertEquals("C", q1.correctLetter)
+        assertEquals(5, q1.alternatives.size)
+        assertTrue(q1.legalBasis.isNotEmpty())
+        assertTrue(q1.wrongAlternativesReasons.isNotEmpty())
+    }
+
+    @Test
+    fun editalPhasesProgressionTracking() = runBlocking {
+        repository.ensureSeeded()
+
+        val allPhasesInitial = repository.getAllPhases().first()
+        assertTrue("Deve conter fases cadastradas para o edital Futuro Policial", allPhasesInitial.isNotEmpty())
+
+        val initialCompleted = allPhasesInitial.count { it.completed }
+        assertEquals(0, initialCompleted)
+
+        // Simula aprovação na fase 1 de português com 80% (>= 70%)
+        val (passed, nextId) = repository.savePhaseResult(
+            disciplineId = "lingua_portuguesa",
+            phaseId = "portugues_fase_1",
+            scorePercent = 80,
+            durationSeconds = 120,
+            totalQuestions = 20,
+            correctCount = 16
+        )
+        assertTrue(passed)
+        assertEquals("portugues_fase_2", nextId)
+
+        val allPhasesAfter = repository.getAllPhases().first()
+        val completedAfter = allPhasesAfter.count { it.completed }
+        assertEquals(1, completedAfter)
+
+        val portFase2 = allPhasesAfter.first { it.id == "portugues_fase_2" }
+        assertTrue("Fase 2 de português deve estar desbloqueada", portFase2.isUnlocked)
+    }
+
+    @Test
+    fun cadernoDeErrosStandaloneDatabaseVerification() = runBlocking {
+        val context = ApplicationProvider.getApplicationContext<Context>()
+        val errorDb = CadernoDeErrosDatabase.buildInMemory(context)
+        val errorDao = errorDb.cadernoDeErrosDao()
+
+        val erro = CadernoDeErros(
+            questionId = "penal_q1",
+            disciplineId = "direito_penal",
+            phaseId = "penal_fase_1",
+            statement = "Em relação ao crime consumado e tentado...",
+            chosenLetter = "B",
+            correctLetter = "C",
+            comentarioExplicativo = "A alternativa B confunde crime tentado com desistência voluntária.",
+            fundamentacaoJuridica = "Artigo 14, II do Código Penal",
+            artigoOuPrecedente = "CP, art. 14, II"
+        )
+
+        val id = errorDao.insertCadernoErro(erro)
+        assertTrue(id > 0)
+
+        val unresolved = errorDao.getUnresolvedMistakesSync()
+        assertEquals(1, unresolved.size)
+        assertEquals("penal_q1", unresolved.first().questionId)
+        assertEquals("Artigo 14, II do Código Penal", unresolved.first().fundamentacaoJuridica)
+        assertEquals("A alternativa B confunde crime tentado com desistência voluntária.", unresolved.first().comentarioExplicativo)
+
+        // Marcar como resolvido
+        errorDao.markMistakeResolved("penal_q1")
+        val unresolvedAfter = errorDao.getUnresolvedMistakesSync()
+        assertEquals(0, unresolvedAfter.size)
+
+        errorDb.close()
+    }
+
+    @Test
+    fun cadernoDeErrosListingAndDeletion() = runBlocking {
+        repository.ensureSeeded()
+
+        val allErrors = repository.getAllCadernoDeErros().first()
+        assertTrue("Deve conter questões cadastradas inicialmente no Caderno de Erros", allErrors.isNotEmpty())
+
+        val firstError = allErrors.first()
+        assertTrue(firstError.statement.isNotEmpty())
+        assertTrue(firstError.fundamentacaoJuridica.isNotEmpty())
+        assertTrue(firstError.comentarioExplicativo.isNotEmpty())
+
+        // Test deletion of mistake
+        val initialSize = allErrors.size
+        repository.deleteCadernoErro(firstError)
+
+        val errorsAfterDelete = repository.getAllCadernoDeErros().first()
+        assertEquals(initialSize - 1, errorsAfterDelete.size)
+        assertFalse(errorsAfterDelete.any { it.questionId == firstError.questionId })
+    }
+}
