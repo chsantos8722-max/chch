@@ -51,4 +51,12 @@ interface PhaseDao {
 
     @Query("SELECT COUNT(*) FROM phases")
     suspend fun getPhaseCount(): Int
+
+    @Query("""
+        UPDATE phases 
+        SET completed = 0,
+            bestScorePercent = 0,
+            isUnlocked = CASE WHEN phaseNumber = 1 THEN 1 ELSE 0 END
+    """)
+    suspend fun resetAllPhasesAdmin()
 }

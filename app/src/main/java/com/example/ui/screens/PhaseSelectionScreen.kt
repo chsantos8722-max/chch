@@ -95,7 +95,7 @@ fun PhaseSelectionScreen(
                             )
                         )
                         Text(
-                            text = "Futuro Policial • Carreiras Policiais",
+                            text = "Edital • Carreiras Policiais",
                             style = MaterialTheme.typography.labelSmall.copy(
                                 color = PoliceGold
                             )

@@ -25,6 +25,7 @@ import com.example.ui.screens.HomeScreen
 import com.example.ui.screens.PhaseResultScreen
 import com.example.ui.screens.PhaseSelectionScreen
 import com.example.ui.screens.QuizPlayScreen
+import com.example.ui.screens.VadeMecumScreen
 import com.example.ui.theme.FasePolicialTheme
 import com.example.ui.theme.TacticalDarkBg
 import com.example.viewmodel.QuizViewModel
@@ -64,6 +65,7 @@ class MainActivity : ComponentActivity() {
                                     editalStats = uiState.editalStats,
                                     regra70Stats = uiState.regra70Stats,
                                     allPhases = uiState.allPhases,
+                                    editalProgresso = uiState.editalProgresso,
                                     wrongQuestionsCount = uiState.wrongQuestionsCount,
                                     isDarkMode = isDarkMode,
                                     onToggleTheme = { viewModel.toggleTheme() },
@@ -71,11 +73,20 @@ class MainActivity : ComponentActivity() {
                                     onSelectDiscipline = { disciplineId ->
                                         viewModel.selectDiscipline(disciplineId)
                                     },
+                                    onSelectPhaseDirectly = { disciplineId, phaseId ->
+                                        viewModel.startPhaseDirectly(disciplineId, phaseId)
+                                    },
+                                    onResetPhasesAdmin = {
+                                        viewModel.resetPhasesAdmin()
+                                    },
                                     onOpenErrorFlashcards = {
                                         viewModel.startErrorFlashcards()
                                     },
                                     onOpenCadernoDeErros = {
                                         viewModel.openCadernoDeErros()
+                                    },
+                                    onOpenVadeMecum = { page ->
+                                        viewModel.openVadeMecum(page)
                                     }
                                 )
                             }
@@ -181,6 +192,16 @@ class MainActivity : ComponentActivity() {
                                         viewModel.startErrorFlashcards()
                                     },
                                     onBackToHome = {
+                                        viewModel.backToHome()
+                                    }
+                                )
+                            }
+
+                            is Screen.VadeMecum -> {
+                                VadeMecumScreen(
+                                    initialPage = targetScreen.initialPage,
+                                    isAppDarkMode = isDarkMode,
+                                    onBackClick = {
                                         viewModel.backToHome()
                                     }
                                 )

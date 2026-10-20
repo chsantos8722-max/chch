@@ -8,7 +8,10 @@ import com.example.data.db.entity.CadernoDeErros
 import com.example.data.db.entity.DisciplineEntity
 import com.example.data.db.entity.PhaseEntity
 import com.example.data.db.entity.QuestionEntity
+import com.example.data.db.entity.ProgressRecordEntity
 import com.example.model.EditalProgressStats
+import com.example.model.EditalProgressoCompleto
+import com.example.model.PatenteProgressoCalculator
 import com.example.model.PhaseSummary
 import com.example.model.Regra70Calculator
 import com.example.model.Regra70DominioStats
@@ -29,6 +32,7 @@ data class QuizUiState(
     val phases: List<PhaseEntity> = emptyList(),
     val selectedPhase: PhaseEntity? = null,
     val allPhases: List<PhaseEntity> = emptyList(),
+    val progressRecords: List<ProgressRecordEntity> = emptyList(),
     val editalStats: EditalProgressStats = EditalProgressStats(),
     val regra70Stats: Regra70DominioStats = Regra70DominioStats(),
     val currentQuestions: List<QuestionEntity> = emptyList(),
@@ -44,7 +48,9 @@ data class QuizUiState(
     val isFlashcardFlipped: Boolean = false,
     val masteredInSessionCount: Int = 0,
     val isLoading: Boolean = false,
-    val isDarkMode: Boolean = true
+    val isDarkMode: Boolean = true,
+    val checkInState: com.example.model.DailyCheckInState = com.example.model.DailyCheckInState(),
+    val checkInMessage: String? = null
 ) {
     val currentQuestion: QuestionEntity?
         get() = currentQuestions.getOrNull(currentQuestionIndex)
@@ -52,21 +58,41 @@ data class QuizUiState(
     val currentWrongQuestion: QuestionEntity?
         get() = wrongQuestions.getOrNull(currentWrongQuestionIndex)
 
+    val editalProgresso: EditalProgressoCompleto
+        get() = PatenteProgressoCalculator.calcular(
+            allPhases = allPhases,
+            disciplines = disciplines,
+            progressRecords = progressRecords,
+            extraPatenteXp = checkInState.totalPatenteXp,
+            streakDays = checkInState.consecutiveDays
+        )
+
     fun getPhasesForDiscipline(disciplineId: String): List<PhaseEntity> =
         allPhases.filter { it.disciplineId == disciplineId }
 }
 
 class QuizViewModel(
-    private val repository: QuestionRepository
+    private val repository: QuestionRepository,
+    private val checkInManager: com.example.data.DailyCheckInManager? = null
 ) : ViewModel() {
 
     private val _uiState = MutableStateFlow(QuizUiState())
     val uiState: StateFlow<QuizUiState> = _uiState.asStateFlow()
 
     private var timerJob: Job? = null
+    private var studyTimerJob: Job? = null
     private var phasesJob: Job? = null
 
     init {
+        // Collect check-in state
+        checkInManager?.let { manager ->
+            viewModelScope.launch {
+                manager.checkInState.collectLatest { checkIn ->
+                    _uiState.update { it.copy(checkInState = checkIn) }
+                }
+            }
+        }
+
         // Ensure database is seeded with Futuro Policial exam data
         viewModelScope.launch {
             repository.ensureSeeded()
@@ -141,6 +167,19 @@ class QuizViewModel(
                 }
             }
         }
+
+        // Collect progress records for phase completion timestamps
+        viewModelScope.launch {
+            repository.getAllProgressRecords().collectLatest { records ->
+                _uiState.update { it.copy(progressRecords = records) }
+            }
+        }
+    }
+
+    fun resetPhasesAdmin() {
+        viewModelScope.launch {
+            repository.resetPhasesAdmin()
+        }
     }
 
     fun selectDiscipline(disciplineId: String) {
@@ -174,6 +213,31 @@ class QuizViewModel(
             stopTimer()
             _uiState.update {
                 it.copy(
+                    selectedPhase = phase,
+                    currentQuestions = questions,
+                    currentQuestionIndex = 0,
+                    selectedAlternative = null,
+                    hasAnswered = false,
+                    correctAnswersCount = 0,
+                    elapsedSeconds = 0L,
+                    screen = Screen.Playing(disciplineId, phaseId)
+                )
+            }
+            startTimer()
+        }
+    }
+
+    fun startPhaseDirectly(disciplineId: String, phaseId: String) {
+        viewModelScope.launch {
+            val disc = _uiState.value.disciplines.firstOrNull { it.disciplineId == disciplineId }
+                ?: repository.getDisciplineSync(disciplineId)
+            val phase = repository.getPhaseSync(phaseId)
+            val questions = repository.getQuestionsByPhaseSync(phaseId)
+
+            stopTimer()
+            _uiState.update {
+                it.copy(
+                    selectedDiscipline = disc,
                     selectedPhase = phase,
                     currentQuestions = questions,
                     currentQuestionIndex = 0,
@@ -392,6 +456,10 @@ class QuizViewModel(
         _uiState.update { it.copy(screen = Screen.CadernoDeErros) }
     }
 
+    fun openVadeMecum(page: Int = 1) {
+        _uiState.update { it.copy(screen = Screen.VadeMecum(initialPage = page)) }
+    }
+
     fun deleteCadernoErro(item: CadernoDeErros) {
         viewModelScope.launch {
             repository.deleteCadernoErro(item)
@@ -412,12 +480,44 @@ class QuizViewModel(
         _uiState.update { it.copy(isDarkMode = enabled) }
     }
 
+    fun toggleStudyTimer() {
+        val currentRunning = _uiState.value.checkInState.isTimerRunning
+        if (currentRunning) {
+            studyTimerJob?.cancel()
+            studyTimerJob = null
+            checkInManager?.setTimerRunning(false)
+        } else {
+            checkInManager?.setTimerRunning(true)
+            studyTimerJob?.cancel()
+            studyTimerJob = viewModelScope.launch {
+                while (true) {
+                    delay(1000)
+                    checkInManager?.addStudySeconds(1)
+                }
+            }
+        }
+    }
+
+    fun complete15MinutesStudy() {
+        checkInManager?.complete15MinutesStudy()
+    }
+
+    fun performCheckIn() {
+        val message = checkInManager?.performCheckIn() ?: "Check-in realizado com sucesso!"
+        _uiState.update { it.copy(checkInMessage = message) }
+    }
+
+    fun dismissCheckInMessage() {
+        _uiState.update { it.copy(checkInMessage = null) }
+    }
+
     private fun startTimer() {
         timerJob?.cancel()
         timerJob = viewModelScope.launch {
             while (true) {
                 delay(1000)
                 _uiState.update { it.copy(elapsedSeconds = it.elapsedSeconds + 1) }
+                checkInManager?.addStudySeconds(1)
             }
         }
     }
@@ -430,17 +530,19 @@ class QuizViewModel(
     override fun onCleared() {
         super.onCleared()
         stopTimer()
+        studyTimerJob?.cancel()
         phasesJob?.cancel()
     }
 }
 
 class QuizViewModelFactory(
-    private val repository: QuestionRepository
+    private val repository: QuestionRepository,
+    private val checkInManager: com.example.data.DailyCheckInManager? = null
 ) : ViewModelProvider.Factory {
     @Suppress("UNCHECKED_CAST")
     override fun <T : ViewModel> create(modelClass: Class<T>): T {
         if (modelClass.isAssignableFrom(QuizViewModel::class.java)) {
-            return QuizViewModel(repository) as T
+            return QuizViewModel(repository, checkInManager) as T
         }
         throw IllegalArgumentException("Unknown ViewModel class")
     }

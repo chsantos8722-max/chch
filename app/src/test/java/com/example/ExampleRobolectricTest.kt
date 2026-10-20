@@ -503,5 +503,272 @@ class ExampleRobolectricTest {
         assertEquals(1, penalDisciplineStats.masteredPhases)
         assertTrue(penalDisciplineStats.masteryPercentage > 0)
     }
+
+    @Test
+    fun vadeMecumIndexAndReaderStateVerification() {
+        val sections = com.example.ui.pdf.VadeMecumIndex.sections
+        assertTrue("Vade Mecum deve conter seções indexadas", sections.size >= 25)
+
+        // Verifica legislação essencial para concursos policiais
+        val cf = sections.firstOrNull { it.title.contains("Constituição", ignoreCase = true) }
+        assertNotNull("Constituição Federal deve constar no Vade Mecum", cf)
+        assertEquals(11, cf?.page)
+
+        val cp = sections.firstOrNull { it.title == "Código Penal" }
+        assertNotNull("Código Penal deve constar no Vade Mecum", cp)
+        assertEquals(321, cp?.page)
+
+        val cpp = sections.firstOrNull { it.title == "Código de Processo Penal" }
+        assertNotNull("Código de Processo Penal deve constar no Vade Mecum", cpp)
+        assertEquals(372, cpp?.page)
+
+        val drogas = sections.firstOrNull { it.title == "Lei Antidrogas" }
+        assertNotNull("Lei Antidrogas deve constar no Vade Mecum", drogas)
+        assertEquals(690, drogas?.page)
+
+        // Filtro por termo
+        val penalFiltered = com.example.ui.pdf.VadeMecumIndex.filter("penal")
+        assertTrue("Filtro por penal deve retornar leis penais", penalFiltered.isNotEmpty())
+
+        // Teste do PdfReaderState
+        val state = com.example.ui.pdf.PdfReaderState(initialPage = 1, initialNightMode = true)
+        assertEquals(1, state.currentPage)
+        assertTrue(state.isNightMode)
+
+        state.jumpToPage(321)
+        assertEquals(321, state.currentPage)
+
+        state.nextPage()
+        assertEquals(322, state.currentPage)
+
+        state.prevPage()
+        assertEquals(321, state.currentPage)
+
+        state.toggleNightMode()
+        assertFalse(state.isNightMode)
+    }
+
+    @Test
+    fun patenteHierarchyOrderAndExactNomenclatureVerification() {
+        val expectedHierarchy = listOf(
+            "Recruta",
+            "Soldado",
+            "Cabo",
+            "3º Sargento",
+            "2º Sargento",
+            "1º Sargento",
+            "Subtenente",
+            "Aspirante a Oficial",
+            "2º Tenente",
+            "1º Tenente",
+            "Capitão",
+            "Major",
+            "Tenente-Coronel",
+            "Coronel",
+            "General de Brigada",
+            "General de Divisão",
+            "General de Exército",
+            "Marechal"
+        )
+
+        val actualHierarchy = com.example.model.PatenteExercitoBrasileiro.hierarquiaOrdenada.map { it.titulo }
+        assertEquals(expectedHierarchy.size, actualHierarchy.size)
+        assertEquals(expectedHierarchy, actualHierarchy)
+
+        // Verificações explícitas dos requisitos:
+        // Aspirante a Oficial antes de 2º Tenente, e 2º Tenente antes de 1º Tenente
+        val aspiranteIdx = actualHierarchy.indexOf("Aspirante a Oficial")
+        val segundoTenenteIdx = actualHierarchy.indexOf("2º Tenente")
+        val primeiroTenenteIdx = actualHierarchy.indexOf("1º Tenente")
+
+        assertTrue("Aspirante a Oficial deve vir antes de 2º Tenente", aspiranteIdx < segundoTenenteIdx)
+        assertTrue("2º Tenente deve vir antes de 1º Tenente", segundoTenenteIdx < primeiroTenenteIdx)
+
+        // Ordinais obrigatórios (sem 1 tenente ou 2 tenente)
+        assertTrue(actualHierarchy.contains("1º Tenente"))
+        assertTrue(actualHierarchy.contains("2º Tenente"))
+        assertFalse(actualHierarchy.contains("1 Tenente"))
+        assertFalse(actualHierarchy.contains("2 Tenente"))
+        assertFalse(actualHierarchy.contains("1 tenente"))
+        assertFalse(actualHierarchy.contains("2 tenente"))
+
+        // Marechal é o último posto
+        assertEquals("Marechal", actualHierarchy.last())
+        assertEquals("Marechal", com.example.model.PatenteExercitoBrasileiro.MARECHAL.titulo)
+    }
+
+    @Test
+    fun linearRankPromotionAndMaxRankClamping() {
+        val hierarquia = com.example.model.PatenteExercitoBrasileiro.hierarquiaOrdenada
+        val dummyDisciplines = listOf(
+            com.example.data.db.entity.DisciplineEntity(
+                disciplineId = "direito_penal",
+                categoryId = "juridica",
+                title = "Direito Penal",
+                shortName = "DP",
+                description = "Direito Penal para Concursos",
+                iconName = "gavel",
+                displayOrder = 1
+            )
+        )
+
+        // 1. Zero fases vencidas = Recruta (próxima: Soldado)
+        val initialPhases = listOf(
+            com.example.data.db.entity.PhaseEntity(
+                id = "p1",
+                disciplineId = "direito_penal",
+                phaseNumber = 1,
+                title = "Fase 1",
+                subtitle = "Sub 1",
+                focusDescription = "Foco",
+                isUnlocked = true,
+                completed = false
+            )
+        )
+        val progress0 = com.example.model.PatenteProgressoCalculator.calcular(initialPhases, dummyDisciplines)
+        assertEquals(com.example.model.PatenteExercitoBrasileiro.RECRUTA, progress0.patenteInfo.patenteAtual)
+        assertEquals(com.example.model.PatenteExercitoBrasileiro.SOLDADO, progress0.patenteInfo.proximaPatente)
+        assertFalse(progress0.patenteInfo.isMaxPatente)
+        assertEquals(0, progress0.fasesVencidas.size)
+        assertEquals(1, progress0.fasesAbertas.size)
+
+        // 2. Fases apenas abertas NÃO promovem patente
+        val openPhases = (1..5).map { i ->
+            com.example.data.db.entity.PhaseEntity(
+                id = "p$i",
+                disciplineId = "direito_penal",
+                phaseNumber = i,
+                title = "Fase $i",
+                subtitle = "Sub $i",
+                focusDescription = "Foco",
+                isUnlocked = true,
+                completed = false
+            )
+        }
+        val progressAbertas = com.example.model.PatenteProgressoCalculator.calcular(openPhases, dummyDisciplines)
+        assertEquals("Fases abertas não devem promover patente", com.example.model.PatenteExercitoBrasileiro.RECRUTA, progressAbertas.patenteInfo.patenteAtual)
+        assertEquals(0, progressAbertas.fasesVencidas.size)
+        assertEquals(5, progressAbertas.fasesAbertas.size)
+
+        // 3. Promoção linear: cada fase vencida avança exatamente 1 patente
+        for (fasesVencidas in 1..17) {
+            val phasesList = (1..fasesVencidas).map { i ->
+                com.example.data.db.entity.PhaseEntity(
+                    id = "p$i",
+                    disciplineId = "direito_penal",
+                    phaseNumber = i,
+                    title = "Fase $i",
+                    subtitle = "Sub $i",
+                    focusDescription = "Foco",
+                    isUnlocked = true,
+                    completed = true,
+                    bestScorePercent = 80
+                )
+            }
+            val prog = com.example.model.PatenteProgressoCalculator.calcular(phasesList, dummyDisciplines)
+            val expectedRank = hierarquia[fasesVencidas]
+            assertEquals("Promoção linear para $fasesVencidas fases", expectedRank, prog.patenteInfo.patenteAtual)
+            if (fasesVencidas < 17) {
+                assertEquals(hierarquia[fasesVencidas + 1], prog.patenteInfo.proximaPatente)
+                assertFalse(prog.patenteInfo.isMaxPatente)
+            } else {
+                // 17 fases = Marechal
+                assertTrue("Deve indicar que atingiu a patente máxima", prog.patenteInfo.isMaxPatente)
+                assertEquals(null, prog.patenteInfo.proximaPatente)
+                assertEquals("Patente máxima alcançada", prog.patenteInfo.mensagemStatus)
+                assertTrue(prog.patenteInfo.criterioNecessario.contains("Patente máxima alcançada"))
+            }
+        }
+
+        // 4. Se houver mais fases do que patentes (ex: 25 fases vencidas)
+        val excessivePhases = (1..25).map { i ->
+            com.example.data.db.entity.PhaseEntity(
+                id = "p$i",
+                disciplineId = "direito_penal",
+                phaseNumber = i,
+                title = "Fase $i",
+                subtitle = "Sub $i",
+                focusDescription = "Foco",
+                isUnlocked = true,
+                completed = true,
+                bestScorePercent = 85
+            )
+        }
+        val progExcess = com.example.model.PatenteProgressoCalculator.calcular(excessivePhases, dummyDisciplines)
+        assertEquals("Marechal deve ser o limite máximo", com.example.model.PatenteExercitoBrasileiro.MARECHAL, progExcess.patenteInfo.patenteAtual)
+        assertTrue(progExcess.patenteInfo.isMaxPatente)
+        assertEquals(null, progExcess.patenteInfo.proximaPatente)
+        assertEquals("Patente máxima alcançada", progExcess.patenteInfo.mensagemStatus)
+        assertTrue(progExcess.patenteInfo.criterioNecessario.contains("progressão máxima"))
+    }
+
+    @Test
+    fun fasesVencidasAndAbertasStateMigrationAndAdminReset() = runBlocking {
+        repository.ensureSeeded()
+
+        // Estado inicial
+        var allPhases = repository.getAllPhases().first()
+        val disciplines = repository.getAllDisciplines().first()
+        var prog = com.example.model.PatenteProgressoCalculator.calcular(allPhases, disciplines)
+
+        assertEquals(0, prog.fasesVencidas.size)
+        assertTrue("Deve haver fases abertas inicialmente", prog.fasesAbertas.isNotEmpty())
+        assertEquals(com.example.model.PatenteExercitoBrasileiro.RECRUTA, prog.patenteInfo.patenteAtual)
+
+        // 1. Ao concluir uma fase aberta com >= 70%, ela deve migrar automaticamente para Fases Vencidas
+        val (passed, _) = repository.savePhaseResult(
+            disciplineId = "lingua_portuguesa",
+            phaseId = "portugues_fase_1",
+            scorePercent = 85,
+            durationSeconds = 120,
+            totalQuestions = 20,
+            correctCount = 17
+        )
+        assertTrue(passed)
+
+        allPhases = repository.getAllPhases().first()
+        prog = com.example.model.PatenteProgressoCalculator.calcular(allPhases, disciplines)
+
+        assertEquals("Fase concluída deve estar em fasesVencidas", 1, prog.fasesVencidas.size)
+        val vencida = prog.fasesVencidas.first()
+        assertEquals("portugues_fase_1", vencida.id)
+        assertTrue(vencida.isVencida)
+        assertFalse(vencida.isAberta)
+        assertNotNull(vencida.dataConclusaoFormatada)
+
+        // A fase vencida promove de Recruta para Soldado
+        assertEquals(com.example.model.PatenteExercitoBrasileiro.SOLDADO, prog.patenteInfo.patenteAtual)
+        assertEquals(com.example.model.PatenteExercitoBrasileiro.CABO, prog.patenteInfo.proximaPatente)
+
+        // A próxima fase (portugues_fase_2) agora foi liberada e está em fasesAbertas
+        assertTrue(prog.fasesAbertas.any { it.id == "portugues_fase_2" })
+
+        // 2. Não permitir que uma fase vencida volte para aberta em tentativa subsequente com nota menor
+        repository.savePhaseResult(
+            disciplineId = "lingua_portuguesa",
+            phaseId = "portugues_fase_1",
+            scorePercent = 40, // Reprovou na repetição
+            durationSeconds = 50,
+            totalQuestions = 20,
+            correctCount = 8
+        )
+        allPhases = repository.getAllPhases().first()
+        prog = com.example.model.PatenteProgressoCalculator.calcular(allPhases, disciplines)
+
+        val vencidaAinda = prog.fasesVencidas.firstOrNull { it.id == "portugues_fase_1" }
+        assertNotNull("Fase vencida não pode regredir para aberta", vencidaAinda)
+        assertEquals(com.example.model.PatenteExercitoBrasileiro.SOLDADO, prog.patenteInfo.patenteAtual)
+
+        // 3. Ação administrativa de reset restaura o estado inicial do concurso
+        repository.resetPhasesAdmin()
+
+        allPhases = repository.getAllPhases().first()
+        prog = com.example.model.PatenteProgressoCalculator.calcular(allPhases, disciplines)
+
+        assertEquals("Após reset administrativo, não deve haver fases vencidas", 0, prog.fasesVencidas.size)
+        assertEquals("Após reset, volta a Recruta", com.example.model.PatenteExercitoBrasileiro.RECRUTA, prog.patenteInfo.patenteAtual)
+        assertEquals(com.example.model.PatenteExercitoBrasileiro.SOLDADO, prog.patenteInfo.proximaPatente)
+    }
 }
+
 

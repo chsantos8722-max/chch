@@ -39,6 +39,7 @@ sealed class Screen {
     data class PhaseResult(val summary: PhaseSummary) : Screen()
     data object ErrorFlashcards : Screen()
     data object CadernoDeErros : Screen()
+    data class VadeMecum(val initialPage: Int = 1) : Screen()
     data class ErrorReviewCompleted(
         val totalReviewed: Int,
         val masteredCount: Int,

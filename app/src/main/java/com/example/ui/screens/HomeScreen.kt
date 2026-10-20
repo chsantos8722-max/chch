@@ -22,6 +22,7 @@ import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.height
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.size
+import androidx.compose.foundation.layout.width
 import androidx.compose.foundation.lazy.LazyColumn
 import androidx.compose.foundation.lazy.items
 import androidx.compose.foundation.shape.CircleShape
@@ -47,20 +48,40 @@ import androidx.compose.material.icons.filled.Public
 import androidx.compose.material.icons.filled.ReceiptLong
 import androidx.compose.material.icons.filled.Security
 import androidx.compose.material.icons.filled.Shield
+import androidx.compose.material.icons.filled.Home
+import androidx.compose.material.icons.filled.Menu
+import androidx.compose.material.icons.filled.MenuBook
 import androidx.compose.material.icons.filled.TrendingUp
+import androidx.compose.foundation.layout.fillMaxHeight
+import androidx.compose.material.icons.automirrored.filled.MenuBook
+import androidx.compose.material.icons.automirrored.filled.TrendingUp
+import androidx.compose.material.icons.filled.RestartAlt
 import androidx.compose.material.icons.filled.Warning
 import androidx.compose.material.icons.filled.WbSunny
+import androidx.compose.material3.AlertDialog
 import androidx.compose.material3.Button
 import androidx.compose.material3.ButtonDefaults
 import androidx.compose.material3.Card
 import androidx.compose.material3.CardDefaults
+import androidx.compose.material3.DrawerValue
+import androidx.compose.material3.HorizontalDivider
 import androidx.compose.material3.Icon
 import androidx.compose.material3.IconButton
 import androidx.compose.material3.MaterialTheme
+import androidx.compose.material3.ModalDrawerSheet
+import androidx.compose.material3.ModalNavigationDrawer
+import androidx.compose.material3.NavigationDrawerItem
+import androidx.compose.material3.NavigationDrawerItemDefaults
 import androidx.compose.material3.OutlinedButton
 import androidx.compose.material3.Surface
 import androidx.compose.material3.Text
+import androidx.compose.material3.TextButton
+import androidx.compose.material3.rememberDrawerState
+import androidx.compose.ui.window.Dialog
+import androidx.compose.ui.window.DialogProperties
 import androidx.compose.runtime.Composable
+import androidx.compose.runtime.rememberCoroutineScope
+import kotlinx.coroutines.launch
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.saveable.rememberSaveable
@@ -78,9 +99,14 @@ import androidx.compose.ui.unit.sp
 import com.example.data.db.entity.DisciplineEntity
 import com.example.data.db.entity.PhaseEntity
 import com.example.model.EditalProgressStats
+import com.example.model.EditalProgressoCompleto
+import com.example.model.PatenteProgressoCalculator
 import com.example.model.Regra70Calculator
-import com.example.model.Regra70DominioStats
+import com.example.ui.components.DailyCheckInCard
 import com.example.ui.components.DominioRegra70Card
+import com.example.ui.components.FasesAbertasCard
+import com.example.ui.components.FasesVencidasCard
+import com.example.ui.components.PatenteCard
 import com.example.ui.theme.PoliceBlue
 import com.example.ui.theme.PoliceError
 import com.example.ui.theme.PoliceGold
@@ -94,66 +120,492 @@ fun HomeScreen(
     onSelectDiscipline: (String) -> Unit,
     onOpenErrorFlashcards: () -> Unit,
     onOpenCadernoDeErros: () -> Unit = {},
+    onOpenVadeMecum: (Int) -> Unit = {},
     modifier: Modifier = Modifier,
     editalStats: EditalProgressStats = EditalProgressStats(),
     allPhases: List<PhaseEntity> = emptyList(),
     regra70Stats: Regra70DominioStats = Regra70Calculator.calculate(disciplines, allPhases),
+    editalProgresso: EditalProgressoCompleto = PatenteProgressoCalculator.calcular(allPhases, disciplines),
+    onSelectPhaseDirectly: (disciplineId: String, phaseId: String) -> Unit = { _, _ -> },
+    onResetPhasesAdmin: () -> Unit = {},
     isDarkMode: Boolean = true,
     onToggleTheme: () -> Unit = {},
-    onSetDarkMode: (Boolean) -> Unit = {}
+    onSetDarkMode: (Boolean) -> Unit = {},
+    checkInState: com.example.model.DailyCheckInState = com.example.model.DailyCheckInState(),
+    checkInMessage: String? = null,
+    onToggleStudyTimer: () -> Unit = {},
+    onComplete15MinutesStudy: () -> Unit = {},
+    onPerformCheckIn: () -> Unit = {},
+    onDismissCheckInMessage: () -> Unit = {}
 ) {
     var showThemeSelector by rememberSaveable { mutableStateOf(false) }
+    var showPatenteCard by rememberSaveable { mutableStateOf(false) }
+    var showFasesVencidasDialog by rememberSaveable { mutableStateOf(false) }
+    var showFasesAbertasDialog by rememberSaveable { mutableStateOf(false) }
+    var showRegra70Dialog by rememberSaveable { mutableStateOf(false) }
+    var showAdminResetDialog by rememberSaveable { mutableStateOf(false) }
+    val drawerState = rememberDrawerState(initialValue = DrawerValue.Closed)
+    val scope = rememberCoroutineScope()
 
-    LazyColumn(
-        modifier = modifier
-            .fillMaxSize()
-            .background(MaterialTheme.colorScheme.background)
-            .testTag("home_screen"),
-        contentPadding = PaddingValues(horizontal = 16.dp, vertical = 20.dp),
-        verticalArrangement = Arrangement.spacedBy(14.dp)
-    ) {
-        // App Header Banner com botão do Sol para abrir/fechar as opções de tema
-        item {
-            HeaderCard(
-                isDarkMode = isDarkMode,
-                isSelectorVisible = showThemeSelector,
-                onToggleSelector = { showThemeSelector = !showThemeSelector }
-            )
-        }
-
-        // Seletor de Tema (Fica escondido e só aparece ao tocar no Sol lá em cima)
-        item {
-            AnimatedVisibility(
-                visible = showThemeSelector,
-                enter = expandVertically() + fadeIn(),
-                exit = shrinkVertically() + fadeOut()
+    ModalNavigationDrawer(
+        drawerState = drawerState,
+        gesturesEnabled = true,
+        modifier = modifier.fillMaxSize(),
+        drawerContent = {
+            ModalDrawerSheet(
+                drawerContainerColor = MaterialTheme.colorScheme.surface,
+                modifier = Modifier
+                    .width(320.dp)
+                    .testTag("app_navigation_drawer")
             ) {
-                ThemeModeSelectorCard(
-                    isDarkMode = isDarkMode,
-                    onSetDarkMode = onSetDarkMode,
-                    onClose = { showThemeSelector = false }
+                // Drawer Tactical Header
+                Box(
+                    modifier = Modifier
+                        .fillMaxWidth()
+                        .background(
+                            Brush.verticalGradient(
+                                colors = listOf(
+                                    if (isDarkMode) Color(0xFF1E293B) else Color(0xFFE2E8F0),
+                                    MaterialTheme.colorScheme.surface
+                                )
+                            )
+                        )
+                        .padding(20.dp)
+                ) {
+                    Column(verticalArrangement = Arrangement.spacedBy(8.dp)) {
+                        Row(
+                            verticalAlignment = Alignment.CenterVertically,
+                            horizontalArrangement = Arrangement.spacedBy(10.dp)
+                        ) {
+                            Surface(
+                                modifier = Modifier.size(44.dp),
+                                shape = RoundedCornerShape(12.dp),
+                                color = PoliceGold.copy(alpha = 0.2f),
+                                border = BorderStroke(1.dp, PoliceGold.copy(alpha = 0.4f))
+                            ) {
+                                Box(contentAlignment = Alignment.Center) {
+                                    Icon(
+                                        imageVector = Icons.Default.Shield,
+                                        contentDescription = null,
+                                        tint = PoliceGold,
+                                        modifier = Modifier.size(24.dp)
+                                    )
+                                }
+                            }
+                            Column {
+                                Text(
+                                    text = "CARREIRAS POLICIAIS",
+                                    style = MaterialTheme.typography.titleMedium.copy(
+                                        fontWeight = FontWeight.ExtraBold,
+                                        color = MaterialTheme.colorScheme.onSurface,
+                                        letterSpacing = 1.sp
+                                    )
+                                )
+                                Text(
+                                    text = "Treinamento & Legislação Tática",
+                                    style = MaterialTheme.typography.bodySmall.copy(
+                                        color = MaterialTheme.colorScheme.onSurfaceVariant,
+                                        fontSize = 11.sp
+                                    )
+                                )
+                            }
+                        }
+
+                        Surface(
+                            shape = RoundedCornerShape(6.dp),
+                            color = PoliceGold.copy(alpha = 0.15f)
+                        ) {
+                            Text(
+                                text = "META: 70% DOMÍNIO • VADE MECUM ATIVO",
+                                style = MaterialTheme.typography.labelSmall.copy(
+                                    color = if (isDarkMode) PoliceGoldLight else PoliceGold,
+                                    fontWeight = FontWeight.Bold,
+                                    fontSize = 10.sp
+                                ),
+                                modifier = Modifier.padding(horizontal = 8.dp, vertical = 3.dp)
+                            )
+                        }
+                    }
+                }
+
+                HorizontalDivider(color = MaterialTheme.colorScheme.outline.copy(alpha = 0.2f))
+
+                Spacer(modifier = Modifier.height(12.dp))
+
+                // Navigation Items
+                NavigationDrawerItem(
+                    icon = { Icon(Icons.Default.Home, contentDescription = null, tint = PoliceGold) },
+                    label = { Text("Início & Disciplinas", fontWeight = FontWeight.Bold) },
+                    selected = true,
+                    onClick = {
+                        scope.launch { drawerState.close() }
+                    },
+                    modifier = Modifier
+                        .padding(horizontal = 12.dp, vertical = 4.dp)
+                        .testTag("drawer_home_item"),
+                    colors = NavigationDrawerItemDefaults.colors(
+                        selectedContainerColor = PoliceGold.copy(alpha = 0.15f),
+                        selectedTextColor = if (isDarkMode) PoliceGoldLight else PoliceGold
+                    )
                 )
+
+                // Fases Vencidas no Menu Lateral
+                NavigationDrawerItem(
+                    icon = { Icon(Icons.Default.CheckCircle, contentDescription = null, tint = PoliceSuccess) },
+                    label = { Text("Fases Vencidas", fontWeight = FontWeight.Bold) },
+                    badge = {
+                        Surface(
+                            shape = RoundedCornerShape(4.dp),
+                            color = PoliceSuccess.copy(alpha = 0.2f)
+                        ) {
+                            Text(
+                                text = "${editalProgresso.fasesVencidas.size} Concluídas",
+                                style = MaterialTheme.typography.labelSmall.copy(
+                                    color = PoliceSuccess,
+                                    fontWeight = FontWeight.Bold,
+                                    fontSize = 10.sp
+                                ),
+                                modifier = Modifier.padding(horizontal = 6.dp, vertical = 2.dp)
+                            )
+                        }
+                    },
+                    selected = false,
+                    onClick = {
+                        scope.launch { drawerState.close() }
+                        showFasesVencidasDialog = true
+                    },
+                    modifier = Modifier
+                        .padding(horizontal = 12.dp, vertical = 4.dp)
+                        .testTag("drawer_fases_vencidas_item")
+                )
+
+                // Fases Abertas no Menu Lateral
+                NavigationDrawerItem(
+                    icon = { Icon(Icons.Default.LockOpen, contentDescription = null, tint = PoliceGold) },
+                    label = { Text("Fases Abertas", fontWeight = FontWeight.Bold) },
+                    badge = {
+                        Surface(
+                            shape = RoundedCornerShape(4.dp),
+                            color = PoliceGold.copy(alpha = 0.2f)
+                        ) {
+                            Text(
+                                text = "${editalProgresso.fasesAbertas.size} Abertas",
+                                style = MaterialTheme.typography.labelSmall.copy(
+                                    color = if (isDarkMode) PoliceGoldLight else PoliceGold,
+                                    fontWeight = FontWeight.Bold,
+                                    fontSize = 10.sp
+                                ),
+                                modifier = Modifier.padding(horizontal = 6.dp, vertical = 2.dp)
+                            )
+                        }
+                    },
+                    selected = false,
+                    onClick = {
+                        scope.launch { drawerState.close() }
+                        showFasesAbertasDialog = true
+                    },
+                    modifier = Modifier
+                        .padding(horizontal = 12.dp, vertical = 4.dp)
+                        .testTag("drawer_fases_abertas_item")
+                )
+
+                // Domínio Regra dos 70% no Menu Lateral
+                NavigationDrawerItem(
+                    icon = { Icon(Icons.AutoMirrored.Filled.TrendingUp, contentDescription = null, tint = PoliceGold) },
+                    label = { Text("Domínio (Regra dos 70%)", fontWeight = FontWeight.Bold) },
+                    badge = {
+                        val stats70 = if (regra70Stats.totalPhases > 0) regra70Stats else Regra70Calculator.calculate(disciplines, allPhases)
+                        Surface(
+                            shape = RoundedCornerShape(4.dp),
+                            color = PoliceGold.copy(alpha = 0.2f)
+                        ) {
+                            Text(
+                                text = "${stats70.masteredPhases}/${stats70.totalPhases}",
+                                style = MaterialTheme.typography.labelSmall.copy(
+                                    color = if (isDarkMode) PoliceGoldLight else PoliceGold,
+                                    fontWeight = FontWeight.Bold,
+                                    fontSize = 10.sp
+                                ),
+                                modifier = Modifier.padding(horizontal = 6.dp, vertical = 2.dp)
+                            )
+                        }
+                    },
+                    selected = false,
+                    onClick = {
+                        scope.launch { drawerState.close() }
+                        showRegra70Dialog = true
+                    },
+                    modifier = Modifier
+                        .padding(horizontal = 12.dp, vertical = 4.dp)
+                        .testTag("drawer_regra70_item")
+                )
+
+                // Check-in Diário no Menu Lateral
+                NavigationDrawerItem(
+                    icon = { Icon(Icons.Default.LocalFireDepartment, contentDescription = null, tint = Color(0xFFF97316)) },
+                    label = { Text("Check-in Diário", fontWeight = FontWeight.Bold) },
+                    badge = {
+                        Surface(
+                            shape = RoundedCornerShape(4.dp),
+                            color = Color(0xFFF97316).copy(alpha = 0.2f)
+                        ) {
+                            Text(
+                                text = "🔥 ${checkInState.consecutiveDays}d • +${checkInState.totalPatenteXp} XP",
+                                style = MaterialTheme.typography.labelSmall.copy(
+                                    color = Color(0xFFF97316),
+                                    fontWeight = FontWeight.Bold,
+                                    fontSize = 10.sp
+                                ),
+                                modifier = Modifier.padding(horizontal = 6.dp, vertical = 2.dp)
+                            )
+                        }
+                    },
+                    selected = false,
+                    onClick = {
+                        scope.launch { drawerState.close() }
+                    },
+                    modifier = Modifier
+                        .padding(horizontal = 12.dp, vertical = 4.dp)
+                        .testTag("drawer_checkin_item")
+                )
+
+                NavigationDrawerItem(
+                    icon = { Icon(Icons.Default.MilitaryTech, contentDescription = null, tint = PoliceGold) },
+                    label = { Text("Patente", fontWeight = FontWeight.Bold) },
+                    badge = {
+                        Surface(
+                            shape = RoundedCornerShape(4.dp),
+                            color = PoliceGold.copy(alpha = 0.2f)
+                        ) {
+                            Text(
+                                text = editalProgresso.patenteInfo.patenteAtual.titulo,
+                                style = MaterialTheme.typography.labelSmall.copy(
+                                    color = if (isDarkMode) PoliceGoldLight else PoliceGold,
+                                    fontWeight = FontWeight.Bold,
+                                    fontSize = 10.sp
+                                ),
+                                modifier = Modifier.padding(horizontal = 6.dp, vertical = 2.dp)
+                            )
+                        }
+                    },
+                    selected = false,
+                    onClick = {
+                        scope.launch { drawerState.close() }
+                        showPatenteCard = true
+                    },
+                    modifier = Modifier
+                        .padding(horizontal = 12.dp, vertical = 4.dp)
+                        .testTag("drawer_patente_item")
+                )
+
+                NavigationDrawerItem(
+                    icon = { Icon(Icons.AutoMirrored.Filled.MenuBook, contentDescription = null, tint = PoliceGold) },
+                    label = { Text("Vade Mecum (Legislação)", fontWeight = FontWeight.Bold) },
+                    badge = {
+                        Surface(
+                            shape = RoundedCornerShape(4.dp),
+                            color = PoliceGold.copy(alpha = 0.2f)
+                        ) {
+                            Text(
+                                text = "809 PÁGS",
+                                style = MaterialTheme.typography.labelSmall.copy(
+                                    color = PoliceGold,
+                                    fontWeight = FontWeight.ExtraBold,
+                                    fontSize = 10.sp
+                                ),
+                                modifier = Modifier.padding(horizontal = 6.dp, vertical = 2.dp)
+                            )
+                        }
+                    },
+                    selected = false,
+                    onClick = {
+                        scope.launch { drawerState.close() }
+                        onOpenVadeMecum(1)
+                    },
+                    modifier = Modifier
+                        .padding(horizontal = 12.dp, vertical = 4.dp)
+                        .testTag("drawer_vade_mecum_item")
+                )
+
+                NavigationDrawerItem(
+                    icon = { Icon(Icons.Default.Bookmark, contentDescription = null, tint = PoliceError) },
+                    label = { Text("Caderno de Erros") },
+                    badge = {
+                        if (wrongQuestionsCount > 0) {
+                            Surface(
+                                shape = CircleShape,
+                                color = PoliceError.copy(alpha = 0.2f)
+                            ) {
+                                Text(
+                                    text = "$wrongQuestionsCount",
+                                    style = MaterialTheme.typography.labelSmall.copy(
+                                        color = PoliceError,
+                                        fontWeight = FontWeight.Bold
+                                    ),
+                                    modifier = Modifier.padding(horizontal = 6.dp, vertical = 2.dp)
+                                )
+                            }
+                        }
+                    },
+                    selected = false,
+                    onClick = {
+                        scope.launch { drawerState.close() }
+                        onOpenCadernoDeErros()
+                    },
+                    modifier = Modifier
+                        .padding(horizontal = 12.dp, vertical = 4.dp)
+                        .testTag("drawer_caderno_item")
+                )
+
+                NavigationDrawerItem(
+                    icon = { Icon(Icons.Default.AutoStories, contentDescription = null, tint = PoliceBlue) },
+                    label = { Text("Flashcards de Revisão") },
+                    selected = false,
+                    onClick = {
+                        scope.launch { drawerState.close() }
+                        onOpenErrorFlashcards()
+                    },
+                    modifier = Modifier
+                        .padding(horizontal = 12.dp, vertical = 4.dp)
+                        .testTag("drawer_flashcards_item")
+                )
+
+                // Reset Administrativo de Fases no Drawer
+                NavigationDrawerItem(
+                    icon = { Icon(Icons.Default.RestartAlt, contentDescription = null, tint = MaterialTheme.colorScheme.error) },
+                    label = { Text("Reset Administrativo de Fases", color = MaterialTheme.colorScheme.error) },
+                    selected = false,
+                    onClick = {
+                        scope.launch { drawerState.close() }
+                        showAdminResetDialog = true
+                    },
+                    modifier = Modifier
+                        .padding(horizontal = 12.dp, vertical = 4.dp)
+                        .testTag("drawer_admin_reset_item")
+                )
+
+                Spacer(modifier = Modifier.height(8.dp))
+                HorizontalDivider(
+                    modifier = Modifier.padding(horizontal = 16.dp),
+                    color = MaterialTheme.colorScheme.outline.copy(alpha = 0.2f)
+                )
+                Spacer(modifier = Modifier.height(8.dp))
+
+                // Tema do App no Drawer
+                NavigationDrawerItem(
+                    icon = {
+                        Icon(
+                            imageVector = if (isDarkMode) Icons.Default.DarkMode else Icons.Default.LightMode,
+                            contentDescription = null,
+                            tint = if (isDarkMode) PoliceGoldLight else Color(0xFFD97706)
+                        )
+                    },
+                    label = { Text(if (isDarkMode) "Modo Noturno (Tático)" else "Modo Claro (Diurno)") },
+                    selected = false,
+                    onClick = {
+                        onToggleTheme()
+                    },
+                    modifier = Modifier
+                        .padding(horizontal = 12.dp, vertical = 4.dp)
+                        .testTag("drawer_theme_toggle_item")
+                )
+
+                Spacer(modifier = Modifier.weight(1f))
+
+                // Drawer Footer
+                Surface(
+                    modifier = Modifier
+                        .fillMaxWidth()
+                        .padding(16.dp),
+                    shape = RoundedCornerShape(12.dp),
+                    color = MaterialTheme.colorScheme.surfaceVariant.copy(alpha = 0.5f)
+                ) {
+                    Column(
+                        modifier = Modifier.padding(12.dp),
+                        verticalArrangement = Arrangement.spacedBy(4.dp)
+                    ) {
+                        Text(
+                            text = "Vade Mecum Oficial",
+                            style = MaterialTheme.typography.labelMedium.copy(
+                                fontWeight = FontWeight.Bold,
+                                color = MaterialTheme.colorScheme.onSurface
+                            )
+                        )
+                        Text(
+                            text = "Senado Federal • 3ª Edição\nLegislação completa com leitura offline.",
+                            style = MaterialTheme.typography.bodySmall.copy(
+                                color = MaterialTheme.colorScheme.onSurfaceVariant,
+                                fontSize = 11.sp
+                            )
+                        )
+                    }
+                }
             }
         }
+    ) {
+        LazyColumn(
+            modifier = Modifier
+                .fillMaxSize()
+                .background(MaterialTheme.colorScheme.background)
+                .testTag("home_screen"),
+            contentPadding = PaddingValues(horizontal = 16.dp, vertical = 20.dp),
+            verticalArrangement = Arrangement.spacedBy(14.dp)
+        ) {
+            // App Header Banner com botão do menu lateral e botão do tema
+            item {
+                HeaderCard(
+                    isDarkMode = isDarkMode,
+                    isSelectorVisible = showThemeSelector,
+                    onToggleSelector = { showThemeSelector = !showThemeSelector },
+                    onOpenDrawer = { scope.launch { drawerState.open() } },
+                    onOpenVadeMecum = { onOpenVadeMecum(1) },
+                    patenteInsignia = editalProgresso.patenteInfo.patenteAtual.insignia,
+                    isPatenteVisible = showPatenteCard,
+                    onTogglePatente = { showPatenteCard = !showPatenteCard }
+                )
+            }
 
-        // Componente de Acompanhamento de Progresso e Domínio Atual (Regra dos 70%)
-        item {
-            DominioRegra70Card(
-                stats = if (regra70Stats.totalPhases > 0) regra70Stats else Regra70Calculator.calculate(disciplines, allPhases),
-                isDarkMode = isDarkMode,
-                onSelectDiscipline = onSelectDiscipline
-            )
-        }
+            // Seletor de Tema (Fica escondido e só aparece ao tocar no Sol lá em cima)
+            item {
+                AnimatedVisibility(
+                    visible = showThemeSelector,
+                    enter = expandVertically() + fadeIn(),
+                    exit = shrinkVertically() + fadeOut()
+                ) {
+                    ThemeModeSelectorCard(
+                        isDarkMode = isDarkMode,
+                        onSetDarkMode = onSetDarkMode,
+                        onClose = { showThemeSelector = false }
+                    )
+                }
+            }
 
-        // Error Flashcard Notebook Banner (Caderno de Erros)
-        item {
-            ErrorNotebookBanner(
-                wrongCount = wrongQuestionsCount,
-                onOpenCaderno = onOpenCadernoDeErros,
-                onOpenFlashcards = onOpenErrorFlashcards,
-                isDarkMode = isDarkMode
-            )
-        }
+            // Card da Patente (Escondido por padrão: disciplinas na frente; aparece ao tocar em Recruta no topo)
+            item {
+                AnimatedVisibility(
+                    visible = showPatenteCard,
+                    enter = expandVertically() + fadeIn(),
+                    exit = shrinkVertically() + fadeOut()
+                ) {
+                    Column(modifier = Modifier.padding(bottom = 6.dp)) {
+                        PatenteCard(
+                            patenteInfo = editalProgresso.patenteInfo,
+                            isDarkMode = isDarkMode,
+                            onClose = { showPatenteCard = false }
+                        )
+                    }
+                }
+            // Sistema de Check-in Diário na Tela Principal (Recompensa de XP para a Patente)
+            item {
+                DailyCheckInCard(
+                    state = checkInState,
+                    isDarkMode = isDarkMode,
+                    onToggleTimer = onToggleStudyTimer,
+                    onComplete15Minutes = onComplete15MinutesStudy,
+                    onPerformCheckIn = onPerformCheckIn,
+                    modifier = Modifier.padding(bottom = 6.dp)
+                )
+            }
 
         // Section Title
         item {
@@ -236,11 +688,240 @@ fun HomeScreen(
     }
 }
 
+    // =========================================================================
+    // DIÁLOGOS MODAIS PARA FUNCIONALIDADES DO MENU LATERAL
+    // =========================================================================
+
+    // Diálogo: Fases Vencidas
+    if (showFasesVencidasDialog) {
+        Dialog(
+            onDismissRequest = { showFasesVencidasDialog = false },
+            properties = DialogProperties(usePlatformDefaultWidth = false)
+        ) {
+            Surface(
+                modifier = Modifier
+                    .fillMaxWidth(0.95f)
+                    .fillMaxHeight(0.88f),
+                shape = RoundedCornerShape(20.dp),
+                color = MaterialTheme.colorScheme.surface,
+                border = BorderStroke(1.dp, PoliceSuccess.copy(alpha = 0.5f))
+            ) {
+                Column(modifier = Modifier.fillMaxSize()) {
+                    Row(
+                        modifier = Modifier
+                            .fillMaxWidth()
+                            .padding(horizontal = 18.dp, vertical = 12.dp),
+                        horizontalArrangement = Arrangement.SpaceBetween,
+                        verticalAlignment = Alignment.CenterVertically
+                    ) {
+                        Row(
+                            verticalAlignment = Alignment.CenterVertically,
+                            horizontalArrangement = Arrangement.spacedBy(8.dp)
+                        ) {
+                            Icon(
+                                imageVector = Icons.Default.CheckCircle,
+                                contentDescription = null,
+                                tint = PoliceSuccess,
+                                modifier = Modifier.size(22.dp)
+                            )
+                            Text(
+                                text = "Fases Vencidas do Edital",
+                                style = MaterialTheme.typography.titleMedium.copy(fontWeight = FontWeight.Bold)
+                            )
+                        }
+                        IconButton(onClick = { showFasesVencidasDialog = false }) {
+                            Icon(Icons.Default.Close, contentDescription = "Fechar")
+                        }
+                    }
+                    HorizontalDivider(color = MaterialTheme.colorScheme.outline.copy(alpha = 0.2f))
+                    LazyColumn(
+                        modifier = Modifier
+                            .weight(1f)
+                            .padding(16.dp),
+                        verticalArrangement = Arrangement.spacedBy(12.dp)
+                    ) {
+                        item {
+                            FasesVencidasCard(
+                                fasesVencidas = editalProgresso.fasesVencidas,
+                                isDarkMode = isDarkMode,
+                                onResetPhasesAdmin = {
+                                    onResetPhasesAdmin()
+                                    showFasesVencidasDialog = false
+                                }
+                            )
+                        }
+                    }
+                }
+            }
+        }
+    }
+
+    // Diálogo: Fases Abertas
+    if (showFasesAbertasDialog) {
+        Dialog(
+            onDismissRequest = { showFasesAbertasDialog = false },
+            properties = DialogProperties(usePlatformDefaultWidth = false)
+        ) {
+            Surface(
+                modifier = Modifier
+                    .fillMaxWidth(0.95f)
+                    .fillMaxHeight(0.88f),
+                shape = RoundedCornerShape(20.dp),
+                color = MaterialTheme.colorScheme.surface,
+                border = BorderStroke(1.dp, PoliceGold.copy(alpha = 0.5f))
+            ) {
+                Column(modifier = Modifier.fillMaxSize()) {
+                    Row(
+                        modifier = Modifier
+                            .fillMaxWidth()
+                            .padding(horizontal = 18.dp, vertical = 12.dp),
+                        horizontalArrangement = Arrangement.SpaceBetween,
+                        verticalAlignment = Alignment.CenterVertically
+                    ) {
+                        Row(
+                            verticalAlignment = Alignment.CenterVertically,
+                            horizontalArrangement = Arrangement.spacedBy(8.dp)
+                        ) {
+                            Icon(
+                                imageVector = Icons.Default.LockOpen,
+                                contentDescription = null,
+                                tint = PoliceGold,
+                                modifier = Modifier.size(22.dp)
+                            )
+                            Text(
+                                text = "Fases Abertas (Disponíveis)",
+                                style = MaterialTheme.typography.titleMedium.copy(fontWeight = FontWeight.Bold)
+                            )
+                        }
+                        IconButton(onClick = { showFasesAbertasDialog = false }) {
+                            Icon(Icons.Default.Close, contentDescription = "Fechar")
+                        }
+                    }
+                    HorizontalDivider(color = MaterialTheme.colorScheme.outline.copy(alpha = 0.2f))
+                    LazyColumn(
+                        modifier = Modifier
+                            .weight(1f)
+                            .padding(16.dp),
+                        verticalArrangement = Arrangement.spacedBy(12.dp)
+                    ) {
+                        item {
+                            FasesAbertasCard(
+                                fasesAbertas = editalProgresso.fasesAbertas,
+                                isDarkMode = isDarkMode,
+                                onSelectPhase = { discId, phaseId ->
+                                    showFasesAbertasDialog = false
+                                    onSelectPhaseDirectly(discId, phaseId)
+                                }
+                            )
+                        }
+                    }
+                }
+            }
+        }
+    }
+
+    // Diálogo: Domínio Regra dos 70%
+    if (showRegra70Dialog) {
+        Dialog(
+            onDismissRequest = { showRegra70Dialog = false },
+            properties = DialogProperties(usePlatformDefaultWidth = false)
+        ) {
+            Surface(
+                modifier = Modifier
+                    .fillMaxWidth(0.95f)
+                    .fillMaxHeight(0.88f),
+                shape = RoundedCornerShape(20.dp),
+                color = MaterialTheme.colorScheme.surface,
+                border = BorderStroke(1.dp, PoliceBlue.copy(alpha = 0.5f))
+            ) {
+                Column(modifier = Modifier.fillMaxSize()) {
+                    Row(
+                        modifier = Modifier
+                            .fillMaxWidth()
+                            .padding(horizontal = 18.dp, vertical = 12.dp),
+                        horizontalArrangement = Arrangement.SpaceBetween,
+                        verticalAlignment = Alignment.CenterVertically
+                    ) {
+                        Row(
+                            verticalAlignment = Alignment.CenterVertically,
+                            horizontalArrangement = Arrangement.spacedBy(8.dp)
+                        ) {
+                            Icon(
+                                imageVector = Icons.AutoMirrored.Filled.TrendingUp,
+                                contentDescription = null,
+                                tint = PoliceGold,
+                                modifier = Modifier.size(22.dp)
+                            )
+                            Text(
+                                text = "Domínio e Regra dos 70%",
+                                style = MaterialTheme.typography.titleMedium.copy(fontWeight = FontWeight.Bold)
+                            )
+                        }
+                        IconButton(onClick = { showRegra70Dialog = false }) {
+                            Icon(Icons.Default.Close, contentDescription = "Fechar")
+                        }
+                    }
+                    HorizontalDivider(color = MaterialTheme.colorScheme.outline.copy(alpha = 0.2f))
+                    LazyColumn(
+                        modifier = Modifier
+                            .weight(1f)
+                            .padding(16.dp),
+                        verticalArrangement = Arrangement.spacedBy(12.dp)
+                    ) {
+                        item {
+                            DominioRegra70Card(
+                                stats = if (regra70Stats.totalPhases > 0) regra70Stats else Regra70Calculator.calculate(disciplines, allPhases),
+                                isDarkMode = isDarkMode,
+                                onSelectDiscipline = { discId ->
+                                    showRegra70Dialog = false
+                                    onSelectDiscipline(discId)
+                                }
+                            )
+                        }
+                    }
+                }
+            }
+        }
+    }
+
+    // Diálogo: Confirmação de Reset Administrativo
+    if (showAdminResetDialog) {
+        AlertDialog(
+            onDismissRequest = { showAdminResetDialog = false },
+            title = { Text("Reset Administrativo de Fases") },
+            text = {
+                Text("Esta é uma ação administrativa. Deseja reiniciar todas as fases para o estado inicial? As fases vencidas voltarão para o início.")
+            },
+            confirmButton = {
+                Button(
+                    onClick = {
+                        onResetPhasesAdmin()
+                        showAdminResetDialog = false
+                    },
+                    colors = ButtonDefaults.buttonColors(containerColor = MaterialTheme.colorScheme.error)
+                ) {
+                    Text("Confirmar Reset")
+                }
+            },
+            dismissButton = {
+                TextButton(onClick = { showAdminResetDialog = false }) {
+                    Text("Cancelar")
+                }
+            }
+        )
+    }
+}
+
 @Composable
 private fun HeaderCard(
     isDarkMode: Boolean,
     isSelectorVisible: Boolean,
-    onToggleSelector: () -> Unit
+    onToggleSelector: () -> Unit,
+    onOpenDrawer: () -> Unit = {},
+    onOpenVadeMecum: () -> Unit = {},
+    patenteInsignia: String = "🔰 RECRUTA",
+    isPatenteVisible: Boolean = false,
+    onTogglePatente: () -> Unit = {}
 ) {
     Card(
         modifier = Modifier
@@ -263,52 +944,143 @@ private fun HeaderCard(
                         )
                     )
                 )
-                .padding(20.dp)
+                .padding(horizontal = 14.dp, vertical = 10.dp)
         ) {
-            Column(
-                verticalArrangement = Arrangement.spacedBy(8.dp)
+            Row(
+                modifier = Modifier.fillMaxWidth(),
+                verticalAlignment = Alignment.CenterVertically,
+                horizontalArrangement = Arrangement.SpaceBetween
             ) {
+                // Grupo Esquerdo: Menu Drawer + EDITAL OFICIAL + Insígnia da Patente
                 Row(
-                    modifier = Modifier.fillMaxWidth(),
                     verticalAlignment = Alignment.CenterVertically,
-                    horizontalArrangement = Arrangement.SpaceBetween
+                    horizontalArrangement = Arrangement.spacedBy(6.dp)
                 ) {
-                    Row(
-                        verticalAlignment = Alignment.CenterVertically,
-                        horizontalArrangement = Arrangement.spacedBy(8.dp)
+                    // Botão do Menu Lateral (Drawer)
+                    Surface(
+                        shape = CircleShape,
+                        color = MaterialTheme.colorScheme.surfaceVariant,
+                        border = BorderStroke(1.dp, MaterialTheme.colorScheme.outline.copy(alpha = 0.5f)),
+                        modifier = Modifier
+                            .size(34.dp)
+                            .clip(CircleShape)
+                            .clickable { onOpenDrawer() }
+                            .testTag("drawer_menu_button")
                     ) {
-                        Surface(
-                            shape = RoundedCornerShape(6.dp),
-                            color = PoliceGold.copy(alpha = 0.2f)
+                        Box(
+                            modifier = Modifier.fillMaxSize(),
+                            contentAlignment = Alignment.Center
+                        ) {
+                            Icon(
+                                imageVector = Icons.Default.Menu,
+                                contentDescription = "Abrir menu lateral",
+                                tint = MaterialTheme.colorScheme.onSurface,
+                                modifier = Modifier.size(18.dp)
+                            )
+                        }
+                    }
+
+                    // Amarelo 1: EDITAL OFICIAL
+                    Surface(
+                        shape = RoundedCornerShape(8.dp),
+                        color = PoliceGold.copy(alpha = 0.18f),
+                        border = BorderStroke(1.dp, PoliceGold.copy(alpha = 0.45f)),
+                        modifier = Modifier.height(34.dp)
+                    ) {
+                        Box(
+                            modifier = Modifier
+                                .fillMaxHeight()
+                                .padding(horizontal = 10.dp),
+                            contentAlignment = Alignment.Center
                         ) {
                             Text(
                                 text = "EDITAL OFICIAL",
                                 style = MaterialTheme.typography.labelSmall.copy(
                                     color = if (isDarkMode) PoliceGoldLight else PoliceGold,
                                     fontWeight = FontWeight.Bold,
-                                    letterSpacing = 1.sp
+                                    fontSize = 11.sp,
+                                    letterSpacing = 0.5.sp
                                 ),
-                                modifier = Modifier.padding(horizontal = 8.dp, vertical = 3.dp)
-                            )
-                        }
-
-                        Surface(
-                            shape = RoundedCornerShape(6.dp),
-                            color = PoliceBlue.copy(alpha = 0.2f)
-                        ) {
-                            Text(
-                                text = "CARREIRAS POLICIAIS",
-                                style = MaterialTheme.typography.labelSmall.copy(
-                                    color = PoliceBlue,
-                                    fontWeight = FontWeight.Bold,
-                                    letterSpacing = 1.sp
-                                ),
-                                modifier = Modifier.padding(horizontal = 8.dp, vertical = 3.dp)
+                                maxLines = 1
                             )
                         }
                     }
 
-                    // Botão do Sol lá no topo para abrir / recolher o seletor de tema
+                    // Amarelo 2: Insígnia da Patente (ex: 🔰 RECRUTA) - Clica para mostrar/ocultar a patente
+                    Surface(
+                        shape = RoundedCornerShape(8.dp),
+                        color = if (isPatenteVisible) PoliceGold.copy(alpha = 0.32f) else PoliceGold.copy(alpha = 0.18f),
+                        border = BorderStroke(
+                            width = if (isPatenteVisible) 1.5.dp else 1.dp,
+                            color = if (isPatenteVisible) PoliceGold else PoliceGold.copy(alpha = 0.45f)
+                        ),
+                        modifier = Modifier
+                            .height(34.dp)
+                            .clip(RoundedCornerShape(8.dp))
+                            .clickable { onTogglePatente() }
+                            .testTag("header_patente_badge")
+                    ) {
+                        Box(
+                            modifier = Modifier
+                                .fillMaxHeight()
+                                .padding(horizontal = 10.dp),
+                            contentAlignment = Alignment.Center
+                        ) {
+                            Text(
+                                text = patenteInsignia,
+                                style = MaterialTheme.typography.labelSmall.copy(
+                                    color = if (isDarkMode) PoliceGoldLight else PoliceGold,
+                                    fontWeight = FontWeight.Bold,
+                                    fontSize = 11.sp
+                                ),
+                                maxLines = 1
+                            )
+                        }
+                    }
+                }
+
+                // Grupo Direito: Vade Mecum + Alternador de Tema (Sol)
+                Row(
+                    verticalAlignment = Alignment.CenterVertically,
+                    horizontalArrangement = Arrangement.spacedBy(6.dp)
+                ) {
+                    // Amarelo 3: Vade Mecum (Exatamente no mesmo padrão e tamanho dos outros amarelos)
+                    Surface(
+                        shape = RoundedCornerShape(8.dp),
+                        color = PoliceGold.copy(alpha = 0.18f),
+                        border = BorderStroke(1.dp, PoliceGold.copy(alpha = 0.45f)),
+                        modifier = Modifier
+                            .height(34.dp)
+                            .clip(RoundedCornerShape(8.dp))
+                            .clickable { onOpenVadeMecum() }
+                            .testTag("header_vade_mecum_button")
+                    ) {
+                        Row(
+                            modifier = Modifier
+                                .fillMaxHeight()
+                                .padding(horizontal = 10.dp),
+                            verticalAlignment = Alignment.CenterVertically,
+                            horizontalArrangement = Arrangement.spacedBy(5.dp)
+                        ) {
+                            Icon(
+                                imageVector = Icons.Default.MenuBook,
+                                contentDescription = "Abrir Vade Mecum",
+                                tint = PoliceGold,
+                                modifier = Modifier.size(15.dp)
+                            )
+                            Text(
+                                text = "Vade Mecum",
+                                style = MaterialTheme.typography.labelSmall.copy(
+                                    fontWeight = FontWeight.Bold,
+                                    color = if (isDarkMode) PoliceGoldLight else PoliceGold,
+                                    fontSize = 11.sp
+                                ),
+                                maxLines = 1
+                            )
+                        }
+                    }
+
+                    // Botão do Sol para alternar tema
                     Surface(
                         shape = CircleShape,
                         color = if (isSelectorVisible) {
@@ -321,7 +1093,7 @@ private fun HeaderCard(
                             color = if (isSelectorVisible) PoliceGold else MaterialTheme.colorScheme.outline.copy(alpha = 0.5f)
                         ),
                         modifier = Modifier
-                            .size(42.dp)
+                            .size(34.dp)
                             .clip(CircleShape)
                             .clickable { onToggleSelector() }
                             .testTag("header_theme_toggle")
@@ -334,27 +1106,11 @@ private fun HeaderCard(
                                 imageVector = Icons.Default.WbSunny,
                                 contentDescription = if (isSelectorVisible) "Fechar seletor de tema" else "Abrir seletor de tema de estudo",
                                 tint = if (isSelectorVisible) PoliceGoldLight else (if (isDarkMode) PoliceGold else Color(0xFFD97706)),
-                                modifier = Modifier.size(22.dp)
+                                modifier = Modifier.size(18.dp)
                             )
                         }
                     }
                 }
-
-                Text(
-                    text = "Futuro Policial",
-                    style = MaterialTheme.typography.headlineLarge.copy(
-                        color = MaterialTheme.colorScheme.onSurface,
-                        fontWeight = FontWeight.ExtraBold
-                    )
-                )
-
-                Text(
-                    text = "Treinamento tático por fases para Carreiras Policiais. Acerte 70% ou mais em cada nível para desbloquear a próxima fase e dominar as bancas examinadoras.",
-                    style = MaterialTheme.typography.bodyMedium.copy(
-                        color = MaterialTheme.colorScheme.onSurfaceVariant,
-                        lineHeight = 20.sp
-                    )
-                )
             }
         }
     }
@@ -571,7 +1327,7 @@ fun EditalProgressBarCard(
     )
 
     val rankTitle = when {
-        stats.percentage == 100 -> "Futuro Policial Aprovado"
+        stats.percentage == 100 -> "Aprovado"
         stats.percentage >= 75 -> "Agente Tático"
         stats.percentage >= 50 -> "Investigador"
         stats.percentage >= 25 -> "Aspirante"
@@ -630,7 +1386,7 @@ fun EditalProgressBarCard(
                             )
                         )
                         Text(
-                            text = "Fases Concluídas (Futuro Policial)",
+                            text = "Fases Concluídas do Edital",
                             style = MaterialTheme.typography.titleMedium.copy(
                                 color = MaterialTheme.colorScheme.onSurface,
                                 fontWeight = FontWeight.Bold
@@ -907,6 +1663,151 @@ private fun ErrorNotebookBanner(
                 }
             }
         }
+    }
+}
+
+@Composable
+fun VadeMecumHomeCard(
+    onOpenVadeMecum: (Int) -> Unit,
+    isDarkMode: Boolean,
+    modifier: Modifier = Modifier
+) {
+    Card(
+        modifier = modifier
+            .fillMaxWidth()
+            .testTag("vade_mecum_home_card")
+            .clickable { onOpenVadeMecum(1) },
+        shape = RoundedCornerShape(16.dp),
+        colors = CardDefaults.cardColors(
+            containerColor = if (isDarkMode) Color(0xFF1E2638) else Color(0xFFF1F5F9)
+        ),
+        border = BorderStroke(1.dp, PoliceGold.copy(alpha = 0.5f)),
+        elevation = CardDefaults.cardElevation(defaultElevation = 2.dp)
+    ) {
+        Column(
+            modifier = Modifier
+                .fillMaxWidth()
+                .padding(16.dp),
+            verticalArrangement = Arrangement.spacedBy(12.dp)
+        ) {
+            Row(
+                modifier = Modifier.fillMaxWidth(),
+                verticalAlignment = Alignment.CenterVertically,
+                horizontalArrangement = Arrangement.spacedBy(12.dp)
+            ) {
+                Surface(
+                    modifier = Modifier.size(46.dp),
+                    shape = RoundedCornerShape(12.dp),
+                    color = PoliceGold.copy(alpha = 0.2f),
+                    border = BorderStroke(1.dp, PoliceGold.copy(alpha = 0.4f))
+                ) {
+                    Box(contentAlignment = Alignment.Center) {
+                        Icon(
+                            imageVector = Icons.Default.MenuBook,
+                            contentDescription = "Vade Mecum Oficial",
+                            tint = PoliceGold,
+                            modifier = Modifier.size(24.dp)
+                        )
+                    }
+                }
+
+                Column(modifier = Modifier.weight(1f)) {
+                    Row(
+                        verticalAlignment = Alignment.CenterVertically,
+                        horizontalArrangement = Arrangement.spacedBy(6.dp)
+                    ) {
+                        Text(
+                            text = "Vade Mecum Policial",
+                            style = MaterialTheme.typography.titleMedium.copy(
+                                fontWeight = FontWeight.Bold,
+                                color = MaterialTheme.colorScheme.onSurface
+                            )
+                        )
+                        Surface(
+                            shape = RoundedCornerShape(4.dp),
+                            color = PoliceGold.copy(alpha = 0.2f)
+                        ) {
+                            Text(
+                                text = "3ª ED.",
+                                style = MaterialTheme.typography.labelSmall.copy(
+                                    color = PoliceGold,
+                                    fontWeight = FontWeight.Bold,
+                                    fontSize = 10.sp
+                                ),
+                                modifier = Modifier.padding(horizontal = 5.dp, vertical = 2.dp)
+                            )
+                        }
+                    }
+
+                    Text(
+                        text = "Senado Federal • 809 Páginas Offline",
+                        style = MaterialTheme.typography.bodySmall.copy(
+                            color = MaterialTheme.colorScheme.onSurfaceVariant
+                        )
+                    )
+                }
+
+                Button(
+                    onClick = { onOpenVadeMecum(1) },
+                    shape = RoundedCornerShape(10.dp),
+                    colors = ButtonDefaults.buttonColors(containerColor = PoliceGold),
+                    contentPadding = PaddingValues(horizontal = 12.dp, vertical = 8.dp),
+                    modifier = Modifier.testTag("open_vade_mecum_button")
+                ) {
+                    Text(
+                        text = "Consultar",
+                        style = MaterialTheme.typography.labelMedium.copy(
+                            fontWeight = FontWeight.Bold,
+                            color = Color.Black
+                        )
+                    )
+                }
+            }
+
+            Text(
+                text = "Consulte a letra da lei completa para fundamentar suas respostas: Constituição Federal, Código Penal, CPP, Legislação Extravagante e Estatutos com índice sistemático e busca rápida.",
+                style = MaterialTheme.typography.bodySmall.copy(
+                    color = MaterialTheme.colorScheme.onSurfaceVariant,
+                    lineHeight = 17.sp
+                )
+            )
+
+            // Quick Access Section Chips
+            Row(
+                modifier = Modifier.fillMaxWidth(),
+                horizontalArrangement = Arrangement.spacedBy(6.dp)
+            ) {
+                QuickLawChip(name = "CF/88 (p.11)", page = 11, onClick = onOpenVadeMecum)
+                QuickLawChip(name = "CP (p.321)", page = 321, onClick = onOpenVadeMecum)
+                QuickLawChip(name = "CPP (p.372)", page = 372, onClick = onOpenVadeMecum)
+                QuickLawChip(name = "Drogas (p.690)", page = 690, onClick = onOpenVadeMecum)
+            }
+        }
+    }
+}
+
+@Composable
+private fun QuickLawChip(
+    name: String,
+    page: Int,
+    onClick: (Int) -> Unit
+) {
+    Surface(
+        modifier = Modifier
+            .clip(RoundedCornerShape(8.dp))
+            .clickable { onClick(page) },
+        shape = RoundedCornerShape(8.dp),
+        color = MaterialTheme.colorScheme.surfaceVariant.copy(alpha = 0.6f),
+        border = BorderStroke(1.dp, MaterialTheme.colorScheme.outline.copy(alpha = 0.3f))
+    ) {
+        Text(
+            text = name,
+            style = MaterialTheme.typography.labelSmall.copy(
+                fontWeight = FontWeight.SemiBold,
+                color = MaterialTheme.colorScheme.onSurface
+            ),
+            modifier = Modifier.padding(horizontal = 8.dp, vertical = 4.dp)
+        )
     }
 }
 

@@ -46,8 +46,20 @@ class QuestionRepository(
     fun getAllPhases(): Flow<List<PhaseEntity>> =
         phaseDao.getAllPhases()
 
+    fun getAllProgressRecords(): Flow<List<ProgressRecordEntity>> =
+        progressRecordDao.getAllRecords()
+
+    suspend fun resetPhasesAdmin() = withContext(Dispatchers.IO) {
+        phaseDao.resetAllPhasesAdmin()
+    }
+
     fun getPhase(phaseId: String): Flow<PhaseEntity?> =
         phaseDao.getPhase(phaseId)
+
+    suspend fun getPhaseSync(phaseId: String): PhaseEntity? =
+        withContext(Dispatchers.IO) {
+            phaseDao.getPhaseSync(phaseId)
+        }
 
     fun getQuestionsByPhase(phaseId: String): Flow<List<QuestionEntity>> =
         questionDao.getQuestionsByPhase(phaseId)

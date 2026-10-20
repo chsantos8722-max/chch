@@ -253,7 +253,7 @@ fun DominioRegra70Card(
                         }
                         Text(
                             text = "• Em concursos de carreiras policiais (PF, PRF, PC e PM), a nota de corte para as vagas diretas gira historicamente em 70% de aproveitamento líquido.\n" +
-                                    "• No Futuro Policial, cada fase exige no mínimo 70% de acertos para liberação da fase seguinte e consolidação do domínio.\n" +
+                                    "• No sistema de progressão, cada fase exige no mínimo 70% de acertos para liberação da fase seguinte e consolidação do domínio.\n" +
                                     "• Seu Domínio Global reflete a proporção de fases do edital conquistadas com 70% ou mais de aproveitamento.",
                             style = MaterialTheme.typography.bodySmall.copy(
                                 color = MaterialTheme.colorScheme.onSurfaceVariant,

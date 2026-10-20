@@ -122,7 +122,7 @@ fun QuizPlayScreen(
                             maxLines = 1
                         )
                         Text(
-                            text = discipline?.title ?: "Futuro Policial",
+                            text = discipline?.title ?: "Carreiras Policiais",
                             style = MaterialTheme.typography.labelSmall.copy(
                                 color = PoliceGold
                             )
