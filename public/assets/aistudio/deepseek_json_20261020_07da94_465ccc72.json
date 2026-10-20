@@ -1,0 +1,544 @@
+{
+  "questoes": [
+    {
+      "id": 71,
+      "tema": "Redes Sociais",
+      "pergunta": "A rede social Twitter, atualmente renomeada para 'X', possui um recurso chamado 'Notas da Comunidade'. Qual é o principal objetivo dessa ferramenta, de acordo com a apostila?",
+      "alternativas": {
+        "A": "Permitir que os usuários editem os tweets de outras pessoas para corrigir erros gramaticais.",
+        "B": "Dar aos usuários a opção de apontar informações falsas (fake news) e alertar sobre a veracidade de conteúdos compartilhados.",
+        "C": "Criar enquetes para decidir quais assuntos serão os mais comentados na plataforma.",
+        "D": "Bloquear automaticamente usuários que postarem conteúdos considerados ofensivos."
+      },
+      "resposta_correta": "B",
+      "fundamentacao_correta": "A apostila afirma que o recurso 'Notas da Comunidade' dá aos usuários a opção de apontar informações falsas na plataforma (fake news), onde avisos são anexados automaticamente abaixo dos tweets com informações potencialmente falsas.",
+      "fundamentacao_erradas": {
+        "A": "O recurso não permite editar tweets de terceiros.",
+        "C": "Enquetes são um recurso diferente e não têm a ver com a checagem de fatos.",
+        "D": "O bloqueio de usuários é uma ação manual e individual, não o objetivo do recurso."
+      }
+    },
+    {
+      "id": 72,
+      "tema": "Windows 11",
+      "pergunta": "Sobre os sistemas de arquivos FAT32 e NTFS no Windows 11, analise as afirmativas: I. O FAT32 é o sistema de arquivos padrão por ser mais seguro e permitir criptografia EFS. II. O NTFS suporta permissões de arquivo e pasta, cotas de disco e criptografia EFS. III. O FAT32 limita o tamanho máximo de um arquivo a 4 GB. Está(ão) correta(s):",
+      "alternativas": {
+        "A": "Apenas I.",
+        "B": "Apenas II.",
+        "C": "Apenas II e III.",
+        "D": "I, II e III."
+      },
+      "resposta_correta": "C",
+      "fundamentacao_correta": "I está incorreta (o NTFS é o padrão e possui segurança avançada). II está correta (o NTFS suporta EFS, cotas e permissões). III está correta (o FAT32 tem limite de 4 GB por arquivo).",
+      "fundamentacao_erradas": {
+        "A": "A afirmativa I está errada e a II está certa.",
+        "B": "A afirmativa III também está correta.",
+        "D": "A afirmativa I está errada."
+      }
+    },
+    {
+      "id": 73,
+      "tema": "Excel",
+      "pergunta": "No Excel, a célula A1 contém o valor 10 e a célula A2 contém o valor 20. A célula A3 contém a fórmula =A1+A2. Se a célula A3 for copiada e colada na célula B3, qual será o resultado exibido em B3?",
+      "alternativas": {
+        "A": "30, pois a referência é absoluta.",
+        "B": "30, pois a referência é relativa e as colunas foram deslocadas proporcionalmente.",
+        "C": "Erro #REF!, pois a coluna A foi referenciada e não existe na coluna B.",
+        "D": "0, pois as células B1 e B2 estão vazias."
+      },
+      "resposta_correta": "D",
+      "fundamentacao_correta": "A referência em A3 é relativa (=A1+A2). Ao copiar para B3, o Excel desloca a referência uma coluna para a direita, transformando a fórmula em =B1+B2. Como B1 e B2 estão vazias, o resultado é 0.",
+      "fundamentacao_erradas": {
+        "A": "A referência não é absoluta (não possui cifrão).",
+        "B": "O deslocamento é relativo, mas o resultado será baseado nas novas células (B1 e B2) que estão vazias, resultando em 0, e não 30.",
+        "C": "Não há erro #REF!, pois as células B1 e B2 são referências válidas."
+      }
+    },
+    {
+      "id": 74,
+      "tema": "Word",
+      "pergunta": "No Microsoft Word, qual é o atalho de teclado responsável por salvar um documento?",
+      "alternativas": {
+        "A": "Ctrl + S.",
+        "B": "Ctrl + A.",
+        "C": "Ctrl + B.",
+        "D": "Ctrl + P."
+      },
+      "resposta_correta": "C",
+      "fundamentacao_correta": "A apostila alerta explicitamente que, no Word, o atalho para salvar é CTRL + B, e não CTRL + S.",
+      "fundamentacao_erradas": {
+        "A": "Ctrl + S é o atalho para aplicar sublinhado.",
+        "B": "Ctrl + A é o atalho para abrir um documento.",
+        "D": "Ctrl + P é o atalho para imprimir."
+      }
+    },
+    {
+      "id": 75,
+      "tema": "PowerPoint",
+      "pergunta": "No PowerPoint, o recurso que armazena todas as informações sobre o tema e os layouts de slide de uma apresentação (incluindo plano de fundo, cores, fontes e posicionamento) é chamado de:",
+      "alternativas": {
+        "A": "Slide Mestre.",
+        "B": "Layout de Slide.",
+        "C": "Modo de Exibição de Leitura.",
+        "D": "Anotações do Orador."
+      },
+      "resposta_correta": "A",
+      "fundamentacao_correta": "A apostila define o Slide Mestre como o recurso que controla a aparência da apresentação inteira, armazenando informações sobre tema, layouts, plano de fundo, fontes, etc.",
+      "fundamentacao_erradas": {
+        "B": "O layout apenas define a disposição dos elementos no slide, não o tema global.",
+        "C": "Modo de Exibição de Leitura é apenas uma forma de visualização.",
+        "D": "Anotações são os textos de apoio para o apresentador."
+      }
+    },
+    {
+      "id": 76,
+      "tema": "Malwares",
+      "pergunta": "Qual tipo de spyware é capaz de armazenar a posição do cursor e a tela apresentada no monitor nos momentos em que o mouse é clicado, sendo usado principalmente para capturar dados em teclados virtuais?",
+      "alternativas": {
+        "A": "Keylogger.",
+        "B": "Screenlogger.",
+        "C": "Adware.",
+        "D": "Rootkit."
+      },
+      "resposta_correta": "B",
+      "fundamentacao_correta": "A apostila define o Screenlogger como um spyware similar ao keylogger, mas que captura a posição do cursor e a tela do monitor nos cliques do mouse, sendo usado para furtar dados de teclados virtuais.",
+      "fundamentacao_erradas": {
+        "A": "O Keylogger captura as teclas digitadas no teclado físico.",
+        "C": "O Adware exibe propagandas.",
+        "D": "O Rootkit esconde a presença do invasor no sistema."
+      }
+    },
+    {
+      "id": 77,
+      "tema": "Backup",
+      "pergunta": "No contexto de backup, o que significa a ação de 'desmarcar' o atributo de arquivamento (Bit Archive = 0)?",
+      "alternativas": {
+        "A": "Que o arquivo foi modificado e precisa de um novo backup.",
+        "B": "Que o arquivo sofreu backup e não precisa ser copiado novamente em um backup incremental.",
+        "C": "Que o arquivo foi excluído definitivamente do sistema.",
+        "D": "Que o arquivo está criptografado."
+      },
+      "resposta_correta": "B",
+      "fundamentacao_correta": "A apostila explica que quando um arquivo sofre backup (normal ou incremental), o atributo de arquivamento é desmarcado para indicar que aquele arquivo já foi copiado e não precisa ser incluído no próximo backup incremental.",
+      "fundamentacao_erradas": {
+        "A": "Isso é indicado quando o arquivo é criado ou salvo (Bit Archive = 1).",
+        "C": "A exclusão é um processo diferente, não ligado à flag de backup.",
+        "D": "A criptografia é outro recurso e não altera o atributo de arquivamento."
+      }
+    },
+    {
+      "id": 78,
+      "tema": "Redes Sociais",
+      "pergunta": "Qual é a principal característica do aplicativo Snapchat?",
+      "alternativas": {
+        "A": "Permitir a criação de currículos online para recrutamento profissional.",
+        "B": "Permitir o envio de fotos e vídeos que podem ser vistos por um tempo determinado (de 1 a 10 segundos) e depois são excluídos.",
+        "C": "Ser um microblog focado em textos de até 280 caracteres.",
+        "D": "Ser uma rede social corporativa focada na comunicação interna de empresas."
+      },
+      "resposta_correta": "B",
+      "fundamentacao_correta": "A apostila define o Snapchat como um aplicativo de mensagens com base em imagens, onde o tempo de cada Snap é de 1 a 10 segundos e a imagem/vídeo é excluída após ser visualizada.",
+      "fundamentacao_erradas": {
+        "A": "Essa é uma função do LinkedIn.",
+        "C": "Essa é uma característica do Twitter (X).",
+        "D": "Essa é a definição de redes corporativas (ex: Yammer)."
+      }
+    },
+    {
+      "id": 79,
+      "tema": "Windows 11",
+      "pergunta": "No Prompt de Comando (cmd) do Windows, qual é a função do comando RD?",
+      "alternativas": {
+        "A": "Renomear arquivos.",
+        "B": "Listar o conteúdo de um diretório.",
+        "C": "Excluir diretórios vazios.",
+        "D": "Criar novos diretórios."
+      },
+      "resposta_correta": "C",
+      "fundamentacao_correta": "A apostila lista os comandos e define o RD (Remove Directory) como o comando para excluir diretórios vazios.",
+      "fundamentacao_erradas": {
+        "A": "Renomear é a função do REN.",
+        "B": "Listar é a função do DIR.",
+        "D": "Criar diretórios é a função do MD."
+      }
+    },
+    {
+      "id": 80,
+      "tema": "Excel",
+      "pergunta": "No Excel, a função SOMASE permite:",
+      "alternativas": {
+        "A": "Contar quantas células satisfazem a um critério.",
+        "B": "Somar os valores de um intervalo que atendam a um critério especificado.",
+        "C": "Somar todos os valores de um intervalo, independentemente de critérios.",
+        "D": "Retornar a média aritmética de um intervalo."
+      },
+      "resposta_correta": "B",
+      "fundamentacao_correta": "A apostila define a função SOMASE como uma função SOMA acrescida de um CRITÉRIO. Ela soma apenas os valores das células que satisfaçam a um critério estabelecido.",
+      "fundamentacao_erradas": {
+        "A": "Contar com critério é a função CONT.SE.",
+        "C": "Somar todos os valores é a função SOMA.",
+        "D": "A média é a função MÉDIA."
+      }
+    },
+    {
+      "id": 81,
+      "tema": "Word",
+      "pergunta": "Sobre a Mala Direta no Word, quais são os três arquivos envolvidos no processo?",
+      "alternativas": {
+        "A": "Documento Principal, Lista de Endereçamento (fonte de dados) e Documento Mesclado.",
+        "B": "Documento Principal, Planilha de Cálculo e Banco de Dados SQL.",
+        "C) Documento de Texto, Lista de Contatos do Outlook e PDF.",
+        "D": "Documento HTML, Lista de E-mails e Servidor SMTP."
+      },
+      "resposta_correta": "A",
+      "fundamentacao_correta": "A apostila descreve os três arquivos: o documento principal (com o texto padrão), a lista de endereçamento (fonte de dados) e o documento mesclado (que combina os dois).",
+      "fundamentacao_erradas": {
+        "B": "O Word pode usar uma planilha ou banco de dados como fonte, mas não são 'os três arquivos' conceituais do processo.",
+        "C": "PDF é um formato de saída, não uma parte essencial do processo de mesclagem.",
+        "D": "Não são arquivos HTML e servidores SMTP que compõem a estrutura da Mala Direta no Word."
+      }
+    },
+    {
+      "id": 82,
+      "tema": "PowerPoint",
+      "pergunta": "No PowerPoint, qual atalho é utilizado para iniciar a apresentação de slides a partir do slide atual?",
+      "alternativas": {
+        "A": "F5.",
+        "B": "Shift + F5.",
+        "C": "Ctrl + F5.",
+        "D": "Alt + F5."
+      },
+      "resposta_correta": "B",
+      "fundamentacao_correta": "A apostila informa que o atalho Shift + F5 inicia a apresentação diretamente do slide atual, enquanto F5 inicia do começo.",
+      "fundamentacao_erradas": {
+        "A": "F5 inicia do primeiro slide.",
+        "C": "Ctrl + F5 apresenta online.",
+        "D": "Alt + F5 experimenta o Modo de Exibição do Apresentador com um monitor."
+      }
+    },
+    {
+      "id": 83,
+      "tema": "Malwares",
+      "pergunta": "O ataque conhecido como Pharming tem como principal característica:",
+      "alternativas": {
+        "A": "O envio de e-mails falsos de instituições financeiras para capturar senhas.",
+        "B": "O envenenamento do serviço de DNS para redirecionar o usuário a uma página falsa, mesmo digitando o endereço correto.",
+        "C": "A interceptação de dados entre dois pontos da rede.",
+        "D": "A sobrecarga de um servidor por meio de múltiplos computadores zumbis."
+      },
+      "resposta_correta": "B",
+      "fundamentacao_correta": "A apostila define Pharming como um tipo de Phishing que envolve o redirecionamento da navegação por meio de alterações no serviço de DNS (envenenamento de cache), direcionando o usuário para sites falsos.",
+      "fundamentacao_erradas": {
+        "A": "Essa é a descrição do Phishing tradicional.",
+        "C": "Essa é a descrição do Man-in-the-Middle (Sniffing).",
+        "D": "Essa é a descrição do ataque DDoS."
+      }
+    },
+    {
+      "id": 84,
+      "tema": "Backup",
+      "pergunta": "Qual é a principal vantagem do backup diferencial em relação ao backup incremental?",
+      "alternativas": {
+        "A": "Ocupa menos espaço de armazenamento.",
+        "B": "É mais rápido de ser criado.",
+        "C": "A restauração é mais rápida, pois requer apenas o último backup completo e o último backup diferencial.",
+        "D": "Não precisa de um backup completo inicial."
+      },
+      "resposta_correta": "C",
+      "fundamentacao_correta": "A apostila afirma que o backup diferencial ocupa mais espaço e é mais lento para criar, mas a recuperação de dados tende a ser mais rápida, pois requer apenas o último backup completo e o último diferencial.",
+      "fundamentacao_erradas": {
+        "A": "O backup incremental é o que ocupa menos espaço.",
+        "B": "O backup incremental é mais rápido de ser criado.",
+        "D": "Todo backup diferencial precisa de um backup completo anterior como base."
+      }
+    },
+    {
+      "id": 85,
+      "tema": "Redes Sociais",
+      "pergunta": "No LinkedIn, qual é o limite de tamanho e os formatos permitidos para upload de currículos?",
+      "alternativas": {
+        "A": "Até 10 MB, nos formatos .DOC e .TXT.",
+        "B": "Até 5 MB, nos formatos .DOC ou .PDF.",
+        "C": "Até 2 MB, apenas no formato .PDF.",
+        "D": "Até 15 MB, nos formatos .DOCX e .PDF."
+      },
+      "resposta_correta": "B",
+      "fundamentacao_correta": "A apostila especifica que o LinkedIn permite fazer o upload de currículos em formato .DOC ou .PDF, com tamanho de até 5 MB.",
+      "fundamentacao_erradas": {
+        "A": "O limite é 5 MB e o .TXT não é mencionado.",
+        "C": "O limite é 5 MB e o formato .DOC também é aceito.",
+        "D": "O limite é 5 MB e a extensão é .DOC, não necessariamente .DOCX."
+      }
+    },
+    {
+      "id": 86,
+      "tema": "Windows 11",
+      "pergunta": "Sobre o BitLocker no Windows 11, é correto afirmar que:",
+      "alternativas": {
+        "A": "É um recurso de criptografia de disco, mas não está disponível em todas as versões do Windows, como a Home Edition.",
+        "B": "Substitui o Windows Defender no combate a malwares.",
+        "C": "É usado apenas para criptografar conexões de rede Wi-Fi.",
+        "D": "É um recurso que limpa o disco rígido automaticamente."
+      },
+      "resposta_correta": "A",
+      "fundamentacao_correta": "A apostila informa que o BitLocker é um recurso de criptografia de disco (disponível nas versões Pro e Enterprise), mas não está disponível em todas as versões do Windows.",
+      "fundamentacao_erradas": {
+        "B": "O BitLocker não substitui o antivírus; são funções diferentes.",
+        "C": "Ele criptografa unidades de disco, não conexões Wi-Fi.",
+        "D": "Ele não limpa o disco, apenas o criptografa."
+      }
+    },
+    {
+      "id": 87,
+      "tema": "Excel",
+      "pergunta": "Na função PROCV, se o último argumento for definido como FALSO, o que isso significa?",
+      "alternativas": {
+        "A": "A função retornará o valor aproximado mais próximo.",
+        "B": "A função exigirá uma correspondência exata para retornar o valor.",
+        "C": "A função retornará um erro do tipo #N/A caso encontre o valor.",
+        "D": "A função não funcionará."
+      },
+      "resposta_correta": "B",
+      "fundamentacao_correta": "A apostila explica que o último parâmetro define se a busca é exata (FALSO) ou aproximada (VERDADEIRO). Com FALSO, a função só retorna se encontrar exatamente o valor procurado.",
+      "fundamentacao_erradas": {
+        "A": "Isso ocorre com o argumento VERDADEIRO.",
+        "C": "Retorna #N/A se não encontrar o valor.",
+        "D": "A função funciona perfeitamente, apenas exige exatidão."
+      }
+    },
+    {
+      "id": 88,
+      "tema": "Word",
+      "pergunta": "No Word, ao utilizar a ferramenta de localizar com 'Usar Caracteres Curingas', qual é a função do asterisco (*)?",
+      "alternativas": {
+        "A": "Representa um único caractere qualquer.",
+        "B": "Representa uma sequência de caracteres de qualquer comprimento.",
+        "C": "Representa o início de uma palavra.",
+        "D": "Representa um espaço em branco."
+      },
+      "resposta_correta": "B",
+      "fundamentacao_correta": "A apostila explica que o asterisco (*) pode ser usado para representar uma sequência de caracteres de qualquer comprimento.",
+      "fundamentacao_erradas": {
+        "A": "O ponto de interrogação (?) representa um único caractere.",
+        "C": "O início de palavra é representado por <.",
+        "D": "O espaço em branco não é representado pelo asterisco."
+      }
+    },
+    {
+      "id": 89,
+      "tema": "PowerPoint",
+      "pergunta": "No PowerPoint, qual é a diferença entre Transição e Animação?",
+      "alternativas": {
+        "A": "A Transição ocorre entre slides; a Animação ocorre em objetos dentro de um slide.",
+        "B": "A Animação ocorre entre slides; a Transição ocorre em objetos dentro de um slide.",
+        "C": "Ambas ocorrem em objetos, mas a Transição é mais rápida.",
+        "D": "Ambas ocorrem entre slides, mas a Animação é apenas para imagens."
+      },
+      "resposta_correta": "A",
+      "fundamentacao_correta": "A apostila define que as transições são os efeitos que ocorrem no modo de exibição quando se move de um slide para outro, enquanto as animações são efeitos aplicados a objetos específicos dentro de um slide.",
+      "fundamentacao_erradas": {
+        "B": "Inverte os conceitos.",
+        "C": "A Transição ocorre entre slides.",
+        "D": "A Animação pode ser aplicada a textos, imagens, etc."
+      }
+    },
+    {
+      "id": 90,
+      "tema": "Malwares",
+      "pergunta": "Um computador infectado por um bot que pode ser controlado remotamente, sem o conhecimento do seu dono, é chamado de:",
+      "alternativas": {
+        "A": "Zumbi.",
+        "B": "Rootkit.",
+        "C": "Backdoor.",
+        "D": "Spyware."
+      },
+      "resposta_correta": "A",
+      "fundamentacao_correta": "A apostila define que um computador infectado por um bot costuma ser chamado de zumbi, pois pode ser controlado remotamente e sem o conhecimento do seu dono.",
+      "fundamentacao_erradas": {
+        "B": "Rootkit é o conjunto de técnicas para se esconder.",
+        "C": "Backdoor é o programa que permite o retorno do invasor.",
+        "D": "Spyware é o software espião."
+      }
+    },
+    {
+      "id": 91,
+      "tema": "Redes Sociais",
+      "pergunta": "De acordo com a apostila, qual é uma característica do aplicativo Telegram?",
+      "alternativas": {
+        "A": "Permite apenas o envio de mensagens de texto, sem suporte a arquivos.",
+        "B": "É um serviço de mensagens instantâneas baseado na nuvem com criptografia ponta-a-ponta opcional.",
+        "C": "É focado exclusivamente no compartilhamento de fotos com filtros.",
+        "D": "Foi comprado pelo Facebook em 2014."
+      },
+      "resposta_correta": "B",
+      "fundamentacao_correta": "A apostila descreve o Telegram como um serviço de mensagens instantâneas baseado na nuvem, semelhante ao WhatsApp, que permite o envio de arquivos e possui criptografia ponta-a-ponta opcional.",
+      "fundamentacao_erradas": {
+        "A": "Ele permite o envio de fotos, vídeos, stickers e arquivos de qualquer tipo.",
+        "C": "Essa é uma característica do Instagram.",
+        "D": "O WhatsApp foi comprado pelo Facebook, não o Telegram."
+      }
+    },
+    {
+      "id": 92,
+      "tema": "Windows 11",
+      "pergunta": "No Windows 11, qual combinação de teclas abre o Gerenciador de Tarefas?",
+      "alternativas": {
+        "A": "Ctrl + Alt + Del.",
+        "B": "Ctrl + Shift + Esc.",
+        "C": "Alt + F4.",
+        "D": "Win + R."
+      },
+      "resposta_correta": "B",
+      "fundamentacao_correta": "A apostila informa que o atalho Ctrl + Shift + Esc abre diretamente o Gerenciador de Tarefas.",
+      "fundamentacao_erradas": {
+        "A": "Ctrl + Alt + Del exibe a tela de segurança do Windows.",
+        "C": "Alt + F4 fecha a janela atual.",
+        "D": "Win + R abre a caixa de diálogo Executar."
+      }
+    },
+    {
+      "id": 93,
+      "tema": "Excel",
+      "pergunta": "No Excel, a referência $A1 é classificada como:",
+      "alternativas": {
+        "A": "Relativa.",
+        "B": "Absoluta.",
+        "C": "Mista (coluna absoluta e linha relativa).",
+        "D": "Mista (linha absoluta e coluna relativa)."
+      },
+      "resposta_correta": "C",
+      "fundamentacao_correta": "A apostila define que a referência $A1 é mista, pois a coluna A está congelada (absoluta) e a linha 1 é relativa.",
+      "fundamentacao_erradas": {
+        "A": "A referência relativa seria A1.",
+        "B": "A referência absoluta seria $A$1.",
+        "D": "A referência mista com linha absoluta seria A$1."
+      }
+    },
+    {
+      "id": 94,
+      "tema": "Word",
+      "pergunta": "No Word, para alterar a orientação (retrato/paisagem) de apenas uma página do documento, é necessário:",
+      "alternativas": {
+        "A": "Inserir uma Quebra de Página antes e depois da página.",
+        "B": "Inserir uma Quebra de Seção (Próxima Página) antes e depois da página e alterar a orientação na seção específica.",
+        "C": "Alterar a orientação na guia Layout para todo o documento.",
+        "D": "Inserir uma Quebra de Linha antes da página."
+      },
+      "resposta_correta": "B",
+      "fundamentacao_correta": "A apostila explica que a Quebra de Seção permite aplicar uma nova formatação (como orientação, margens) a partir de um ponto. Para uma página específica, é necessário criar uma seção isolada.",
+      "fundamentacao_erradas": {
+        "A": "Quebra de Página não cria uma nova seção, logo a orientação afetará todo o documento.",
+        "C": "Alterar na guia Layout sem quebra de seção afeta todo o documento.",
+        "D": "Quebra de linha não altera a seção."
+      }
+    },
+    {
+      "id": 95,
+      "tema": "Backup",
+      "pergunta": "Qual é a principal diferença entre o Backup Diário e o Backup de Cópia?",
+      "alternativas": {
+        "A": "O Backup Diário copia todos os arquivos, enquanto o Backup de Cópia copia apenas os modificados.",
+        "B": "O Backup Diário copia os arquivos modificados no dia, enquanto o Backup de Cópia copia todos os arquivos selecionados. Ambos não alteram o atributo de arquivamento.",
+        "C": "O Backup de Cópia desmarca o atributo de arquivamento, enquanto o Diário não desmarca.",
+        "D": "Ambos são sinônimos e desmarcam o atributo de arquivamento."
+      },
+      "resposta_correta": "B",
+      "fundamentacao_correta": "A apostila define o Backup Diário como cópia dos arquivos modificados no dia da execução, e o Backup de Cópia como cópia de todos os arquivos selecionados. Ambos não alteram a Flag/Bit Archive.",
+      "fundamentacao_erradas": {
+        "A": "Inverte as definições.",
+        "C": "Nenhum dos dois desmarca o atributo.",
+        "D": "Não são sinônimos e não desmarcam o atributo."
+      }
+    },
+    {
+      "id": 96,
+      "tema": "Malwares",
+      "pergunta": "O Trojan Downloader é um tipo de cavalo de troia que tem como principal função:",
+      "alternativas": {
+        "A": "Instalar outros códigos maliciosos obtidos de sites na Internet.",
+        "B": "Apenas exibir propagandas.",
+        "C": "Criptografar os dados do usuário.",
+        "D": "Substituir o arquivo original por uma versão infectada."
+      },
+      "resposta_correta": "A",
+      "fundamentacao_correta": "A apostila lista os tipos de trojans e define o Trojan Downloader como aquele que instala outros códigos maliciosos, obtidos de sites na Internet.",
+      "fundamentacao_erradas": {
+        "B": "Essa é a função do Adware.",
+        "C": "Essa é a função do Ransomware.",
+        "D": "O Trojan Dropper instala códigos embutidos no próprio arquivo, não baixados da internet."
+      }
+    },
+    {
+      "id": 97,
+      "tema": "Redes Sociais",
+      "pergunta": "De acordo com a apostila, qual é o objetivo principal de uma rede social corporativa?",
+      "alternativas": {
+        "A": "Permitir a divulgação de produtos para clientes externos.",
+        "B": "Reunir colaboradores, fornecedores, clientes e parceiros em um ambiente digital privado para melhorar a comunicação.",
+        "C": "Ser uma rede social pública para discussão de temas políticos.",
+        "D": "Substituir o e-mail corporativo."
+      },
+      "resposta_correta": "B",
+      "fundamentacao_correta": "A apostila define rede social corporativa como uma rede privada que reúne, em um ambiente digital, colaboradores, fornecedores, clientes e parceiros, com o objetivo de melhorar a comunicação entre todos.",
+      "fundamentacao_erradas": {
+        "A": "O foco é a comunicação interna e com parceiros, não apenas a divulgação externa.",
+        "C": "É um ambiente privado, não público.",
+        "D": "Ela complementa, mas não substitui necessariamente o e-mail."
+      }
+    },
+    {
+      "id": 98,
+      "tema": "Windows 11",
+      "pergunta": "No Windows, qual extensão de arquivo é utilizada para indicar que um documento do Word está habilitado para conter macros?",
+      "alternativas": {
+        "A": ".docx.",
+        "B": ".txt.",
+        "C": ".docm.",
+        "D": ".pdf."
+      },
+      "resposta_correta": "C",
+      "fundamentacao_correta": "A apostila explica que os arquivos terminados com M (.docm) suportam macros, enquanto os terminados com X (.docx) não suportam.",
+      "fundamentacao_erradas": {
+        "A": ".docx não suporta macros.",
+        "B": ".txt é um arquivo de texto simples.",
+        "D": ".pdf é um formato de documento portátil."
+      }
+    },
+    {
+      "id": 99,
+      "tema": "Excel",
+      "pergunta": "No Excel, o erro #NÚM! ocorre quando:",
+      "alternativas": {
+        "A": "Ocorre uma divisão por zero.",
+        "B": "A fórmula contém um valor numérico inválido ou um resultado que extrapola os limites do Excel.",
+        "C": "A referência de célula foi excluída.",
+        "D": "A função não é reconhecida."
+      },
+      "resposta_correta": "B",
+      "fundamentacao_correta": "A apostila define o erro #NÚM! como aquele apresentado quando são encontrados valores numéricos inválidos em uma fórmula ou quando o resultado é muito grande ou pequeno, extrapolando os limites do Excel.",
+      "fundamentacao_erradas": {
+        "A": "Divisão por zero gera o erro #DIV/0!.",
+        "C": "Referência excluída gera o erro #REF!.",
+        "D": "Função não reconhecida gera o erro #NOME?."
+      }
+    },
+    {
+      "id": 100,
+      "tema": "PowerPoint",
+      "pergunta": "No PowerPoint, o Modo de Exibição do Apresentador tem como principal funcionalidade:",
+      "alternativas": {
+        "A": "Permitir que o apresentador veja suas anotações e o próximo slide em um monitor, enquanto a audiência vê apenas o slide atual em outro monitor.",
+        "B": "Exibir os slides em tela cheia sem a barra de ferramentas.",
+        "C": "Criar uma apresentação de slides personalizada.",
+        "D": "Exportar a apresentação para vídeo."
+      },
+      "resposta_correta": "A",
+      "fundamentacao_correta": "A apostila define o Modo de Exibição do Apresentador como aquele que mostra o slide em tela inteira em um monitor e o 'modo de exibição do orador' em outro, com anotações, cronômetro, etc.",
+      "fundamentacao_erradas": {
+        "B": "Isso descreve o modo de apresentação de slides comum.",
+        "C": "Apresentação personalizada é um recurso diferente.",
+        "D": "Exportação para vídeo é uma opção de salvamento."
+      }
+    }
+  ]
+}

@@ -1,0 +1,382 @@
+[
+  {
+    "id": 21,
+    "enunciado": "Durante uma investigação cibernética, identificou-se que os servidores de um tribunal ficaram totalmente inacessíveis aos cidadãos após receberem milhões de requisições simultâneas originadas de milhares de computadores infectados ao redor do mundo (zumbis). Esse ataque, que visa esgotar os recursos do sistema e afetar diretamente o princípio da Disponibilidade, é denominado:",
+    "alternativas": {
+      "a": "SQL Injection.",
+      "b": "DDoS (Distributed Denial of Service).",
+      "c": "Zero-Day Exploit.",
+      "d": "Cross-Site Scripting (XSS).",
+      "e": "ARP Spoofing."
+    },
+    "resposta_correta": "b",
+    "fundamentacao_correta": "A alternativa correta é a 'B'. O ataque DDoS (Negação de Serviço Distribuída) utiliza uma rede de máquinas infectadas (Botnet/zumbis) para enviar um volume massivo de requisições simultâneas a um alvo, sobrecarregando sua largura de banda ou processamento até que o serviço saia do ar (indisponibilidade).",
+    "fundamentacao_erradas": {
+      "a": "Incorreta. SQL Injection insere comandos maliciosos em consultas de banco de dados para roubar ou manipular informações, não sendo um ataque focado em sobrecarga distribuída de tráfego.",
+      "c": "Incorreta. Zero-Day refere-se à exploração de uma vulnerabilidade recém-descoberta para a qual o fabricante ainda não lançou correção (patch).",
+      "d": "Incorreta. XSS consiste na injeção de scripts maliciosos (geralmente JavaScript) em páginas web visualizadas por outros usuários.",
+      "e": "Incorreta. ARP Spoofing é uma técnica de falsificação de endereço MAC na rede local para interceptar tráfego (Man-in-the-Middle)."
+    }
+  },
+  {
+    "id": 22,
+    "enunciado": "No âmbito da Segurança da Informação, os conceitos fundamentais de proteção são regidos pela tríade CID (Confidencialidade, Integridade e Disponibilidade). Assinale a alternativa que descreve corretamente uma violação direta ao princípio da Integridade:",
+    "alternativas": {
+      "a": "Um funcionário não autorizado consegue ler um relatório sigiloso de inteligência policial sem alterar seu conteúdo.",
+      "b": "O rompimento de um cabo de fibra óptica deixa o sistema de registro de boletins de ocorrência fora do ar por quatro horas.",
+      "c": "Um invasor intercepta uma transferência bancária em trânsito e altera o valor de R$ 1.000,00 para R$ 10.000,00 antes que o pacote chegue ao servidor de destino.",
+      "d": "Um usuário esquece sua senha de acesso e tem sua conta temporariamente bloqueada após três tentativas falhas.",
+      "e": "Um ataque de força bruta descobre a chave de acesso à rede sem fio da corporação."
+    },
+    "resposta_correta": "c",
+    "fundamentacao_correta": "A alternativa correta é a 'C'. A Integridade garante que a informação seja mantida em seu estado original, livre de modificações, adições ou exclusões não autorizadas. Alterar o valor de uma transação em trânsito fere diretamente a exatidão e a completude (integridade) do dado.",
+    "fundamentacao_erradas": {
+      "a": "Incorreta. A leitura não autorizada de dados sigilosos sem modificação fere exclusivamente o princípio da Confidencialidade.",
+      "b": "Incorreta. A queda de um sistema por falha física ou lógica fere o princípio da Disponibilidade.",
+      "d": "Incorreta. O bloqueio preventivo de conta após erros de senha é um mecanismo legítimo de controle de acesso e proteção (autenticação), não uma violação de integridade.",
+      "e": "Incorreta. A descoberta de senha expõe o sistema ao acesso indevido, ameaçando primariamente a Confidencialidade e o Controle de Acesso."
+    }
+  },
+  {
+    "id": 23,
+    "enunciado": "Para permitir que um agente em trabalho externo acesse a rede interna (Intranet) de sua instituição utilizando a estrutura pública da Internet, de forma que todo o tráfego seja criptografado e trafegue por um 'túnel' virtual seguro, deve-se utilizar a tecnologia de:",
+    "alternativas": {
+      "a": "VLAN (Virtual Local Area Network).",
+      "b": "NAT (Network Address Translation).",
+      "c": "VPN (Virtual Private Network).",
+      "d": "Proxy Transparente.",
+      "e": "DMZ (Demilitarized Zone)."
+    },
+    "resposta_correta": "c",
+    "fundamentacao_correta": "A alternativa correta é a 'C'. A VPN (Rede Privada Virtual) estabelece uma conexão segura e criptografada (tunelamento, frequentemente via protocolo IPSec ou SSL/TLS) sobre uma rede pública não confiável (como a Internet), conectando o dispositivo remoto à rede privada da organização.",
+    "fundamentacao_erradas": {
+      "a": "Incorreta. VLAN serve para segmentar logicamente uma rede local física (em switches), não para criar túneis criptografados pela Internet.",
+      "b": "Incorreta. NAT é o mecanismo que traduz endereços IP privados de uma rede interna para um endereço IP público para acesso à Internet.",
+      "d": "Incorreta. Um Proxy atua como intermediário de requisições e cache, mas não estabelece, por definição, um túnel criptografado fim-a-fim de rede privada.",
+      "e": "Incorreta. DMZ (Zona Desmilitarizada) é uma sub-rede física ou lógica que separa servidores de acesso externo (como Web e E-mail) da rede interna local."
+    }
+  },
+  {
+    "id": 24,
+    "enunciado": "Na comparação entre os equipamentos de defesa de perímetro de rede, qual é a principal diferença operacional entre um IDS (Intrusion Detection System) e um IPS (Intrusion Prevention System)?",
+    "alternativas": {
+      "a": "O IDS bloqueia pacotes maliciosos em tempo real, enquanto o IPS apenas gera relatórios semanais.",
+      "b": "O IDS atua de forma passiva monitorando e gerando alertas sobre atividades suspeitas, enquanto o IPS atua de forma ativa, sendo capaz de bloquear e interromper o tráfego malicioso automaticamente.",
+      "c": "O IDS substitui o uso de antivírus nas estações de trabalho, enquanto o IPS substitui o uso de senhas.",
+      "d": "O IPS funciona exclusivamente contra malwares em pen drives, e o IDS funciona apenas em redes Wi-Fi.",
+      "e": "Ambos realizam exatamente a mesma função, mudando apenas a nomenclatura comercial conforme o fabricante."
+    },
+    "resposta_correta": "b",
+    "fundamentacao_correta": "A alternativa correta é a 'B'. O IDS (Sistema de Detecção de Intrusão) analisa o tráfego em busca de assinaturas de ataques ou anomalias e dispara alertas ao administrador (atuação passiva/monitoramento). Já o IPS (Sistema de Prevenção de Intrusão) fica em linha (in-line) com o tráfego e toma ações proativas, descartando pacotes maliciosos e derrubando conexões suspeitas em tempo real.",
+    "fundamentacao_erradas": {
+      "a": "Incorreta. Os conceitos foram invertidos; quem bloqueia ativamente em tempo real é o IPS.",
+      "c": "Incorreta. Nem IDS nem IPS substituem antivírus locais (Endpoint Protection) ou políticas de autenticação por senha.",
+      "d": "Incorreta. Ambos são ferramentas de segurança de rede/host e independem de o meio ser cabeado ou Wi-Fi, não sendo restritos a mídias removíveis.",
+      "e": "Incorreta. Existe uma distinção arquitetural e operacional clara entre apenas detectar (IDS) e prevenir/bloquear ativamente (IPS)."
+    }
+  },
+  {
+    "id": 25,
+    "enunciado": "Um usuário utilizando o modo de 'Navegação Anônima' (ou Janela Privativa) nos navegadores Google Chrome ou Mozilla Firefox está protegido contra o registro local de determinadas informações. Ao fechar todas as janelas anônimas, qual dos itens abaixo NÃO é apagado automaticamente, permanecendo salvo no computador?",
+    "alternativas": {
+      "a": "O histórico das páginas visitadas durante a sessão anônima.",
+      "b": "Os cookies gerados pelos sites acessados durante a sessão.",
+      "c": "Os arquivos que foram baixados (downloads) e os sites adicionados aos Favoritos durante a sessão.",
+      "d": "Os dados temporários inseridos em formulários de pesquisa na web.",
+      "e": "As credenciais de sessão (login ativo) dos portais visitados."
+    },
+    "resposta_correta": "c",
+    "fundamentacao_correta": "A alternativa correta é a 'C'. A navegação anônima descarta histórico de navegação, cookies, dados de formulários e arquivos temporários ao encerrar a janela. Contudo, os arquivos efetivamente baixados (downloads) para as pastas do computador e os marcadores (Favoritos) criados pelo usuário são mantidos permanentemente no dispositivo.",
+    "fundamentacao_erradas": {
+      "a": "Incorreta. O histórico de navegação não é salvo localmente ao usar a guia anônima.",
+      "b": "Incorreta. Os cookies são mantidos apenas enquanto a janela anônima está aberta e são destruídos assim que ela é fechada.",
+      "d": "Incorreta. Dados de formulários e buscas não ficam gravados no autocompletar após o fechamento da sessão privativa.",
+      "e": "Incorreta. Como os cookies de sessão são apagados ao fechar a janela, os logins realizados são encerrados localmente."
+    }
+  },
+  {
+    "id": 26,
+    "enunciado": "Quando um notebook se conecta a uma rede local corporativa, ele precisa receber automaticamente um endereço IP válido, máscara de sub-rede, gateway padrão e endereço de servidor DNS para conseguir navegar. O protocolo da arquitetura TCP/IP responsável por distribuir e atribuir essas configurações de forma dinâmica aos clientes na rede é o:",
+    "alternativas": {
+      "a": "DNS.",
+      "b": "DHCP.",
+      "c": "SNMP.",
+      "d": "SSH.",
+      "e": "Telnet."
+    },
+    "resposta_correta": "b",
+    "fundamentacao_correta": "A alternativa correta é a 'B'. O protocolo DHCP (Dynamic Host Configuration Protocol) tem a função de conceder e gerenciar, de forma automática e dinâmica, endereços IP e demais parâmetros de configuração de rede (máscara, gateway, DNS) para os dispositivos que se conectam à rede.",
+    "fundamentacao_erradas": {
+      "a": "Incorreta. O DNS (Domain Name System) traduz nomes de domínio (ex: www.gov.br) em endereços IP numéricos, mas não distribui configurações de rede para as máquinas.",
+      "c": "Incorreta. O SNMP (Simple Network Management Protocol) é utilizado para monitoramento e gerenciamento de dispositivos de rede (roteadores, switches, impressoras).",
+      "d": "Incorreta. O SSH (Secure Shell) é um protocolo para acesso e administração remota segura via linha de comando criptografada.",
+      "e": "Incorreta. O Telnet também permite acesso remoto via linha de comando, porém sem criptografia (em texto claro)."
+    }
+  },
+  {
+    "id": 27,
+    "enunciado": "No sistema operacional Windows 10 e 11 (configuração padrão), ao selecionar um arquivo armazenado no disco rígido local (C:) e pressionar a combinação de teclas 'Shift + Delete', o que acontece com o arquivo após a confirmação do usuário?",
+    "alternativas": {
+      "a": "O arquivo é movido para a Lixeira e compactado para economizar espaço.",
+      "b": "O arquivo é enviado para a pasta 'Arquivos Temporários' por 30 dias.",
+      "c": "O arquivo é excluído permanentemente do sistema de arquivos, sem passar pela Lixeira.",
+      "d": "O arquivo é ocultado da visualização do Explorador de Arquivos, mas permanece intacto na mesma pasta.",
+      "e": "O arquivo é movido para a Área de Transferência para ser colado em outro diretório."
+    },
+    "resposta_correta": "c",
+    "fundamentacao_correta": "A alternativa correta é a 'C'. Enquanto a tecla 'Delete' isolada envia arquivos do disco local para a Lixeira (permitindo restauração simples), o atalho 'Shift + Delete' aciona a exclusão direta e permanente, ignorando a Lixeira.",
+    "fundamentacao_erradas": {
+      "a": "Incorreta. 'Shift + Delete' justamente evita que o arquivo vá para a Lixeira.",
+      "b": "Incorreta. Não existe envio automático para pasta de arquivos temporários ao deletar itens.",
+      "d": "Incorreta. Para ocultar um arquivo, deve-se alterar suas propriedades (atributo Oculto), o que não tem relação com o atalho de exclusão.",
+      "e": "Incorreta. O atalho para mover (recortar) para a Área de Transferência é o 'Ctrl + X'."
+    }
+  },
+  {
+    "id": 28,
+    "enunciado": "O Windows 10 e o Windows 11 contam com um recurso nativo de 'Histórico da Área de Transferência', que permite visualizar e colar múltiplos itens que foram copiados anteriormente (e não apenas o último item copiado com Ctrl + C). Qual é o atalho de teclado utilizado para abrir esse painel de histórico?",
+    "alternativas": {
+      "a": "Ctrl + Shift + V",
+      "b": "Tecla Windows + V",
+      "c": "Alt + Tab",
+      "d": "Tecla Windows + D",
+      "e": "Ctrl + Alt + V"
+    },
+    "resposta_correta": "b",
+    "fundamentacao_correta": "A alternativa correta é a 'B'. O atalho 'Tecla Windows (Win) + V' abre a janela flutuante do Histórico da Área de Transferência, permitindo selecionar recortes anteriores e fixar textos ou imagens usados com frequência.",
+    "fundamentacao_erradas": {
+      "a": "Incorreta. 'Ctrl + Shift + V' é utilizado em diversos programas e navegadores para colar texto sem formatação.",
+      "c": "Incorreta. 'Alt + Tab' serve para alternar entre as janelas e aplicativos abertos.",
+      "d": "Incorreta. 'Tecla Windows + D' minimiza ou restaura todas as janelas para exibir a Área de Trabalho (Desktop).",
+      "e": "Incorreta. 'Ctrl + Alt + V' é tradicionalmente usado no pacote MS Office para abrir a caixa de diálogo 'Colar Especial'."
+    }
+  },
+  {
+    "id": 29,
+    "enunciado": "No sistema operacional Linux, um administrador precisa alterar as permissões de acesso (leitura, escrita e execução) de um arquivo de script chamado 'backup.sh' para que o proprietário tenha controle total e outros usuários possam apenas lê-lo e executá-lo. Qual comando nativo é utilizado para modificar essas permissões de arquivo?",
+    "alternativas": {
+      "a": "chown",
+      "b": "chmod",
+      "c": "grep",
+      "d": "mkdir",
+      "e": "ps"
+    },
+    "resposta_correta": "b",
+    "fundamentacao_correta": "A alternativa correta é a 'B'. O comando 'chmod' (change mode) é utilizado no Linux/Unix para alterar as permissões de leitura (r), escrita (w) e execução (x) de arquivos e diretórios para o dono, grupo e outros usuários (ex: chmod 755 backup.sh).",
+    "fundamentacao_erradas": {
+      "a": "Incorreta. O comando 'chown' (change owner) altera o proprietário (dono) e o grupo de um arquivo, mas não os seus bits de permissão.",
+      "c": "Incorreta. O comando 'grep' é utilizado para buscar e filtrar padrões de texto dentro de arquivos ou saídas de comandos.",
+      "d": "Incorreta. O comando 'mkdir' (make directory) serve exclusivamente para criar novos diretórios (pastas).",
+      "e": "Incorreta. O comando 'ps' (process status) exibe informações sobre os processos que estão em execução no sistema."
+    }
+  },
+  {
+    "id": 30,
+    "enunciado": "Seguindo a estrutura padrão da árvore de diretórios do sistema operacional Linux (FHS - Filesystem Hierarchy Standard), em qual diretório ficam armazenados os arquivos de configuração globais do sistema e dos programas instalados?",
+    "alternativas": {
+      "a": "/bin",
+      "b": "/home",
+      "c": "/etc",
+      "d": "/dev",
+      "e": "/tmp"
+    },
+    "resposta_correta": "c",
+    "fundamentacao_correta": "A alternativa correta é a 'C'. O diretório '/etc' armazena os arquivos de configuração do sistema operacional, scripts de inicialização e configurações globais dos serviços instalados (como configurações de rede, usuários em /etc/passwd, etc.).",
+    "fundamentacao_erradas": {
+      "a": "Incorreta. O diretório '/bin' armazena comandos e binários executáveis essenciais para o funcionamento básico do sistema.",
+      "b": "Incorreta. O diretório '/home' contém as pastas pessoais dos usuários comuns do sistema.",
+      "d": "Incorreta. O diretório '/dev' contém arquivos especiais que representam dispositivos de hardware (discos, terminais, portas USB).",
+      "e": "Incorreta. O diretório '/tmp' é destinado a arquivos temporários gerados pelo sistema ou aplicativos."
+    }
+  },
+  {
+    "id": 31,
+    "enunciado": "No Microsoft Excel (ou LibreOffice Calc), considere que as células de A1 até A4 possuem os valores 10, 20, 30 e 40, respectivamente. Se um usuário inserir na célula B1 a fórmula '=SOMA(A1:A4; A3)' e pressionar Enter, qual será o resultado numérico exibido?",
+    "alternativas": {
+      "a": "40",
+      "b": "70",
+      "c": "100",
+      "d": "130",
+      "e": "140"
+    },
+    "resposta_correta": "d",
+    "fundamentacao_correta": "A alternativa correta é a 'D'. Na sintaxe do Excel/Calc, os dois-pontos (:) indicam um intervalo contínuo ('até') e o ponto e vírgula (;) indica uma adição de argumento ('e'). Portanto, a fórmula soma primeiro o intervalo A1:A4 (10 + 20 + 30 + 40 = 100) e depois soma novamente o valor isolado da célula A3 (30), totalizando 100 + 30 = 130.",
+    "fundamentacao_erradas": {
+      "a": "Incorreta. 40 seria apenas a soma de A1 e A3 (10 + 30), o que ocorreria se a fórmula usasse apenas ponto e vírgula '=SOMA(A1;A3)'.",
+      "b": "Incorreta. 70 seria a soma de A1 + A2 + A4 (ignorando A3) ou A3 + A4.",
+      "c": "Incorreta. 100 é apenas a soma do intervalo A1:A4, esquecendo de somar o segundo argumento '; A3' ao final da fórmula.",
+      "e": "Incorreta. 140 somaria A4 (40) no segundo argumento em vez de A3 (30)."
+    }
+  },
+  {
+    "id": 32,
+    "enunciado": "Ao construir uma planilha no Excel para calcular descontos salariais, um analista escreve na célula C2 a fórmula '=B2*$D$1' e, em seguida, utiliza a alça de preenchimento para arrastar a fórmula uma linha para baixo (para a célula C3). Qual será a fórmula resultante gravada na célula C3?",
+    "alternativas": {
+      "a": "=B3*$D$2",
+      "b": "=B2*$D$1",
+      "c": "=B3*$D$1",
+      "d": "=C3*$D$1",
+      "e": "=B3*D2"
+    },
+    "resposta_correta": "c",
+    "fundamentacao_correta": "A alternativa correta é a 'C'. A referência 'B2' é relativa (sem cifrão), portanto, ao ser arrastada uma linha para baixo, a linha se atualiza para 'B3'. Já a referência '$D$1' é absoluta (com cifrão antes da coluna e da linha), permanecendo travada e inalterada como '$D$1' independentemente de para onde a fórmula seja copiada.",
+    "fundamentacao_erradas": {
+      "a": "Incorreta. O cifrão antes do número 1 em '$D$1' impede que a linha mude para 2.",
+      "b": "Incorreta. Como 'B2' não possui cifrão, sua linha obrigatoriamente sofre incremento ao ser arrastada para baixo.",
+      "d": "Incorreta. Arrastar verticalmente para baixo altera apenas o número da linha nas referências relativas, não a letra da coluna (B não vira C).",
+      "e": "Incorreta. Os símbolos de cifrão nunca desaparecem sozinhos ao arrastar a alça de preenchimento."
+    }
+  },
+  {
+    "id": 33,
+    "enunciado": "No Microsoft Word, um servidor precisa elaborar um documento oficial no qual as três primeiras páginas estejam orientadas no formato 'Retrato' e apenas a quarta página (que contém uma tabela extensa) esteja no formato 'Paisagem', voltando para 'Retrato' na quinta página. Para aplicar configurações de layout independentes dentro do mesmo arquivo, é indispensável utilizar o recurso de:",
+    "alternativas": {
+      "a": "Quebra de Página simples (Ctrl + Enter).",
+      "b": "Quebra de Seção.",
+      "c": "Mala Direta.",
+      "d": "Marcadores e Numeração.",
+      "e": "Referência Cruzada."
+    },
+    "resposta_correta": "b",
+    "fundamentacao_correta": "A alternativa correta é a 'B'. A Quebra de Seção divide o documento em partes logicamente independentes, permitindo que cada seção tenha suas próprias configurações de página, como orientação (Retrato/Paisagem), margens, tamanho do papel e cabeçalhos/rodapés distintos.",
+    "fundamentacao_erradas": {
+      "a": "Incorreta. A Quebra de Página simples apenas empurra o cursor para a página seguinte, mantendo exatamente a mesma formatação de orientação em todo o documento.",
+      "c": "Incorreta. Mala Direta serve para gerar documentos em lote (cartas, etiquetas, e-mails) combinando um documento base com uma lista de destinatários.",
+      "d": "Incorreta. Marcadores e Numeração servem apenas para organizar listas de tópicos no texto.",
+      "e": "Incorreta. Referência Cruzada cria links internos que apontam para outros elementos do mesmo documento (como tabelas, figuras ou títulos)."
+    }
+  },
+  {
+    "id": 34,
+    "enunciado": "Na arquitetura de hardware de um computador moderno, existem diferentes tipos de memória organizados em uma hierarquia de velocidade e capacidade. Qual é a memória volátil de altíssima velocidade, fabricada com tecnologia SRAM, que fica fisicamente integrada dentro do próprio processador (CPU) para armazenar os dados e instruções mais frequentemente requisitados?",
+    "alternativas": {
+      "a": "Memória ROM (BIOS).",
+      "b": "Memória Cache (L1, L2, L3).",
+      "c": "Memória Virtual (Arquivo de Paginação).",
+      "d": "Unidade de Estado Sólido (SSD NVMe).",
+      "e": "Memória RAM principal (DDR4/DDR5)."
+    },
+    "resposta_correta": "b",
+    "fundamentacao_correta": "A alternativa correta é a 'B'. A memória Cache (dividida em níveis L1, L2 e L3) é uma memória volátil estática (SRAM) extremamente rápida localizada no interior do chip do processador. Sua função é atuar como intermediária entre a CPU e a memória RAM, reduzindo o tempo de espera do processador.",
+    "fundamentacao_erradas": {
+      "a": "Incorreta. A memória ROM não é volátil (mantém os dados sem energia) e serve para guardar o firmware de inicialização da placa-mãe.",
+      "c": "Incorreta. Memória Virtual é um espaço reservado no disco de armazenamento (HD/SSD) para simular memória RAM quando esta se esgota, sendo muito mais lenta.",
+      "d": "Incorreta. O SSD é uma memória secundária de armazenamento em massa (não volátil), usada para guardar o sistema operacional e arquivos permanentes.",
+      "e": "Incorreta. A RAM principal (DRAM) fica nos pentes conectados aos slots da placa-mãe, sendo mais lenta e de maior capacidade que a memória Cache interna da CPU."
+    }
+  },
+  {
+    "id": 35,
+    "enunciado": "Em servidores de armazenamento de dados, a tecnologia RAID (Redundant Array of Independent Disks) combina múltiplos discos físicos para obter maior desempenho e/ou tolerância a falhas. Qual nível de RAID funciona exclusivamente por meio do 'espelhamento' (mirroring), gravando exatamente os mesmos dados simultaneamente em dois discos, garantindo alta segurança caso um deles queime?",
+    "alternativas": {
+      "a": "RAID 0.",
+      "b": "RAID 1.",
+      "c": "RAID 5.",
+      "d": "RAID 6.",
+      "e": "JBOD."
+    },
+    "resposta_correta": "b",
+    "fundamentacao_correta": "A alternativa correta é a 'B'. O RAID 1 realiza o espelhamento (mirroring) de dados: tudo o que é gravado no Disco 1 é duplicado exatamente igual no Disco 2. Se um disco falhar fisicamente, o sistema continua operando normalmente a partir da cópia espelhada.",
+    "fundamentacao_erradas": {
+      "a": "Incorreta. O RAID 0 trabalha com fracionamento/distribuicão (striping) focado apenas em velocidade, não possuindo nenhuma redundância ou tolerância a falhas (se um disco parar, perde-se tudo).",
+      "c": "Incorreta. O RAID 5 utiliza distribuição de dados com bits de paridade distribuídos entre pelo menos 3 discos, não espelhamento puro.",
+      "d": "Incorreta. O RAID 6 é similar ao RAID 5, mas utiliza dupla paridade distribuída (exigindo no mínimo 4 discos).",
+      "e": "Incorreta. JBOD (Just a Bunch Of Disks) apenas concatena discos para somar seus espaços como se fossem uma única unidade lógica, sem espelhamento ou paridade."
+    }
+  },
+  {
+    "id": 36,
+    "enunciado": "Os programas espiões (Spywares) podem utilizar diferentes mecanismos para capturar informações confidenciais da vítima. Quando um golpista instala um código malicioso capaz de tirar 'fotos' (capturas de tela) da região próxima ao cursor do mouse no exato momento em que o usuário clica nos botões de um teclado virtual bancário, ele está utilizando especificamente um:",
+    "alternativas": {
+      "a": "Keylogger.",
+      "b": "Screenlogger.",
+      "c": "Adware.",
+      "d": "Time Bomb.",
+      "e": "Scareware."
+    },
+    "resposta_correta": "b",
+    "fundamentacao_correta": "A alternativa correta é a 'B'. O Screenlogger é uma variação avançada de spyware desenvolvida justamente para burlar os teclados virtuais de bancos: ele monitora a posição do cursor e captura imagens da tela (screenshots) a cada clique do mouse.",
+    "fundamentacao_erradas": {
+      "a": "Incorreta. O Keylogger captura apenas as teclas digitadas no teclado físico, sendo ineficaz contra cliques de mouse em teclados virtuais na tela.",
+      "c": "Incorreta. Adware tem a finalidade de exibir propagandas e anúncios publicitários sem autorização.",
+      "d": "Incorreta. Time Bomb (Bomba Lógica) é um código programado para ser ativado apenas em uma data, hora ou condição específica.",
+      "e": "Incorreta. Scareware induz o usuário ao medo (ex: falsos alertas de que o PC está cheio de vírus) para convencê-lo a comprar ou instalar um software falso."
+    }
+  },
+  {
+    "id": 37,
+    "enunciado": "Na Computação em Nuvem (Cloud Computing), além dos modelos de serviço (IaaS, PaaS, SaaS), existem os modelos de implantação. Quando um órgão governamental mantém uma nuvem privada interna para armazenar dados sigilosos de segurança pública, mas a integra com uma nuvem pública comercial para rodar um portal de serviços de consulta aberta ao cidadão, mantendo a orquestração entre ambas, configura-se uma:",
+    "alternativas": {
+      "a": "Nuvem Comunitária.",
+      "b": "Nuvem Híbrida.",
+      "c": "Nuvem Pública Estendida.",
+      "d": "Nuvem Descentralizada.",
+      "e": "Grid Computing."
+    },
+    "resposta_correta": "b",
+    "fundamentacao_correta": "A alternativa correta é a 'B'. A Nuvem Híbrida é a composição de duas ou mais infraestruturas de nuvem distintas (como uma Privada e uma Pública) que permanecem como entidades únicas, mas são conectadas por tecnologias padronizadas que permitem a portabilidade de dados e aplicações entre elas.",
+    "fundamentacao_erradas": {
+      "a": "Incorreta. A Nuvem Comunitária é compartilhada por várias organizações distintas que possuem interesses, missões ou requisitos de conformidade em comum.",
+      "c": "Incorreta. 'Nuvem Pública Estendida' não é um modelo oficial de implantação definido pelo NIST.",
+      "d": "Incorreta. 'Nuvem Descentralizada' não corresponde à nomenclatura técnica dos modelos de implantação de nuvem.",
+      "e": "Incorreta. Grid Computing (Computação em Grade) é um paradigma de processamento distribuído para resolver tarefas matemáticas pesadas, não um modelo de implantação de nuvem."
+    }
+  },
+  {
+    "id": 38,
+    "enunciado": "Para fortalecer a proteção das contas de e-mail institucional e sistemas policiais, recomenda-se o uso de Autenticação Multifator (MFA / 2FA). Assinale a alternativa que apresenta um exemplo legítimo de combinação de DOIS fatores de autenticação de naturezas distintas:",
+    "alternativas": {
+      "a": "Digitar uma senha alfanumérica e, em seguida, responder a uma pergunta secreta ('qual o nome do seu primeiro animal de estimação?').",
+      "b": "Digitar um PIN numérico de 6 dígitos e, na tela seguinte, digitar uma senha com caracteres especiais.",
+      "c": "Digitar a senha pessoal do usuário (algo que você sabe) e validar a impressão digital no leitor biométrico (algo que você é).",
+      "d": "Fazer login utilizando o nome de usuário no computador do trabalho e repetir a mesma senha no navegador do celular.",
+      "e": "Utilizar a leitura da íris seguida pelo reconhecimento facial na mesma câmera."
+    },
+    "resposta_correta": "c",
+    "fundamentacao_correta": "A alternativa correta é a 'C'. A Autenticação Multifator exige a combinação de pelo menos duas categorias diferentes entre: 1) Algo que você sabe (senha, PIN); 2) Algo que você tem (token físico, celular, cartão inteligente); e 3) Algo que você é (biometria: digital, face, íris). Senha + Biometria combina 'algo que sabe' com 'algo que é'.",
+    "fundamentacao_erradas": {
+      "a": "Incorreta. Tanto a senha quanto a resposta de uma pergunta secreta pertencem à mesma categoria ('algo que você sabe'), configurando apenas autenticação em duas etapas de mesmo fator.",
+      "b": "Incorreta. PIN e senha são ambos fatores de conhecimento ('algo que você sabe').",
+      "d": "Incorreta. Digitar a mesma senha em dois aparelhos diferentes continua utilizando apenas um único fator ('algo que você sabe').",
+      "e": "Incorreta. Íris e reconhecimento facial pertencem ambos à mesma categoria biométrica ('algo que você é')."
+    }
+  },
+  {
+    "id": 39,
+    "enunciado": "Em uma rede local cabeada (Ethernet), qual equipamento opera tipicamente na Camada 2 (Enlace) do modelo OSI, utilizando uma tabela de endereços físicos (MAC Address) para encaminhar os quadros de dados exclusivamente para a porta onde está conectado o computador de destino, evitando colisões desnecessárias?",
+    "alternativas": {
+      "a": "Hub (Concentrador).",
+      "b": "Repetidor.",
+      "c": "Modem.",
+      "d": "Switch (Comutador).",
+      "e": "Firewall de Aplicação (WAF)."
+    },
+    "resposta_correta": "d",
+    "fundamentacao_correta": "A alternativa correta é a 'D'. O Switch (comutador) é um equipamento inteligente de Camada 2 que aprende o endereço MAC de cada placa de rede conectada às suas portas, direcionando os quadros apenas para a porta de destino correta (segmentando os domínios de colisão).",
+    "fundamentacao_erradas": {
+      "a": "Incorreta. O Hub opera na Camada 1 (Física) e não lê endereços MAC; ele simplesmente replica (faz broadcast) o sinal elétrico para todas as portas indistintamente.",
+      "b": "Incorreta. O Repetidor também atua na Camada 1 apenas regenerando e amplificando o sinal físico para alcançar distâncias maiores.",
+      "c": "Incorreta. O Modem atua na modulação e demodulação de sinais para conectar a rede local à infraestrutura da operadora de telecomunicações.",
+      "e": "Incorreta. O WAF (Web Application Firewall) atua na Camada 7 (Aplicação), inspecionando tráfego HTTP/HTTPS para proteger servidores web."
+    }
+  },
+  {
+    "id": 40,
+    "enunciado": "Ao acessar o portal de serviços de um banco ou de um órgão público na Web, o usuário observa a presença de um ícone de cadeado fechado ao lado da URL, que inicia com o prefixo 'https://'. Isso indica que a comunicação entre o navegador e o servidor está protegida criptograficamente na camada de transporte por meio dos protocolos:",
+    "alternativas": {
+      "a": "FTP ou Telnet.",
+      "b": "SSL ou TLS.",
+      "c": "POP3 ou IMAP.",
+      "d": "ARP ou RARP.",
+      "e": "SNMP ou ICMP."
+    },
+    "resposta_correta": "b",
+    "fundamentacao_correta": "A alternativa correta é a 'B'. O protocolo HTTPS (HyperText Transfer Protocol Secure) é a junção do protocolo de navegação HTTP com uma camada de segurança e criptografia implementada pelos protocolos SSL (Secure Sockets Layer) ou seu sucessor mais moderno e seguro, o TLS (Transport Layer Security), operando por padrão na porta 443.",
+    "fundamentacao_erradas": {
+      "a": "Incorreta. FTP e Telnet são protocolos antigos que trafegam dados em texto claro (sem criptografia) e não compõem o HTTPS.",
+      "c": "Incorreta. POP3 e IMAP são protocolos exclusivos para recebimento de mensagens de correio eletrônico.",
+      "d": "Incorreta. ARP e RARP são protocolos de resolução de endereços físicos (MAC) na rede local.",
+      "e": "Incorreta. SNMP (gerenciamento) e ICMP (mensagens de controle/diagnóstico) não fornecem camada criptográfica para navegação web."
+    }
+  }
+]

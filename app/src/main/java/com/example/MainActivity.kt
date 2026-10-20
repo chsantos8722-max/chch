@@ -62,6 +62,7 @@ class MainActivity : ComponentActivity() {
                                 HomeScreen(
                                     disciplines = uiState.disciplines,
                                     editalStats = uiState.editalStats,
+                                    regra70Stats = uiState.regra70Stats,
                                     allPhases = uiState.allPhases,
                                     wrongQuestionsCount = uiState.wrongQuestionsCount,
                                     isDarkMode = isDarkMode,

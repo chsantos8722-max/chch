@@ -74,9 +74,6 @@ interface CadernoDeErrosDao {
     @Query("DELETE FROM caderno_de_erros WHERE id = :id")
     suspend fun deleteById(id: Long)
 
-    @Query("UPDATE caderno_de_erros SET disciplineId = 'direito_penal', phaseId = 'penal_fase_1' WHERE disciplineId != 'direito_penal'")
-    suspend fun moveAllToDireitoPenal()
-
     @Query("DELETE FROM caderno_de_erros")
     suspend fun clearAll()
 }

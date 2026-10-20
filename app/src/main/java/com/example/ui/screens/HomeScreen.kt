@@ -78,6 +78,9 @@ import androidx.compose.ui.unit.sp
 import com.example.data.db.entity.DisciplineEntity
 import com.example.data.db.entity.PhaseEntity
 import com.example.model.EditalProgressStats
+import com.example.model.Regra70Calculator
+import com.example.model.Regra70DominioStats
+import com.example.ui.components.DominioRegra70Card
 import com.example.ui.theme.PoliceBlue
 import com.example.ui.theme.PoliceError
 import com.example.ui.theme.PoliceGold
@@ -94,6 +97,7 @@ fun HomeScreen(
     modifier: Modifier = Modifier,
     editalStats: EditalProgressStats = EditalProgressStats(),
     allPhases: List<PhaseEntity> = emptyList(),
+    regra70Stats: Regra70DominioStats = Regra70Calculator.calculate(disciplines, allPhases),
     isDarkMode: Boolean = true,
     onToggleTheme: () -> Unit = {},
     onSetDarkMode: (Boolean) -> Unit = {}
@@ -132,11 +136,12 @@ fun HomeScreen(
             }
         }
 
-        // Futuro Policial Visual Progress Tracker
+        // Componente de Acompanhamento de Progresso e Domínio Atual (Regra dos 70%)
         item {
-            EditalProgressBarCard(
-                stats = editalStats,
-                isDarkMode = isDarkMode
+            DominioRegra70Card(
+                stats = if (regra70Stats.totalPhases > 0) regra70Stats else Regra70Calculator.calculate(disciplines, allPhases),
+                isDarkMode = isDarkMode,
+                onSelectDiscipline = onSelectDiscipline
             )
         }
 

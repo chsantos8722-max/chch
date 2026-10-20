@@ -27,4 +27,10 @@ interface UserMistakeDao {
 
     @Query("SELECT * FROM user_mistakes ORDER BY timestamp DESC")
     fun getAllMistakes(): Flow<List<UserMistakeEntity>>
+
+    @Query("UPDATE user_mistakes SET isResolved = 1")
+    suspend fun markAllResolved()
+
+    @Query("DELETE FROM user_mistakes")
+    suspend fun clearAll()
 }

@@ -51,6 +51,12 @@ interface QuestionDao {
     """)
     suspend fun recordCorrectAnswer(questionId: String)
 
+    @Query("UPDATE questions SET isInErrorNotebook = 0 WHERE questionId = :questionId")
+    suspend fun clearErrorNotebookFlag(questionId: String)
+
+    @Query("UPDATE questions SET isInErrorNotebook = 0")
+    suspend fun clearAllErrorNotebookFlags()
+
     @Query("SELECT COUNT(*) FROM questions")
     suspend fun getQuestionCount(): Int
 }

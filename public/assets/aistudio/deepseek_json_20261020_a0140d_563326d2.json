@@ -1,0 +1,364 @@
+{
+  "questoes": [
+    {
+      "id": 21,
+      "tema": "Redes Sociais",
+      "pergunta": "Segundo a apostila, qual empresa adquiriu o aplicativo WhatsApp em 2014?",
+      "alternativas": {
+        "A": "Google.",
+        "B": "Microsoft.",
+        "C": "Facebook.",
+        "D": "Twitter."
+      },
+      "resposta_correta": "C",
+      "fundamentacao_correta": "A apostila informa expressamente que o WhatsApp foi comprado pelo Facebook em 2014.",
+      "fundamentacao_erradas": {
+        "A": "O Google não comprou o WhatsApp.",
+        "B": "A Microsoft adquiriu outras empresas, como o LinkedIn, mas não o WhatsApp.",
+        "D": "O Twitter não adquiriu o WhatsApp."
+      }
+    },
+    {
+      "id": 22,
+      "tema": "Redes Sociais",
+      "pergunta": "De acordo com a apostila, qual é o limite atual de caracteres por postagem (tweet) no Twitter?",
+      "alternativas": {
+        "A": "140 caracteres.",
+        "B": "280 caracteres.",
+        "C": "4.000 caracteres.",
+        "D": "Sem limite de caracteres."
+      },
+      "resposta_correta": "B",
+      "fundamentacao_correta": "A apostila destaca que o Twitter permite mensagens (tweets) de até 280 caracteres, mencionando que anos atrás o limite era de 140.",
+      "fundamentacao_erradas": {
+        "A": "140 caracteres era o limite antigo.",
+        "C": "O limite padrão destacado é de 280 caracteres.",
+        "D": "A rede possui limite de caracteres para tweets padrão."
+      }
+    },
+    {
+      "id": 23,
+      "tema": "Windows 11",
+      "pergunta": "Qual é a função do atalho de teclado Win + L no Windows 11?",
+      "alternativas": {
+        "A": "Abrir o Explorador de Arquivos.",
+        "B": "Bloquear o computador.",
+        "C": "Abrir a janela de Configurações.",
+        "D": "Minimizar todas as janelas."
+      },
+      "resposta_correta": "B",
+      "fundamentacao_correta": "Conforme a lista de atalhos da apostila, Win + L é utilizado para bloquear o computador.",
+      "fundamentacao_erradas": {
+        "A": "O atalho para abrir o Explorador de Arquivos é Win + E.",
+        "C": "O atalho para abrir as Configurações é Win + I.",
+        "D": "O atalho para minimizar as janelas é Win + D ou Win + M."
+      }
+    },
+    {
+      "id": 24,
+      "tema": "Windows 11",
+      "pergunta": "No Windows 11, qual recurso é utilizado para criptografar unidades de disco e proteger dados contra roubo ou exposição?",
+      "alternativas": {
+        "A": "Windows Defender Firewall.",
+        "B": "BitLocker.",
+        "C": "Gerenciador de Tarefas.",
+        "D": "Agendador de Tarefas."
+      },
+      "resposta_correta": "B",
+      "fundamentacao_correta": "A apostila explica que o BitLocker é um recurso de proteção de dados utilizado para criptografia de unidades de disco, fornecendo proteção contra roubo ou exposição de dados.",
+      "fundamentacao_erradas": {
+        "A": "O Windows Defender Firewall é um firewall, que controla o tráfego de rede, e não criptografa o disco.",
+        "C": "O Gerenciador de Tarefas serve para monitorar e gerenciar processos e recursos do sistema.",
+        "D": "O Agendador de Tarefas serve para agendar a execução de programas e scripts."
+      }
+    },
+    {
+      "id": 25,
+      "tema": "Windows 11",
+      "pergunta": "No Prompt de Comando do Windows (cmd), qual é a função do comando DIR?",
+      "alternativas": {
+        "A": "Criar diretórios.",
+        "B": "Excluir arquivos.",
+        "C": "Listar o conteúdo de um diretório.",
+        "D": "Renomear arquivos."
+      },
+      "resposta_correta": "C",
+      "fundamentacao_correta": "A apostila lista os principais comandos do Prompt e define o comando DIR como responsável por listar o conteúdo de um diretório.",
+      "fundamentacao_erradas": {
+        "A": "Criar diretórios é a função do comando MD.",
+        "B": "Excluir arquivos é a função do comando DEL ou ERASE.",
+        "D": "Renomear arquivos é a função do comando REN ou RENAME."
+      }
+    },
+    {
+      "id": 26,
+      "tema": "Word",
+      "pergunta": "Sobre a exportação de documentos no Microsoft Word, assinale a alternativa correta.",
+      "alternativas": {
+        "A": "O Word só permite salvar em PDF se houver um gerador externo instalado.",
+        "B": "O Word permite salvar um documento nativamente em formato PDF/XPS.",
+        "C": "O Word não permite exportar documentos em PDF.",
+        "D": "Para salvar em PDF no Word, é necessário abrir o documento no PowerPoint."
+      },
+      "resposta_correta": "B",
+      "fundamentacao_correta": "A apostila informa que a opção Exportar do Word permite exportar um documento com o formato PDF/XPS nativamente, sem necessidade de gerador externo.",
+      "fundamentacao_erradas": {
+        "A": "O Word possui suporte nativo para salvar em PDF, não necessitando de gerador externo.",
+        "C": "O Word permite exportar e salvar em PDF.",
+        "D": "A conversão é feita no próprio Word através da opção Exportar ou Salvar Como."
+      }
+    },
+    {
+      "id": 27,
+      "tema": "Word",
+      "pergunta": "No Microsoft Word, qual extensão de arquivo indica que um documento está habilitado para conter macros?",
+      "alternativas": {
+        "A": ".docx",
+        "B": ".txt",
+        "C": ".docm",
+        "D": ".pdf"
+      },
+      "resposta_correta": "C",
+      "fundamentacao_correta": "A apostila explica que o MS Office distingue arquivos sem macros (terminados em X, como .docx) dos que podem conter macros (terminados em M, como .docm).",
+      "fundamentacao_erradas": {
+        "A": ".docx é a extensão padrão de documento que não suporta macros.",
+        "B": ".txt é uma extensão de texto puro.",
+        "D": ".pdf é uma extensão de documento portável."
+      }
+    },
+    {
+      "id": 28,
+      "tema": "Word",
+      "pergunta": "No Word, qual é o atalho de teclado para inserir uma Nota de Rodapé?",
+      "alternativas": {
+        "A": "ALT + CTRL + F.",
+        "B": "CTRL + F.",
+        "C": "SHIFT + F3.",
+        "D": "ALT + CTRL + D."
+      },
+      "resposta_correta": "A",
+      "fundamentacao_correta": "A apostila informa que o atalho para Inserir Nota de Rodapé é ALT + CTRL + F.",
+      "fundamentacao_erradas": {
+        "B": "CTRL + F não é o atalho padrão para nota de rodapé no Word.",
+        "C": "SHIFT + F3 alterna as letras entre maiúsculas e minúsculas.",
+        "D": "ALT + CTRL + D é o atalho para inserir Nota de Fim."
+      }
+    },
+    {
+      "id": 29,
+      "tema": "Excel",
+      "pergunta": "Considere que na célula A1 há o valor 10, em A2 há o valor 20 e em A3 há o valor 30. Qual é o resultado da fórmula =MÉDIA(A1:A3)?",
+      "alternativas": {
+        "A": "10",
+        "B": "20",
+        "C": "30",
+        "D": "60"
+      },
+      "resposta_correta": "B",
+      "fundamentacao_correta": "A função MÉDIA retorna a média aritmética simples. A soma de 10 + 20 + 30 = 60, dividido pela quantidade de valores (3), resulta em 20.",
+      "fundamentacao_erradas": {
+        "A": "Este é o valor mínimo do conjunto.",
+        "C": "Este é o valor máximo do conjunto.",
+        "D": "Este é o resultado de uma soma, não da média."
+      }
+    },
+    {
+      "id": 30,
+      "tema": "Excel",
+      "pergunta": "A função =CONT.SE(Intervalo; Critério) no Excel tem como finalidade:",
+      "alternativas": {
+        "A": "Somar todos os valores de um intervalo.",
+        "B": "Contar a quantidade de células que satisfazem a um critério.",
+        "C": "Retornar a média dos valores de um intervalo.",
+        "D": "Retornar o valor máximo de um intervalo."
+      },
+      "resposta_correta": "B",
+      "fundamentacao_correta": "A apostila define a função CONT.SE como responsável por retornar a quantidade de células dentro de um conjunto que satisfazem a um critério ou condição.",
+      "fundamentacao_erradas": {
+        "A": "Somar valores é a função da SOMA ou SOMASE.",
+        "C": "Retornar a média é a função MÉDIA.",
+        "D": "Retornar o valor máximo é a função MÁXIMO."
+      }
+    },
+    {
+      "id": 31,
+      "tema": "Excel",
+      "pergunta": "No Excel, qual é a função da Alça de Preenchimento?",
+      "alternativas": {
+        "A": "Formatar as bordas das células.",
+        "B": "Transmitir uma sequência lógica de dados, copiando ou criando progressões.",
+        "C": "Inserir gráficos automaticamente.",
+        "D": "Criar tabelas dinâmicas."
+      },
+      "resposta_correta": "B",
+      "fundamentacao_correta": "A apostila define a alça de preenchimento como um recurso que tem como objetivo transmitir uma sequência lógica de dados em uma planilha, podendo copiar fórmulas ou criar progressões numéricas/datas.",
+      "fundamentacao_erradas": {
+        "A": "A formatação de bordas é feita pelas opções de formatação de células, não pela alça.",
+        "C": "A inserção de gráficos é feita pela guia Inserir.",
+        "D": "Tabelas dinâmicas são criadas na guia Inserir."
+      }
+    },
+    {
+      "id": 32,
+      "tema": "PowerPoint",
+      "pergunta": "No PowerPoint, qual atalho inicia a apresentação a partir do slide atual?",
+      "alternativas": {
+        "A": "F5",
+        "B": "Shift + F5",
+        "C": "Ctrl + F5",
+        "D": "Alt + F5"
+      },
+      "resposta_correta": "B",
+      "fundamentacao_correta": "Conforme a apostila, F5 inicia do começo, enquanto Shift + F5 inicia diretamente do slide atual.",
+      "fundamentacao_erradas": {
+        "A": "F5 inicia a apresentação a partir do primeiro slide.",
+        "C": "Ctrl + F5 apresenta online no serviço de apresentação padrão.",
+        "D": "Alt + F5 é usado para o Modo de Exibição do Apresentador em um único monitor."
+      }
+    },
+    {
+      "id": 33,
+      "tema": "PowerPoint",
+      "pergunta": "O que ocorre ao salvar uma apresentação no PowerPoint com a extensão .ppsx?",
+      "alternativas": {
+        "A": "O arquivo abre automaticamente em modo de exibição de apresentação, não sendo possível editá-lo sem abrir pelo modo normal.",
+        "B": "O arquivo é salvo como imagem.",
+        "C": "O arquivo é convertido em vídeo.",
+        "D": "O arquivo é compactado em formato ZIP."
+      },
+      "resposta_correta": "A",
+      "fundamentacao_correta": "A apostila explica que arquivos salvos no formato .pps/.ppsx são abertos automaticamente no modo de exibição e, nessa condição, não podem ser editados sem que se tome uma ação específica (como ir em Arquivo > Abrir).",
+      "fundamentacao_erradas": {
+        "B": "Salvar como imagem é uma opção diferente.",
+        "C": "Converter em vídeo é uma opção de exportação diferente.",
+        "D": "O PowerPoint não salva nativamente em .zip para apresentação."
+      }
+    },
+    {
+      "id": 34,
+      "tema": "Backup",
+      "pergunta": "Qual tipo de backup faz uma cópia de todos os dados de uma unidade, independentemente de terem sido alterados ou não, e desmarca o atributo de arquivamento?",
+      "alternativas": {
+        "A": "Backup Incremental.",
+        "B": "Backup Diferencial.",
+        "C": "Backup Completo (Normal/Full).",
+        "D": "Backup Diário."
+      },
+      "resposta_correta": "C",
+      "fundamentacao_correta": "A apostila define o Backup Completo (Total, Normal ou Full) como aquele que copia todos os dados de uma unidade, independentemente de alteração, e desmarca o atributo de arquivamento (Bit Archive = 1 -> 0).",
+      "fundamentacao_erradas": {
+        "A": "O backup incremental copia apenas os dados criados ou modificados desde o último backup completo ou incremental.",
+        "B": "O backup diferencial copia os dados modificados desde o último backup completo/incremental, mas NÃO desmarca o atributo.",
+        "D": "O backup diário copia arquivos modificados no dia e não desmarca o atributo."
+      }
+    },
+    {
+      "id": 35,
+      "tema": "Backup",
+      "pergunta": "O que indica o atributo de arquivamento (Bit Archive) em um arquivo?",
+      "alternativas": {
+        "A": "Que o arquivo está oculto no sistema.",
+        "B": "Que o arquivo é somente leitura.",
+        "C": "Que o arquivo foi criado ou modificado e não sofreu backup.",
+        "D": "Que o arquivo é um arquivo de sistema."
+      },
+      "resposta_correta": "C",
+      "fundamentacao_correta": "A apostila esclarece que toda vez que um arquivo é salvo/modificado, ele ganha o atributo A (arquivamento) para indicar que não sofreu backup. Ao fazer o backup (normal/incremental), o atributo é desmarcado.",
+      "fundamentacao_erradas": {
+        "A": "O arquivo oculto é indicado pelo atributo H.",
+        "B": "O arquivo somente leitura é indicado pelo atributo R.",
+        "D": "O arquivo de sistema é indicado pelo atributo S."
+      }
+    },
+    {
+      "id": 36,
+      "tema": "Segurança da Informação (Malwares)",
+      "pergunta": "Qual é a técnica de fraude em que o golpista tenta enganar o usuário para obtenção de dados pessoais e financeiros, combinando técnicas computacionais e de engenharia social, geralmente por meio de e-mails ou páginas falsas?",
+      "alternativas": {
+        "A": "Phishing.",
+        "B": "Pharming.",
+        "C": "Ransomware.",
+        "D": "Worm."
+      },
+      "resposta_correta": "A",
+      "fundamentacao_correta": "A apostila define Phishing (ou Phishing Scam) como uma fraude em que o golpista tenta enganar um usuário para obtenção de dados pessoais e financeiros, combinando técnicas computacionais e de engenharia social.",
+      "fundamentacao_erradas": {
+        "B": "Pharming é um tipo específico de phishing que corrompe o DNS para redirecionar o usuário a sites falsos.",
+        "C": "Ransomware é um malware que criptografa dados e exige resgate.",
+        "D": "Worm é um malware autorreplicante de rede."
+      }
+    },
+    {
+      "id": 37,
+      "tema": "Segurança da Informação (Malwares)",
+      "pergunta": "Qual malware é definido como um conjunto de programas e técnicas que permite esconder e assegurar a presença de um invasor, comprometendo o sistema operacional em um nível profundo?",
+      "alternativas": {
+        "A": "Adware.",
+        "B": "Rootkit.",
+        "C": "Spyware.",
+        "D": "Trojan."
+      },
+      "resposta_correta": "B",
+      "fundamentacao_correta": "A apostila define Rootkit como um conjunto de programas e técnicas que permite esconder e assegurar a presença de um invasor ou de outro código malicioso em um computador comprometido.",
+      "fundamentacao_erradas": {
+        "A": "Adware é projetado para apresentar propagandas.",
+        "C": "Spyware é um software espião que monitora atividades.",
+        "D": "Trojan é um programa que se passa por outro aplicativo útil."
+      }
+    },
+    {
+      "id": 38,
+      "tema": "Segurança da Informação",
+      "pergunta": "A técnica que procura persuadir uma pessoa a executar determinadas ações por má-fé, explorando a confiança, a ingenuidade ou a boa-fé para obter informações sigilosas, é conhecida como:",
+      "alternativas": {
+        "A": "Força Bruta.",
+        "B": "Engenharia Social.",
+        "C": "Sniffing.",
+        "D": "Defacement."
+      },
+      "resposta_correta": "B",
+      "fundamentacao_correta": "A apostila define Engenharia Social como uma técnica por meio da qual uma pessoa procura persuadir outra a executar determinadas ações por má-fé, explorando a confiança, a ingenuidade, ganância, vaidade ou boa-fé.",
+      "fundamentacao_erradas": {
+        "A": "Força Bruta consiste em adivinhar por tentativa e erro um nome de usuário e senha.",
+        "C": "Sniffing é a interceptação de tráfego de dados na rede.",
+        "D": "Defacement é a desfiguração de uma página web."
+      }
+    },
+    {
+      "id": 39,
+      "tema": "Redes Sociais",
+      "pergunta": "Segundo a apostila, qual é o requisito para submissão de currículos na rede social LinkedIn?",
+      "alternativas": {
+        "A": "Formato Word (.doc), com até 10 MB.",
+        "B": "Formato PDF ou Word (.doc), com até 5 MB.",
+        "C": "Formato apenas de imagem (.jpg), com até 2 MB.",
+        "D": "Qualquer formato, sem limite de tamanho."
+      },
+      "resposta_correta": "B",
+      "fundamentacao_correta": "A apostila informa que o LinkedIn permite fazer o upload de currículos em formato .DOC ou .PDF de até 5 MB.",
+      "fundamentacao_erradas": {
+        "A": "O limite de tamanho é de 5 MB e não 10 MB.",
+        "C": "O formato deve ser .DOC ou .PDF, não imagem.",
+        "D": "Há restrições de formato e tamanho."
+      }
+    },
+    {
+      "id": 40,
+      "tema": "Windows 11",
+      "pergunta": "Qual ferramenta do Windows 11 possui funcionalidades de antivírus (antimalware) e firewall, sendo integrada ao sistema operacional?",
+      "alternativas": {
+        "A": "BitLocker.",
+        "B": "Windows Defender.",
+        "C": "Agendador de Tarefas.",
+        "D": "Explorador de Arquivos."
+      },
+      "resposta_correta": "B",
+      "fundamentacao_correta": "A apostila afirma que no Windows 10/11 a ferramenta foi unificada ao Windows Defender, que exerce a função de antimalware e firewall de pacotes.",
+      "fundamentacao_erradas": {
+        "A": "O BitLocker é um recurso de criptografia de disco.",
+        "C": "O Agendador de Tarefas serve para agendar execuções de programas.",
+        "D": "O Explorador de Arquivos serve para gerenciar arquivos e pastas."
+      }
+    }
+  ]
+}

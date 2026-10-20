@@ -1,0 +1,1903 @@
+[
+  {
+    "id": 1,
+    "enunciado": "No contexto de rotinas de cópia de segurança, qual é a principal diferença técnica entre o backup incremental e o backup diferencial em relação ao atributo de arquivamento (Bit Archive)?",
+    "alternativas": {
+      "a": "O backup diferencial desmarca o atributo de arquivamento, o incremental não.",
+      "b": "Ambos não realizam nenhuma alteração no atributo de arquivamento após a cópia.",
+      "c": "O backup incremental desmarca o atributo (Bit Archive = 0) após a cópia, enquanto o diferencial não o remove (Bit Archive = 1).",
+      "d": "O backup diferencial utiliza a exclusão de arquivos originais, enquanto o incremental utiliza o bit de paridade.",
+      "e": "O backup incremental marca o bit como 1, e o diferencial altera o bit para leitura-apenas."
+    },
+    "resposta_correta": "c",
+    "fundamentacao_correta": "A alternativa correta é a 'C'. O backup incremental copia apenas os arquivos criados ou alterados desde o último backup (normal ou incremental) e, em seguida, desmarca o atributo de arquivamento para registrar que aquele arquivo já foi salvo. O diferencial também copia os arquivos alterados, mas não desmarca o atributo, fazendo com que ele copie tudo de novo no próximo ciclo diferencial.",
+    "fundamentacao_erradas": {
+      "a": "Incorreta. O conceito está invertido. Quem desmarca é o incremental.",
+      "b": "Incorreta. O incremental realiza alteração (limpa o atributo).",
+      "d": "Incorreta. Backup não exclui arquivos originais em rotinas normais, e bit de paridade é um conceito de armazenamento em RAID, não de backup de arquivo.",
+      "e": "Incorreta. O incremental zera (limpa) o bit, não marca como 1, e nenhum deles altera o arquivo para leitura-apenas."
+    }
+  },
+  {
+    "id": 2,
+    "enunciado": "Uma organização estabelece a política de realizar a cópia de absolutamente todos os arquivos de um servidor toda sexta-feira, independentemente de terem sofrido alterações recentes ou de possuírem o atributo de arquivamento marcado. Esse tipo de backup, que exige maior tempo de execução e mais espaço de armazenamento, é o:",
+    "alternativas": {
+      "a": "Diferencial.",
+      "b": "Incremental.",
+      "c": "Diário.",
+      "d": "Cópia.",
+      "e": "Completo (Full/Normal)."
+    },
+    "resposta_correta": "e",
+    "fundamentacao_correta": "A alternativa correta é a 'E'. O backup Completo (ou Normal) copia todos os arquivos selecionados, ignorando o estado do atributo de arquivamento. Por copiar todos os dados integralmente, é o que consome mais tempo e mais espaço em disco.",
+    "fundamentacao_erradas": {
+      "a": "Incorreta. O diferencial copia apenas arquivos alterados desde o último backup normal/incremental.",
+      "b": "Incorreta. O incremental copia apenas arquivos alterados e desmarca o atributo.",
+      "c": "Incorreta. O backup diário copia apenas os arquivos modificados no dia da execução.",
+      "d": "Incorreta. Embora o backup de 'Cópia' também copie tudo sem limpar o atributo, a descrição de rotina periódica que dita a fundação da política de segurança é classicamente a do Completo/Normal."
+    }
+  },
+  {
+    "id": 3,
+    "enunciado": "A principal distinção conceitual entre um Worm e um Vírus de computador reside no fato de que o Worm:",
+    "alternativas": {
+      "a": "necessita obrigatoriamente de um arquivo hospedeiro (executável ou documento) para se propagar.",
+      "b": "não se replica automaticamente através de redes.",
+      "c": "ataca exclusivamente o setor de inicialização (Boot) do disco rígido.",
+      "d": "é um programa autônomo e completo, que não precisa de um arquivo hospedeiro ou de execução explícita pelo usuário para se propagar pela rede.",
+      "e": "é incapaz de degradar o desempenho e consumir banda de redes de computadores."
+    },
+    "resposta_correta": "d",
+    "fundamentacao_correta": "A alternativa correta é a 'D'. A principal característica do Worm (Verme) é a sua autonomia. Ao contrário do vírus, ele não precisa ser anexado a um arquivo existente e não exige que o usuário o execute para se espalhar; ele explora vulnerabilidades em redes para se replicar sozinho.",
+    "fundamentacao_erradas": {
+      "a": "Incorreta. Esta é a definição clássica de um Vírus, não de um Worm.",
+      "b": "Incorreta. A replicação automática pelas redes é exatamente a função principal do Worm.",
+      "c": "Incorreta. O malware que ataca o setor de boot é o Vírus de Boot.",
+      "e": "Incorreta. Worms frequentemente causam enormes degradações de desempenho e gargalos na banda de rede devido à sua reprodução desenfreada."
+    }
+  },
+  {
+    "id": 4,
+    "enunciado": "Um órgão público teve seus servidores invadidos por um malware que criptografou diversos processos eletrônicos, tornando-os inacessíveis. Em seguida, os invasores exigiram o pagamento em criptomoedas para fornecer a chave de liberação dos arquivos. Esse tipo de código malicioso é denominado:",
+    "alternativas": {
+      "a": "Rootkit.",
+      "b": "Ransomware.",
+      "c": "Trojan Banker.",
+      "d": "Adware.",
+      "e": "Spyware."
+    },
+    "resposta_correta": "b",
+    "fundamentacao_correta": "A alternativa correta é a 'B'. O Ransomware é o tipo de malware que 'sequestra' os dados do usuário, normalmente aplicando forte criptografia, e exige o pagamento de um resgate (ransom) para fornecer a chave de descriptografia.",
+    "fundamentacao_erradas": {
+      "a": "Incorreta. Rootkit serve para ocultar a presença de um invasor no sistema.",
+      "c": "Incorreta. Trojan Banker é voltado para roubo de dados financeiros e bancários silenciosamente.",
+      "d": "Incorreta. Adware é voltado para exibir anúncios indesejados.",
+      "e": "Incorreta. Spyware monitora furtivamente as atividades do usuário para roubar informações, mas não bloqueia os arquivos exigindo resgate."
+    }
+  },
+  {
+    "id": 5,
+    "enunciado": "Trata-se de um conjunto de programas e técnicas muito sofisticado que permite esconder e assegurar a presença de um invasor ou de um código malicioso em um computador, operando muitas vezes no nível do núcleo (Kernel) do sistema operacional, alterando o que é reportado para os antivírus. A descrição refere-se ao:",
+    "alternativas": {
+      "a": "Keylogger.",
+      "b": "Backdoor.",
+      "c": "Botnet.",
+      "d": "Rootkit.",
+      "e": "Hoax."
+    },
+    "resposta_correta": "d",
+    "fundamentacao_correta": "A alternativa correta é a 'D'. O termo Rootkit ('kit de raiz' ou de superusuário) designa ferramentas usadas para ocultar malwares e atividades maliciosas no sistema operacional, manipulando o núcleo (kernel) para que antivírus não detectem a invasão.",
+    "fundamentacao_erradas": {
+      "a": "Incorreta. Keylogger apenas registra o que é digitado no teclado.",
+      "b": "Incorreta. Backdoor cria uma 'porta dos fundos' para facilitar o retorno do invasor, mas não é um kit de ocultação profunda por si só.",
+      "c": "Incorreta. Botnet é uma rede de computadores zumbis controlada por um atacante.",
+      "e": "Incorreta. Hoax é um boato ou história falsa espalhada na internet."
+    }
+  },
+  {
+    "id": 6,
+    "enunciado": "Um ataque que corrompe o servidor DNS (envenenamento de cache) para redirecionar de forma transparente a navegação do usuário de um site legítimo (ex: site de um banco) para uma página falsa controlada pelo golpista é conhecido como:",
+    "alternativas": {
+      "a": "Phishing Scam.",
+      "b": "Defacement.",
+      "c": "Sniffing.",
+      "d": "Man in the Middle.",
+      "e": "Pharming."
+    },
+    "resposta_correta": "e",
+    "fundamentacao_correta": "A alternativa correta é a 'E'. O Pharming é uma evolução do Phishing que age alterando o sistema de resolução de nomes (DNS). Ao digitar o endereço correto do site, o usuário é redirecionado silenciosamente para um IP malicioso por conta do envenenamento do cache DNS.",
+    "fundamentacao_erradas": {
+      "a": "Incorreta. O Phishing tradicional utiliza mensagens falsas (e-mails, SMS) que induzem o usuário a clicar em um link malicioso, não ataca a infraestrutura de DNS.",
+      "b": "Incorreta. Defacement é a desconfiguração visual ('pichação') de uma página web.",
+      "c": "Incorreta. Sniffing é a interceptação (escuta) passiva de pacotes em uma rede.",
+      "d": "Incorreta. Man in the Middle envolve o atacante se posicionar no meio da comunicação, mas a técnica específica de redirecionamento via DNS falso é o Pharming."
+    }
+  },
+  {
+    "id": 7,
+    "enunciado": "Um servidor público precisa enviar uma circular para 50 destinatários diferentes, mas, por questões de segurança e netiqueta, não deseja que eles vejam os endereços de e-mail uns dos outros. Para garantir isso, os endereços dos destinatários devem ser inseridos no campo:",
+    "alternativas": {
+      "a": "Para (To).",
+      "b": "Cc (Com Cópia).",
+      "c": "Cco (Com Cópia Oculta).",
+      "d": "Assunto.",
+      "e": "Reply-to."
+    },
+    "resposta_correta": "c",
+    "fundamentacao_correta": "A alternativa correta é a 'C'. O campo Cco (Com Cópia Oculta, ou Bcc em inglês) envia a mensagem para os destinatários listados ali de forma que nenhum outro destinatário (seja do 'Para', 'Cc' ou 'Cco') consiga ver o endereço deles.",
+    "fundamentacao_erradas": {
+      "a": "Incorreta. Endereços no 'Para' ficam visíveis para todos os destinatários.",
+      "b": "Incorreta. Endereços no 'Cc' também ficam totalmente visíveis para todos.",
+      "d": "Incorreta. O campo Assunto destina-se ao título da mensagem, não a e-mails.",
+      "e": "Incorreta. O campo Reply-to serve para especificar para qual endereço as respostas àquela mensagem devem ser enviadas."
+    }
+  },
+  {
+    "id": 8,
+    "enunciado": "Ao configurar um cliente de correio eletrônico local (como o Mozilla Thunderbird), um usuário deseja utilizar um protocolo de recebimento que mantenha as mensagens sincronizadas no servidor, permitindo o acesso a partir de múltiplos dispositivos (smartphone, tablet, desktop) simultaneamente e o espelhamento da leitura e organização de pastas. O protocolo ideal para o recebimento, neste caso, é o:",
+    "alternativas": {
+      "a": "SMTP.",
+      "b": "HTTP.",
+      "c": "POP3.",
+      "d": "IMAP.",
+      "e": "FTP."
+    },
+    "resposta_correta": "d",
+    "fundamentacao_correta": "A alternativa correta é a 'D'. O protocolo IMAP é desenhado para manter as mensagens sincronizadas com o servidor. Ações como ler um e-mail ou criar pastas no cliente refletem diretamente no servidor, sendo ideal para múltiplos dispositivos.",
+    "fundamentacao_erradas": {
+      "a": "Incorreta. SMTP é o protocolo padrão para ENVIO de e-mails, não recebimento.",
+      "b": "Incorreta. HTTP é o protocolo de transferência de hipertexto, base da Web, usado para acessar Webmail, mas não para a configuração de sincronia de um cliente local tradicional.",
+      "c": "Incorreta. POP3 é um protocolo de recebimento que, por padrão, baixa as mensagens e as apaga do servidor, não permitindo sincronização robusta com múltiplos dispositivos.",
+      "e": "Incorreta. FTP é protocolo de transferência de arquivos."
+    }
+  },
+  {
+    "id": 9,
+    "enunciado": "Ao receber um e-mail com um anexo importante, o usuário deseja repassar essa mensagem a um colega de outro departamento que não estava na lista original de destinatários. Para que o anexo seja incluído automaticamente no novo envio, o usuário deve selecionar a opção:",
+    "alternativas": {
+      "a": "Responder.",
+      "b": "Responder a todos.",
+      "c": "Encaminhar.",
+      "d": "Arquivar.",
+      "e": "Exportar."
+    },
+    "resposta_correta": "c",
+    "fundamentacao_correta": "A alternativa correta é a 'C'. A opção 'Encaminhar' (Forward) permite pegar uma mensagem recebida e enviá-la para novos destinatários, preservando por padrão os arquivos anexos originais na nova mensagem.",
+    "fundamentacao_erradas": {
+      "a": "Incorreta. 'Responder' retorna a mensagem apenas ao remetente original e não inclui os anexos recebidos.",
+      "b": "Incorreta. 'Responder a todos' responde ao remetente e aos demais em 'Para' e 'Cc', mas também não anexa os arquivos automaticamente na resposta.",
+      "d": "Incorreta. 'Arquivar' apenas tira a mensagem da Caixa de Entrada para organização.",
+      "e": "Incorreta. 'Exportar' é usado para salvar o e-mail no disco local do computador."
+    }
+  },
+  {
+    "id": 10,
+    "enunciado": "Quando parceiros comerciais, fornecedores ou clientes acessam partes restritas da rede privada de uma organização por meio da Internet, utilizando autenticação e conexões seguras, eles estão interagindo com a:",
+    "alternativas": {
+      "a": "Intranet.",
+      "b": "Extranet.",
+      "c": "LAN (Local Area Network).",
+      "d": "WLAN.",
+      "e": "World Wide Web pública."
+    },
+    "resposta_correta": "b",
+    "fundamentacao_correta": "A alternativa correta é a 'B'. A Extranet é justamente a extensão da rede corporativa privada (Intranet) disponibilizada com segurança na Internet para usuários autorizados externos (clientes, fornecedores, parceiros).",
+    "fundamentacao_erradas": {
+      "a": "Incorreta. A Intranet é voltada estritamente para o público interno da corporação (funcionários).",
+      "c": "Incorreta. LAN refere-se à arquitetura física de uma rede de curta distância.",
+      "d": "Incorreta. WLAN é uma rede local sem fio (Wireless LAN).",
+      "e": "Incorreta. A WWW pública não exige restrição de acesso e autenticação para fins privados de uma organização."
+    }
+  },
+  {
+    "id": 11,
+    "enunciado": "Na arquitetura TCP/IP, e de acordo com o modelo de referência OSI, a camada que é responsável por realizar o roteamento e o endereçamento lógico (garantindo que um pacote viaje da rede de origem até a rede de destino) é a camada de:",
+    "alternativas": {
+      "a": "Enlace de Dados.",
+      "b": "Transporte.",
+      "c": "Rede (ou Internet).",
+      "d": "Sessão.",
+      "e": "Aplicação."
+    },
+    "resposta_correta": "c",
+    "fundamentacao_correta": "A alternativa correta é a 'C'. A camada de Rede (equivalente à camada de Internet no modelo TCP/IP) é responsável pelo endereçamento lógico dos dispositivos (endereço IP) e pelo roteamento, encontrando o melhor caminho entre redes.",
+    "fundamentacao_erradas": {
+      "a": "Incorreta. A camada de Enlace trata o endereçamento físico (endereço MAC) e a entrega na rede local.",
+      "b": "Incorreta. A camada de Transporte foca na entrega confiável e sequenciada fim-a-fim (portas).",
+      "d": "Incorreta. Sessão cuida de estabelecer e encerrar diálogos lógicos entre aplicações.",
+      "e": "Incorreta. Aplicação fornece os serviços de rede ao usuário e programas (HTTP, SMTP)."
+    }
+  },
+  {
+    "id": 12,
+    "enunciado": "Dentre os protocolos da camada de transporte, qual deles é orientado à conexão, confiável e realiza o controle de fluxo, garantindo que os dados cheguem ao destino na sequência correta e retransmitindo pacotes perdidos?",
+    "alternativas": {
+      "a": "UDP.",
+      "b": "IP.",
+      "c": "TCP.",
+      "d": "ICMP.",
+      "e": "ARP."
+    },
+    "resposta_correta": "c",
+    "fundamentacao_correta": "A alternativa correta é a 'C'. O TCP (Transmission Control Protocol) é o protocolo da camada de transporte que garante a entrega dos dados, verificando perdas, ordenando os pacotes e controlando o fluxo da comunicação (confiável e orientado a conexão).",
+    "fundamentacao_erradas": {
+      "a": "Incorreta. O UDP também atua na camada de transporte, mas não é orientado à conexão e não garante a entrega (não retransmite pacotes perdidos).",
+      "b": "Incorreta. IP é o protocolo base da camada de Rede.",
+      "d": "Incorreta. ICMP é protocolo da camada de Rede, usado para diagnósticos e erros (ex: Ping).",
+      "e": "Incorreta. ARP atua mapeando endereços IP para MAC."
+    }
+  },
+  {
+    "id": 13,
+    "enunciado": "Para realizar uma busca no Google restringindo os resultados estritamente a arquivos no formato PDF que contenham a frase exata \"segurança da informação\", um pesquisador deve digitar na barra de pesquisa a seguinte instrução:",
+    "alternativas": {
+      "a": "segurança da informação type:pdf",
+      "b": "\"segurança da informação\" filetype:pdf",
+      "c": "segurança da informação ext:pdf",
+      "d": "\"segurança da informação\" inurl:pdf",
+      "e": "[segurança da informação] format:pdf"
+    },
+    "resposta_correta": "b",
+    "fundamentacao_correta": "A alternativa correta é a 'B'. O uso de aspas garante a busca pela frase exata. O operador 'filetype:' é o comando específico aceito pelo Google para filtrar os resultados pelo formato ou extensão de arquivo (neste caso, pdf).",
+    "fundamentacao_erradas": {
+      "a": "Incorreta. Falta aspas para a frase exata e o operador correto é 'filetype', não 'type'.",
+      "c": "Incorreta. Faltam aspas e o operador formal é 'filetype' (embora o Google às vezes aceite 'ext', a ausência de aspas invalida o 'frase exata').",
+      "d": "Incorreta. 'inurl:' procura a palavra na URL do site, o que não garante ser o formato do documento em si.",
+      "e": "Incorreta. Colchetes não forçam frase exata em sites de busca convencionais e 'format' não é um operador do Google."
+    }
+  },
+  {
+    "id": 14,
+    "enunciado": "Em relação às tecnologias de navegação na Web, qual é a função principal dos Cookies gerados durante o acesso a sites?",
+    "alternativas": {
+      "a": "Armazenar cópias visuais de páginas web no disco rígido para acelerar o carregamento futuro (Web Cache).",
+      "b": "Proteger o computador contra a invasão de vírus polimórficos.",
+      "c": "Armazenar, em pequenos arquivos de texto, informações sobre o visitante, como preferências de idioma, itens de carrinho de compras e estado de autenticação.",
+      "d": "Ocultar o endereço IP do usuário, garantindo navegação totalmente anônima.",
+      "e": "Identificar e bloquear automaticamente janelas do tipo Pop-up."
+    },
+    "resposta_correta": "c",
+    "fundamentacao_correta": "A alternativa correta é a 'C'. Cookies são pequenos arquivos de texto gerados pelos sites e armazenados pelo navegador. Eles servem para lembrar do usuário ('estado'), mantendo a sessão logada, carrinhos de compra salvos e preferências de navegação ativas.",
+    "fundamentacao_erradas": {
+      "a": "Incorreta. Este é o conceito de Web Cache (ou histórico de cache do navegador).",
+      "b": "Incorreta. Cookies não são mecanismos de segurança e não detectam vírus; antivírus fazem isso.",
+      "d": "Incorreta. Cookies não oferecem anonimato, na verdade, muitas vezes servem para rastrear o usuário. Quem oculta IP é Proxy, VPN ou redes como Tor.",
+      "e": "Incorreta. O bloqueador de Pop-ups do navegador não possui relação tecnológica com o conceito de Cookies."
+    }
+  },
+  {
+    "id": 15,
+    "enunciado": "Em navegadores modernos como o Google Chrome, qual é o atalho de teclado padrão em sistemas Windows utilizado para reabrir rapidamente a última aba (guia) que foi fechada de forma acidental?",
+    "alternativas": {
+      "a": "Ctrl + Shift + T",
+      "b": "Ctrl + T",
+      "c": "Ctrl + Shift + N",
+      "d": "Ctrl + J",
+      "e": "Ctrl + H"
+    },
+    "resposta_correta": "a",
+    "fundamentacao_correta": "A alternativa correta é a 'A'. O atalho Ctrl + Shift + T restaura as abas que foram recentemente fechadas, na ordem cronológica inversa (da última para as mais antigas).",
+    "fundamentacao_erradas": {
+      "b": "Incorreta. Ctrl + T abre uma nova aba em branco.",
+      "c": "Incorreta. Ctrl + Shift + N abre uma nova janela de navegação anônima.",
+      "d": "Incorreta. Ctrl + J abre a guia de downloads do navegador.",
+      "e": "Incorreta. Ctrl + H abre a aba de histórico de navegação."
+    }
+  },
+  {
+    "id": 16,
+    "enunciado": "Uma empresa de tecnologia decide transferir suas atividades de desenvolvimento para a nuvem. Ela contrata um serviço que fornece não apenas a infraestrutura de hardware (servidores e rede), mas também os sistemas operacionais, banco de dados e ambientes de programação pré-configurados, permitindo que os programadores foquem apenas em criar e testar os aplicativos. Esse modelo de serviço é o:",
+    "alternativas": {
+      "a": "SaaS (Software as a Service).",
+      "b": "CaaS (Communication as a Service).",
+      "c": "DaaS (Data as a Service).",
+      "d": "IaaS (Infrastructure as a Service).",
+      "e": "PaaS (Platform as a Service)."
+    },
+    "resposta_correta": "e",
+    "fundamentacao_correta": "A alternativa correta é a 'E'. O PaaS (Plataforma como Serviço) fornece um ambiente completo (hardware + SO + frameworks + banco de dados) focado no ciclo de vida de desenvolvimento, isentando o desenvolvedor da necessidade de configurar os servidores ou SO.",
+    "fundamentacao_erradas": {
+      "a": "Incorreta. SaaS entrega o software final pronto para o usuário (como Gmail, Netflix).",
+      "b": "Incorreta. CaaS é um nicho para infraestrutura de telecomunicações corporativas.",
+      "c": "Incorreta. DaaS foca em disponibilizar bancos de dados ou informações puras.",
+      "d": "Incorreta. IaaS entrega a infraestrutura 'nua' (máquinas virtuais, armazenamento bruto). O cliente precisaria instalar e gerir o SO e o ambiente de programação."
+    }
+  },
+  {
+    "id": 17,
+    "enunciado": "Uma característica essencial da computação em nuvem permite que o ambiente computacional alocado a um cliente aumente ou diminua seus recursos (processamento, memória, etc.) de forma quase instantânea, transparente e automática, adaptando-se a variações súbitas na carga de trabalho (ex: pico de acessos na Black Friday). Essa característica é a:",
+    "alternativas": {
+      "a": "Resource Pooling (Agrupamento de Recursos).",
+      "b": "Measured Service (Serviços Mensurados).",
+      "c": "Rapid Elasticity (Elasticidade Rápida).",
+      "d": "Broad Network Access (Amplo Acesso à Rede).",
+      "e": "On-demand self-service (Autosserviço sob demanda)."
+    },
+    "resposta_correta": "c",
+    "fundamentacao_correta": "A alternativa correta é a 'C'. A Elasticidade Rápida é a característica do NIST para Cloud Computing que determina a capacidade do sistema em alocar e desalocar recursos computacionais (escalar para cima ou para baixo) automaticamente de acordo com o nível da demanda de momento.",
+    "fundamentacao_erradas": {
+      "a": "Incorreta. Agrupamento de Recursos foca em prover recursos de um pool centralizado com multi-inquilinato.",
+      "b": "Incorreta. Serviços mensurados refere-se ao modelo de tarifação ('pague pelo que usar').",
+      "d": "Incorreta. Amplo acesso significa acessibilidade de vários lugares e dispositivos via internet.",
+      "e": "Incorreta. Autosserviço é a facilidade do próprio cliente solicitar os recursos através de um painel sem precisar ligar para um humano no provedor."
+    }
+  },
+  {
+    "id": 18,
+    "enunciado": "Na criptografia assimétrica, caso um remetente queira garantir exclusivamente a confidencialidade de um documento que será enviado a um destinatário através da Internet, ele deverá criptografar a mensagem utilizando:",
+    "alternativas": {
+      "a": "a sua própria chave privada.",
+      "b": "a sua própria chave pública.",
+      "c": "a chave pública do destinatário.",
+      "d": "a chave privada do destinatário.",
+      "e": "o algoritmo de hash MD5."
+    },
+    "resposta_correta": "c",
+    "fundamentacao_correta": "A alternativa correta é a 'C'. Na criptografia assimétrica, o que é criptografado com uma chave só pode ser aberto com a sua par correspondente. Para garantir sigilo para o destinatário, cifra-se com a Chave Pública do destinatário, garantindo que somente a Chave Privada dele conseguirá desembaralhar a mensagem.",
+    "fundamentacao_erradas": {
+      "a": "Incorreta. Criptografar com a chave privada do remetente atesta autoria (assinatura), mas qualquer um com a chave pública do remetente pode abrir, ferindo a confidencialidade.",
+      "b": "Incorreta. Criptografar com a pública do remetente faria com que apenas o próprio remetente (com sua privada) conseguisse abrir a mensagem.",
+      "d": "Incorreta. A chave privada não pode ser compartilhada ou estar sob posse de terceiros; o remetente não tem acesso à privada do destinatário.",
+      "e": "Incorreta. Funções de Hash (MD5) não garantem confidencialidade via criptografia reversível, apenas atestam integridade."
+    }
+  },
+  {
+    "id": 19,
+    "enunciado": "O recurso da Assinatura Digital envolve a geração de um hash criptográfico do documento original, o qual é posteriormente criptografado com a chave privada do remetente. Essa técnica visa garantir aos documentos eletrônicos, de forma cumulativa, os princípios de:",
+    "alternativas": {
+      "a": "Confidencialidade e Disponibilidade.",
+      "b": "Autenticidade, Integridade e Não-Repúdio (Irretratabilidade).",
+      "c": "Confiabilidade, Sigilo e Disponibilidade.",
+      "d": "Privacidade, Controle de Acesso e Escalabilidade.",
+      "e": "Anonimato e Compartilhamento Simétrico."
+    },
+    "resposta_correta": "b",
+    "fundamentacao_correta": "A alternativa correta é a 'B'. A assinatura digital fornece: Autenticidade (quem assinou foi dono da chave), Integridade (o uso do hash garante que não houve alterações após a assinatura) e Não-Repúdio (o assinante não pode negar que assinou).",
+    "fundamentacao_erradas": {
+      "a": "Incorreta. A assinatura não fornece Confidencialidade (o documento em si não precisa ser cifrado, apenas o hash).",
+      "c": "Incorreta. O documento assinado pode ser público (sem sigilo). Disponibilidade trata da garantia de que o sistema e seus dados fiquem acessíveis a qualquer momento, e a assinatura não é responsável por prover e manter a infraestrutura online.",
+      "d": "Incorreta. Privacidade não é coberta. Controle de acesso é gestão de identidade, e escalabilidade trata do poder de hardware e infraestrutura.",
+      "e": "Incorreta. A assinatura faz exatamente o oposto: identifica categoricamente o autor da mensagem, inviabilizando o anonimato."
+    }
+  },
+  {
+    "id": 20,
+    "enunciado": "Um criminoso telefona para uma delegacia passando-se por um técnico da equipe de suporte do Governo do Estado. Alegando uma manutenção urgente no servidor, ele persuade um escrivão a fornecer sua senha de acesso ao sistema interno. O método de ataque no qual a confiança ou a ingenuidade do usuário é explorada para a obtenção de dados confidenciais é denominado:",
+    "alternativas": {
+      "a": "Força Bruta (Brute Force).",
+      "b": "Phreaking.",
+      "c": "Engenharia Social.",
+      "d": "IP Spoofing.",
+      "e": "Defacement."
+    },
+    "resposta_correta": "c",
+    "fundamentacao_correta": "A alternativa correta é a 'C'. A Engenharia Social engloba todas as práticas (manipulação psicológica, lábia, mentiras, urgências forjadas) usadas para fazer com que os próprios usuários entreguem informações ou burlem a segurança do sistema por ingenuidade ou excesso de confiança.",
+    "fundamentacao_erradas": {
+      "a": "Incorreta. Força bruta é um ataque tecnológico que testa tentativas de senhas sistematicamente de forma exaustiva.",
+      "b": "Incorreta. Phreaking é a técnica usada especificamente contra centrais ou redes telefônicas para fins de fraude no serviço de telefonia.",
+      "d": "Incorreta. IP Spoofing é o forjamento tecnológico do endereço de IP remetente na camada de rede para enganar sistemas e mascarar rastros.",
+      "e": "Incorreta. Defacement é a desfiguração ou modificação não autorizada na interface gráfica de uma página ou serviço web."
+    }
+  },
+  {
+    "id": 21,
+    "enunciado": "Durante uma investigação cibernética, identificou-se que os servidores de um tribunal ficaram totalmente inacessíveis aos cidadãos após receberem milhões de requisições simultâneas originadas de milhares de computadores infectados ao redor do mundo (zumbis). Esse ataque, que visa esgotar os recursos do sistema e afetar diretamente o princípio da Disponibilidade, é denominado:",
+    "alternativas": {
+      "a": "SQL Injection.",
+      "b": "DDoS (Distributed Denial of Service).",
+      "c": "Zero-Day Exploit.",
+      "d": "Cross-Site Scripting (XSS).",
+      "e": "ARP Spoofing."
+    },
+    "resposta_correta": "b",
+    "fundamentacao_correta": "A alternativa correta é a 'B'. O ataque DDoS (Negação de Serviço Distribuída) utiliza uma rede de máquinas infectadas (Botnet/zumbis) para enviar um volume massivo de requisições simultâneas a um alvo, sobrecarregando sua largura de banda ou processamento até que o serviço saia do ar (indisponibilidade).",
+    "fundamentacao_erradas": {
+      "a": "Incorreta. SQL Injection insere comandos maliciosos em consultas de banco de dados para roubar ou manipular informações, não sendo um ataque focado em sobrecarga distribuída de tráfego.",
+      "c": "Incorreta. Zero-Day refere-se à exploração de uma vulnerabilidade recém-descoberta para a qual o fabricante ainda não lançou correção (patch).",
+      "d": "Incorreta. XSS consiste na injeção de scripts maliciosos (geralmente JavaScript) em páginas web visualizadas por outros usuários.",
+      "e": "Incorreta. ARP Spoofing é uma técnica de falsificação de endereço MAC na rede local para interceptar tráfego (Man-in-the-Middle)."
+    }
+  },
+  {
+    "id": 22,
+    "enunciado": "No âmbito da Segurança da Informação, os conceitos fundamentais de proteção são regidos pela tríade CID (Confidencialidade, Integridade e Disponibilidade). Assinale a alternativa que descreve corretamente uma violação direta ao princípio da Integridade:",
+    "alternativas": {
+      "a": "Um funcionário não autorizado consegue ler um relatório sigiloso de inteligência policial sem alterar seu conteúdo.",
+      "b": "O rompimento de um cabo de fibra óptica deixa o sistema de registro de boletins de ocorrência fora do ar por quatro horas.",
+      "c": "Um invasor intercepta uma transferência bancária em trânsito e altera o valor de R$ 1.000,00 para R$ 10.000,00 antes que o pacote chegue ao servidor de destino.",
+      "d": "Um usuário esquece sua senha de acesso e tem sua conta temporariamente bloqueada após três tentativas falhas.",
+      "e": "Um ataque de força bruta descobre a chave de acesso à rede sem fio da corporação."
+    },
+    "resposta_correta": "c",
+    "fundamentacao_correta": "A alternativa correta é a 'C'. A Integridade garante que a informação seja mantida em seu estado original, livre de modificações, adições ou exclusões não autorizadas. Alterar o valor de uma transação em trânsito fere diretamente a exatidão e a completude (integridade) do dado.",
+    "fundamentacao_erradas": {
+      "a": "Incorreta. A leitura não autorizada de dados sigilosos sem modificação fere exclusivamente o princípio da Confidencialidade.",
+      "b": "Incorreta. A queda de um sistema por falha física ou lógica fere o princípio da Disponibilidade.",
+      "d": "Incorreta. O bloqueio preventivo de conta após erros de senha é um mecanismo legítimo de controle de acesso e proteção (autenticação), não uma violação de integridade.",
+      "e": "Incorreta. A descoberta de senha expõe o sistema ao acesso indevido, ameaçando primariamente a Confidencialidade e o Controle de Acesso."
+    }
+  },
+  {
+    "id": 23,
+    "enunciado": "Para permitir que um agente em trabalho externo acesse a rede interna (Intranet) de sua instituição utilizando a estrutura pública da Internet, de forma que todo o tráfego seja criptografado e trafegue por um 'túnel' virtual seguro, deve-se utilizar a tecnologia de:",
+    "alternativas": {
+      "a": "VLAN (Virtual Local Area Network).",
+      "b": "NAT (Network Address Translation).",
+      "c": "VPN (Virtual Private Network).",
+      "d": "Proxy Transparente.",
+      "e": "DMZ (Demilitarized Zone)."
+    },
+    "resposta_correta": "c",
+    "fundamentacao_correta": "A alternativa correta é a 'C'. A VPN (Rede Privada Virtual) estabelece uma conexão segura e criptografada (tunelamento, frequentemente via protocolo IPSec ou SSL/TLS) sobre uma rede pública não confiável (como a Internet), conectando o dispositivo remoto à rede privada da organização.",
+    "fundamentacao_erradas": {
+      "a": "Incorreta. VLAN serve para segmentar logicamente uma rede local física (em switches), não para criar túneis criptografados pela Internet.",
+      "b": "Incorreta. NAT é o mecanismo que traduz endereços IP privados de uma rede interna para um endereço IP público para acesso à Internet.",
+      "d": "Incorreta. Um Proxy atua como intermediário de requisições e cache, mas não estabelece, por definição, um túnel criptografado fim-a-fim de rede privada.",
+      "e": "Incorreta. DMZ (Zona Desmilitarizada) é uma sub-rede física ou lógica que separa servidores de acesso externo (como Web e E-mail) da rede interna local."
+    }
+  },
+  {
+    "id": 24,
+    "enunciado": "Na comparação entre os equipamentos de defesa de perímetro de rede, qual é a principal diferença operacional entre um IDS (Intrusion Detection System) e um IPS (Intrusion Prevention System)?",
+    "alternativas": {
+      "a": "O IDS bloqueia pacotes maliciosos em tempo real, enquanto o IPS apenas gera relatórios semanais.",
+      "b": "O IDS atua de forma passiva monitorando e gerando alertas sobre atividades suspeitas, enquanto o IPS atua de forma ativa, sendo capaz de bloquear e interromper o tráfego malicioso automaticamente.",
+      "c": "O IDS substitui o uso de antivírus nas estações de trabalho, enquanto o IPS substitui o uso de senhas.",
+      "d": "O IPS funciona exclusivamente contra malwares em pen drives, e o IDS funciona apenas em redes Wi-Fi.",
+      "e": "Ambos realizam exatamente a mesma função, mudando apenas a nomenclatura comercial conforme o fabricante."
+    },
+    "resposta_correta": "b",
+    "fundamentacao_correta": "A alternativa correta é a 'B'. O IDS (Sistema de Detecção de Intrusão) analisa o tráfego em busca de assinaturas de ataques ou anomalias e dispara alertas ao administrador (atuação passiva/monitoramento). Já o IPS (Sistema de Prevenção de Intrusão) fica em linha (in-line) com o tráfego e toma ações proativas, descartando pacotes maliciosos e derrubando conexões suspeitas em tempo real.",
+    "fundamentacao_erradas": {
+      "a": "Incorreta. Os conceitos foram invertidos; quem bloqueia ativamente em tempo real é o IPS.",
+      "c": "Incorreta. Nem IDS nem IPS substituem antivírus locais (Endpoint Protection) ou políticas de autenticação por senha.",
+      "d": "Incorreta. Ambos são ferramentas de segurança de rede/host e independem de o meio ser cabeado ou Wi-Fi, não sendo restritos a mídias removíveis.",
+      "e": "Incorreta. Existe uma distinção arquitetural e operacional clara entre apenas detectar (IDS) e prevenir/bloquear ativamente (IPS)."
+    }
+  },
+  {
+    "id": 25,
+    "enunciado": "Um usuário utilizando o modo de 'Navegação Anônima' (ou Janela Privativa) nos navegadores Google Chrome ou Mozilla Firefox está protegido contra o registro local de determinadas informações. Ao fechar todas as janelas anônimas, qual dos itens abaixo NÃO é apagado automaticamente, permanecendo salvo no computador?",
+    "alternativas": {
+      "a": "O histórico das páginas visitadas durante a sessão anônima.",
+      "b": "Os cookies gerados pelos sites acessados durante a sessão.",
+      "c": "Os arquivos que foram baixados (downloads) e os sites adicionados aos Favoritos durante a sessão.",
+      "d": "Os dados temporários inseridos em formulários de pesquisa na web.",
+      "e": "As credenciais de sessão (login ativo) dos portais visitados."
+    },
+    "resposta_correta": "c",
+    "fundamentacao_correta": "A alternativa correta é a 'C'. A navegação anônima descarta histórico de navegação, cookies, dados de formulários e arquivos temporários ao encerrar a janela. Contudo, os arquivos efetivamente baixados (downloads) para as pastas do computador e os marcadores (Favoritos) criados pelo usuário são mantidos permanentemente no dispositivo.",
+    "fundamentacao_erradas": {
+      "a": "Incorreta. O histórico de navegação não é salvo localmente ao usar a guia anônima.",
+      "b": "Incorreta. Os cookies são mantidos apenas enquanto a janela anônima está aberta e são destruídos assim que ela é fechada.",
+      "d": "Incorreta. Dados de formulários e buscas não ficam gravados no autocompletar após o fechamento da sessão privativa.",
+      "e": "Incorreta. Como os cookies de sessão são apagados ao fechar a janela, os logins realizados são encerrados localmente."
+    }
+  },
+  {
+    "id": 26,
+    "enunciado": "Quando um notebook se conecta a uma rede local corporativa, ele precisa receber automaticamente um endereço IP válido, máscara de sub-rede, gateway padrão e endereço de servidor DNS para conseguir navegar. O protocolo da arquitetura TCP/IP responsável por distribuir e atribuir essas configurações de forma dinâmica aos clientes na rede é o:",
+    "alternativas": {
+      "a": "DNS.",
+      "b": "DHCP.",
+      "c": "SNMP.",
+      "d": "SSH.",
+      "e": "Telnet."
+    },
+    "resposta_correta": "b",
+    "fundamentacao_correta": "A alternativa correta é a 'B'. O protocolo DHCP (Dynamic Host Configuration Protocol) tem a função de conceder e gerenciar, de forma automática e dinâmica, endereços IP e demais parâmetros de configuração de rede (máscara, gateway, DNS) para os dispositivos que se conectam à rede.",
+    "fundamentacao_erradas": {
+      "a": "Incorreta. O DNS (Domain Name System) traduz nomes de domínio (ex: www.gov.br) em endereços IP numéricos, mas não distribui configurações de rede para as máquinas.",
+      "c": "Incorreta. O SNMP (Simple Network Management Protocol) é utilizado para monitoramento e gerenciamento de dispositivos de rede (roteadores, switches, impressoras).",
+      "d": "Incorreta. O SSH (Secure Shell) é um protocolo para acesso e administração remota segura via linha de comando criptografada.",
+      "e": "Incorreta. O Telnet também permite acesso remoto via linha de comando, porém sem criptografia (em texto claro)."
+    }
+  },
+  {
+    "id": 27,
+    "enunciado": "No sistema operacional Windows 10 e 11 (configuração padrão), ao selecionar um arquivo armazenado no disco rígido local (C:) e pressionar a combinação de teclas 'Shift + Delete', o que acontece com o arquivo após a confirmação do usuário?",
+    "alternativas": {
+      "a": "O arquivo é movido para a Lixeira e compactado para economizar espaço.",
+      "b": "O arquivo é enviado para a pasta 'Arquivos Temporários' por 30 dias.",
+      "c": "O arquivo é excluído permanentemente do sistema de arquivos, sem passar pela Lixeira.",
+      "d": "O arquivo é ocultado da visualização do Explorador de Arquivos, mas permanece intacto na mesma pasta.",
+      "e": "O arquivo é movido para a Área de Transferência para ser colado em outro diretório."
+    },
+    "resposta_correta": "c",
+    "fundamentacao_correta": "A alternativa correta é a 'C'. Enquanto a tecla 'Delete' isolada envia arquivos do disco local para a Lixeira (permitindo restauração simples), o atalho 'Shift + Delete' aciona a exclusão direta e permanente, ignorando a Lixeira.",
+    "fundamentacao_erradas": {
+      "a": "Incorreta. 'Shift + Delete' justamente evita que o arquivo vá para a Lixeira.",
+      "b": "Incorreta. Não existe envio automático para pasta de arquivos temporários ao deletar itens.",
+      "d": "Incorreta. Para ocultar um arquivo, deve-se alterar suas propriedades (atributo Oculto), o que não tem relação com o atalho de exclusão.",
+      "e": "Incorreta. O atalho para mover (recortar) para a Área de Transferência é o 'Ctrl + X'."
+    }
+  },
+  {
+    "id": 28,
+    "enunciado": "O Windows 10 e o Windows 11 contam com um recurso nativo de 'Histórico da Área de Transferência', que permite visualizar e colar múltiplos itens que foram copiados anteriormente (e não apenas o último item copiado com Ctrl + C). Qual é o atalho de teclado utilizado para abrir esse painel de histórico?",
+    "alternativas": {
+      "a": "Ctrl + Shift + V",
+      "b": "Tecla Windows + V",
+      "c": "Alt + Tab",
+      "d": "Tecla Windows + D",
+      "e": "Ctrl + Alt + V"
+    },
+    "resposta_correta": "b",
+    "fundamentacao_correta": "A alternativa correta é a 'B'. O atalho 'Tecla Windows (Win) + V' abre a janela flutuante do Histórico da Área de Transferência, permitindo selecionar recortes anteriores e fixar textos ou imagens usados com frequência.",
+    "fundamentacao_erradas": {
+      "a": "Incorreta. 'Ctrl + Shift + V' é utilizado em diversos programas e navegadores para colar texto sem formatação.",
+      "c": "Incorreta. 'Alt + Tab' serve para alternar entre as janelas e aplicativos abertos.",
+      "d": "Incorreta. 'Tecla Windows + D' minimiza ou restaura todas as janelas para exibir a Área de Trabalho (Desktop).",
+      "e": "Incorreta. 'Ctrl + Alt + V' é tradicionalmente usado no pacote MS Office para abrir a caixa de diálogo 'Colar Especial'."
+    }
+  },
+  {
+    "id": 29,
+    "enunciado": "No sistema operacional Linux, um administrador precisa alterar as permissões de acesso (leitura, escrita e execução) de um arquivo de script chamado 'backup.sh' para que o proprietário tenha controle total e outros usuários possam apenas lê-lo e executá-lo. Qual comando nativo é utilizado para modificar essas permissões de arquivo?",
+    "alternativas": {
+      "a": "chown",
+      "b": "chmod",
+      "c": "grep",
+      "d": "mkdir",
+      "e": "ps"
+    },
+    "resposta_correta": "b",
+    "fundamentacao_correta": "A alternativa correta é a 'B'. O comando 'chmod' (change mode) é utilizado no Linux/Unix para alterar as permissões de leitura (r), escrita (w) e execução (x) de arquivos e diretórios para o dono, grupo e outros usuários (ex: chmod 755 backup.sh).",
+    "fundamentacao_erradas": {
+      "a": "Incorreta. O comando 'chown' (change owner) altera o proprietário (dono) e o grupo de um arquivo, mas não os seus bits de permissão.",
+      "c": "Incorreta. O comando 'grep' é utilizado para buscar e filtrar padrões de texto dentro de arquivos ou saídas de comandos.",
+      "d": "Incorreta. O comando 'mkdir' (make directory) serve exclusivamente para criar novos diretórios (pastas).",
+      "e": "Incorreta. O comando 'ps' (process status) exibe informações sobre os processos que estão em execução no sistema."
+    }
+  },
+  {
+    "id": 30,
+    "enunciado": "Seguindo a estrutura padrão da árvore de diretórios do sistema operacional Linux (FHS - Filesystem Hierarchy Standard), em qual diretório ficam armazenados os arquivos de configuração globais do sistema e dos programas instalados?",
+    "alternativas": {
+      "a": "/bin",
+      "b": "/home",
+      "c": "/etc",
+      "d": "/dev",
+      "e": "/tmp"
+    },
+    "resposta_correta": "c",
+    "fundamentacao_correta": "A alternativa correta é a 'C'. O diretório '/etc' armazena os arquivos de configuração do sistema operacional, scripts de inicialização e configurações globais dos serviços instalados (como configurações de rede, usuários em /etc/passwd, etc.).",
+    "fundamentacao_erradas": {
+      "a": "Incorreta. O diretório '/bin' armazena comandos e binários executáveis essenciais para o funcionamento básico do sistema.",
+      "b": "Incorreta. O diretório '/home' contém as pastas pessoais dos usuários comuns do sistema.",
+      "d": "Incorreta. O diretório '/dev' contém arquivos especiais que representam dispositivos de hardware (discos, terminais, portas USB).",
+      "e": "Incorreta. O diretório '/tmp' é destinado a arquivos temporários gerados pelo sistema ou aplicativos."
+    }
+  },
+  {
+    "id": 31,
+    "enunciado": "No Microsoft Excel (ou LibreOffice Calc), considere que as células de A1 até A4 possuem os valores 10, 20, 30 e 40, respectivamente. Se um usuário inserir na célula B1 a fórmula '=SOMA(A1:A4; A3)' e pressionar Enter, qual será o resultado numérico exibido?",
+    "alternativas": {
+      "a": "40",
+      "b": "70",
+      "c": "100",
+      "d": "130",
+      "e": "140"
+    },
+    "resposta_correta": "d",
+    "fundamentacao_correta": "A alternativa correta é a 'D'. Na sintaxe do Excel/Calc, os dois-pontos (:) indicam um intervalo contínuo ('até') e o ponto e vírgula (;) indica uma adição de argumento ('e'). Portanto, a fórmula soma primeiro o intervalo A1:A4 (10 + 20 + 30 + 40 = 100) e depois soma novamente o valor isolado da célula A3 (30), totalizando 100 + 30 = 130.",
+    "fundamentacao_erradas": {
+      "a": "Incorreta. 40 seria apenas a soma de A1 e A3 (10 + 30), o que ocorreria se a fórmula usasse apenas ponto e vírgula '=SOMA(A1;A3)'.",
+      "b": "Incorreta. 70 seria a soma de A1 + A2 + A4 (ignorando A3) ou A3 + A4.",
+      "c": "Incorreta. 100 é apenas a soma do intervalo A1:A4, esquecendo de somar o segundo argumento '; A3' ao final da fórmula.",
+      "e": "Incorreta. 140 somaria A4 (40) no segundo argumento em vez de A3 (30)."
+    }
+  },
+  {
+    "id": 32,
+    "enunciado": "Ao construir uma planilha no Excel para calcular descontos salariais, um analista escreve na célula C2 a fórmula '=B2*$D$1' e, em seguida, utiliza a alça de preenchimento para arrastar a fórmula uma linha para baixo (para a célula C3). Qual será a fórmula resultante gravada na célula C3?",
+    "alternativas": {
+      "a": "=B3*$D$2",
+      "b": "=B2*$D$1",
+      "c": "=B3*$D$1",
+      "d": "=C3*$D$1",
+      "e": "=B3*D2"
+    },
+    "resposta_correta": "c",
+    "fundamentacao_correta": "A alternativa correta é a 'C'. A referência 'B2' é relativa (sem cifrão), portanto, ao ser arrastada uma linha para baixo, a linha se atualiza para 'B3'. Já a referência '$D$1' é absoluta (com cifrão antes da coluna e da linha), permanecendo travada e inalterada como '$D$1' independentemente de para onde a fórmula seja copiada.",
+    "fundamentacao_erradas": {
+      "a": "Incorreta. O cifrão antes do número 1 em '$D$1' impede que a linha mude para 2.",
+      "b": "Incorreta. Como 'B2' não possui cifrão, sua linha obrigatoriamente sofre incremento ao ser arrastada para baixo.",
+      "d": "Incorreta. Arrastar verticalmente para baixo altera apenas o número da linha nas referências relativas, não a letra da coluna (B não vira C).",
+      "e": "Incorreta. Os símbolos de cifrão nunca desaparecem sozinhos ao arrastar a alça de preenchimento."
+    }
+  },
+  {
+    "id": 33,
+    "enunciado": "No Microsoft Word, um servidor precisa elaborar um documento oficial no qual as três primeiras páginas estejam orientadas no formato 'Retrato' e apenas a quarta página (que contém uma tabela extensa) esteja no formato 'Paisagem', voltando para 'Retrato' na quinta página. Para aplicar configurações de layout independentes dentro do mesmo arquivo, é indispensável utilizar o recurso de:",
+    "alternativas": {
+      "a": "Quebra de Página simples (Ctrl + Enter).",
+      "b": "Quebra de Seção.",
+      "c": "Mala Direta.",
+      "d": "Marcadores e Numeração.",
+      "e": "Referência Cruzada."
+    },
+    "resposta_correta": "b",
+    "fundamentacao_correta": "A alternativa correta é a 'B'. A Quebra de Seção divide o documento em partes logicamente independentes, permitindo que cada seção tenha suas próprias configurações de página, como orientação (Retrato/Paisagem), margens, tamanho do papel e cabeçalhos/rodapés distintos.",
+    "fundamentacao_erradas": {
+      "a": "Incorreta. A Quebra de Página simples apenas empurra o cursor para a página seguinte, mantendo exatamente a mesma formatação de orientação em todo o documento.",
+      "c": "Incorreta. Mala Direta serve para gerar documentos em lote (cartas, etiquetas, e-mails) combinando um documento base com uma lista de destinatários.",
+      "d": "Incorreta. Marcadores e Numeração servem apenas para organizar listas de tópicos no texto.",
+      "e": "Incorreta. Referência Cruzada cria links internos que apontam para outros elementos do mesmo documento (como tabelas, figuras ou títulos)."
+    }
+  },
+  {
+    "id": 34,
+    "enunciado": "Na arquitetura de hardware de um computador moderno, existem diferentes tipos de memória organizados em uma hierarquia de velocidade e capacidade. Qual é a memória volátil de altíssima velocidade, fabricada com tecnologia SRAM, que fica fisicamente integrada dentro do próprio processador (CPU) para armazenar os dados e instruções mais frequentemente requisitados?",
+    "alternativas": {
+      "a": "Memória ROM (BIOS).",
+      "b": "Memória Cache (L1, L2, L3).",
+      "c": "Memória Virtual (Arquivo de Paginação).",
+      "d": "Unidade de Estado Sólido (SSD NVMe).",
+      "e": "Memória RAM principal (DDR4/DDR5)."
+    },
+    "resposta_correta": "b",
+    "fundamentacao_correta": "A alternativa correta é a 'B'. A memória Cache (dividida em níveis L1, L2 e L3) é uma memória volátil estática (SRAM) extremamente rápida localizada no interior do chip do processador. Sua função é atuar como intermediária entre a CPU e a memória RAM, reduzindo o tempo de espera do processador.",
+    "fundamentacao_erradas": {
+      "a": "Incorreta. A memória ROM não é volátil (mantém os dados sem energia) e serve para guardar o firmware de inicialização da placa-mãe.",
+      "c": "Incorreta. Memória Virtual é um espaço reservado no disco de armazenamento (HD/SSD) para simular memória RAM quando esta se esgota, sendo muito mais lenta.",
+      "d": "Incorreta. O SSD é uma memória secundária de armazenamento em massa (não volátil), usada para guardar o sistema operacional e arquivos permanentes.",
+      "e": "Incorreta. A RAM principal (DRAM) fica nos pentes conectados aos slots da placa-mãe, sendo mais lenta e de maior capacidade que a memória Cache interna da CPU."
+    }
+  },
+  {
+    "id": 35,
+    "enunciado": "Em servidores de armazenamento de dados, a tecnologia RAID (Redundant Array of Independent Disks) combina múltiplos discos físicos para obter maior desempenho e/ou tolerância a falhas. Qual nível de RAID funciona exclusivamente por meio do 'espelhamento' (mirroring), gravando exatamente os mesmos dados simultaneamente em dois discos, garantindo alta segurança caso um deles queime?",
+    "alternativas": {
+      "a": "RAID 0.",
+      "b": "RAID 1.",
+      "c": "RAID 5.",
+      "d": "RAID 6.",
+      "e": "JBOD."
+    },
+    "resposta_correta": "b",
+    "fundamentacao_correta": "A alternativa correta é a 'B'. O RAID 1 realiza o espelhamento (mirroring) de dados: tudo o que é gravado no Disco 1 é duplicado exatamente igual no Disco 2. Se um disco falhar fisicamente, o sistema continua operando normalmente a partir da cópia espelhada.",
+    "fundamentacao_erradas": {
+      "a": "Incorreta. O RAID 0 trabalha com fracionamento/distribuicão (striping) focado apenas em velocidade, não possuindo nenhuma redundância ou tolerância a falhas (se um disco parar, perde-se tudo).",
+      "c": "Incorreta. O RAID 5 utiliza distribuição de dados com bits de paridade distribuídos entre pelo menos 3 discos, não espelhamento puro.",
+      "d": "Incorreta. O RAID 6 é similar ao RAID 5, mas utiliza dupla paridade distribuída (exigindo no mínimo 4 discos).",
+      "e": "Incorreta. JBOD (Just a Bunch Of Disks) apenas concatena discos para somar seus espaços como se fossem uma única unidade lógica, sem espelhamento ou paridade."
+    }
+  },
+  {
+    "id": 36,
+    "enunciado": "Os programas espiões (Spywares) podem utilizar diferentes mecanismos para capturar informações confidenciais da vítima. Quando um golpista instala um código malicioso capaz de tirar 'fotos' (capturas de tela) da região próxima ao cursor do mouse no exato momento em que o usuário clica nos botões de um teclado virtual bancário, ele está utilizando especificamente um:",
+    "alternativas": {
+      "a": "Keylogger.",
+      "b": "Screenlogger.",
+      "c": "Adware.",
+      "d": "Time Bomb.",
+      "e": "Scareware."
+    },
+    "resposta_correta": "b",
+    "fundamentacao_correta": "A alternativa correta é a 'B'. O Screenlogger é uma variação avançada de spyware desenvolvida justamente para burlar os teclados virtuais de bancos: ele monitora a posição do cursor e captura imagens da tela (screenshots) a cada clique do mouse.",
+    "fundamentacao_erradas": {
+      "a": "Incorreta. O Keylogger captura apenas as teclas digitadas no teclado físico, sendo ineficaz contra cliques de mouse em teclados virtuais na tela.",
+      "c": "Incorreta. Adware tem a finalidade de exibir propagandas e anúncios publicitários sem autorização.",
+      "d": "Incorreta. Time Bomb (Bomba Lógica) é um código programado para ser ativado apenas em uma data, hora ou condição específica.",
+      "e": "Incorreta. Scareware induz o usuário ao medo (ex: falsos alertas de que o PC está cheio de vírus) para convencê-lo a comprar ou instalar um software falso."
+    }
+  },
+  {
+    "id": 37,
+    "enunciado": "Na Computação em Nuvem (Cloud Computing), além dos modelos de serviço (IaaS, PaaS, SaaS), existem os modelos de implantação. Quando um órgão governamental mantém uma nuvem privada interna para armazenar dados sigilosos de segurança pública, mas a integra com uma nuvem pública comercial para rodar um portal de serviços de consulta aberta ao cidadão, mantendo a orquestração entre ambas, configura-se uma:",
+    "alternativas": {
+      "a": "Nuvem Comunitária.",
+      "b": "Nuvem Híbrida.",
+      "c": "Nuvem Pública Estendida.",
+      "d": "Nuvem Descentralizada.",
+      "e": "Grid Computing."
+    },
+    "resposta_correta": "b",
+    "fundamentacao_correta": "A alternativa correta é a 'B'. A Nuvem Híbrida é a composição de duas ou mais infraestruturas de nuvem distintas (como uma Privada e uma Pública) que permanecem como entidades únicas, mas são conectadas por tecnologias padronizadas que permitem a portabilidade de dados e aplicações entre elas.",
+    "fundamentacao_erradas": {
+      "a": "Incorreta. A Nuvem Comunitária é compartilhada por várias organizações distintas que possuem interesses, missões ou requisitos de conformidade em comum.",
+      "c": "Incorreta. 'Nuvem Pública Estendida' não é um modelo oficial de implantação definido pelo NIST.",
+      "d": "Incorreta. 'Nuvem Descentralizada' não corresponde à nomenclatura técnica dos modelos de implantação de nuvem.",
+      "e": "Incorreta. Grid Computing (Computação em Grade) é um paradigma de processamento distribuído para resolver tarefas matemáticas pesadas, não um modelo de implantação de nuvem."
+    }
+  },
+  {
+    "id": 38,
+    "enunciado": "Para fortalecer a proteção das contas de e-mail institucional e sistemas policiais, recomenda-se o uso de Autenticação Multifator (MFA / 2FA). Assinale a alternativa que apresenta um exemplo legítimo de combinação de DOIS fatores de autenticação de naturezas distintas:",
+    "alternativas": {
+      "a": "Digitar uma senha alfanumérica e, em seguida, responder a uma pergunta secreta ('qual o nome do seu primeiro animal de estimação?').",
+      "b": "Digitar um PIN numérico de 6 dígitos e, na tela seguinte, digitar uma senha com caracteres especiais.",
+      "c": "Digitar a senha pessoal do usuário (algo que você sabe) e validar a impressão digital no leitor biométrico (algo que você é).",
+      "d": "Fazer login utilizando o nome de usuário no computador do trabalho e repetir a mesma senha no navegador do celular.",
+      "e": "Utilizar a leitura da íris seguida pelo reconhecimento facial na mesma câmera."
+    },
+    "resposta_correta": "c",
+    "fundamentacao_correta": "A alternativa correta é a 'C'. A Autenticação Multifator exige a combinação de pelo menos duas categorias diferentes entre: 1) Algo que você sabe (senha, PIN); 2) Algo que você tem (token físico, celular, cartão inteligente); e 3) Algo que você é (biometria: digital, face, íris). Senha + Biometria combina 'algo que sabe' com 'algo que é'.",
+    "fundamentacao_erradas": {
+      "a": "Incorreta. Tanto a senha quanto a resposta de uma pergunta secreta pertencem à mesma categoria ('algo que você sabe'), configurando apenas autenticação em duas etapas de mesmo fator.",
+      "b": "Incorreta. PIN e senha são ambos fatores de conhecimento ('algo que você sabe').",
+      "d": "Incorreta. Digitar a mesma senha em dois aparelhos diferentes continua utilizando apenas um único fator ('algo que você sabe').",
+      "e": "Incorreta. Íris e reconhecimento facial pertencem ambos à mesma categoria biométrica ('algo que você é')."
+    }
+  },
+  {
+    "id": 39,
+    "enunciado": "Em uma rede local cabeada (Ethernet), qual equipamento opera tipicamente na Camada 2 (Enlace) do modelo OSI, utilizando uma tabela de endereços físicos (MAC Address) para encaminhar os quadros de dados exclusivamente para a porta onde está conectado o computador de destino, evitando colisões desnecessárias?",
+    "alternativas": {
+      "a": "Hub (Concentrador).",
+      "b": "Repetidor.",
+      "c": "Modem.",
+      "d": "Switch (Comutador).",
+      "e": "Firewall de Aplicação (WAF)."
+    },
+    "resposta_correta": "d",
+    "fundamentacao_correta": "A alternativa correta é a 'D'. O Switch (comutador) é um equipamento inteligente de Camada 2 que aprende o endereço MAC de cada placa de rede conectada às suas portas, direcionando os quadros apenas para a porta de destino correta (segmentando os domínios de colisão).",
+    "fundamentacao_erradas": {
+      "a": "Incorreta. O Hub opera na Camada 1 (Física) e não lê endereços MAC; ele simplesmente replica (faz broadcast) o sinal elétrico para todas as portas indistintamente.",
+      "b": "Incorreta. O Repetidor também atua na Camada 1 apenas regenerando e amplificando o sinal físico para alcançar distâncias maiores.",
+      "c": "Incorreta. O Modem atua na modulação e demodulação de sinais para conectar a rede local à infraestrutura da operadora de telecomunicações.",
+      "e": "Incorreta. O WAF (Web Application Firewall) atua na Camada 7 (Aplicação), inspecionando tráfego HTTP/HTTPS para proteger servidores web."
+    }
+  },
+  {
+    "id": 40,
+    "enunciado": "Ao acessar o portal de serviços de um banco ou de um órgão público na Web, o usuário observa a presença de um ícone de cadeado fechado ao lado da URL, que inicia com o prefixo 'https://'. Isso indica que a comunicação entre o navegador e o servidor está protegida criptograficamente na camada de transporte por meio dos protocolos:",
+    "alternativas": {
+      "a": "FTP ou Telnet.",
+      "b": "SSL ou TLS.",
+      "c": "POP3 ou IMAP.",
+      "d": "ARP ou RARP.",
+      "e": "SNMP ou ICMP."
+    },
+    "resposta_correta": "b",
+    "fundamentacao_correta": "A alternativa correta é a 'B'. O protocolo HTTPS (HyperText Transfer Protocol Secure) é a junção do protocolo de navegação HTTP com uma camada de segurança e criptografia implementada pelos protocolos SSL (Secure Sockets Layer) ou seu sucessor mais moderno e seguro, o TLS (Transport Layer Security), operando por padrão na porta 443.",
+    "fundamentacao_erradas": {
+      "a": "Incorreta. FTP e Telnet são protocolos antigos que trafegam dados em texto claro (sem criptografia) e não compõem o HTTPS.",
+      "c": "Incorreta. POP3 e IMAP são protocolos exclusivos para recebimento de mensagens de correio eletrônico.",
+      "d": "Incorreta. ARP e RARP são protocolos de resolução de endereços físicos (MAC) na rede local.",
+      "e": "Incorreta. SNMP (gerenciamento) e ICMP (mensagens de controle/diagnóstico) não fornecem camada criptográfica para navegação web."
+    }
+  },
+  {
+    "id": 41,
+    "enunciado": "Em uma planilha do Microsoft Excel (ou LibreOffice Calc), as células do intervalo A1 até A5 contêm, respectivamente, os números: 5, 12, 8, 15 e 10. Caso o usuário insira na célula B1 a função '=CONT.SE(A1:A5; \">=10\")', qual será o resultado retornado?",
+    "alternativas": {
+      "a": "2",
+      "b": "3",
+      "c": "27",
+      "d": "37",
+      "e": "50"
+    },
+    "resposta_correta": "b",
+    "fundamentacao_correta": "A alternativa correta é a 'B'. A função CONT.SE conta a quantidade de células dentro de um intervalo que atendem a um determinado critério. No intervalo A1:A5 (5, 12, 8, 15, 10), o critério '\">=10\"' busca números maiores ou iguais a 10. Os valores que atendem à condição são 12, 15 e 10, totalizando 3 células.",
+    "fundamentacao_erradas": {
+      "a": "Incorreta. O resultado seria 2 apenas se o critério fosse estritamente maior que dez (\">10\"), excluindo o próprio número 10.",
+      "c": "Incorreta. 27 seria a soma de 12 + 15 (usando SOMASE com critério \">10\"). A função CONT.SE apenas conta ocorrências, não soma os valores.",
+      "d": "Incorreta. 37 seria a soma de 12 + 15 + 10, resultado que seria obtido pela função SOMASE, e não pela CONT.SE.",
+      "e": "Incorreta. 50 é a soma total de todos os elementos do intervalo (função SOMA)."
+    }
+  },
+  {
+    "id": 42,
+    "enunciado": "Durante a edição de uma planilha no Microsoft Excel, o usuário se depara com uma célula preenchida exclusivamente pela sequência de símbolos '#####'. Na maioria dos casos, essa indicação visual ocorre porque:",
+    "alternativas": {
+      "a": "A fórmula digitada tenta realizar uma divisão matemática por zero.",
+      "b": "O nome de uma função foi digitado com erro ortográfico (ex: =SOOMA em vez de =SOMA).",
+      "c": "A coluna é estreita demais para exibir o valor numérico ou de data completo contido na célula.",
+      "d": "Uma célula referenciada na fórmula foi excluída da planilha.",
+      "e": "O usuário tentou somar uma célula contendo texto com uma célula contendo número usando o operador '+'."
+    },
+    "resposta_correta": "c",
+    "fundamentacao_correta": "A alternativa correta é a 'C'. A exibição de '#####' não é propriamente um erro de lógica na fórmula, mas um aviso visual de que a largura atual da coluna é insuficiente para mostrar todo o conteúdo formatado (ou que há uma data/hora negativa). Basta alargar a coluna para que o número volte a aparecer.",
+    "fundamentacao_erradas": {
+      "a": "Incorreta. A divisão por zero gera o código de erro '#DIV/0!'.",
+      "b": "Incorreta. Erros na grafia do nome de funções ou intervalos inexistentes geram o erro '#NOME?'.",
+      "d": "Incorreta. Quando uma referência de célula é deletada, o Excel exibe o erro '#REF!'.",
+      "e": "Incorreta. Operações matemáticas diretas envolvendo tipos de dados incompatíveis (como texto com número via sinal de +) geram o erro '#VALOR!'."
+    }
+  },
+  {
+    "id": 43,
+    "enunciado": "No Microsoft Word, um usuário formatou um título com fonte Arial, tamanho 14, negrito, cor azul e sublinhado. Para copiar apenas essa formatação estética e aplicá-la rapidamente a outros cinco títulos espalhados pelo texto (sem precisar clicar no ícone da ferramenta a cada novo título), o procedimento correto é:",
+    "alternativas": {
+      "a": "Selecionar o título formatado, clicar uma única vez no ícone 'Pincel de Formatação' e pressionar Enter sobre os demais títulos.",
+      "b": "Selecionar o título formatado, clicar duas vezes (duplo clique) no ícone 'Pincel de Formatação' e selecionar sucessivamente os outros títulos.",
+      "c": "Pressionar o atalho Ctrl + C no título formatado e usar Ctrl + V nos demais títulos.",
+      "d": "Utilizar a ferramenta 'Substituir' através do atalho Ctrl + U.",
+      "e": "Clicar no ícone 'Limpar Toda a Formatação' na guia Página Inicial."
+    },
+    "resposta_correta": "b",
+    "fundamentacao_correta": "A alternativa correta é a 'B'. O Pincel de Formatação copia os atributos visuais de um trecho para outro. Enquanto um clique simples no ícone desativa a ferramenta logo após a primeira aplicação, o duplo clique trava o Pincel ativo, permitindo aplicar a formatação em múltiplos trechos distintos até que o usuário pressione a tecla ESC ou clique no ícone novamente (também pode ser feito via atalhos Ctrl + Shift + C e Ctrl + Shift + V).",
+    "fundamentacao_erradas": {
+      "a": "Incorreta. Um único clique no Pincel de Formatação permite aplicá-lo apenas uma vez, desativando-se em seguida.",
+      "c": "Incorreta. Ctrl + C e Ctrl + V copiam e colam o texto em si (o conteúdo literal), substituindo as palavras dos outros títulos.",
+      "d": "Incorreta. O comando 'Substituir' serve para localizar e trocar palavras ou expressões no documento.",
+      "e": "Incorreta. 'Limpar Toda a Formatação' faz o oposto: remove os efeitos visuais aplicados, retornando o texto ao padrão Normal."
+    }
+  },
+  {
+    "id": 44,
+    "enunciado": "Ao formatar um disco rígido ou pen drive no sistema operacional Windows, o usuário pode escolher entre diferentes sistemas de arquivos, como FAT32 e NTFS. Assinale a alternativa que apresenta uma vantagem exclusiva do sistema NTFS (padrão atual dos discos locais do Windows) em comparação ao antigo sistema FAT32:",
+    "alternativas": {
+      "a": "O NTFS limita o tamanho máximo de um arquivo individual a 4 Gigabytes, evitando sobrecarga do disco.",
+      "b": "O NTFS não permite a criação de pastas dentro de outras pastas (subdiretórios).",
+      "c": "O NTFS oferece suporte nativo a recursos avançados de segurança, como controle de permissões de acesso por usuário, auditoria, compactação nativa e criptografia de arquivos (EFS).",
+      "d": "O FAT32 é o único sistema capaz de instalar o Windows 10 e o Windows 11.",
+      "e": "O NTFS funciona exclusivamente em unidades de disquete e cartões de memória de baixa capacidade."
+    },
+    "resposta_correta": "c",
+    "fundamentacao_correta": "A alternativa correta é a 'C'. O NTFS (New Technology File System) é o sistema de arquivos padrão das versões modernas do Windows porque suporta arquivos grandes, tolerância a falhas (journaling), cotas de disco, controle rigoroso de permissões de leitura/escrita por conta de usuário e criptografia nativa.",
+    "fundamentacao_erradas": {
+      "a": "Incorreta. A limitação de 4 GB para o tamanho máximo de um arquivo individual é uma restrição clássica do sistema FAT32, e não do NTFS.",
+      "b": "Incorreta. Ambos os sistemas utilizam estrutura hierárquica de diretórios e subdiretórios.",
+      "d": "Incorreta. As versões atuais do Windows exigem obrigatoriamente uma partição formatada em NTFS para que o sistema operacional seja instalado.",
+      "e": "Incorreta. O NTFS foi projetado para discos rígidos, SSDs e volumes de grande capacidade e alto desempenho."
+    }
+  },
+  {
+    "id": 45,
+    "enunciado": "Quando um programa trava e deixa de responder no Windows 10 ou 11, o usuário pode recorrer ao 'Gerenciador de Tarefas' para finalizar o processo forçadamente ou monitorar o consumo de CPU e memória RAM. Qual é o atalho de teclado que abre o Gerenciador de Tarefas diretamente, sem passar por nenhuma tela intermediária?",
+    "alternativas": {
+      "a": "Ctrl + Alt + Delete",
+      "b": "Ctrl + Shift + Esc",
+      "c": "Alt + F4",
+      "d": "Tecla Windows + R",
+      "e": "Tecla Windows + E"
+    },
+    "resposta_correta": "b",
+    "fundamentacao_correta": "A alternativa correta é a 'B'. O atalho 'Ctrl + Shift + Esc' invoca e abre diretamente a janela do Gerenciador de Tarefas do Windows em primeiro plano.",
+    "fundamentacao_erradas": {
+      "a": "Incorreta. Nas versões modernas do Windows, 'Ctrl + Alt + Delete' abre uma tela intermediária de opções de segurança (Bloquear, Trocar usuário, Sair, Gerenciador de Tarefas), não abrindo o utilitário diretamente.",
+      "c": "Incorreta. 'Alt + F4' fecha a janela ou o programa que está atualmente ativo em foco.",
+      "d": "Incorreta. 'Tecla Windows + R' abre a caixa de diálogo 'Executar'.",
+      "e": "Incorreta. 'Tecla Windows + E' abre o Explorador de Arquivos (File Explorer)."
+    }
+  },
+  {
+    "id": 46,
+    "enunciado": "Durante uma perícia em um servidor rodando o sistema operacional Linux (sem interface gráfica), o perito deseja saber exatamente em qual diretório da árvore do sistema ele está posicionado naquele momento e, em seguida, listar todos os arquivos daquela pasta, incluindo os arquivos ocultos. Quais comandos ele deve digitar sequencialmente?",
+    "alternativas": {
+      "a": "cd e mkdir",
+      "b": "pwd e ls -a",
+      "c": "whoami e rm -rf",
+      "d": "cat e cp",
+      "e": "find e touch"
+    },
+    "resposta_correta": "b",
+    "fundamentacao_correta": "A alternativa correta é a 'B'. O comando 'pwd' (print working directory) exibe na tela o caminho completo do diretório atual onde o usuário se encontra. Já o comando 'ls' lista o conteúdo da pasta, e o parâmetro '-a' (all) força a exibição dos arquivos ocultos (aqueles cujo nome inicia com um ponto '.').",
+    "fundamentacao_erradas": {
+      "a": "Incorreta. 'cd' serve para mudar de diretório e 'mkdir' cria uma nova pasta.",
+      "c": "Incorreta. 'whoami' exibe o nome do usuário logado e 'rm -rf' exclui arquivos e diretórios recursivamente de forma forçada.",
+      "d": "Incorreta. 'cat' exibe o conteúdo interno de um arquivo de texto e 'cp' copia arquivos.",
+      "e": "Incorreta. 'find' busca arquivos pelo sistema e 'touch' cria um arquivo vazio ou atualiza seus registros de data/hora."
+    }
+  },
+  {
+    "id": 47,
+    "enunciado": "Nas redes locais de computadores (LANs) modernas, o padrão mais adotado conecta cada estação de trabalho individualmente a um equipamento concentrador/comutador central (como um Switch) por meio de cabos independentes. Se o cabo de um computador se romper, apenas aquela máquina perde a conexão, mantendo o restante da rede operante. Essa disposição física recebe o nome de topologia em:",
+    "alternativas": {
+      "a": "Barramento (Bus).",
+      "b": "Anel (Ring).",
+      "c": "Estrela (Star).",
+      "d": "Malha Total (Full Mesh).",
+      "e": "Híbrida Linear."
+    },
+    "resposta_correta": "c",
+    "fundamentacao_correta": "A alternativa correta é a 'C'. Na topologia em Estrela, todos os nós da rede convergem para um ponto central (Switch ou Hub). Sua grande vantagem sobre o barramento e o anel é o isolamento de falhas nos cabos: a queda ou rompimento do cabo de um host não interrompe a comunicação dos demais dispositivos.",
+    "fundamentacao_erradas": {
+      "a": "Incorreta. Na topologia em Barramento, todos os computadores compartilham um único cabo coaxial central (backbone); se esse cabo principal romper, toda a rede para de funcionar.",
+      "b": "Incorreta. Na topologia em Anel, os equipamentos são conectados em circuito fechado passando o sinal de um para o outro; a falha de um único nó ou cabo pode interromper todo o anel.",
+      "d": "Incorreta. Na topologia em Malha, todos os dispositivos se conectam diretamente a todos os outros, sem depender de um único nó concentrador central.",
+      "e": "Incorreta. 'Híbrida Linear' não descreve a arquitetura padrão com nó concentrador central."
+    }
+  },
+  {
+    "id": 48,
+    "enunciado": "Diante do esgotamento dos endereços do protocolo IPv4 na Internet, foi desenvolvido e implementado o protocolo IPv6. Comparando tecnicamente essas duas versões do protocolo IP, é correto afirmar que:",
+    "alternativas": {
+      "a": "O endereço IPv4 possui 64 bits de comprimento, enquanto o IPv6 possui 128 bits.",
+      "b": "O IPv4 é representado em base hexadecimal separada por dois-pontos, e o IPv6 é escrito em números decimais separados por pontos.",
+      "c": "O IPv4 utiliza endereços de 32 bits (divididos em 4 octetos decimais), enquanto o IPv6 utiliza endereços de 128 bits (representados em 8 blocos hexadecimais).",
+      "d": "O protocolo IPv6 eliminou a capacidade de realizar roteamento de pacotes entre redes distintas.",
+      "e": "Tanto o IPv4 quanto o IPv6 possuem exatamente a mesma quantidade de endereços disponíveis, mudando apenas a velocidade de transmissão."
+    },
+    "resposta_correta": "c",
+    "fundamentacao_correta": "A alternativa correta é a 'C'. O IPv4 trabalha com endereços de 32 bits (gerando cerca de 4,3 bilhões de endereços, ex: 192.168.0.1). Para ampliar drasticamente essa capacidade, o IPv6 passou a adotar endereços de 128 bits, escritos em notação hexadecimal separada por dois-pontos (ex: 2001:0db8:85a3:0000:0000:8a2e:0370:7334).",
+    "fundamentacao_erradas": {
+      "a": "Incorreta. O IPv4 possui 32 bits, e não 64 bits.",
+      "b": "Incorreta. As formas de representação foram invertidas na alternativa: quem usa decimal separado por pontos é o IPv4; quem usa hexadecimal separado por dois-pontos é o IPv6.",
+      "d": "Incorreta. O roteamento entre redes continua sendo a função primordial do protocolo IP em qualquer versão.",
+      "e": "Incorreta. O espaço de endereçamento do IPv6 ($2^{128}$) é exponencialmente maior que o do IPv4 ($2^{32}$)."
+    }
+  },
+  {
+    "id": 49,
+    "enunciado": "Na pilha de protocolos TCP/IP, os serviços de rede operam escutando requisições em portas lógicas padronizadas. Assinale a alternativa que associa corretamente o protocolo da camada de aplicação à sua respectiva função e porta padrão:",
+    "alternativas": {
+      "a": "HTTP - Navegação web criptografada - Porta 443.",
+      "b": "DNS - Transferência de arquivos - Porta 21.",
+      "c": "SSH - Acesso remoto seguro via linha de comando criptografada - Porta 22.",
+      "d": "SMTP - Recebimento e sincronização de e-mails - Porta 110.",
+      "e": "FTP - Resolução de nomes de domínio - Porta 53."
+    },
+    "resposta_correta": "c",
+    "fundamentacao_correta": "A alternativa correta é a 'C'. O protocolo SSH (Secure Shell) permite que administradores acessem e controlem servidores remotamente por meio de um canal totalmente criptografado, operando por padrão na porta TCP 22.",
+    "fundamentacao_erradas": {
+      "a": "Incorreta. O HTTP opera na porta 80 e não possui criptografia; quem opera na porta 443 com criptografia é o HTTPS.",
+      "b": "Incorreta. O DNS resolve nomes de domínio na porta 53; quem transfere arquivos na porta 21 é o FTP.",
+      "d": "Incorreta. O SMTP é usado apenas para envio de e-mails (portas 25 ou 587); a porta 110 pertence ao protocolo de recebimento POP3.",
+      "e": "Incorreta. O FTP serve para transferência de arquivos (portas 20 e 21); a resolução de nomes na porta 53 é função do DNS."
+    }
+  },
+  {
+    "id": 50,
+    "enunciado": "Um usuário baixa da internet um programa que promete ser um gerador gratuito de cartões de visita. Ao executá-lo, o programa de fato exibe modelos de cartões na tela, mas, de forma oculta e sem o conhecimento da vítima, instala códigos espiões e abre portas de comunicação para invasores no sistema. Esse tipo de malware, que chega disfarçado de um software legítimo e útil, mas não possui a capacidade de se autorreplicar, é classificado como:",
+    "alternativas": {
+      "a": "Worm.",
+      "b": "Cavalo de Troia (Trojan).",
+      "c": "Vírus de Macro.",
+      "d": "Botnet.",
+      "e": "Exploit."
+    },
+    "resposta_correta": "b",
+    "fundamentacao_correta": "A alternativa correta é a 'B'. Segundo a Cartilha de Segurança para Internet do CERT.br, o Cavalo de Troia (Trojan) é um programa que, além de executar as funções para as quais foi aparentemente projetado (como um jogo, protetor de tela ou utilitário), também executa outras funções maliciosas sem o conhecimento do usuário. Ele exige execução explícita da vítima e não se replica sozinho.",
+    "fundamentacao_erradas": {
+      "a": "Incorreta. O Worm não se disfarça de programa legítimo útil e sua característica central é a autorreplicação automática pela rede.",
+      "c": "Incorreta. Vírus de Macro infecta especificamente arquivos de pacotes de escritório (como documentos do Word e planilhas do Excel) e possui capacidade de se propagar para outros arquivos.",
+      "d": "Incorreta. Botnet é uma rede formada por centenas ou milhares de computadores zumbis controlados remotamente.",
+      "e": "Incorreta. Exploit é um fragmento de código ou sequência de comandos que tira proveito de uma falha (vulnerabilidade) de software, não um programa disfarçado de aplicativo útil."
+    }
+  },
+  {
+    "id": 51,
+    "enunciado": "Após conseguir invadir o servidor de uma empresa explorando uma falha de segurança, o atacante instala um recurso malicioso específico que lhe permitirá retornar ao sistema futuramente de forma rápida e furtiva, sem precisar passar novamente pelos processos normais de autenticação (login e senha) do sistema operacional. Esse recurso é denominado:",
+    "alternativas": {
+      "a": "Backdoor.",
+      "b": "Adware.",
+      "c": "Hoax.",
+      "d": "Ransomware.",
+      "e": "Spam."
+    },
+    "resposta_correta": "a",
+    "fundamentacao_correta": "A alternativa correta é a 'A'. O Backdoor ('porta dos fundos') é um programa ou modificação no sistema que permite a um invasor retornar ao computador comprometido sem precisar explorar novamente as falhas iniciais e contornando os mecanismos de autenticação habituais.",
+    "fundamentacao_erradas": {
+      "a": "Correta.",
+      "b": "Incorreta. Adware serve apenas para exibir propagandas nos navegadores ou na tela do usuário.",
+      "c": "Incorreta. Hoax é uma mensagem de boato ou alarme falso disseminada por e-mail ou redes sociais.",
+      "d": "Incorreta. Ransomware bloqueia o acesso aos arquivos mediante criptografia e exige pagamento de resgate.",
+      "e": "Incorreta. Spam é o envio em massa de mensagens eletrônicas não solicitadas."
+    }
+  },
+  {
+    "id": 52,
+    "enunciado": "A respeito do funcionamento e das capacidades de um Firewall (seja de hardware ou de software) na proteção de computadores e redes corporativas, assinale a alternativa CORRETA:",
+    "alternativas": {
+      "a": "O Firewall tem como função principal varrer o disco rígido em busca de arquivos infectados por vírus e removê-los da quarentena.",
+      "b": "O Firewall atua como uma barreira que monitora, filtra e controla o tráfego de dados de entrada e saída com base em um conjunto predefinido de regras de segurança (portas, IPs e protocolos).",
+      "c": "A ativação do Firewall do Windows dispensa completamente a necessidade de atualização do sistema operacional e o uso de senhas fortes.",
+      "d": "Um Firewall impede que um usuário interno apague acidentalmente uma planilha salva na sua própria Área de Trabalho.",
+      "e": "O Firewall criptografa automaticamente todos os e-mails enviados pelo usuário para garantir o não-repúdio."
+    },
+    "resposta_correta": "b",
+    "fundamentacao_correta": "A alternativa correta é a 'B'. O Firewall é um dispositivo ou software de controle de fronteira de rede: ele analisa os pacotes que entram e saem e decide se permite ou bloqueia a passagem do tráfego com base nas regras configuradas (endereços IP de origem/destino, portas lógicas e protocolos).",
+    "fundamentacao_erradas": {
+      "a": "Incorreta. Varrer o disco rígido local para desinfetar arquivos contaminados e gerir quarentena é papel do Antivírus (Antimalware), não do Firewall.",
+      "c": "Incorreta. Segurança da informação opera em camadas (defesa em profundidade); o firewall não substitui patches de correção nem políticas de autenticação.",
+      "d": "Incorreta. O firewall controla tráfego de rede, não tendo ingerência sobre a manipulação local de arquivos pelo próprio dono da conta.",
+      "e": "Incorreta. Quem garante autenticidade e não-repúdio em e-mails é a Assinatura Digital via certificado, e não o firewall."
+    }
+  },
+  {
+    "id": 53,
+    "enunciado": "No Brasil, a Infraestrutura de Chaves Públicas Brasileira (ICP-Brasil) regulamenta a emissão de Certificados Digitais para garantir validade jurídica aos atos eletrônicos. Na hierarquia da ICP-Brasil, qual é o órgão público que desempenha o papel de Autoridade Certificadora Raiz (AC-Raiz), sendo responsável por credenciar e fiscalizar as demais autoridades, mas que NÃO emite certificados diretamente para o cidadão final?",
+    "alternativas": {
+      "a": "Banco Central do Brasil (BACEN).",
+      "b": "Agência Nacional de Telecomunicações (ANATEL).",
+      "c": "Instituto Nacional de Tecnologia da Informação (ITI).",
+      "d": "Polícia Federal (PF).",
+      "e": "Comitê Gestor da Internet no Brasil (CGI.br)."
+    },
+    "resposta_correta": "c",
+    "fundamentacao_correta": "A alternativa correta é a 'C'. Nos termos da Medida Provisória nº 2.200-2/2001, o Instituto Nacional de Tecnologia da Informação (ITI), uma autarquia federal, é a Autoridade Certificadora Raiz (AC-Raiz) da ICP-Brasil. A AC-Raiz assina os certificados das ACs de nível imediatamente subsequente, sendo vedado a ela emitir certificados diretamente para os usuários finais.",
+    "fundamentacao_erradas": {
+      "a": "Incorreta. O BACEN regula o sistema financeiro, não sendo a AC-Raiz da estrutura criptográfica nacional.",
+      "b": "Incorreta. A ANATEL regula o setor de telecomunicações e radiofrequência.",
+      "d": "Incorreta. A Polícia Federal exerce funções de polícia judiciária e administrativa da União, podendo atuar como autoridade de registro ou possuir certificação própria, mas não é a AC-Raiz.",
+      "e": "Incorreta. O CGI.br coordena a atribuição de endereços IP e o registro de domínios '.br' no país."
+    }
+  },
+  {
+    "id": 54,
+    "enunciado": "Ao utilizar um computador compartilhado em uma delegacia, um agente finaliza suas consultas nos navegadores Google Chrome e Microsoft Edge e deseja apagar rapidamente os dados de navegação recentes (histórico, cookies e imagens em cache). Qual atalho de teclado universal abre diretamente a janela 'Remover dados de navegação' (Limpar dados de navegação) nesses navegadores?",
+    "alternativas": {
+      "a": "Ctrl + D",
+      "b": "Ctrl + Shift + Delete",
+      "c": "Ctrl + P",
+      "d": "Ctrl + F",
+      "e": "Alt + Home"
+    },
+    "resposta_correta": "b",
+    "fundamentacao_correta": "A alternativa correta é a 'B'. O atalho 'Ctrl + Shift + Delete' (ou Ctrl + Shift + Del) é o padrão adotado pelos principais navegadores (Chrome, Edge, Firefox, Opera) para abrir diretamente o menu de limpeza de histórico, cache, senhas e cookies.",
+    "fundamentacao_erradas": {
+      "a": "Incorreta. 'Ctrl + D' serve para adicionar a página atual à lista de Favoritos (Bookmarks).",
+      "c": "Incorreta. 'Ctrl + P' abre a janela de impressão da página atual.",
+      "d": "Incorreta. 'Ctrl + F' abre a barra de localização para buscar uma palavra dentro da página aberta.",
+      "e": "Incorreta. 'Alt + Home' redireciona a guia atual para a Página Inicial configurada no navegador."
+    }
+  },
+  {
+    "id": 55,
+    "enunciado": "Um investigador deseja pesquisar no Google menções ao termo 'inquérito' que estejam publicadas exclusivamente dentro do portal oficial do Tribunal de Justiça de Pernambuco (tjpe.jus.br), mas deseja excluir dos resultados qualquer página que mencione a palavra 'arquivado'. Qual sintaxe de busca avançada atende exatamente a esses dois filtros?",
+    "alternativas": {
+      "a": "inquérito site:tjpe.jus.br -arquivado",
+      "b": "inquérito inurl:tjpe.jus.br +arquivado",
+      "c": "inquérito domain:tjpe.jus.br !arquivado",
+      "d": "inquérito link:tjpe.jus.br NOT(arquivado)",
+      "e": "inquérito @tjpe.jus.br /arquivado"
+    },
+    "resposta_correta": "a",
+    "fundamentacao_correta": "A alternativa correta é a 'A'. No Google, o operador 'site:' restringe os resultados apenas ao domínio ou endereço especificado (sem espaço após os dois-pontos), e o sinal de menos '-' colado imediatamente antes de uma palavra (sem espaço entre o traço e a palavra) instrui o buscador a omitir qualquer página que contenha aquele termo.",
+    "fundamentacao_erradas": {
+      "b": "Incorreta. O sinal de '+' não exclui palavras (antigamente forçava a inclusão), e 'inurl:' busca apenas caracteres na URL, não restringindo formalmente ao domínio como o 'site:'.",
+      "c": "Incorreta. O operador 'domain:' não faz parte da sintaxe padrão do Google Search.",
+      "d": "Incorreta. 'link:' era usado para buscar páginas que apontavam para outra URL (hoje depreciado) e 'NOT()' não é a sintaxe padrão de exclusão do Google.",
+      "e": "Incorreta. O símbolo '@' é usado para buscar em redes sociais, e a barra '/' não é operador de exclusão."
+    }
+  },
+  {
+    "id": 56,
+    "enunciado": "Na classificação dos periféricos de um computador, existem dispositivos exclusivamente de entrada (enviam dados do meio externo para a CPU), exclusivamente de saída (exibem dados processados pela CPU para o usuário) e dispositivos mistos (Entrada e Saída). Assinale a alternativa que contém APENAS periféricos mistos (Entrada/Saída):",
+    "alternativas": {
+      "a": "Teclado, Mouse óptico e Scanner.",
+      "b": "Monitor de vídeo convencional, Impressora jato de tinta e Caixa de som.",
+      "c": "Monitor Touchscreen (tela sensível ao toque), Impressora Multifuncional e Placa de Rede.",
+      "d": "Microfone, Webcam e Leitor de código de barras.",
+      "e": "Plotter, Projetor multimídia (Datashow) e Fone de ouvido simples."
+    },
+    "resposta_correta": "c",
+    "fundamentacao_correta": "A alternativa correta é a 'C'. O Monitor Touchscreen exibe imagens (saída) e recebe o toque do dedo como comando (entrada); a Impressora Multifuncional imprime documentos no papel (saída) e digitaliza documentos pelo scanner integrado (entrada); e a Placa de Rede envia e recebe pacotes de dados continuamente (entrada/saída).",
+    "fundamentacao_erradas": {
+      "a": "Incorreta. Teclado, mouse e scanner são periféricos exclusivamente de entrada.",
+      "b": "Incorreta. Monitor convencional, impressora comum e caixa de som são periféricos exclusivamente de saída.",
+      "d": "Incorreta. Microfone, webcam e leitor de código de barras apenas capturam informações externas e as enviam ao PC, sendo exclusivamente de entrada.",
+      "e": "Incorreta. Plotter (impressora de grandes formatos), projetor e fone simples sem microfone são periféricos exclusivamente de saída."
+    }
+  },
+  {
+    "id": 57,
+    "enunciado": "Nos Bancos de Dados Relacionais (como PostgreSQL, MySQL e Oracle), os dados são organizados em tabelas compostas por linhas (tuplas/registros) e colunas (atributos). Quando uma coluna (ou conjunto de colunas) de uma tabela 'A' faz referência direta à Chave Primária (Primary Key) de uma tabela 'B', estabelecendo um vínculo lógico entre elas, essa coluna na tabela 'A' é denominada:",
+    "alternativas": {
+      "a": "Chave Candidata (Candidate Key).",
+      "b": "Chave Estrangeira (Foreign Key).",
+      "c": "Índice Único (Unique Index).",
+      "d": "Gatilho (Trigger).",
+      "e": "Visão Materializada (View)."
+    },
+    "resposta_correta": "b",
+    "fundamentacao_correta": "A alternativa correta é a 'B'. Enquanto a Chave Primária (PK) identifica de forma única cada registro dentro de sua própria tabela, a Chave Estrangeira (FK - Foreign Key) é o atributo que armazena o valor da chave primária de outra tabela, garantindo a integridade referencial e o relacionamento entre as tabelas do banco de dados.",
+    "fundamentacao_erradas": {
+      "a": "Incorreta. Chave Candidata é qualquer atributo que possui potencial para ser escolhido como Chave Primária da própria tabela por não ter valores repetidos.",
+      "c": "Incorreta. Índice Único é uma estrutura para acelerar buscas e impedir valores duplicados em uma coluna, mas não define o relacionamento entre tabelas distintas.",
+      "d": "Incorreta. Trigger (Gatilho) é um bloco de código programado para ser executado automaticamente quando ocorre um evento (INSERT, UPDATE ou DELETE).",
+      "e": "Incorreta. View é uma tabela virtual resultante de uma consulta pré-salva no banco de dados."
+    }
+  },
+  {
+    "id": 58,
+    "enunciado": "O conceito de Big Data é amplamente cobrado em provas de tecnologia e refere-se ao tratamento e análise de conjuntos de dados extremamente complexos que os softwares tradicionais de processamento não conseguem gerir. A literatura clássica define o Big Data por meio dos '5 Vs'. Qual dos 'Vs' abaixo refere-se especificamente à necessidade de lidar com dados de múltiplas naturezas e formatos simultaneamente (dados estruturados em tabelas, semiestruturados em JSON/XML e não estruturados como vídeos, áudios, fotos e postagens em redes sociais)?",
+    "alternativas": {
+      "a": "Volume.",
+      "b": "Velocidade.",
+      "c": "Variedade.",
+      "d": "Veracidade.",
+      "e": "Valor."
+    },
+    "resposta_correta": "c",
+    "fundamentacao_correta": "A alternativa correta é a 'C'. A 'Variedade' (Variety) diz respeito à heterogeneidade das fontes e formatos de dados no Big Data: o sistema precisa processar desde tabelas relacionais rígidas (estruturados) até logs, textos livres, vídeos de câmeras de segurança e áudios (não estruturados).",
+    "fundamentacao_erradas": {
+      "a": "Incorreta. 'Volume' refere-se à quantidade colossal de dados gerados (na casa dos Terabytes, Petabytes ou Exabytes).",
+      "b": "Incorreta. 'Velocidade' refere-se à rapidez com que os dados são gerados e precisam ser processados (muitas vezes em tempo real / streaming).",
+      "d": "Incorreta. 'Veracidade' refere-se ao grau de confiabilidade, precisão e autenticidade dos dados coletados (filtrando ruídos e dados falsos).",
+      "e": "Incorreta. 'Valor' refere-se à utilidade prática e estratégica que a análise daqueles dados traz para a tomada de decisão da organização."
+    }
+  },
+  {
+    "id": 59,
+    "enunciado": "As suítes de escritório Microsoft Office e LibreOffice utilizam diferentes padrões de extensão de arquivo por padrão ao salvar documentos. Assinale a alternativa que apresenta, respectivamente, a extensão padrão de um documento de texto do LibreOffice Writer e a extensão padrão de uma planilha eletrônica do Microsoft Excel (nas versões atuais):",
+    "alternativas": {
+      "a": ".docx e .ods",
+      "b": ".odt e .xlsx",
+      "c": ".rtf e .csv",
+      "d": ".odp e .xls",
+      "e": ".txt e .pptx"
+    },
+    "resposta_correta": "b",
+    "fundamentacao_correta": "A alternativa correta é a 'B'. O LibreOffice utiliza o padrão aberto ODF (OpenDocument Format), onde o editor de textos Writer salva por padrão como '.odt' (OpenDocument Text). Já o Microsoft Office utiliza o padrão OOXML, onde a planilha do Excel salva por padrão como '.xlsx'.",
+    "fundamentacao_erradas": {
+      "a": "Incorreta. As extensões estão invertidas: '.docx' é do MS Word e '.ods' é da planilha LibreOffice Calc.",
+      "c": "Incorreta. '.rtf' é o formato Rich Text Format e '.csv' é um arquivo de texto separado por vírgulas, não sendo os padrões nativos completos dessas ferramentas.",
+      "d": "Incorreta. '.odp' é o formato de apresentações de slides do LibreOffice Impress, e '.xls' era o padrão antigo do Excel (até a versão 2003).",
+      "e": "Incorreta. '.txt' é texto puro sem formatação (Bloco de Notas) e '.pptx' é apresentação do MS PowerPoint."
+    }
+  },
+  {
+    "id": 60,
+    "enunciado": "Em investigações de crimes cibernéticos, é comum descobrir que computadores de cidadãos comuns foram infectados silenciosamente por um malware que permite que um criminoso (chamado de 'pastor' ou botmaster) controle essas máquinas à distância por meio de um servidor de Comando e Controle (C&C). Individualmente, cada computador infectado que obedece às ordens remotas do atacante sem que seu dono perceba é chamado de:",
+    "alternativas": {
+      "a": "Honeypot.",
+      "b": "Firewall Stateful.",
+      "c": "Bot (ou Computador Zumbi).",
+      "d": "Servidor Proxy.",
+      "e": "Keylogger."
+    },
+    "resposta_correta": "c",
+    "fundamentacao_correta": "A alternativa correta é a 'C'. O Bot (diminutivo de robot) é um programa que dispõe de mecanismos de comunicação com o invasor que permitem que ele seja controlado remotamente. O computador infectado por um bot costuma ser chamado de 'Zumbi' (Zombie), pois realiza tarefas maliciosas (como envio de spam e ataques DDoS) sob o comando de um mestre remoto sem a consciência do proprietário. O conjunto de vários zumbis forma uma Botnet.",
+    "fundamentacao_erradas": {
+      "a": "Incorreta. Honeypot ('pote de mel') é uma ferramenta legítima de segurança que simula um sistema vulnerável propositalmente para atrair invasores e estudar suas técnicas de ataque.",
+      "b": "Incorreta. Firewall Stateful é um mecanismo de defesa que filtra pacotes monitorando o estado das conexões ativas.",
+      "d": "Incorreta. Servidor Proxy é um equipamento intermediário de rede utilizado para controle de acesso, filtro de conteúdo e armazenamento em cache.",
+      "e": "Incorreta. Keylogger é um tipo de spyware focado especificamente em registrar as teclas digitadas pelo usuário, não em transformar o PC em um escravo de ataque remoto."
+    }
+  },
+  {
+    "id": 61,
+    "enunciado": "Em uma planilha do Microsoft Excel (ou LibreOffice Calc), a célula A1 armazena a média final de um candidato, cujo valor atual é 6. Na célula B1, foi inserida a seguinte fórmula condicional aninhada: '=SE(A1>=7; \"Aprovado\"; SE(A1>=5; \"Recuperação\"; \"Reprovado\"))'. Qual será o resultado exibido na célula B1?",
+    "alternativas": {
+      "a": "Aprovado",
+      "b": "Recuperação",
+      "c": "Reprovado",
+      "d": "VERDADEIRO",
+      "e": "#VALOR!"
+    },
+    "resposta_correta": "b",
+    "fundamentacao_correta": "A alternativa correta é a 'B'. A função SE avalia primeiramente o teste lógico 'A1>=7'. Como A1 vale 6, o teste é FALSO, fazendo o Excel pular o primeiro resultado ('Aprovado') e avaliar o segundo SE aninhado: 'A1>=5'. Como 6 é maior ou igual a 5, este segundo teste é VERDADEIRO, retornando o texto 'Recuperação'.",
+    "fundamentacao_erradas": {
+      "a": "Incorreta. Para retornar 'Aprovado', o valor de A1 precisaria ser maior ou igual a 7.",
+      "c": "Incorreta. Para retornar 'Reprovado', o valor de A1 precisaria ser estritamente menor que 5.",
+      "d": "Incorreta. A função retorna o valor definido nos argumentos de texto, e não o valor booleano puro do teste lógico.",
+      "e": "Incorreta. A sintaxe da fórmula está perfeitamente construída, não gerando erro de valor."
+    }
+  },
+  {
+    "id": 62,
+    "enunciado": "No Microsoft Excel, um analista possui os valores 15, 42, 8, 90 e 63 distribuídos no intervalo de A1 até A5. Caso ele deseje descobrir qual é o SEGUNDO maior valor desse conjunto de dados, qual fórmula deverá utilizar?",
+    "alternativas": {
+      "a": "=MÁXIMO(A1:A5; 2)",
+      "b": "=MAIOR(A1:A5; 2)",
+      "c": "=SEGUNDO.MAIOR(A1:A5)",
+      "d": "=MENOR(A1:A5; 2)",
+      "e": "=MED(A1:A5)"
+    },
+    "resposta_correta": "b",
+    "fundamentacao_correta": "A alternativa correta é a 'B'. A função MAIOR(matriz; k) retorna o k-ésimo maior valor de um conjunto de dados. Ao informar o argumento '2' após o ponto e vírgula, a função busca o 2º maior número da lista (que, no caso, seria o 63, ficando atrás apenas do 90).",
+    "fundamentacao_erradas": {
+      "a": "Incorreta. A função MÁXIMO retorna apenas o maior valor absoluto de todos (o 1º maior) e não aceita um segundo argumento para indicar posição (se colocado, somaria o número 2 à avaliação como se fosse parte do conjunto).",
+      "c": "Incorreta. A função 'SEGUNDO.MAIOR' não existe na biblioteca do Excel.",
+      "d": "Incorreta. A função MENOR(A1:A5; 2) retornaria o segundo menor valor do intervalo (que seria o 15).",
+      "e": "Incorreta. A função MED retorna a mediana (o valor central de uma distribuição ordenada), que corresponde ao 3º elemento em uma lista de 5 itens."
+    }
+  },
+  {
+    "id": 63,
+    "enunciado": "Durante a elaboração conjunta de uma minuta de portaria no Microsoft Word, o chefe de uma seção deseja que todas as inserções, exclusões e mudanças de formatação feitas pelos revisores fiquem visualmente destacadas no documento (geralmente com sublinhados e textos tachados em cores diferentes), permitindo aceitá-las ou rejeitá-las posteriormente. Para isso, deve-se ativar na guia 'Revisão' o recurso:",
+    "alternativas": {
+      "a": "Mala Direta.",
+      "b": "Controlar Alterações.",
+      "c": "Autocorreção.",
+      "d": "Pincel de Formatação.",
+      "e": "Comparar Índices."
+    },
+    "resposta_correta": "b",
+    "fundamentacao_correta": "A alternativa correta é a 'B'. O recurso 'Controlar Alterações' (atalho clássico Ctrl + Shift + E), localizado na guia Revisão, registra todas as edições feitas no documento por diferentes autores, possibilitando que o responsável revise cada modificação individualmente e decida se deve Aceitar ou Rejeitar a mudança.",
+    "fundamentacao_erradas": {
+      "a": "Incorreta. Mala Direta fica na guia Correspondências e serve para produzir documentos padronizados em massa.",
+      "c": "Incorreta. Autocorreção corrige erros de digitação automaticamente enquanto o usuário escreve, sem manter histórico de revisão colaborativa.",
+      "d": "Incorreta. Pincel de Formatação fica na guia Página Inicial e apenas replica estilos visuais de um texto para outro.",
+      "e": "Incorreta. O recurso 'Comparar Índices' não existe; há o botão 'Comparar', usado para confrontar dois arquivos salvos separadamente."
+    }
+  },
+  {
+    "id": 64,
+    "enunciado": "Para evitar que dados sensíveis de investigações sejam acessados caso um notebook institucional seja furtado ou perdido, o administrador de TI decide criptografar integralmente o disco rígido (SSD) do equipamento utilizando a ferramenta nativa de criptografia de unidade completa presente nas edições Pro e Enterprise do Windows 10 e 11. Essa ferramenta denomina-se:",
+    "alternativas": {
+      "a": "Windows Defender Firewall.",
+      "b": "BitLocker.",
+      "c": "Desfragmentador de Disco.",
+      "d": "Windows Sandbox.",
+      "e": "ReadyBoost."
+    },
+    "resposta_correta": "b",
+    "fundamentacao_correta": "A alternativa correta é a 'B'. O BitLocker é o recurso nativo de criptografia de unidade de disco completa (Full Disk Encryption) do Windows. Ele frequentemente trabalha em conjunto com o chip de segurança física TPM (Trusted Platform Module) da placa-mãe para proteger volumes inteiros (discos fixos ou pen drives via BitLocker To Go) contra acesso físico não autorizado.",
+    "fundamentacao_erradas": {
+      "a": "Incorreta. O Windows Defender Firewall filtra pacotes de tráfego de rede, não criptografando unidades de armazenamento.",
+      "c": "Incorreta. O Desfragmentador reorganiza blocos de arquivos em discos magnéticos (HDs) para otimizar a leitura.",
+      "d": "Incorreta. O Windows Sandbox cria um ambiente de área de trabalho temporário e isolado para testar programas suspeitos com segurança.",
+      "e": "Incorreta. O ReadyBoost permitia usar memória flash (pen drive) como cache auxiliar para melhorar o desempenho de computadores antigos com HDs lentos."
+    }
+  },
+  {
+    "id": 65,
+    "enunciado": "Ao salvar um novo documento no sistema operacional Windows 10 ou 11, o sistema impõe restrições quanto ao uso de determinados caracteres reservados no nome do arquivo. Assinale a alternativa que apresenta um nome de arquivo VÁLIDO e aceito pelo Windows:",
+    "alternativas": {
+      "a": "Relatorio_Policial:2026.docx",
+      "b": "Inquerito_01/2026.pdf",
+      "c": "Depoimento_Testemunha(01)#Final.docx",
+      "d": "Caso_Sigiloso*.xlsx",
+      "e": "Escuta_Telefonica?.mp3"
+    },
+    "resposta_correta": "c",
+    "fundamentacao_correta": "A alternativa correta é a 'C'. No Windows, existem 9 caracteres estritamente proibidos em nomes de arquivos e pastas: barra invertida (\\), barra normal (/), dois-pontos (:), asterisco (*), ponto de interrogação (?), aspas duplas (\"), sinal de menor (<), sinal de maior (>) e barra vertical/pipe (|). Símbolos como underline (_), parênteses (), jogo da velha (#), cifrão ($) e porcentagem (%) são perfeitamente permitidos.",
+    "fundamentacao_erradas": {
+      "a": "Incorreta. Contém dois-pontos (:), caractere reservado para identificar letras de unidades de disco (ex: C:).",
+      "b": "Incorreta. Contém a barra (/), caractere proibido por ser usado como separador de parâmetros e caminhos.",
+      "d": "Incorreta. Contém o asterisco (*), caractere curinga reservado pelo sistema para buscas.",
+      "e": "Incorreta. Contém o ponto de interrogação (?), que também é um caractere curinga reservado para pesquisas."
+    }
+  },
+  {
+    "id": 66,
+    "enunciado": "No terminal de comandos do sistema operacional Linux, o administrador (superusuário 'root') possui privilégios totais sobre o sistema, enquanto contas comuns possuem restrições de segurança. Quando um usuário comum precisa executar um único comando administrativo com privilégios temporários de superusuário (mediante autenticação), qual instrução deve preceder o comando e qual símbolo identifica visualmente o prompt do superusuário root, respectivamente?",
+    "alternativas": {
+      "a": "admin e @",
+      "b": "sudo e #",
+      "c": "chmod e $",
+      "d": "root e %",
+      "e": "exec e &"
+    },
+    "resposta_correta": "b",
+    "fundamentacao_correta": "A alternativa correta é a 'B'. O comando 'sudo' (superuser do) permite que usuários autorizados executem comandos com privilégios de segurança de outro usuário (por padrão, o superusuário root). Além disso, no terminal Linux, o prompt de comando de um usuário comum termina com o símbolo cifrão ($), enquanto o prompt do superusuário root é identificado pelo símbolo sustenido/cerquilha (#).",
+    "fundamentacao_erradas": {
+      "a": "Incorreta. 'admin' não é comando nativo de elevação de privilégio e '@' apenas separa o nome do usuário do nome da máquina no prompt (ex: usuario@servidor).",
+      "c": "Incorreta. 'chmod' altera permissões de arquivos, e o símbolo '$' representa o prompt de um usuário comum sem privilégios administrativos.",
+      "d": "Incorreta. 'root' é o nome da conta do superusuário, não o comando de delegação temporária.",
+      "e": "Incorreta. 'exec' substitui o processo atual do shell e '&' serve para rodar um comando em segundo plano (background)."
+    }
+  },
+  {
+    "id": 67,
+    "enunciado": "Um técnico de redes está diagnosticando a lentidão no acesso a um servidor externo a partir de uma máquina com Windows. Ele deseja não apenas testar se o servidor responde, mas mapear e exibir na tela todos os roteadores intermediários (saltos/hops) pelos quais os pacotes passam desde a sua máquina até o destino final, medindo o tempo de resposta de cada salto. Para isso, ele deve executar no Prompt de Comando a ferramenta:",
+    "alternativas": {
+      "a": "ping",
+      "b": "ipconfig /all",
+      "c": "tracert",
+      "d": "netstat",
+      "e": "nslookup"
+    },
+    "resposta_correta": "c",
+    "fundamentacao_correta": "A alternativa correta é a 'C'. O comando 'tracert' (Trace Route no Windows; 'traceroute' no Linux) rastreia a rota completa que um pacote IP percorre até o destino, listando o endereço IP e o tempo de latência de cada roteador intermediário no caminho.",
+    "fundamentacao_erradas": {
+      "a": "Incorreta. O comando 'ping' testa apenas a conectividade fim-a-fim e o tempo de ida e volta com o destino final, sem listar os roteadores intermediários da rota.",
+      "b": "Incorreta. 'ipconfig /all' exibe as configurações locais das placas de rede da própria máquina (IP, MAC, DHCP, DNS).",
+      "d": "Incorreta. 'netstat' exibe as conexões de rede ativas (portas abertas e conexões TCP/UDP estabelecidas) no próprio computador.",
+      "e": "Incorreta. 'nslookup' é utilizado para consultar servidores DNS e descobrir o endereço IP correspondente a um domínio."
+    }
+  },
+  {
+    "id": 68,
+    "enunciado": "No endereçamento IPv4, existem faixas de endereços reservadas para funções especiais que não são roteáveis na Internet pública. O endereço IP '127.0.0.1' (frequentemente associado ao nome 'localhost') é reservado especificamente para:",
+    "alternativas": {
+      "a": "Representar o Gateway Padrão (roteador de borda) de qualquer rede doméstica.",
+      "b": "Testes de retroalimentação (Loopback), permitindo que a máquina envie pacotes para si mesma a fim de validar o funcionamento da pilha TCP/IP local.",
+      "c": "Enviar mensagens de Broadcast para todos os computadores do planeta simultaneamente.",
+      "d": "Servir como endereço exclusivo dos servidores raiz de DNS da Internet.",
+      "e": "Identificar computadores que estão com o cabo de rede desconectado."
+    },
+    "resposta_correta": "b",
+    "fundamentacao_correta": "A alternativa correta é a 'B'. A faixa 127.0.0.0/8 (sendo o 127.0.0.1 o endereço mais comum) é reservada para o endereço de Loopback (interface local virtual). Qualquer tráfego enviado para 127.0.0.1 retorna imediatamente para o próprio computador sem sair pela placa de rede física, sendo usado para testar a pilha de protocolos TCP/IP ou acessar serviços rodando na própria máquina.",
+    "fundamentacao_erradas": {
+      "a": "Incorreta. Gateways domésticos geralmente utilizam endereços de faixas privadas, como 192.168.0.1 ou 10.0.0.1.",
+      "c": "Incorreta. O endereço de broadcast limitado local é o 255.255.255.255, e não existe broadcast global para toda a Internet.",
+      "d": "Incorreta. Servidores DNS públicos possuem IPs públicos roteáveis (como 8.8.8.8 ou 1.1.1.1).",
+      "e": "Incorreta. Quando uma máquina não encontra servidor DHCP na rede, o Windows atribui um endereço APIPA na faixa 169.254.x.x."
+    }
+  },
+  {
+    "id": 69,
+    "enunciado": "A segurança das redes sem fio (Wi-Fi / padrão IEEE 802.11) evoluiu significativamente ao longo dos anos para corrigir vulnerabilidades de interceptação. Entre os protocolos de segurança e criptografia para redes Wi-Fi listados abaixo, qual representa o padrão MAIS MODERNO e seguro atualmente, trazendo proteção reforçada contra ataques de dicionário offline (via protocolo SAE) e criptografia individualizada em redes abertas?",
+    "alternativas": {
+      "a": "WEP (Wired Equivalent Privacy).",
+      "b": "WPA (Wi-Fi Protected Access).",
+      "c": "WPA2.",
+      "d": "WPA3.",
+      "e": "WPS (Wi-Fi Protected Setup)."
+    },
+    "resposta_correta": "d",
+    "fundamentacao_correta": "A alternativa correta é a 'D'. O WPA3 é a geração mais recente de segurança certificada pela Wi-Fi Alliance (sucessor do WPA2). Ele substitui o antigo handshake PSK pelo protocolo SAE (Simultaneous Authentication of Equals), mitigando ataques de força bruta/dicionário offline, além de exigir Quadros de Gerenciamento Protegidos (PMF).",
+    "fundamentacao_erradas": {
+      "a": "Incorreta. O WEP foi o primeiro protocolo de segurança Wi-Fi; hoje é considerado totalmente obsoleto e inseguro, podendo ser quebrado em poucos minutos.",
+      "b": "Incorreta. O WPA (primeira versão, baseado em TKIP) foi uma solução intermediária provisória lançada após as falhas do WEP e já está defasado.",
+      "c": "Incorreta. Embora o WPA2 (baseado em criptografia AES) ainda seja amplamente utilizado e seguro, ele antecede o WPA3 e é vulnerável a ataques específicos como o KRACK e captura de handshake para força bruta offline.",
+      "e": "Incorreta. O WPS não é um protocolo de criptografia, mas um recurso de configuração rápida (via botão ou PIN de 8 dígitos) que, inclusive, possui falhas graves conhecidas de segurança."
+    }
+  },
+  {
+    "id": 70,
+    "enunciado": "Enquanto o Phishing tradicional consiste no disparo massivo e genérico de mensagens fraudulentas para milhares de usuários aleatórios, existem variações altamente personalizadas. Quando os criminosos realizam um levantamento prévio detalhado sobre um alvo específico (como o diretor financeiro de uma estatal ou um delegado titular) e enviam uma mensagem fraudulenta sob medida contendo dados reais do seu contexto profissional, o ataque passa a ser classificado tecnicamente como:",
+    "alternativas": {
+      "a": "Defacement.",
+      "b": "Spear Phishing (ou Whaling, quando focado na alta cúpula executiva).",
+      "c": "Smishing Genérico.",
+      "d": "Carding.",
+      "e": "Spoofing de MAC."
+    },
+    "resposta_correta": "b",
+    "fundamentacao_correta": "A alternativa correta é a 'B'. O Spear Phishing ('pesca com arpão') é um ataque de phishing direcionado a um indivíduo, departamento ou organização específica, utilizando informações personalizadas coletadas previamente sobre a vítima para aumentar a credibilidade da armadilha. Quando esse alvo específico é um executivo de alto escalão (CEO, diretor, alta autoridade), recebe o nome específico de Whaling ('caça às baleias').",
+    "fundamentacao_erradas": {
+      "a": "Incorreta. Defacement é a alteração visual da página inicial de um site por invasores.",
+      "c": "Incorreta. Smishing refere-se ao meio de envio do golpe (via mensagens SMS), não definindo a natureza de alta personalização contra alvos de alto escalão.",
+      "d": "Incorreta. Carding é a prática criminosa de testar e utilizar dados de cartões de crédito clonados ou roubados em compras online.",
+      "e": "Incorreta. Spoofing de MAC é a alteração do endereço físico da placa de rede do computador."
+    }
+  },
+  {
+    "id": 71,
+    "enunciado": "A criptografia moderna divide-se em dois grandes paradigmas: Simétrica e Assimétrica. Assinale a alternativa que apresenta uma característica exclusiva da Criptografia Simétrica (como o algoritmo AES):",
+    "alternativas": {
+      "a": "Utiliza um par de chaves matematicamente vinculadas: uma chave pública divulgada abertamente e uma chave privada mantida em segredo.",
+      "b": "Garante nativamente o princípio do Não-Repúdio (Irretratabilidade) em documentos públicos sem necessidade de terceiros.",
+      "c": "Utiliza exatamente a mesma chave secreta tanto para cifrar (criptografar) quanto para decifrar (descriptografar) a informação, possuindo processamento muito mais rápido que a criptografia assimétrica.",
+      "d": "É um processo unidirecional (irreversível), ou seja, uma vez criptografado o arquivo, é matematicamente impossível recuperar o texto original.",
+      "e": "Dispensa qualquer cuidado no compartilhamento da chave, pois a chave de descriptografia pode ser publicada em redes sociais sem risco ao sigilo."
+    },
+    "resposta_correta": "c",
+    "fundamentacao_correta": "A alternativa correta é a 'C'. Na criptografia simétrica (ou de chave secreta/única, exemplificada pelos algoritmos AES, DES, 3DES e RC4), a mesma chave que tranca a mensagem é usada para destrancá-la. Por exigir cálculos matemáticos menos pesados que a assimétrica, ela é extremamente rápida e ideal para criptografar grandes volumes de dados (como discos inteiros e tráfego de VPN).",
+    "fundamentacao_erradas": {
+      "a": "Incorreta. O uso de chave pública e chave privada é a definição da criptografia Assimétrica (ex: RSA).",
+      "b": "Incorreta. Como remetente e destinatário possuem exatamente a mesma chave na criptografia simétrica, um pode alegar que foi o outro quem gerou a mensagem, não garantindo o não-repúdio direto como faz a assinatura digital assimétrica.",
+      "d": "Incorreta. O processo unidirecional e irreversível é a Função de Hash, e não a criptografia (que precisa ser reversível mediante o uso da chave).",
+      "e": "Incorreta. O maior desafio da criptografia simétrica é justamente o 'problema da distribuição de chaves': a chave única precisa ser compartilhada por um canal seguro em absoluto sigilo."
+    }
+  },
+  {
+    "id": 72,
+    "enunciado": "Durante a apreensão de um arquivo digital em uma operação policial, o perito criminal submete o documento ao algoritmo matemático SHA-256 para gerar uma sequência alfanumérica única de tamanho fixo, que consta no laudo pericial como a 'impressão digital' daquele arquivo. Se um único caractere ou bit do documento original for modificado posteriormente, o valor gerado pelo SHA-256 mudará completamente. Essa técnica baseia-se no conceito de:",
+    "alternativas": {
+      "a": "Criptografia de Chave Pública.",
+      "b": "Esteganografia.",
+      "c": "Função de Hash Criptográfico (Resumo Criptográfico).",
+      "d": "Tunelamento SSH.",
+      "e": "Certificado de Atributo."
+    },
+    "resposta_correta": "c",
+    "fundamentacao_correta": "A alternativa correta é a 'C'. As Funções de Hash (como SHA-256, SHA-512 e o antigo MD5) são algoritmos matemáticos unidirecionais que transformam um conjunto de dados de qualquer tamanho em uma sequência de bits de tamanho fixo (resumo ou digest). Elas são fundamentais na computação forense para comprovar a Integridade da prova digital (cadeia de custódia), pois qualquer alteração mínima nos dados originais produz um hash totalmente diferente.",
+    "fundamentacao_erradas": {
+      "a": "Incorreta. Criptografia de chave pública é reversível e serve para cifrar dados ou assinar chaves, não sendo o algoritmo gerador do resumo em si.",
+      "b": "Incorreta. Esteganografia é a técnica de ocultar a existência de uma mensagem secreta dentro de outro arquivo (como esconder um texto dentro dos pixels de uma imagem).",
+      "d": "Incorreta. Tunelamento SSH é um método de comunicação segura em rede.",
+      "e": "Incorreta. Certificado de Atributo é um documento digital que define privilégios e autorizações de um titular."
+    }
+  },
+  {
+    "id": 73,
+    "enunciado": "Os softwares antivírus tradicionais identificam ameaças comparando os arquivos do computador com um banco de dados de 'assinaturas' (sequências conhecidas de código malicioso). Para tentar burlar essa detecção por assinatura, existe uma categoria avançada de vírus que utiliza um motor de mutação para alterar sua própria estrutura de código (criptografando seu corpo de maneira diferente) a cada nova infecção, embora sua função maliciosa permaneça a mesma. Trata-se do:",
+    "alternativas": {
+      "a": "Vírus de Boot.",
+      "b": "Vírus de Macro.",
+      "c": "Vírus Polimórfico.",
+      "d": "Time Bomb (Bomba Relógio).",
+      "e": "Hoax."
+    },
+    "resposta_correta": "c",
+    "fundamentacao_correta": "A alternativa correta é a 'C'. O Vírus Polimórfico ('muitas formas') modifica sua aparência/assinatura binária a cada vez que infecta um novo arquivo, utilizando diferentes chaves ou rotinas de criptografia para dificultar que os antivírus baseados apenas em assinaturas estáticas o reconheçam.",
+    "fundamentacao_erradas": {
+      "a": "Incorreta. O Vírus de Boot caracteriza-se pelo local onde ataca (setor de inicialização do disco), e não pela mutação do seu código.",
+      "b": "Incorreta. O Vírus de Macro é escrito em linguagens de script de programas de escritório (como VBA no Word/Excel).",
+      "d": "Incorreta. Time Bomb define a condição de ativação baseada em data/hora, não o mecanismo de mutação de assinatura.",
+      "e": "Incorreta. Hoax é apenas uma notícia falsa ou boato corrente na rede, não sendo um código executável."
+    }
+  },
+  {
+    "id": 74,
+    "enunciado": "Ao pressionar o botão de ligar (Power) de um computador, antes mesmo de o sistema operacional (Windows ou Linux) começar a ser carregado a partir do SSD, um firmware gravado em memória não volátil na placa-mãe assume o controle inicial. A primeira rotina executada por esse firmware — responsável por verificar se os componentes vitais de hardware (como memória RAM, processador e teclado) estão presentes e funcionando corretamente — é denominada:",
+    "alternativas": {
+      "a": "Swap.",
+      "b": "POST (Power-On Self-Test).",
+      "c": "Spooling.",
+      "d": "Overclocking.",
+      "e": "Paginação."
+    },
+    "resposta_correta": "b",
+    "fundamentacao_correta": "A alternativa correta é a 'B'. O POST (Power-On Self-Test, ou Autoteste de Inicialização) é a rotina de diagnóstico executada pelo firmware da placa-mãe (BIOS ou UEFI) imediatamente após o computador ser ligado. Se o POST detectar uma falha crítica (como ausência de memória RAM), ele interrompe o boot e emite alertas sonoros (bipes) ou códigos visuais de erro.",
+    "fundamentacao_erradas": {
+      "a": "Incorreta. Swap é a área de troca no disco usada pelo sistema operacional como memória virtual.",
+      "c": "Incorreta. Spooling é o gerenciamento de fila de tarefas em um buffer (muito comum na fila de documentos enviados para a impressora).",
+      "d": "Incorreta. Overclocking é a prática de forçar um componente (como a CPU) a operar em uma frequência (clock) superior à especificada pelo fabricante.",
+      "e": "Incorreta. Paginação é a técnica de gerência de memória usada pelo sistema operacional para dividir a memória virtual em blocos chamados páginas."
+    }
+  },
+  {
+    "id": 75,
+    "enunciado": "Em um portal web mal programado de uma instituição, o formulário de login não valida nem filtra os caracteres digitados pelo usuário antes de enviá-los ao banco de dados. Aproveitando-se dessa falha, um invasor digita no campo de usuário a expressão `' OR '1'='1` e consegue acessar o sistema administrativo sem saber a senha, além de conseguir extrair a tabela inteira de CPFs cadastrados. Esse ataque clássico contra aplicações web é conhecido como:",
+    "alternativas": {
+      "a": "SQL Injection (Injeção de SQL).",
+      "b": "DDoS (Negação de Serviço Distribuída).",
+      "c": "Sniffing de Rede.",
+      "d": "Defacement Simples.",
+      "e": "Ransomware de Disco."
+    },
+    "resposta_correta": "a",
+    "fundamentacao_correta": "A alternativa correta é a 'A'. O SQL Injection ocorre quando uma aplicação insere dados fornecidos pelo usuário diretamente em uma instrução de banco de dados (SQL) sem a devida sanitização ou parametrização. Ao injetar trechos como `' OR '1'='1`, o atacante altera a lógica da consulta SQL para que ela seja sempre verdadeira, burlando logins ou extraindo/apagando tabelas inteiras do banco.",
+    "fundamentacao_erradas": {
+      "b": "Incorreta. DDoS visa derrubar um servidor por sobrecarga de tráfego, e não manipular consultas lógicas ao banco de dados.",
+      "c": "Incorreta. Sniffing é a captura passiva de pacotes que trafegam na rede local.",
+      "d": "Incorreta. Defacement é apenas a pichação virtual da página HTML, não descrevendo a técnica de manipulação da linguagem de consulta do banco de dados.",
+      "e": "Incorreta. Ransomware é o malware que criptografa arquivos locais ou de rede para exigir pagamento de resgate."
+    }
+  },
+  {
+    "id": 76,
+    "enunciado": "A linguagem SQL (Structured Query Language), utilizada universalmente em Bancos de Dados Relacionais, é dividida em subconjuntos de acordo com a finalidade de seus comandos (DDL, DML, DCL, TCL). Assinale a alternativa que contém APENAS comandos pertencentes ao subconjunto DML (Data Manipulation Language - Linguagem de Manipulação de Dados), usados para consultar, inserir, alterar e apagar registros dentro das tabelas:",
+    "alternativas": {
+      "a": "CREATE, ALTER e DROP.",
+      "b": "GRANT e REVOKE.",
+      "c": "COMMIT, ROLLBACK e SAVEPOINT.",
+      "d": "SELECT, INSERT, UPDATE e DELETE.",
+      "e": "PRIMARY KEY, FOREIGN KEY e INDEX."
+    },
+    "resposta_correta": "d",
+    "fundamentacao_correta": "A alternativa correta é a 'D'. Os comandos DML (Linguagem de Manipulação de Dados) atuam diretamente sobre os registros (linhas/dados) armazenados nas tabelas: INSERT (insere novos registros), UPDATE (atualiza valores de registros existentes), DELETE (remove registros) e SELECT (consulta registros — Nota: algumas bancas classificam o SELECT isoladamente como DQL, mas em questões que o agrupam nas divisões clássicas ao lado de INSERT/UPDATE/DELETE, ele integra a DML).",
+    "fundamentacao_erradas": {
+      "a": "Incorreta. CREATE, ALTER e DROP pertencem à DDL (Data Definition Language), pois criam, alteram ou destroem a estrutura das tabelas em si, e não os registros.",
+      "b": "Incorreta. GRANT e REVOKE pertencem à DCL (Data Control Language), usados para conceder ou revogar permissões de acesso de usuários.",
+      "c": "Incorreta. COMMIT, ROLLBACK e SAVEPOINT pertencem à TCL/DTL (Transaction Control Language), usados para gerenciar transações.",
+      "e": "Incorreta. São restrições (constraints) e objetos estruturais definidos via DDL, não comandos de manipulação de registros."
+    }
+  },
+  {
+    "id": 77,
+    "enunciado": "Na área de Inteligência de Negócios (Business Intelligence) e Análise de Dados para Segurança Pública, as instituições costumam manter um grande repositório centralizado que consolida dados históricos provenientes de diversas fontes operacionais ao longo de anos, estruturado especificamente para apoiar consultas analíticas complexas (OLAP) e a tomada de decisão estratégica, sem que esses dados sofram exclusões rotineiras. Segundo a definição clássica de Bill Inmon, esse repositório orientado por assunto, integrado, variante no tempo e não volátil é o:",
+    "alternativas": {
+      "a": "Sistema Transacional OLTP.",
+      "b": "Data Warehouse.",
+      "c": "Cookie de Sessão.",
+      "d": "Memória Cache L1.",
+      "e": "Servidor DHCP."
+    },
+    "resposta_correta": "b",
+    "fundamentacao_correta": "A alternativa correta é a 'B'. O Data Warehouse (Armazém de Dados) é o banco de dados corporativo voltado para análise e suporte à decisão (processamento analítico OLAP). Suas quatro propriedades fundamentais cobradas em provas são: Orientado por assunto (focado em temas como 'criminalidade', 'viaturas'), Integrado (padroniza dados de sistemas diferentes), Variante no tempo (mantém histórico de longo prazo, de 5 a 10 anos ou mais) e Não volátil (os dados entram para leitura e análise, não sofrendo atualizações ou deleções transacionais do dia a dia).",
+    "fundamentacao_erradas": {
+      "a": "Incorreta. Sistemas OLTP (Online Transaction Processing) são os bancos operacionais do dia a dia (ex: sistema que registra um BO na hora), sendo altamente voláteis e focados em operações rápidas de inserção e edição.",
+      "c": "Incorreta. Cookie é apenas um pequeno arquivo de texto salvo no navegador web.",
+      "d": "Incorreta. Cache L1 é memória de hardware interna do processador.",
+      "e": "Incorreta. Servidor DHCP distribui endereços IP automaticamente na rede local."
+    }
+  },
+  {
+    "id": 78,
+    "enunciado": "No vocabulário de Segurança Cibernética, ocorre situações críticas em que criminosos ou grupos de espionagem descobrem uma falha grave em um sistema operacional ou navegador e passam a explorá-la ativamente antes mesmo que o fabricante do software tome conhecimento da existência desse defeito — ou seja, o desenvolvedor teve 'zero dias' de prazo para criar e disponibilizar uma atualização de correção (patch). Esse tipo de ameaça é mundialmente conhecido como:",
+    "alternativas": {
+      "a": "Ataque de Dia Zero (Zero-Day Exploit / Vulnerability).",
+      "b": "Falso Positivo de Antivírus.",
+      "c": "Engenharia Reversa Legal.",
+      "d": "Teste de Intrusão Autorizado (Pentest).",
+      "e": "Restauração de Ponto de Sistema."
+    },
+    "resposta_correta": "a",
+    "fundamentacao_correta": "A alternativa correta é a 'A'. Uma vulnerabilidade ou ataque Zero-Day (Dia Zero) refere-se a uma falha de segurança de software recém-descoberta que ainda não é conhecida pelo fabricante ou para a qual ainda não existe correção (patch) oficial disponível. São ataques altamente perigosos porque as defesas baseadas em assinaturas conhecidas ainda não possuem vacina contra eles.",
+    "fundamentacao_erradas": {
+      "b": "Incorreta. Falso positivo ocorre quando o antivírus classifica erroneamente um arquivo legítimo e inofensivo como sendo um vírus.",
+      "c": "Incorreta. Engenharia reversa é o processo de desmontar um software ou equipamento para entender seu funcionamento interno.",
+      "d": "Incorreta. Pentest é um teste de invasão contratado e autorizado pela própria empresa para encontrar falhas preventivamente e corrigi-las.",
+      "e": "Incorreta. Restauração do Sistema é uma ferramenta do Windows para reverter configurações do sistema operacional a um estado anterior."
+    }
+  },
+  {
+    "id": 79,
+    "enunciado": "Golpistas frequentemente utilizam a técnica de 'E-mail Spoofing' para falsificar o cabeçalho de uma mensagem eletrônica, fazendo parecer ao destinatário que o e-mail foi enviado por um domínio oficial do governo (ex: `@policia.pe.gov.br`), quando na verdade partiu de um servidor clandestino. Para combater essa fraude, os administradores de rede configuram registros de segurança no servidor DNS do domínio oficial, permitindo que os servidores de destino verifiquem quais IPs têm permissão para enviar e-mails em nome daquele órgão e validem assinaturas criptográficas da mensagem. Assinale a alternativa que apresenta os três protocolos/padrões mundialmente utilizados em conjunto para autenticar e-mails e evitar o Spoofing:",
+    "alternativas": {
+      "a": "POP3, IMAP e SMTP.",
+      "b": "SPF, DKIM e DMARC.",
+      "c": "HTML, CSS e JavaScript.",
+      "d": "FAT32, NTFS e exFAT.",
+      "e": "VGA, HDMI e DisplayPort."
+    },
+    "resposta_correta": "b",
+    "fundamentacao_correta": "A alternativa correta é a 'B'. A tríade de proteção e autenticação de e-mail contra falsificação de remetente (Spoofing) e Phishing é composta por: SPF (Sender Policy Framework — lista no DNS quais endereços IP estão autorizados a enviar e-mails por aquele domínio), DKIM (DomainKeys Identified Mail — adiciona uma assinatura criptográfica ao cabeçalho do e-mail) e DMARC (Domain-based Message Authentication, Reporting, and Conformance — define a política do que o servidor destinatário deve fazer caso o e-mail falhe nas verificações SPF e DKIM, como rejeitar ou mandar para o Spam).",
+    "fundamentacao_erradas": {
+      "a": "Incorreta. POP3, IMAP e SMTP são os protocolos básicos de transporte e recebimento de e-mails, sendo justamente o protocolo SMTP puro vulnerável ao spoofing se não for acompanhado de SPF, DKIM e DMARC.",
+      "c": "Incorreta. HTML, CSS e JavaScript são tecnologias de estruturação, estilo e programação de páginas Web.",
+      "d": "Incorreta. FAT32, NTFS e exFAT são sistemas de arquivos para formatação de discos e pen drives.",
+      "e": "Incorreta. VGA, HDMI e DisplayPort são padrões de cabos e conectores de vídeo."
+    }
+  },
+  {
+    "id": 80,
+    "enunciado": "Nas investigações policiais envolvendo crimes na Internet, é fundamental distinguir corretamente as camadas da rede (Surface Web, Deep Web e Dark Web). A respeito da diferença conceitual e técnica entre a Deep Web (Web Profunda) e a Dark Web (Web Obscura), assinale a alternativa CORRETA:",
+    "alternativas": {
+      "a": "A Deep Web é totalmente ilegal e só pode ser acessada pelo navegador Tor, enquanto a Dark Web compreende os sites indexados pelo Google.",
+      "b": "A Deep Web compreende todo conteúdo legítimo ou privado que simplesmente não é indexado pelos motores de busca tradicionais (como caixas de entrada de e-mail, extratos bancários, sistemas internos de tribunais e bancos de dados acadêmicos), enquanto a Dark Web é uma pequena fração dentro da Deep Web composta por redes sobrepostas criptografadas que exigem softwares e protocolos específicos para acesso anônimo (como a rede Tor e domínios .onion).",
+      "c": "Qualquer site que utilize o protocolo seguro HTTPS faz parte exclusivamente da Dark Web.",
+      "d": "A Surface Web (Web de Superfície) representa cerca de 99% de todos os dados existentes na Internet mundial, restando apenas 1% para a Deep Web.",
+      "e": "Para acessar o webmail corporativo ou o Internet Banking de um banco comercial, o usuário é obrigado a desativar o protocolo TCP/IP e entrar na Dark Web."
+    },
+    "resposta_correta": "b",
+    "fundamentacao_correta": "A alternativa correta é a 'B'. A Deep Web (Web Profunda ou Invisível) refere-se a qualquer página ou banco de dados online que não está indexado por mecanismos de busca convencionais (Google, Bing) por exigir login/senha, pagamento ou bloqueio de indexação — o que inclui a imensa maioria dos dados da internet, como Intranets policiais, processos em segredo de justiça, webmails e contas bancárias. Já a Dark Web é uma pequena subcamada intencionalmente oculta que utiliza redes de anonimato (como Tor, I2P ou Freenet), onde servidores e usuários têm seus IPs mascarados, sendo frequentemente explorada para mercados ilícitos, mas também usada por jornalistas e ativistas.",
+    "fundamentacao_erradas": {
+      "a": "Incorreta. A Deep Web é majoritariamente composta por sistemas perfeitamente legais do nosso cotidiano (bancos, e-mails, sistemas governamentais) e é acessada por navegadores comuns.",
+      "c": "Incorreta. O protocolo HTTPS é o padrão de segurança de quase toda a Surface Web e Deep Web atual, não transformando um site comum em parte da Dark Web.",
+      "d": "Incorreta. A proporção é exatamente o inverso: a Surface Web (sites públicos indexados pelo Google) representa apenas uma pequena ponta do iceberg (estimada entre 4% e 10%), enquanto a Deep Web concentra mais de 90% dos dados da rede.",
+      "e": "Incorreta. Webmails e bancos operam sobre a pilha TCP/IP normal e são acessados por navegadores padrão (Chrome, Edge, Firefox), fazendo parte da Deep Web apenas por estarem protegidos por autenticação de login e senha."
+    }
+  },
+  {
+    "id": 81,
+    "enunciado": "Em uma planilha do Microsoft Excel (versões recentes) ou LibreOffice Calc, a função moderna introduzida para substituir as limitações tradicionais do PROCV (permitindo buscar valores em qualquer direção, seja para a esquerda ou para a direita, e retornando correspondências exatas por padrão) denomina-se:",
+    "alternativas": {
+      "a": "PROCH",
+      "b": "PROCX (XLOOKUP)",
+      "c": "PROCV_AVANCADO",
+      "d": "BUSCARV",
+      "e": "PROCURAR_DIREITA"
+    },
+    "resposta_correta": "b",
+    "fundamentacao_correta": "A alternativa correta é a 'B'. A função PROCX (XLOOKUP) veio para substituir o clássico PROCV e o PROCH. Ela traz como grandes vantagens a capacidade de buscar valores em qualquer direção (à esquerda ou à direita da coluna de referência), busca exata por padrão e suporte a correspondências aproximadas e curingas de forma muito mais simples e robusta.",
+    "fundamentacao_erradas": {
+      "a": "Incorreta. O PROCH realiza buscas na horizontal (em linhas), e não substitui o PROCV para buscas verticais em colunas arbitrárias.",
+      "c": "Incorreta. 'PROCV_AVANCADO' não é uma função nativa existente no Excel.",
+      "d": "Incorreta. 'BUSCARV' é a tradução literal usada em algumas versões antigas ou em português de Portugal para o PROCV tradicional.",
+      "e": "Incorreta. 'PROCURAR_DIREITA' não existe; o PROCV original é que possui a limitação clássica de buscar apenas da esquerda para a direita."
+    }
+  },
+  {
+    "id": 82,
+    "enunciado": "No sistema operacional Windows 10 e 11, o recurso de 'Restauração do Sistema' cria pontos de recuperação automáticos antes de grandes alterações (como instalações de drivers ou atualizações). Caso o computador apresente instabilidade após uma alteração, a execução da Restauração do Sistema:",
+    "alternativas": {
+      "a": "Apaga permanentemente todos os arquivos pessoais, fotos e vídeos salvos na pasta Documentos e Área de Trabalho do usuário.",
+      "b": "Reverte arquivos de sistema, registros do Windows, aplicativos instalados e configurações para o estado em que se encontravam na data do ponto de restauração escolhido, sem afetar dados pessoais de arquivos salvos.",
+      "c": "Formata fisicamente o disco rígido e reinstala o sistema operacional do zero.",
+      "d": "Remove apenas os vírus e malwares detectados pelo antivírus.",
+      "e": "Modifica a senha de administrador da rede corporativa."
+    },
+    "resposta_correta": "b",
+    "fundamentacao_correta": "A alternativa correta é a 'B'. A Restauração do Sistema do Windows atua alterando arquivos do sistema operacional, chaves do Registro, aplicativos e drivers instalados, revertendo-os para um ponto anterior no tempo. Ela é expressamente projetada para não afetar arquivos pessoais do usuário (como textos, planilhas, fotos e músicas salvos nas pastas do perfil).",
+    "fundamentacao_erradas": {
+      "a": "Incorreta. A ferramenta não apaga dados pessoais de arquivos de usuário; essa é uma característica de opções de recuperação como 'Restaurar o PC' (removendo tudo).",
+      "c": "Incorreta. A restauração não formata discos nem reinstala o SO do zero.",
+      "d": "Incorreta. A restauração não é um antivírus e não remove malwares especificamente.",
+      "e": "Incorreta. Senhas de rede ou de contas de usuário não são redefinidas pela Restauração do Sistema."
+    }
+  },
+  {
+    "id": 83,
+    "enunciado": "Um tipo sofisticado de ataque cibernético ocorre quando criminosos comprometem sites legítimos que são frequentemente visitados pelos funcionários de um órgão público-alvo (como portais de notícias jurídicas ou sindicatos) e inserem neles códigos maliciosos para infectar automaticamente os visitantes que navegam por essas páginas. Esse método de ataque de engenharia social voltado para o ambiente web é conhecido como:",
+    "alternativas": {
+      "a": "Ataque de Poço de Rega (Watering Hole Attack).",
+      "b": "Phishing por SMS (Smishing).",
+      "c": "Ataque de Força Bruta de Senha.",
+      "d": "Spoofing de Endereço IP.",
+      "e": "Ataque de negação de serviço (DoS)."
+    },
+    "resposta_correta": "a",
+    "fundamentacao_correta": "A alternativa correta é a 'A'. O Watering Hole (Ataque do Poço de Rega) baseia-se na estratégia predatória da natureza: os criminosos estudam os hábitos do grupo visado para descobrir quais sites eles costumam acessar (o 'poço de água') e comprometem esses locais para infectar os alvos quando estes aparecem para navegar.",
+    "fundamentacao_erradas": {
+      "b": "Incorreta. Smishing é o phishing executado por meio de mensagens SMS em celulares.",
+      "c": "Incorreta. Força bruta é a tentativa sistemática e exaustiva de adivinhar senhas por tentativas mecânicas.",
+      "d": "Incorreta. IP Spoofing é a falsificação de endereços de rede na camada IP.",
+      "e": "Incorreta. DoS visa esgotar a disponibilidade de servidores por sobrecarga de tráfego."
+    }
+  },
+  {
+    "id": 84,
+    "enunciado": "No modelo de referência OSI, a camada que se comunica diretamente com o meio físico de transmissão (cabos de par trançado, fibra óptica ou ondas de rádio), transformando os quadros lógicos em sinais elétricos, ópticos ou eletromagnéticos para circulação na rede, é a camada de:",
+    "alternativas": {
+      "a": "Enlace de Dados (Data Link).",
+      "b": "Rede (Network).",
+      "c": "Física (Physical).",
+      "d": "Transporte.",
+      "e": "Sessão."
+    },
+    "resposta_correta": "c",
+    "fundamentacao_correta": "A alternativa correta é a 'C'. A Camada Física (Layer 1) é a camada mais baixa do modelo OSI. Ela lida com a transmissão de bits brutos através de um meio físico, especificando voltagens, pinagens de cabos, taxas de transferência e conversão dos dados binários em sinais físicos reais.",
+    "fundamentacao_erradas": {
+      "a": "Incorreta. A camada de Enlace (Camada 2) cuida do endereçamento físico (MAC) e enquadramento, logo acima da física.",
+      "b": "Incorreta. A camada de Rede (Camada 3) gerencia o endereçamento lógico IP e o roteamento.",
+      "d": "Incorreta. A camada de Transporte (Camada 4) cuida da entrega fim-a-fim, portas e confiabilidade (TCP/UDP).",
+      "e": "Incorreta. A camada de Sessão gerencia o estabelecimento e encerramento de conexões lógicas entre aplicações."
+    }
+  },
+  {
+    "id": 85,
+    "enunciado": "No sistema operacional Linux, um administrador aplica o comando 'chmod 750 relatorio.sh'. Analisando a notação octal de permissões, quais são os privilégios concedidos, respectivamente, ao Dono (User), ao Grupo (Group) e aos Outros (Others)?",
+    "alternativas": {
+      "a": "Dono: Leitura, Escrita e Execução; Grupo: Apenas Leitura e Execução; Outros: Nenhum acesso.",
+      "b": "Dono: Apenas Leitura; Grupo: Apenas Escrita; Outros: Execução total.",
+      "c": "Dono: Nenhum acesso; Grupo: Leitura e Escrita; Outros: Leitura, Escrita e Execução.",
+      "d": "Dono: Leitura e Escrita; Grupo: Apenas Execução; Outros: Apenas Leitura.",
+      "e": "Dono: Apenas Execução; Grupo: Apenas Leitura; Outros: Apenas Escrita."
+    },
+    "resposta_correta": "a",
+    "fundamentacao_correta": "A alternativa correta é a 'A'. Na notação octal, cada dígito representa a soma dos bits de permissão (Leitura=4, Escrita=2, Execução=1). O primeiro dígito (7 = 4+2+1) concede permissão total ao Dono; o segundo dígito (5 = 4+1) concede Leitura e Execução ao Grupo; e o terceiro dígito (0) nega qualquer acesso aos Outros.",
+    "fundamentacao_erradas": {
+      "b": "Incorreta. Os valores decimais não correspondem à soma matemática dos bits 7, 5 e 0.",
+      "c": "Incorreta. Inverteu completamente a ordem de avaliação das permissões.",
+      "d": "Incorreta. O valor 7 não representa apenas Leitura e Escrita, e sim a soma de todas as três permissões.",
+      "e": "Incorreta. Atribuições incorretas para a matriz de conversão octal padrão do chmod."
+    }
+  },
+  {
+    "id": 86,
+    "enunciado": "Na evolução do hardware de computadores, a tecnologia de armazenamento secundário conhecida como SSD NVMe (Non-Volatile Memory Express), conectada diretamente através de slots PCI Express (como o formato M.2), apresenta uma vantagem de desempenho colossal em comparação aos antigos SSDs baseados no protocolo SATA. Essa superioridade técnica decorre principalmente do fato de que os SSDs NVMe:",
+    "alternativas": {
+      "a": "Utilizam fitas magnéticas rotativas que dispensam eletricidade para manter os dados salvos.",
+      "b": "Operam diretamente no barramento PCIe de alta velocidade com paralelismo avançado, eliminando os gargalos do antigo protocolo AHCI/SATA voltado para discos mecânicos.",
+      "c": "São memórias voláteis do tipo SRAM idênticas à memória Cache da CPU.",
+      "d": "Funcionam exclusivamente conectados à porta USB 1.1 da placa-mãe.",
+      "e": "Exigem conexões de cabos paralelos de 80 vias idênticos aos antigos discos IDE."
+    },
+    "resposta_correta": "b",
+    "fundamentacao_correta": "A alternativa correta é a 'B'. O protocolo NVMe foi desenhado do zero para aproveitar a altíssima velocidade e largura de banda dos barramentos PCI Express e suporte a dezenas de milhares de filas de comandos paralelas, superando as limitações físicas e de protocolo legadas do SATA/AHCI.",
+    "fundamentacao_erradas": {
+      "a": "Incorreta. SSDs não utilizam fitas magnéticas rotativas (que são mídias sequenciais antigas).",
+      "c": "Incorreta. SSDs são memórias de armazenamento não volátil baseadas em semicondutores flash NAND, e não SRAM volátil.",
+      "d": "Incorreta. Conectam-se em slots M.2 PCIe na placa-mãe, e não em portas USB lentas.",
+      "e": "Incorreta. Cabos paralelos IDE/PATA foram abandonados há muitos anos."
+    }
+  },
+  {
+    "id": 87,
+    "enunciado": "No projeto de Bancos de Dados Relacionais, o processo de normalização visa organizar as tabelas para reduzir redundâncias e inconsistências. Qual é o requisito fundamental para que uma tabela seja considerada na **Primeira Forma Normal (1FN)**?",
+    "alternativas": {
+      "a": "Todos os atributos não-chave devem depender funcionalmente de toda a chave primária.",
+      "b": "Todos os atributos devem conter apenas valores atômicos (indivisíveis), eliminando grupos repetitivos ou colunas multivaloradas.",
+      "c": "A tabela não deve possuir nenhuma dependência transitiva.",
+      "d": "A tabela deve obrigatoriamente possuir mais de 10 chaves estrangeiras ativas.",
+      "e": "Todos os dados devem ser criptografados com o algoritmo AES-256."
+    },
+    "resposta_correta": "b",
+    "fundamentacao_correta": "A alternativa correta é a 'B'. A Primeira Forma Normal (1FN) exige que o domínio de cada atributo contenha apenas valores atômicos e que cada célula da tabela contenha um único valor, eliminando listas ou coleções de valores (grupos repetitivos) em uma única linha-coluna.",
+    "fundamentacao_erradas": {
+      "a": "Incorreta. A dependência funcional completa em relação à chave primária é o requisito da Segunda Forma Normal (2FN).",
+      "c": "Incorreta. A eliminação de dependências transitivas é o requisito da Terceira Forma Normal (3FN).",
+      "d": "Incorreta. A quantidade de chaves estrangeiras não define regras de normalização de formato.",
+      "e": "Incorreta. Criptografia é um requisito de segurança da informação, não de normalização de banco de dados relacional."
+    }
+  },
+  {
+    "id": 88,
+    "enunciado": "Na Computação em Nuvem, existe um modelo de computação sem servidor (*Serverless* ou Function-as-a-Service - FaaS) em que o desenvolvedor escreve apenas o código de funções isoladas (como um script de tratamento de dados que roda sob demanda), sem precisar gerenciar servidores, instâncias de máquinas virtuais ou dimensionar capacidade de infraestrutura. Esse modelo reside essencialmente sob a camada de serviço de nuvem denominada:",
+    "alternativas": {
+      "a": "IaaS (Infrastructure as a Service).",
+      "b": "PaaS (Platform as a Service).",
+      "c": "SaaS (Software as a Service).",
+      "d": "NaaaS (Network as a Service).",
+      "e": "DaaS (Desktop as a Service)."
+    },
+    "resposta_correta": "b",
+    "fundamentacao_correta": "A alternativa correta é a 'B'. O modelo FaaS (Function-as-a-Service) e a computação serverless são considerados uma evolução ou um subconjunto do modelo PaaS (Plataforma como Serviço), pois o fornecedor gerencia todo o ambiente de execução, runtime, hardware e escalabilidade automática, restando ao cliente apenas enviar o código da aplicação.",
+    "fundamentacao_erradas": {
+      "a": "Incorreta. IaaS fornece máquinas virtuais nuas e infraestrutura física onde o cliente gerencia o SO.",
+      "c": "Incorreta. SaaS entrega aplicações finais prontas para o usuário final.",
+      "d": "Incorreta. NaaaS foca em serviços de rede virtualizados.",
+      "e": "Incorreta. DaaS refere-se a áreas de trabalho virtuais (Virtual Desktops) entregues como serviço."
+    }
+  },
+  {
+    "id": 89,
+    "enunciado": "Para verificar se um certificado digital emitido por uma Autoridade Certificadora (AC) da ICP-Brasil foi revogado antes da data de validade prevista (devido a roubo de chave privada ou desligamento do titular), o sistema de validação pode consultar uma lista oficial atualizada periodicamente ou realizar uma consulta em tempo real. Como se denominam, respectivamente, a lista estática de certificados revogados e o protocolo de consulta online em tempo real?",
+    "alternativas": {
+      "a": "VPN e SSH",
+      "b": "LCR (Lista de Certificados Revogados / CRL) e Protocolo OCSP (Online Certificate Status Protocol)",
+      "c": "DNS e DHCP",
+      "d": "SPF e DKIM",
+      "e": "MD5 e SHA-256"
+    },
+    "resposta_correta": "b",
+    "fundamentacao_correta": "A alternativa correta é a 'B'. A LCR (ou CRL - Certificate Revocation List) é a lista publicada periodicamente pelas ACs contendo o número de série de todos os certificados invalidados antes do prazo. Já o protocolo OCSP (Online Certificate Status Protocol) permite consultar o status de revogação de um certificado específico em tempo real junto ao servidor da AC.",
+    "fundamentacao_erradas": {
+      "a": "Incorreta. VPN e SSH são protocolos de tunelamento e acesso remoto seguro.",
+      "c": "Incorreta. DNS e DHCP tratam de resolução de nomes e distribuição dinâmica de endereços IP.",
+      "d": "Incorreta. SPF e DKIM são mecanismos de autenticação de e-mails contra spam e spoofing.",
+      "e": "Incorreta. MD5 e SHA-256 são algoritmos de resumo criptográfico (Hash)."
+    }
+  },
+  {
+    "id": 90,
+    "enunciado": "Ao navegar na internet, os servidores web comunicam-se com os navegadores utilizando códigos de status numéricos de três dígitos no protocolo HTTP. Assinale a alternativa que associa corretamente o código HTTP ao seu significado funcional padrão:",
+    "alternativas": {
+      "a": "200 OK - Solicitação bem-sucedida / arquivo encontrado e retornado com sucesso.",
+      "b": "404 Not Found - Erro interno crítico no código do servidor web.",
+      "c": "500 Internal Server Error - A página solicitada foi encontrada e carregada perfeitamente.",
+      "d": "403 Forbidden - O servidor foi desligado por falta de energia.",
+      "e": "301 Moved Permanently - O arquivo foi apagado permanentemente da lixeira do servidor."
+    },
+    "resposta_correta": "a",
+    "fundamentacao_correta": "A alternativa correta é a 'A'. O código HTTP 200 (OK) é o padrão de sucesso indicando que a requisição do cliente foi recebida, compreendida e processada com êxito pelo servidor, retornando o recurso solicitado.",
+    "fundamentacao_erradas": {
+      "b": "Incorreta. 404 significa que o recurso/página solicitada não foi encontrado no servidor, e não erro interno de código.",
+      "c": "Incorreta. 500 indica erro interno no servidor, e não que a página foi carregada com sucesso.",
+      "d": "Incorreta. 403 significa acesso proibido (falta de permissão), não tendo relação com desligamento por falta de energia.",
+      "e": "Incorreta. 301 indica redirecionamento permanente de URL, e não esvaziamento de lixeira."
+    }
+  },
+  {
+    "id": 91,
+    "enunciado": "Em uma infraestrutura de rede corporativa, para monitorar o status de dispositivos como roteadores, switches, impressoras e servidores (coletando métricas de tráfego, consumo de CPU e alarmes de falha), utiliza-se amplamente um protocolo padrão da camada de aplicação do modelo TCP/IP denominado:",
+    "alternativas": {
+      "a": "SNMP (Simple Network Management Protocol).",
+      "b": "FTP (File Transfer Protocol).",
+      "c": "SMTP (Simple Mail Transfer Protocol).",
+      "d": "HTTP (HyperText Transfer Protocol).",
+      "e": "ARP (Address Resolution Protocol)."
+    },
+    "resposta_correta": "a",
+    "fundamentacao_correta": "A alternativa correta é a 'A'. O SNMP (Simple Network Management Protocol) é o protocolo padrão da indústria para gerenciamento e monitoramento de dispositivos em redes IP. Ele permite que gerentes de rede coletem estatísticas e configurem parâmetros remotos em equipamentos ativos.",
+    "fundamentacao_erradas": {
+      "b": "Incorreta. FTP é utilizado para transferência de arquivos entre sistemas.",
+      "c": "Incorreta. SMTP é o protocolo padrão para envio de correio eletrônico.",
+      "d": "Incorreta. HTTP é voltado para transferência de páginas web.",
+      "e": "Incorreta. ARP atua na camada de enlace mapeando endereços IP para endereços MAC na rede local."
+    }
+  },
+  {
+    "id": 92,
+    "enunciado": "No planejamento de continuidade de negócios e rotinas de salvaguarda de dados, existe uma modalidade de backup que reduz drasticamente o espaço de armazenamento e o tempo de cópia ao gerar arquivos consolidados a partir da união de um backup completo anterior com os blocos de alteração subsequentes, sem exigir a execução repetitiva de múltiplos diferenciais complexos. Esse tipo de backup é conhecido como:",
+    "alternativas": {
+      "a": "Backup Sintético (Synthetic Backup).",
+      "b": "Backup Manual por disquete de 3.5 polegadas.",
+      "c": "Backup em fita magnética linear sem compactação.",
+      "d": "Backup por formatação de baixo nível.",
+      "e": "Backup de exclusão absoluta."
+    },
+    "resposta_correta": "a",
+    "fundamentacao_correta": "A alternativa correta é a 'A'. O Backup Sintético é gerado por um processo de software que combina um backup completo anterior com arquivos de backup incremental subsequentes, criando um novo arquivo de backup completo equivalente 'sinteticamente' no servidor de armazenamento, economizando largura de banda de rede.",
+    "fundamentacao_erradas": {
+      "b": "Incorreta. Disquetes são mídias obsoletas de baixíssima capacidade (1.44 MB).",
+      "c": "Incorreta. Fitas sem compactação não descrevem o conceito avançado de consolidação sintética.",
+      "d": "Incorreta. Formatação apaga dados, não sendo uma rotina de salvaguarda.",
+      "e": "Incorreta. Termo inventado sem fundamento técnico em rotinas de backup."
+    }
+  },
+  {
+    "id": 93,
+    "enunciado": "Dentre as diversas pragas virtuais, existe uma categoria de software malicioso projetada especificamente para monitorar e registrar furtivamente todas as teclas digitadas pelo usuário no teclado físico (ou cliques do mouse), com o objetivo principal de capturar senhas bancárias, números de cartões de crédito e mensagens confidenciais. Esse malware é denominado:",
+    "alternativas": {
+      "a": "Keylogger.",
+      "b": "Adware.",
+      "c": "Worm de rede.",
+      "d": "Firewall de borda.",
+      "e": "Cookie de sessão."
+    },
+    "resposta_correta": "a",
+    "fundamentacao_correta": "A alternativa correta é a 'A'. O Keylogger (registrador de teclas) é um spyware focado em interceptar e armazenar o registro de tudo o que é digitado no teclado pelo usuário, enviando posteriormente os dados coletados de forma oculta para os criminosos.",
+    "fundamentacao_erradas": {
+      "b": "Incorreta. Adware exibe propagandas e anúncios comerciais indesejados.",
+      "c": "Incorreta. Worm propaga-se autonomamente consumindo banda de rede, sem focar no registro de teclas.",
+      "d": "Incorreta. Firewall é um dispositivo/software de segurança de rede legítimo.",
+      "e": "Incorreta. Cookie é um pequeno arquivo de texto salvo pelo navegador para lembrar preferências de sites."
+    }
+  },
+  {
+    "id": 94,
+    "enunciado": "Em uma planilha do Excel, o usuário precisa dividir o valor da célula A1 (que pode conter ocasionalmente o valor zero, gerando erro de divisão) pelo valor da célula B1. Para que a célula exiba a mensagem 'Dado Inválido' caso ocorra qualquer erro matemático ou de referência na fórmula, em vez de exibir o código feio '#DIV/0!', a função ideal a ser aplicada é:",
+    "alternativas": {
+      "a": "=SE.ERRO(A1/B1; \"Dado Inválido\")",
+      "b": "=SOMA(A1; B1; \"Dado Inválido\")",
+      "c": "=SE(A1=0; ERRO; A1/B1)",
+      "d": "=MÉDIA(A1:B1)",
+      "e": "=CONT.VALORES(A1:B1)"
+    },
+    "resposta_correta": "a",
+    "fundamentacao_correta": "A alternativa correta é a 'A'. A função SE.ERRO(valor; valor_se_erro) avalia a expressão do primeiro argumento; se ela resultar em qualquer erro padrão do Excel (como #DIV/0!, #VALOR!, #REF!, etc.), a função retorna o valor alternativo especificado no segundo argumento (\"Dado Inválido\").",
+    "fundamentacao_erradas": {
+      "b": "Incorreta. A função SOMA não trata erros matemáticos e acumula argumentos textuais incorretamente.",
+      "c": "Incorreta. A sintaxe exata para tratamento de erros genéricos no Excel utiliza a função dedicada SE.ERRO.",
+      "d": "Incorreta. A função MÉDIA calcula a média aritmética entre as células.",
+      "e": "Incorreta. CONT.VALORES apenas conta células preenchidas em um intervalo."
+    }
+  },
+  {
+    "id": 95,
+    "enunciado": "No Microsoft Word, ao estruturar um relatório oficial longo, um usuário insere uma Quebra de Seção para mudar a orientação da página seguinte para 'Paisagem'. No entanto, ao criar o cabeçalho dessa nova seção, ele percebe que o texto digitado repete-se automaticamente no cabeçalho das páginas anteriores. Para que o cabeçalho da nova seção seja independente e não fique vinculado ao anterior, o usuário deve desativar na guia de cabeçalho a opção:",
+    "alternativas": {
+      "a": "Vincular à Anterior (Link to Previous).",
+      "b": "Verificação Ortográfica Automática.",
+      "c": "Alinhamento Justificado.",
+      "d": "Margens Espelhadas.",
+      "e": "Mala Direta Avançada."
+    },
+    "resposta_correta": "a",
+    "fundamentacao_correta": "A alternativa correta é a 'A'. Por padrão, ao criar uma nova seção no Word, o cabeçalho e o rodapé vêm com a opção 'Vincular à Anterior' ativada. Desmarcar esse botão na guia de ferramentas de cabeçalho e rodapé rompe o vínculo com a seção anterior, permitindo personalizar títulos e numerações de forma independente.",
+    "fundamentacao_erradas": {
+      "b": "Incorreta. Verificação ortográfica trata de erros de grafia no texto.",
+      "c": "Incorreta. Alinhamento justificado é formatação de parágrafo.",
+      "d": "Incorreta. Margens espelhadas ajustam páginas para encadernação de livros frente e verso.",
+      "e": "Incorreta. Mala Direta serve para gerar documentos em lote."
+    }
+  },
+  {
+    "id": 96,
+    "enunciado": "Na configuração de redes IPv4, uma máscara de sub-rede representada na notação CIDR como `/24` equivale, em formato decimal pontuado de 4 octetos, a:",
+    "alternativas": {
+      "a": "255.0.0.0",
+      "b": "255.255.0.0",
+      "c": "255.255.255.0",
+      "d": "255.255.255.255",
+      "e": "0.0.0.0"
+    },
+    "resposta_correta": "c",
+    "fundamentacao_correta": "A alternativa correta é a 'C'. A notação `/24` indica que os primeiros 24 bits do endereço IP são reservados para a rede (equivalente a 8+8+8 bits setados em 1, ou seja, três octetos preenchidos com 255). Em decimal pontuado, isso resulta em `255.255.255.0`.",
+    "fundamentacao_erradas": {
+      "a": "Incorreta. 255.0.0.0 corresponde a uma máscara `/8`.",
+      "b": "Incorreta. 255.255.0.0 corresponde a uma máscara `/16`.",
+      "d": "Incorreta. 255.255.255.255 corresponde a uma máscara `/32` (host isolado).",
+      "e": "Incorreta. 0.0.0.0 representa a rota padrão ou ausência de máscara de rede válida."
+    }
+  },
+  {
+    "id": 97,
+    "enunciado": "Os firewalls tradicionais analisavam o tráfego de rede apenas com base em endereços IP e portas lógicas (Camadas 3 e 4). Com a evolução das ameaças, surgiram os firewalls de nova geração (**NGFW - Next-Generation Firewall**), que incorporam inspeção profunda de pacotes (DPI) e capacidade de identificar aplicações independentemente da porta utilizada, operando até a Camada 7 do modelo OSI. Qual recurso é característico e exclusivo de um NGFW em comparação a um firewall de pacotes legado?",
+    "alternativas": {
+      "a": "Bloquear tráfego com base na identidade do usuário (integração com Active Directory) e controle de aplicações específicas (ex: bloquear o YouTube mas permitir navegação web genérica no mesmo IP/porta).",
+      "b": "Substituir inteiramente a necessidade de um antivírus local em todas as estações de trabalho.",
+      "c": "Gerar cópias de segurança incrementais automáticas dos arquivos do servidor.",
+      "d": "Atuar formatando pen drives infectados por vírus de macro.",
+      "e": "Distribuir endereços IP dinâmicos via DHCP para os notebooks da rede."
+    },
+    "resposta_correta": "a",
+    "fundamentacao_correta": "A alternativa correta é a 'A'. Os NGFWs combinam filtragem tradicional de firewall com inspeção profunda de pacotes (DPI), antivírus de borda, prevenção de intrusão (IPS) e controle de aplicativos e identidade de usuários, permitindo aplicar políticas granulares (ex: bloquear protocolos de redes sociais ou streaming por usuário, mesmo trafegando na porta 443 padrão).",
+    "fundamentacao_erradas": {
+      "b": "Incorreta. Firewalls de borda não substituem a proteção de endpoints (antivírus local).",
+      "c": "Incorreta. Realizar backups de arquivos é função de softwares de salvaguarda, não de firewall.",
+      "d": "Incorreta. Formatação de mídia física não é competência de firewall de rede.",
+      "e": "Incorreta. Distribuição de IPs é função do protocolo e servidor DHCP."
+    }
+  },
+  {
+    "id": 98,
+    "enunciado": "No gerenciamento de processos pelo kernel do sistema operacional Linux, um processo que encerrou sua execução, mas cuja entrada ainda permanece na tabela de processos porque o processo pai ainda não leu o seu código de saída (*status*), é tecnicamente classificado como um processo:",
+    "alternativas": {
+      "a": "Processo Zumbi (Zombie Process).",
+      "b": "Processo em Kernel Panic.",
+      "c": "Processo Daemon desativado.",
+      "d": "Processo em Swap de memória.",
+      "e": "Processo de inicialização SysVinit."
+    },
+    "resposta_correta": "a",
+    "fundamentacao_correta": "A alternativa correta é a 'A'. No Linux, um processo Zombie (ou defunct) é aquele que já completou sua execução, mas mantém uma entrada na tabela de processos para que seu processo pai possa ler seu código de retorno. Se o pai nunca fizer a leitura (system call wait), o processo zumbi permanece consumindo um slot na tabela de processos do kernel.",
+    "fundamentacao_erradas": {
+      "b": "Incorreta. Kernel Panic é um erro crítico fatal do núcleo do sistema operacional, similar à tela azul do Windows.",
+      "c": "Incorreta. Daemon é um serviço executado em segundo plano de forma legítima.",
+      "d": "Incorreta. Swap é o espaço de paginação em disco.",
+      "e": "Incorreta. SysVinit é um gerenciador clássico de inicialização de serviços do sistema."
+    }
+  },
+  {
+    "id": 99,
+    "enunciado": "Para atender a sistemas modernos de inteligência policial que lidam com milhões de dados não estruturados de redes sociais e logs geoespaciais em tempo real, os bancos de dados relacionais tradicionais podem enfrentar gargalos de escalabilidade horizontal. Nesses cenários, recorre-se aos bancos de dados não relacionais (**NoSQL**). Qual categoria de banco NoSQL armazena os dados no formato de documentos flexíveis baseados em árvores hierárquicas (como JSON ou BSON), facilitando consultas complexas em campos aninhados?",
+    "alternativas": {
+      "a": "Banco de Dados Orientado a Documentos (ex: MongoDB, CouchDB).",
+      "b": "Banco de Dados Relacional Puro baseado em tabelas estritas e rigorosas com chaves estrangeiras rígidas.",
+      "c": "Banco de Dados baseado estritamente em planilhas do Excel.",
+      "d": "Banco de Dados em Fita Magnética Sequencial.",
+      "e": "Banco de Dados baseado em arquivos de texto simples sem índices."
+    },
+    "resposta_correta": "a",
+    "fundamentacao_correta": "A alternativa correta é a 'A'. Os bancos de dados orientados a documentos (como MongoDB) armazenam dados em estruturas JSON/BSON semiestruturadas. Cada documento encapsula os dados e seus metadados, dispensando esquemas rígidos de tabelas tabulares e permitindo altíssima escalabilidade horizontal.",
+    "fundamentacao_erradas": {
+      "b": "Incorreta. Bancos relacionais estruturados em tabelas e chaves estrangeiras rígidas não pertencem à categoria NoSQL de documentos.",
+      "c": "Incorreta. Planilhas do Excel não são sistemas de banco de dados NoSQL corporativos.",
+      "d": "Incorreta. Fitas magnéticas são mídias de backup e armazenamento de longo prazo.",
+      "e": "Incorreta. Arquivos de texto simples sem índices não formam um SGBD NoSQL estruturado."
+    }
+  },
+  {
+    "id": 100,
+    "enunciado": "No contexto da Computação Forense e da persecução penal no Brasil após a Lei nº 13.964/2019 (Pacote Anticrime), o conjunto de procedimentos formais para documentar a história cronológica e garantir a rastreabilidade e a inviolabilidade de vestígios digitais coletados em uma cena de crime cibernético, desde a apreensão em disco até a análise em laboratório, denomina-se:",
+    "alternativas": {
+      "a": "Cadeia de Custódia.",
+      "b": "Engenharia Reversa Automatizada.",
+      "c": "Protocolo de Roteamento Estático.",
+      "d": "Formatação de Baixo Nível Forense.",
+      "e": "Certificado Digital ICP-Brasil Tipo A1."
+    },
+    "resposta_correta": "a",
+    "fundamentacao_correta": "A alternativa correta é a 'A'. A Cadeia de Custódia (regulamentada nos artigos 158-A a 158-F do Código de Processo Penal introduzidos pelo Pacote Anticrime) é o conjunto de procedimentos voltados a garantir o rastreamento, a integridade e a autenticidade dos vestígios (físicos ou digitais) coletados, documentando cada passo de seu manuseio para evitar adulterações e garantir validade jurídica em juízo.",
+    "fundamentacao_erradas": {
+      "b": "Incorreta. Engenharia reversa é a análise do código de um programa para entender seu funcionamento.",
+      "c": "Incorreta. Roteamento estático refere-se ao encaminhamento de pacotes em roteadores de rede.",
+      "d": "Incorreta. Formatação apaga mídias de forma destrutiva, destruindo vestígios em vez de custodiá-los.",
+      "e": "Incorreta. Certificado digital ICP-Brasil A1 é um arquivo eletrônico de autenticação e assinatura de documentos."
+    }
+  }
+]

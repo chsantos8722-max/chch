@@ -1,0 +1,544 @@
+{
+  "questoes": [
+    {
+      "id": 101,
+      "tema": "Excel",
+      "pergunta": "No Microsoft Excel, qual é a ordem de precedência correta dos operadores matemáticos em uma fórmula?",
+      "alternativas": {
+        "A": "Adição e Subtração, Multiplicação e Divisão, Exponenciação.",
+        "B": "Exponenciação, Multiplicação e Divisão, Adição e Subtração.",
+        "C": "Multiplicação e Divisão, Exponenciação, Adição e Subtração.",
+        "D": "Adição, Subtração, Multiplicação, Divisão, Exponenciação."
+      },
+      "resposta_correta": "B",
+      "fundamentacao_correta": "A apostila apresenta a tabela de precedência: primeiro operadores de referência, depois negação, porcentagem, exponenciação (^), multiplicação (*) e divisão (/), e por fim adição (+) e subtração (-).",
+      "fundamentacao_erradas": {
+        "A": "Inverte a ordem, colocando a soma/subtração antes.",
+        "C": "A exponenciação tem precedência sobre a multiplicação e divisão.",
+        "D": "Esta não é a ordem de precedência matemática correta."
+      }
+    },
+    {
+      "id": 102,
+      "tema": "Word",
+      "pergunta": "No Microsoft Word, o recurso 'Letra Capitular' é utilizado para:",
+      "alternativas": {
+        "A": "Deixar todas as letras de uma frase em maiúsculo.",
+        "B": "Criar uma letra maiúscula grande no início de um parágrafo.",
+        "C": "Alterar a fonte de um título para letras de forma.",
+        "D": "Inserir um cabeçalho com letras estilizadas."
+      },
+      "resposta_correta": "B",
+      "fundamentacao_correta": "A apostila define a Letra Capitular como o recurso que cria uma letra maiúscula grande no início de um parágrafo.",
+      "fundamentacao_erradas": {
+        "A": "Isso é feito pela ferramenta 'Maiúsculas e Minúsculas'.",
+        "C": "Letra capitular aplica-se ao início do parágrafo, não a títulos inteiros.",
+        "D": "Cabeçalhos são inseridos na guia Inserir, não pela letra capitular."
+      }
+    },
+    {
+      "id": 103,
+      "tema": "Segurança da Informação (Malwares)",
+      "pergunta": "Uma mensagem que possui conteúdo alarmante ou falso, geralmente apontando uma instituição importante como autora, com o objetivo de espalhar desinformação ou aplicar golpes, é classificada como:",
+      "alternativas": {
+        "A": "Phishing.",
+        "B": "Hoax.",
+        "C": "Spam.",
+        "D": "Worm."
+      },
+      "resposta_correta": "B",
+      "fundamentacao_correta": "A apostila define Hoax (Boato) como uma mensagem com conteúdo alarmante ou falso, que aponta uma instituição ou empresa importante como autora, visando espalhar desinformação ou aplicar golpes.",
+      "fundamentacao_erradas": {
+        "A": "Phishing busca obter dados pessoais e financeiros, geralmente por meio de links falsos.",
+        "C": "Spam é o termo usado para e-mails não solicitados em massa, geralmente com fins comerciais.",
+        "D": "Worm é um malware autorreplicante de rede."
+      }
+    },
+    {
+      "id": 104,
+      "tema": "Windows 11",
+      "pergunta": "Sobre o funcionamento da Lixeira no Windows, qual das afirmativas a seguir é verdadeira?",
+      "alternativas": {
+        "A": "Arquivos excluídos de um pendrive são movidos para a Lixeira do computador.",
+        "B": "Arquivos excluídos com a combinação Shift + Delete são movidos para a Lixeira e podem ser restaurados.",
+        "C": "Ao esvaziar a Lixeira, o espaço em disco é liberado, mas itens excluídos de unidades de rede não vão para ela.",
+        "D": "A Lixeira possui um tamanho único e fixo no sistema, não podendo ser configurado por partição."
+      },
+      "resposta_correta": "C",
+      "fundamentacao_correta": "A apostila informa que itens excluídos de pendrives ou unidades de rede são excluídos permanentemente (não vão para a Lixeira). Ao esvaziá-la, o espaço é liberado.",
+      "fundamentacao_erradas": {
+        "A": "Itens de pendrives não vão para a Lixeira.",
+        "B": "Shift + Delete exclui permanentemente, sem enviar para a Lixeira.",
+        "D": "O Windows aloca uma Lixeira para cada partição, com tamanho configurável."
+      }
+    },
+    {
+      "id": 105,
+      "tema": "Redes Sociais",
+      "pergunta": "De acordo com a apostila, qual é o principal objetivo da rede social LinkedIn?",
+      "alternativas": {
+        "A": "Compartilhar fotos e vídeos com filtros digitais.",
+        "B": "Permitir o microblog com textos de até 280 caracteres.",
+        "C": "Estabelecer conexões profissionais e de negócios, permitindo a divulgação de informações profissionais e networking.",
+        "D": "Facilitar a criação de grupos de discussão anônimos."
+      },
+      "resposta_correta": "C",
+      "fundamentacao_correta": "A apostila define o LinkedIn como uma rede social utilizada como rede de negócios para fins profissionais, permitindo a divulgação de informações profissionais, criação de currículo online e networking.",
+      "fundamentacao_erradas": {
+        "A": "Essa é a função do Instagram.",
+        "B": "Essa é a função do Twitter (X).",
+        "D": "Redes anônimas de perguntas e respostas são características do Ask.fm."
+      }
+    },
+    {
+      "id": 106,
+      "tema": "Excel",
+      "pergunta": "Na função PROCV(ValorProcurado; Matriz; Núm_Coluna; [Procurar_Intervalo]), se o argumento [Procurar_Intervalo] for omitido, o que acontece?",
+      "alternativas": {
+        "A": "O Excel retornará um erro de sintaxe.",
+        "B": "O Excel assumirá o valor VERDADEIRO, permitindo a busca por correspondência aproximada.",
+        "C": "O Excel assumirá o valor FALSO, exigindo correspondência exata.",
+        "D": "A função retornará o valor padrão 0."
+      },
+      "resposta_correta": "B",
+      "fundamentacao_correta": "A apostila afirma que o último parâmetro é opcional e, caso não seja informado, será considerado por padrão como VERDADEIRO (permitindo busca aproximada).",
+      "fundamentacao_erradas": {
+        "A": "A omissão é permitida e não gera erro.",
+        "C": "O padrão é VERDADEIRO, não FALSO.",
+        "D": "A função retornará o valor da coluna especificada se encontrar um correspondente."
+      }
+    },
+    {
+      "id": 107,
+      "tema": "Backup",
+      "pergunta": "Em relação aos tipos de backup, qual a principal diferença entre o backup incremental e o diferencial no que tange ao atributo de arquivamento?",
+      "alternativas": {
+        "A": "O incremental não desmarca o atributo, o diferencial desmarca.",
+        "B": "O incremental desmarca o atributo (Bit Archive = 0), o diferencial não o desmarca.",
+        "C": "Ambos desmarcam o atributo após a cópia.",
+        "D": "Nenhum dos dois tipos de backup altera o atributo de arquivamento."
+      },
+      "resposta_correta": "B",
+      "fundamentacao_correta": "A apostila explica que o backup incremental copia os arquivos e desmarca o atributo de arquivamento (1 -> 0), enquanto o backup diferencial copia os dados mas não remove o atributo.",
+      "fundamentacao_erradas": {
+        "A": "Inverte os conceitos.",
+        "C": "Apenas o incremental desmarca o atributo.",
+        "D": "O incremental altera o atributo para indicar que o arquivo já sofreu backup."
+      }
+    },
+    {
+      "id": 108,
+      "tema": "Word",
+      "pergunta": "No Microsoft Word, qual é o atalho de teclado para salvar um documento?",
+      "alternativas": {
+        "A": "Ctrl + S",
+        "B": "Ctrl + A",
+        "C": "Ctrl + B",
+        "D": "Ctrl + P"
+      },
+      "resposta_correta": "C",
+      "fundamentacao_correta": "A apostila alerta expressamente que o atalho para salvar é CTRL + B, sendo CTRL + S utilizado para sublinhar o texto.",
+      "fundamentacao_erradas": {
+        "A": "Ctrl + S aplica sublinhado.",
+        "B": "Ctrl + A abre um documento existente.",
+        "D": "Ctrl + P abre a tela de impressão."
+      }
+    },
+    {
+      "id": 109,
+      "tema": "PowerPoint",
+      "pergunta": "Qual recurso do PowerPoint controla a aparência da apresentação inteira, incluindo cores, fontes, segundo plano e posicionamento de objetos?",
+      "alternativas": {
+        "A": "Layout de Slide.",
+        "B": "Slide Mestre.",
+        "C": "Transição de Slides.",
+        "D": "Modo de Exibição de Leitura."
+      },
+      "resposta_correta": "B",
+      "fundamentacao_correta": "A apostila define o Slide Mestre como o recurso que controla a aparência de toda a apresentação, armazenando informações sobre tema, layout, plano de fundo, cores, fontes, etc.",
+      "fundamentacao_erradas": {
+        "A": "O Layout aplica-se a um slide específico.",
+        "C": "Transições são efeitos entre slides.",
+        "D": "Modo de leitura é apenas uma forma de visualização."
+      }
+    },
+    {
+      "id": 110,
+      "tema": "Segurança da Informação (Malwares)",
+      "pergunta": "Um conjunto de computadores infectados por um malware que permite que sejam controlados remotamente por um atacante para realizar ações maliciosas coordenadas é chamado de:",
+      "alternativas": {
+        "A": "Botnet.",
+        "B": "Worm.",
+        "C": "Rootkit.",
+        "D": "Spyware."
+      },
+      "resposta_correta": "A",
+      "fundamentacao_correta": "A apostila define Botnet como uma rede formada por centenas ou milhares de computadores zumbis (infectados por bots) que permitem potencializar as ações danosas de um atacante.",
+      "fundamentacao_erradas": {
+        "B": "Worm é o programa autorreplicante em si.",
+        "C": "Rootkit é o conjunto de técnicas para se esconder.",
+        "D": "Spyware é o software espião."
+      }
+    },
+    {
+      "id": 111,
+      "tema": "Windows 11",
+      "pergunta": "Sobre o sistema de arquivos NTFS, é correto afirmar que ele oferece suporte a recursos como:",
+      "alternativas": {
+        "A": "Criptografia EFS, permissões de pasta e cotas de disco, mas é limitado a arquivos de até 4 GB.",
+        "B": "Criptografia EFS, permissões de pasta e cotas de disco, sendo o padrão atual do Windows.",
+        "C": "Apenas arquivos de até 2 GB, sendo indicado para pen drives.",
+        "D": "Formatação rápida e sem segurança, focado em dispositivos móveis."
+      },
+      "resposta_correta": "B",
+      "fundamentacao_correta": "A apostila informa que o NTFS é o sistema de arquivos padrão moderno, oferecendo segurança, confiabilidade, permissões de arquivo/pasta, cotas de disco e criptografia EFS.",
+      "fundamentacao_erradas": {
+        "A": "O limite de 4 GB é característica do FAT32.",
+        "C": "O NTFS suporta volumes muito maiores que 2 GB (até petabytes) e não é o mais indicado para pen drives (embora suporte).",
+        "D": "O NTFS foca em segurança e confiabilidade, não em ser um sistema simples e inseguro."
+      }
+    },
+    {
+      "id": 112,
+      "tema": "Excel",
+      "pergunta": "No Excel, ao copiar a célula com a fórmula =A1+$B$1 para uma célula duas colunas à direita, a nova fórmula será:",
+      "alternativas": {
+        "A": "=C1+$B$1",
+        "B": "=A1+$D$1",
+        "C": "=C1+$D$1",
+        "D": "=A1+$B$1"
+      },
+      "resposta_correta": "A",
+      "fundamentacao_correta": "A referência A1 é relativa, então se desloca duas colunas para a direita, tornando-se C1. A referência $B$1 é absoluta, permanecendo inalterada. Logo, a nova fórmula é =C1+$B$1.",
+      "fundamentacao_erradas": {
+        "B": "A referência $B$1 é absoluta e não se desloca.",
+        "C": "A referência absoluta não se altera.",
+        "D": "A referência relativa deve ser deslocada."
+      }
+    },
+    {
+      "id": 113,
+      "tema": "Redes Sociais",
+      "pergunta": "Sobre o aplicativo Telegram, assinale a alternativa correta:",
+      "alternativas": {
+        "A": "Permite o envio de mensagens e arquivos, sendo baseado na nuvem, e possui criptografia ponta a ponta opcional.",
+        "B": "É focado no compartilhamento de vídeos curtos de até 15 segundos.",
+        "C": "Foi adquirido pelo Facebook em 2014, assim como o WhatsApp.",
+        "D": "Não permite a criação de grupos com mais de 10 pessoas."
+      },
+      "resposta_correta": "A",
+      "fundamentacao_correta": "A apostila descreve o Telegram como um serviço de mensagens instantâneas baseado na nuvem, que permite envio de arquivos de qualquer tipo e possui criptografia ponta-a-ponta opcional.",
+      "fundamentacao_erradas": {
+        "B": "Essa é uma característica do TikTok.",
+        "C": "O WhatsApp foi comprado pelo Facebook; o Telegram não.",
+        "D": "O Telegram permite a criação de grandes grupos."
+      }
+    },
+    {
+      "id": 114,
+      "tema": "Word",
+      "pergunta": "O recurso 'SmartArt' no Word e PowerPoint é utilizado para:",
+      "alternativas": {
+        "A": "Criar apresentações de slides automáticas.",
+        "B": "Inserir elementos gráficos para comunicar informações visualmente, como listas, processos e hierarquias.",
+        "C": "Formatar textos com efeitos artísticos.",
+        "D": "Adicionar suplementos e complementos aos documentos."
+      },
+      "resposta_correta": "B",
+      "fundamentacao_correta": "A apostila define o SmartArt como um recurso para inserir elementos gráficos que comunicam informações visualmente, variando de listas a diagramas de processos, hierarquias, etc.",
+      "fundamentacao_erradas": {
+        "A": "Isso é feito no PowerPoint.",
+        "C": "Efeitos artísticos em texto são feitos pelo WordArt.",
+        "D": "Suplementos são recursos adicionais, não o SmartArt."
+      }
+    },
+    {
+      "id": 115,
+      "tema": "Backup",
+      "pergunta": "Qual tipo de backup copia todos os arquivos selecionados que foram modificados no dia da execução, mas NÃO altera o atributo de arquivamento?",
+      "alternativas": {
+        "A": "Backup Completo.",
+        "B": "Backup Incremental.",
+        "C": "Backup Diário.",
+        "D": "Backup Diferencial."
+      },
+      "resposta_correta": "C",
+      "fundamentacao_correta": "A apostila define o Backup Diário como uma cópia de todos os arquivos selecionados que foram modificados no dia da execução, e que não são marcados como arquivos que passaram por backup (não alteram a Flag/Bit Archive).",
+      "fundamentacao_erradas": {
+        "A": "O backup completo desmarca o atributo.",
+        "B": "O incremental desmarca o atributo.",
+        "D": "O diferencial também não desmarca, mas sua definição baseia-se no último backup completo/incremental, não apenas em arquivos do dia."
+      }
+    },
+    {
+      "id": 116,
+      "tema": "PowerPoint",
+      "pergunta": "No PowerPoint, o atalho Alt+F5 é utilizado para:",
+      "alternativas": {
+        "A": "Iniciar a apresentação a partir do começo.",
+        "B": "Iniciar a apresentação a partir do slide atual.",
+        "C": "Experimentar o Modo de Exibição do Apresentador em um único monitor.",
+        "D": "Abrir a janela de configuração de monitores."
+      },
+      "resposta_correta": "C",
+      "fundamentacao_correta": "A apostila informa que, se você possui apenas um monitor, pode utilizar o atalho ALT+F5 para experimentar o Modo de Exibição do Apresentador.",
+      "fundamentacao_erradas": {
+        "A": "Para iniciar do começo, usa-se F5.",
+        "B": "Para iniciar do slide atual, usa-se Shift+F5.",
+        "D": "A janela de configuração de monitores é acessada por outras vias."
+      }
+    },
+    {
+      "id": 117,
+      "tema": "Segurança da Informação (Malwares)",
+      "pergunta": "Qual malware é capaz de capturar e armazenar as teclas digitadas pelo usuário no teclado do computador, sendo um tipo específico de spyware?",
+      "alternativas": {
+        "A": "Screenlogger.",
+        "B": "Keylogger.",
+        "C": "Adware.",
+        "D": "Backdoor."
+      },
+      "resposta_correta": "B",
+      "fundamentacao_correta": "A apostila define o Keylogger como um tipo de spyware capaz de capturar e armazenar as teclas digitadas pelo usuário no teclado do computador e enviá-las a um invasor.",
+      "fundamentacao_erradas": {
+        "A": "Screenlogger captura a tela e a posição do mouse.",
+        "C": "Adware exibe propagandas.",
+        "D": "Backdoor permite acesso remoto."
+      }
+    },
+    {
+      "id": 118,
+      "tema": "Windows 11",
+      "pergunta": "No Prompt de Comando do Windows, qual comando é utilizado para criar um novo diretório?",
+      "alternativas": {
+        "A": "DIR",
+        "B": "MD",
+        "C": "RD",
+        "D": "DEL"
+      },
+      "resposta_correta": "B",
+      "fundamentacao_correta": "A apostila lista o comando MD (Make Directory) como responsável por criar diretórios.",
+      "fundamentacao_erradas": {
+        "A": "DIR lista o conteúdo do diretório.",
+        "C": "RD exclui diretórios vazios.",
+        "D": "DEL exclui arquivos."
+      }
+    },
+    {
+      "id": 119,
+      "tema": "Excel",
+      "pergunta": "Sobre as funções CONT.SE e SOMASE, é correto afirmar que:",
+      "alternativas": {
+        "A": "CONT.SE soma valores com base em um critério, e SOMASE conta células com base em um critério.",
+        "B": "CONT.SE conta o número de células que atendem a um critério, e SOMASE soma os valores que atendem a um critério.",
+        "C": "Ambas as funções possuem a mesma finalidade.",
+        "D": "CONT.SE é usada apenas para textos, e SOMASE apenas para números."
+      },
+      "resposta_correta": "B",
+      "fundamentacao_correta": "A apostila define CONT.SE como a função que retorna a quantidade de células que satisfazem a um critério, e SOMASE como a função que soma os valores de um intervalo que atendem a um critério.",
+      "fundamentacao_erradas": {
+        "A": "Inverte os conceitos.",
+        "C": "São funções distintas com finalidades distintas.",
+        "D": "Ambas podem ser usadas para diferentes tipos de dados, dependendo do critério."
+      }
+    },
+    {
+      "id": 120,
+      "tema": "Word",
+      "pergunta": "No Word, a extensão .dotx indica que o arquivo é:",
+      "alternativas": {
+        "A": "Um documento de texto padrão.",
+        "B": "Um modelo (template) do Word.",
+        "C": "Um documento habilitado para macros.",
+        "D": "Um arquivo de imagem."
+      },
+      "resposta_correta": "B",
+      "fundamentacao_correta": "A apostila informa que os modelos são arquivos com extensão .dotx ou .dotm que já possuem um layout predefinido.",
+      "fundamentacao_erradas": {
+        "A": "Documentos de texto padrão usam .docx.",
+        "C": "Documentos habilitados para macro usam .docm.",
+        "D": "Imagens têm outras extensões (ex: .jpg, .png)."
+      }
+    },
+    {
+      "id": 121,
+      "tema": "Redes Sociais",
+      "pergunta": "Qual rede social foi adquirida pelo Facebook em 2014 por aproximadamente US$ 16 bilhões, conforme citado na apostila?",
+      "alternativas": {
+        "A": "Instagram.",
+        "B": "WhatsApp.",
+        "C": "LinkedIn.",
+        "D": "Twitter."
+      },
+      "resposta_correta": "B",
+      "fundamentacao_correta": "A apostila afirma expressamente que o WhatsApp foi comprado pelo Facebook em 2014.",
+      "fundamentacao_erradas": {
+        "A": "O Instagram foi comprado antes, em 2012.",
+        "C": "O LinkedIn foi comprado pela Microsoft.",
+        "D": "O Twitter não foi comprado pelo Facebook."
+      }
+    },
+    {
+      "id": 122,
+      "tema": "Segurança da Informação",
+      "pergunta": "A técnica que explora a confiança, a ingenuidade ou a boa-fé das pessoas para persuadi-las a executar ações ou fornecer informações sigilosas é chamada de:",
+      "alternativas": {
+        "A": "Engenharia Social.",
+        "B": "Força Bruta.",
+        "C": "Sniffing.",
+        "D": "Defacement."
+      },
+      "resposta_correta": "A",
+      "fundamentacao_correta": "A apostila define Engenharia Social como a técnica utilizada por golpistas para explorar a confiança, a ingenuidade, a ganância, a vaidade ou a boa-fé de outras pessoas para obter informações sigilosas.",
+      "fundamentacao_erradas": {
+        "B": "Força Bruta é a tentativa e erro de adivinhar senhas.",
+        "C": "Sniffing é a interceptação de tráfego de dados.",
+        "D": "Defacement é a alteração do conteúdo de uma página web."
+      }
+    },
+    {
+      "id": 123,
+      "tema": "Windows 11",
+      "pergunta": "No Windows 11, qual ferramenta nativa oferece funcionalidades de antivírus e firewall integradas ao sistema operacional?",
+      "alternativas": {
+        "A": "BitLocker.",
+        "B": "Windows Defender.",
+        "C": "Agendador de Tarefas.",
+        "D": "Gerenciador de Tarefas."
+      },
+      "resposta_correta": "B",
+      "fundamentacao_correta": "A apostila afirma que no Windows 10/11 a ferramenta foi unificada ao Windows Defender, que exerce a função de antimalware e firewall de pacotes.",
+      "fundamentacao_erradas": {
+        "A": "BitLocker é criptografia de disco.",
+        "C": "Agendador de Tarefas agenda programas.",
+        "D": "Gerenciador de Tarefas monitora processos."
+      }
+    },
+    {
+      "id": 124,
+      "tema": "Excel",
+      "pergunta": "No Excel, a referência mista que mantém a linha fixa e a coluna relativa é representada por:",
+      "alternativas": {
+        "A": "$A1",
+        "B": "A$1",
+        "C": "$A$1",
+        "D": "A1"
+      },
+      "resposta_correta": "B",
+      "fundamentacao_correta": "A apostila define que a referência A$1 congela a linha (absoluta) e permite que a coluna varie (relativa).",
+      "fundamentacao_erradas": {
+        "A": "$A1 congela a coluna e deixa a linha relativa.",
+        "C": "$A$1 é a referência absoluta total.",
+        "D": "A1 é a referência totalmente relativa."
+      }
+    },
+    {
+      "id": 125,
+      "tema": "PowerPoint",
+      "pergunta": "No PowerPoint, a ferramenta 'Pincel de Animação' é utilizada para:",
+      "alternativas": {
+        "A": "Copiar a formatação de texto de um objeto para outro.",
+        "B": "Aplicar o efeito de animação de um objeto a outros objetos na apresentação.",
+        "C": "Alterar o layout do slide.",
+        "D": "Inserir um novo slide."
+      },
+      "resposta_correta": "B",
+      "fundamentacao_correta": "A apostila define o Pincel de Animação como a ferramenta que serve para aplicar o efeito de animação de um objeto selecionado a outros objetos na apresentação.",
+      "fundamentacao_erradas": {
+        "A": "Isso é feito pelo Pincel de Formatação.",
+        "C": "O layout é alterado no menu Design ou Página Inicial.",
+        "D": "Para inserir novo slide, usa-se Ctrl+M."
+      }
+    },
+    {
+      "id": 126,
+      "tema": "Backup",
+      "pergunta": "Por que a Memória RAM não é recomendada para armazenar backups?",
+      "alternativas": {
+        "A": "Porque é um tipo de memória volátil, perdendo os dados se houver queda de energia.",
+        "B": "Porque é uma memória permanente e não pode ser apagada.",
+        "C": "Porque seu acesso é extremamente lento.",
+        "D": "Porque não possui espaço suficiente para arquivos pequenos."
+      },
+      "resposta_correta": "A",
+      "fundamentacao_correta": "A apostila explica que a Memória RAM é volátil, logo não é recomendável para fazer backup, pois em caso de queda de energia, perde-se tudo que estiver armazenado.",
+      "fundamentacao_erradas": {
+        "B": "A RAM é volátil, não permanente.",
+        "C": "A RAM é extremamente rápida, não lenta.",
+        "D": "O problema não é o espaço, mas a volatilidade dos dados."
+      }
+    },
+    {
+      "id": 127,
+      "tema": "Word",
+      "pergunta": "No Word, qual é o atalho para inserir uma Nota de Fim?",
+      "alternativas": {
+        "A": "ALT + CTRL + F",
+        "B": "ALT + CTRL + D",
+        "C": "CTRL + F",
+        "D": "SHIFT + F3"
+      },
+      "resposta_correta": "B",
+      "fundamentacao_correta": "A apostila define que o atalho para inserir Nota de Fim é ALT + CTRL + D.",
+      "fundamentacao_erradas": {
+        "A": "ALT + CTRL + F insere Nota de Rodapé.",
+        "C": "CTRL + F não é o atalho para nota de fim.",
+        "D": "SHIFT + F3 alterna maiúsculas/minúsculas."
+      }
+    },
+    {
+      "id": 128,
+      "tema": "Segurança da Informação (Malwares)",
+      "pergunta": "O ransomware do tipo 'Crypto' tem como principal característica:",
+      "alternativas": {
+        "A": "Impedir o acesso ao equipamento infectado como um todo.",
+        "B": "Criptografar os dados do equipamento, impedindo o acesso às informações.",
+        "C": "Apenas exibir propagandas na tela.",
+        "D": "Espionar as teclas digitadas pelo usuário."
+      },
+      "resposta_correta": "B",
+      "fundamentacao_correta": "A apostila diferencia os tipos de ransomware: o Locker impede o acesso ao equipamento; o Crypto impede o acesso aos dados por meio de criptografia.",
+      "fundamentacao_erradas": {
+        "A": "Essa é a função do Ransomware Locker.",
+        "C": "Essa é a função do Adware.",
+        "D": "Essa é a função do Keylogger."
+      }
+    },
+    {
+      "id": 129,
+      "tema": "Redes Sociais",
+      "pergunta": "Qual é o tempo máximo de exibição de um vídeo ou imagem no Snapchat, conforme a configuração padrão descrita na apostila?",
+      "alternativas": {
+        "A": "1 a 10 segundos.",
+        "B": "15 segundos.",
+        "C": "30 segundos.",
+        "D": "1 minuto."
+      },
+      "resposta_correta": "A",
+      "fundamentacao_correta": "A apostila afirma que o tempo de cada Snap é de 1 a 10 segundos e, após aberto, a imagem ou vídeo somente poderá ser visto pelo tempo escolhido pelo remetente.",
+      "fundamentacao_erradas": {
+        "B": "15 segundos é o padrão de vídeos curtos em outras plataformas.",
+        "C": "30 segundos não é o limite descrito para o Snapchat.",
+        "D": "1 minuto não é a característica principal do aplicativo."
+      }
+    },
+    {
+      "id": 130,
+      "tema": "Windows 11",
+      "pergunta": "No Windows, qual atalho abre a janela de Configurações?",
+      "alternativas": {
+        "A": "WinKey + E",
+        "B": "WinKey + I",
+        "C": "WinKey + L",
+        "D": "WinKey + D"
+      },
+      "resposta_correta": "B",
+      "fundamentacao_correta": "A apostila informa que o atalho WinKey + I abre a janela de Configurações do Windows.",
+      "fundamentacao_erradas": {
+        "A": "WinKey + E abre o Explorador de Arquivos.",
+        "C": "WinKey + L bloqueia o computador.",
+        "D": "WinKey + D minimiza todas as janelas."
+      }
+    }
+  ]
+}

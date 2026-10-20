@@ -8,6 +8,7 @@ import com.example.data.db.entity.PhaseEntity
 import com.example.data.db.entity.ProgressRecordEntity
 import com.example.data.db.entity.QuestionEntity
 import com.example.data.db.entity.UserMistakeEntity
+import com.example.data.seed.InformaticaQuestionsSeed
 import com.example.data.seed.PenalQuestionsSeed
 import com.example.data.seed.PortugueseQuestionsSeed
 import com.example.data.seed.penal.QuestoesPenalFase1
@@ -139,8 +140,8 @@ class QuestionRepository(
 
     suspend fun removeWrongAnswer(questionId: String) = withContext(Dispatchers.IO) {
         questionDao.removeWrongAnswer(questionId)
-        userMistakeDao.markMistakeResolved(questionId)
         cadernoDeErrosDao.markMistakeResolved(questionId)
+        userMistakeDao.markMistakeResolved(questionId)
     }
 
     suspend fun recordCorrectAnswer(questionId: String) = withContext(Dispatchers.IO) {
@@ -196,19 +197,14 @@ class QuestionRepository(
 
     suspend fun deleteCadernoErro(item: CadernoDeErros) = withContext(Dispatchers.IO) {
         cadernoDeErrosDao.deleteCadernoErro(item)
-        cadernoDeErrosDao.deleteById(item.id)
-        cadernoDeErrosDao.deleteByQuestionId(item.questionId)
+        questionDao.clearErrorNotebookFlag(item.questionId)
         userMistakeDao.markMistakeResolved(item.questionId)
-        questionDao.removeWrongAnswer(item.questionId)
     }
 
     suspend fun clearAllCadernoDeErros() = withContext(Dispatchers.IO) {
-        val mistakes = cadernoDeErrosDao.getAllMistakesSync()
-        mistakes.forEach {
-            questionDao.removeWrongAnswer(it.questionId)
-            userMistakeDao.markMistakeResolved(it.questionId)
-        }
         cadernoDeErrosDao.clearAll()
+        questionDao.clearAllErrorNotebookFlags()
+        userMistakeDao.markAllResolved()
     }
 
     suspend fun ensureSeeded() = withContext(Dispatchers.IO) {
@@ -222,6 +218,11 @@ class QuestionRepository(
             if (penalQuestions.size < 23) {
                 phaseDao.insertPhases(PenalQuestionsSeed.getPhases())
                 questionDao.insertQuestions(PenalQuestionsSeed.getQuestions())
+            }
+            val informaticaQuestions = questionDao.getQuestionsByPhaseSync("info_fase_1")
+            if (informaticaQuestions.size < 20) {
+                phaseDao.insertPhases(InformaticaQuestionsSeed.getPhases())
+                questionDao.insertQuestions(InformaticaQuestionsSeed.getQuestions())
             }
             ensureCadernoDeErrosInitialData()
             return@withContext
@@ -655,6 +656,10 @@ class QuestionRepository(
         phases.addAll(PortugueseQuestionsSeed.getPhases())
         questions.addAll(PortugueseQuestionsSeed.getQuestions())
 
+        // 7. Informática (100 questões reais divididas em 5 fases progressivas)
+        phases.addAll(InformaticaQuestionsSeed.getPhases())
+        questions.addAll(InformaticaQuestionsSeed.getQuestions())
+
         // Seed 1 phase for other disciplines as well to make all 11 subjects functional
         val remainingDisciplines = disciplines.filter {
             it.disciplineId !in listOf(
@@ -663,7 +668,8 @@ class QuestionRepository(
                 "direito_constitucional",
                 "direito_administrativo",
                 "legislacao_extravagante",
-                "lingua_portuguesa"
+                "lingua_portuguesa",
+                "informatica"
             )
         }
 
@@ -728,9 +734,6 @@ class QuestionRepository(
 
     private suspend fun ensureCadernoDeErrosInitialData() {
         try {
-            // Move any previous mistakes to "direito_penal" folder
-            cadernoDeErrosDao.moveAllToDireitoPenal()
-
             // Clean up old placeholder IDs if present
             cadernoDeErrosDao.deleteByQuestionId("direito_constitucional_q1")
             cadernoDeErrosDao.deleteByQuestionId("direito_processual_penal_q1")

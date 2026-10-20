@@ -10,6 +10,8 @@ import com.example.data.db.entity.PhaseEntity
 import com.example.data.db.entity.QuestionEntity
 import com.example.model.EditalProgressStats
 import com.example.model.PhaseSummary
+import com.example.model.Regra70Calculator
+import com.example.model.Regra70DominioStats
 import com.example.model.Screen
 import kotlinx.coroutines.Job
 import kotlinx.coroutines.delay
@@ -28,6 +30,7 @@ data class QuizUiState(
     val selectedPhase: PhaseEntity? = null,
     val allPhases: List<PhaseEntity> = emptyList(),
     val editalStats: EditalProgressStats = EditalProgressStats(),
+    val regra70Stats: Regra70DominioStats = Regra70DominioStats(),
     val currentQuestions: List<QuestionEntity> = emptyList(),
     val currentQuestionIndex: Int = 0,
     val selectedAlternative: String? = null,
@@ -76,9 +79,11 @@ class QuizViewModel(
                     val updatedStats = current.editalStats.copy(
                         totalDisciplines = disciplinesList.size
                     )
+                    val r70 = Regra70Calculator.calculate(disciplinesList, current.allPhases)
                     current.copy(
                         disciplines = disciplinesList,
-                        editalStats = updatedStats
+                        editalStats = updatedStats,
+                        regra70Stats = r70
                     )
                 }
             }
@@ -108,9 +113,11 @@ class QuizViewModel(
                         totalDisciplines = current.disciplines.size,
                         masteredDisciplines = masteredDisciplines
                     )
+                    val r70 = Regra70Calculator.calculate(current.disciplines, allPhasesList)
                     current.copy(
                         allPhases = allPhasesList,
-                        editalStats = stats
+                        editalStats = stats,
+                        regra70Stats = r70
                     )
                 }
             }

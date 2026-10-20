@@ -5,7 +5,6 @@ import androidx.room.Room
 import androidx.test.core.app.ApplicationProvider
 import com.example.data.QuestionRepository
 import com.example.data.db.AppDatabase
-import com.example.data.db.CadernoDeErrosDatabase
 import com.example.data.db.entity.CadernoDeErros
 import kotlinx.coroutines.flow.first
 import kotlinx.coroutines.runBlocking
@@ -275,10 +274,8 @@ class ExampleRobolectricTest {
     }
 
     @Test
-    fun cadernoDeErrosStandaloneDatabaseVerification() = runBlocking {
-        val context = ApplicationProvider.getApplicationContext<Context>()
-        val errorDb = CadernoDeErrosDatabase.buildInMemory(context)
-        val errorDao = errorDb.cadernoDeErrosDao()
+    fun cadernoDeErrosDaoDirectVerification() = runBlocking {
+        val errorDao = database.cadernoDeErrosDao()
 
         val erro = CadernoDeErros(
             questionId = "penal_q1",
@@ -296,25 +293,31 @@ class ExampleRobolectricTest {
         assertTrue(id > 0)
 
         val unresolved = errorDao.getUnresolvedMistakesSync()
-        assertEquals(1, unresolved.size)
-        assertEquals("penal_q1", unresolved.first().questionId)
-        assertEquals("Artigo 14, II do Código Penal", unresolved.first().fundamentacaoJuridica)
-        assertEquals("A alternativa B confunde crime tentado com desistência voluntária.", unresolved.first().comentarioExplicativo)
+        assertTrue(unresolved.any { it.questionId == "penal_q1" })
+        val item = unresolved.first { it.questionId == "penal_q1" }
+        assertEquals("Artigo 14, II do Código Penal", item.fundamentacaoJuridica)
+        assertEquals("A alternativa B confunde crime tentado com desistência voluntária.", item.comentarioExplicativo)
 
         // Marcar como resolvido
         errorDao.markMistakeResolved("penal_q1")
         val unresolvedAfter = errorDao.getUnresolvedMistakesSync()
-        assertEquals(0, unresolvedAfter.size)
-
-        errorDb.close()
+        assertFalse(unresolvedAfter.any { it.questionId == "penal_q1" })
     }
 
     @Test
     fun cadernoDeErrosListingAndDeletion() = runBlocking {
         repository.ensureSeeded()
 
+        repository.recordWrongAnswer(
+            questionId = "penal_q1",
+            chosenLetter = "A",
+            correctLetter = "C",
+            disciplineId = "direito_penal",
+            phaseId = "penal_fase_1"
+        )
+
         val allErrors = repository.getAllCadernoDeErros().first()
-        assertTrue("Deve conter questões cadastradas inicialmente no Caderno de Erros", allErrors.isNotEmpty())
+        assertTrue("Deve conter questões cadastradas no Caderno de Erros", allErrors.isNotEmpty())
 
         val firstError = allErrors.first()
         assertTrue(firstError.statement.isNotEmpty())
@@ -329,4 +332,176 @@ class ExampleRobolectricTest {
         assertEquals(initialSize - 1, errorsAfterDelete.size)
         assertFalse(errorsAfterDelete.any { it.questionId == firstError.questionId })
     }
+
+    @Test
+    fun cadernoDeErrosPreservesDisciplineAndPhaseAcrossReinitialization() = runBlocking {
+        repository.ensureSeeded()
+
+        // Registra erro em Língua Portuguesa
+        repository.recordWrongAnswer(
+            questionId = "port_q1",
+            chosenLetter = "A",
+            correctLetter = "C",
+            disciplineId = "lingua_portuguesa",
+            phaseId = "portugues_fase_1"
+        )
+
+        // Registra erro em Direito Penal
+        repository.recordWrongAnswer(
+            questionId = "penal_q1",
+            chosenLetter = "A",
+            correctLetter = "C",
+            disciplineId = "direito_penal",
+            phaseId = "penal_fase_1"
+        )
+
+        // Simula reabertura do aplicativo
+        repository.ensureSeeded()
+
+        val errors = repository.getAllCadernoDeErros().first()
+        val portError = errors.firstOrNull { it.questionId == "port_q1" }
+        assertNotNull("Erro de Português deve estar presente", portError)
+        assertEquals("lingua_portuguesa", portError?.disciplineId)
+        assertEquals("portugues_fase_1", portError?.phaseId)
+
+        val penalError = errors.firstOrNull { it.questionId == "penal_q1" }
+        assertNotNull("Erro de Direito Penal deve estar presente", penalError)
+        assertEquals("direito_penal", penalError?.disciplineId)
+        assertEquals("penal_fase_1", penalError?.phaseId)
+    }
+
+    @Test
+    fun cadernoDeErrosSynchronizationWithQuestionFlag() = runBlocking {
+        repository.ensureSeeded()
+
+        // Initially no wrong questions
+        val initialWrong = repository.getWrongQuestions().first()
+        assertEquals(0, initialWrong.size)
+
+        // Record wrong answer
+        repository.recordWrongAnswer(
+            questionId = "penal_q1",
+            chosenLetter = "A",
+            correctLetter = "C",
+            disciplineId = "direito_penal",
+            phaseId = "penal_fase_1"
+        )
+
+        // Verify synced: Caderno de Erros has it and Question has isInErrorNotebook = 1
+        val wrongAfterRecord = repository.getWrongQuestions().first()
+        assertEquals(1, wrongAfterRecord.size)
+        assertEquals("penal_q1", wrongAfterRecord.first().questionId)
+        assertTrue(wrongAfterRecord.first().isInErrorNotebook)
+
+        val cadernoErrors = repository.getAllCadernoDeErros().first()
+        assertEquals(1, cadernoErrors.size)
+
+        // Delete error item
+        val item = cadernoErrors.first()
+        repository.deleteCadernoErro(item)
+
+        // Verify both Caderno and Question flag are synchronized
+        val wrongAfterDelete = repository.getWrongQuestions().first()
+        assertEquals(0, wrongAfterDelete.size)
+        val cadernoAfterDelete = repository.getAllCadernoDeErros().first()
+        assertEquals(0, cadernoAfterDelete.size)
+
+        // Record another and test clearAllCadernoDeErros
+        repository.recordWrongAnswer(
+            questionId = "port_q1",
+            chosenLetter = "A",
+            correctLetter = "C",
+            disciplineId = "lingua_portuguesa",
+            phaseId = "portugues_fase_1"
+        )
+        assertEquals(1, repository.getWrongQuestions().first().size)
+        assertEquals(1, repository.getAllCadernoDeErros().first().size)
+
+        repository.clearAllCadernoDeErros()
+        assertEquals(0, repository.getWrongQuestions().first().size)
+        assertEquals(0, repository.getAllCadernoDeErros().first().size)
+    }
+
+    @Test
+    fun informaticaQuestionsAndPhasesIntegrity() = runBlocking {
+        repository.ensureSeeded()
+
+        val phases = repository.getPhasesByDiscipline("informatica").first()
+        assertEquals("Informática deve possuir 5 fases", 5, phases.size)
+
+        // Fase 1 deve estar desbloqueada, as demais bloqueadas
+        assertTrue("Fase 1 deve estar desbloqueada", phases[0].isUnlocked)
+        for (i in 1..4) {
+            assertFalse("Fase ${i + 1} deve iniciar bloqueada", phases[i].isUnlocked)
+        }
+
+        // Verifica perguntas de cada fase (20 questões por fase = 100 no total)
+        var totalQuestions = 0
+        for (phase in phases) {
+            val qList = repository.getQuestionsByPhase(phase.id).first()
+            assertEquals("Cada fase de Informática deve conter 20 questões", 20, qList.size)
+            totalQuestions += qList.size
+
+            for (q in qList) {
+                assertEquals("informatica", q.disciplineId)
+                assertTrue(q.statement.isNotBlank())
+                assertTrue(q.alternatives.isNotEmpty())
+                assertTrue(q.correctLetter in listOf("A", "B", "C", "D", "E"))
+                assertTrue(q.legalBasis.isNotBlank())
+            }
+        }
+        assertEquals(100, totalQuestions)
+    }
+
+    @Test
+    fun regra70MasteryCalculationTracking() = runBlocking {
+        repository.ensureSeeded()
+
+        val disciplines = repository.getAllDisciplines().first()
+        val phasesInitial = repository.getAllPhases().first()
+
+        // 1. Initial State: No phases completed
+        val initialStats = com.example.model.Regra70Calculator.calculate(disciplines, phasesInitial)
+        assertEquals(0, initialStats.masteredPhases)
+        assertEquals(0, initialStats.masteryPercentage)
+        assertEquals(70, initialStats.targetThreshold)
+        assertFalse(initialStats.isTargetReached)
+
+        // 2. Complete Phase with 60% (< 70% rule): Must NOT count as mastered
+        repository.savePhaseResult(
+            disciplineId = "direito_penal",
+            phaseId = "penal_fase_1",
+            scorePercent = 60,
+            durationSeconds = 80,
+            totalQuestions = 10,
+            correctCount = 6
+        )
+
+        val phasesAfterFail = repository.getAllPhases().first()
+        val statsAfterFail = com.example.model.Regra70Calculator.calculate(disciplines, phasesAfterFail)
+        assertEquals("Fase com 60% não deve ser computada como dominada na regra dos 70%", 0, statsAfterFail.masteredPhases)
+        assertEquals(0, statsAfterFail.masteryPercentage)
+
+        // 3. Complete Phase with 80% (>= 70% rule): Must count as mastered
+        repository.savePhaseResult(
+            disciplineId = "direito_penal",
+            phaseId = "penal_fase_1",
+            scorePercent = 80,
+            durationSeconds = 90,
+            totalQuestions = 10,
+            correctCount = 8
+        )
+
+        val phasesAfterPass = repository.getAllPhases().first()
+        val statsAfterPass = com.example.model.Regra70Calculator.calculate(disciplines, phasesAfterPass)
+        assertEquals(1, statsAfterPass.masteredPhases)
+        assertTrue(statsAfterPass.masteryPercentage > 0)
+        assertTrue("Aproveitamento médio deve ser maior ou igual a 70%", statsAfterPass.averageScoreAttempted >= 70)
+        assertTrue(statsAfterPass.disciplinesMastery.isNotEmpty())
+
+        val penalDisciplineStats = statsAfterPass.disciplinesMastery.first { it.disciplineId == "direito_penal" }
+        assertEquals(1, penalDisciplineStats.masteredPhases)
+        assertTrue(penalDisciplineStats.masteryPercentage > 0)
+    }
 }
+

@@ -1,0 +1,544 @@
+{
+  "questoes": [
+    {
+      "id": 131,
+      "tema": "Segurança da Informação (Malwares)",
+      "pergunta": "O Trojan (Cavalo de Troia) é um tipo de malware que se caracteriza por:",
+      "alternativas": {
+        "A": "Ser um programa completo e autorreplicante que se espalha pela rede sem interação do usuário.",
+        "B": "Executar funções aparentemente úteis, mas ocultar funcionalidades maliciosas que podem abrir portas de comunicação para invasores.",
+        "C": "Criptografar os dados do usuário e exigir pagamento de resgate para liberá-los.",
+        "D": "Capturar exclusivamente as teclas digitadas no teclado e enviá-las a um atacante."
+      },
+      "resposta_correta": "B",
+      "fundamentacao_correta": "A apostila define o Trojan como um programa que executa funções para as quais foi aparentemente projetado, mas também executa outras funções maliciosas sem o conhecimento do usuário, como abrir portas de comunicação para invasão.",
+      "fundamentacao_erradas": {
+        "A": "Essa é a definição de Worm.",
+        "C": "Essa é a definição de Ransomware.",
+        "D": "Essa é a definição de Keylogger."
+      }
+    },
+    {
+      "id": 132,
+      "tema": "Excel",
+      "pergunta": "No Excel, a função lógica =OU(proposição1; proposição2) retornará VERDADEIRO se:",
+      "alternativas": {
+        "A": "Todas as proposições forem falsas.",
+        "B": "Todas as proposições forem verdadeiras.",
+        "C": "Ao menos uma das proposições for verdadeira.",
+        "D": "Apenas a primeira proposição for verdadeira."
+      },
+      "resposta_correta": "C",
+      "fundamentacao_correta": "A apostila define a função OU() como aquela que retorna falso se todas as proposições forem falsas ou retorna verdadeiro se ao menos uma proposição for verdadeira.",
+      "fundamentacao_erradas": {
+        "A": "Nesse caso, retornaria FALSO.",
+        "B": "Isso é característica da função E() (AND).",
+        "D": "A função retorna verdadeiro se qualquer uma das proposições for verdadeira, não apenas a primeira."
+      }
+    },
+    {
+      "id": 133,
+      "tema": "Windows 11",
+      "pergunta": "No Explorador de Arquivos do Windows 11, qual modo de exibição apresenta informações adicionais como data de modificação, tipo e tamanho do arquivo, permitindo organizar a exibição por esses campos?",
+      "alternativas": {
+        "A": "Ícones Grandes.",
+        "B": "Lista.",
+        "C": "Detalhes.",
+        "D": "Blocos."
+      },
+      "resposta_correta": "C",
+      "fundamentacao_correta": "A apostila destaca que o modo Detalhes é o mais importante em provas, pois exibe informações adicionais como nome, data de modificação, tipo e tamanho, além de permitir organizar por tais campos.",
+      "fundamentacao_erradas": {
+        "A": "Exibe ícones grandes em linhas.",
+        "B": "Exibe arquivos e pastas verticalmente em linhas.",
+        "D": "Exibe arquivos horizontalmente em blocos."
+      }
+    },
+    {
+      "id": 134,
+      "tema": "Word",
+      "pergunta": "Para criar um sumário automático no Word, é necessário que os títulos e subtítulos do documento sejam previamente:",
+      "alternativas": {
+        "A": "Formatados manualmente com negrito e tamanho 14.",
+        "B": "Selecionados e marcados com a ferramenta 'Indicador'.",
+        "C": "Formatados com estilos de título (Ex: Título 1, Título 2).",
+        "D": "Convertidos em tabelas para que o Word os reconheça."
+      },
+      "resposta_correta": "C",
+      "fundamentacao_correta": "A apostila explica que para criar e atualizar sumários automaticamente, é necessário aplicar Estilos de Título aos elementos do sumário.",
+      "fundamentacao_erradas": {
+        "A": "A formatação manual não cria a estrutura lógica necessária para o sumário automático.",
+        "B": "Indicadores são usados para hiperlinks internos, não para gerar sumários.",
+        "D": "Tabelas são outro recurso e não geram sumários automáticos."
+      }
+    },
+    {
+      "id": 135,
+      "tema": "Redes Sociais",
+      "pergunta": "Sobre o TikTok, de acordo com a apostila, é correto afirmar que:",
+      "alternativas": {
+        "A": "É uma rede social focada em textos longos e artigos de opinião.",
+        "B": "É uma rede social chinesa para criar e compartilhar vídeos curtos, geralmente com músicas em segundo plano e filtros.",
+        "C": "Foi criada pela Microsoft e integrada ao LinkedIn.",
+        "D": "Permite apenas a transmissão de vídeos ao vivo, sem gravação."
+      },
+      "resposta_correta": "B",
+      "fundamentacao_correta": "A apostila define o TikTok como uma rede social chinesa para criar e compartilhar vídeos curtos que geralmente apresentam músicas em segundo plano e podem ser editados com filtros.",
+      "fundamentacao_erradas": {
+        "A": "A rede é focada em vídeos, não textos longos.",
+        "C": "Não há relação com a Microsoft ou LinkedIn.",
+        "D": "Permite a gravação de vídeos para compartilhamento posterior."
+      }
+    },
+    {
+      "id": 136,
+      "tema": "PowerPoint",
+      "pergunta": "No PowerPoint, a transição 'Transformar' (Morph), introduzida nas versões mais recentes, tem como principal função:",
+      "alternativas": {
+        "A": "Converter o slide em um arquivo de vídeo automaticamente.",
+        "B": "Criar animações suaves entre slides, movendo objetos de uma posição para outra.",
+        "C": "Alterar a cor de fundo do slide de forma gradativa.",
+        "D": "Ocultar o slide durante a apresentação."
+      },
+      "resposta_correta": "B",
+      "fundamentacao_correta": "A apostila cita na seção de novidades do PowerPoint 2019 que o recurso 'Transformar' ajuda a criar animações suaves nos slides.",
+      "fundamentacao_erradas": {
+        "A": "A conversão para vídeo é uma opção de exportação.",
+        "C": "Mudança de cor não é a função principal.",
+        "D": "Ocultar slide é feito com o comando 'Ocultar Slide'."
+      }
+    },
+    {
+      "id": 137,
+      "tema": "Backup",
+      "pergunta": "Considere um cenário onde é realizado um backup completo no domingo e backups incrementais de segunda a sexta. Se ocorrer uma falha no sábado, qual será o procedimento correto de restauração?",
+      "alternativas": {
+        "A": "Restaurar apenas o último backup incremental (sexta-feira).",
+        "B": "Restaurar o backup completo e todos os backups incrementais (segunda a sexta).",
+        "C": "Restaurar o backup completo e o último backup incremental.",
+        "D": "Restaurar apenas o backup completo."
+      },
+      "resposta_correta": "B",
+      "fundamentacao_correta": "A apostila explica que a restauração de um backup incremental é mais trabalhosa, pois o último backup completo deve ser recuperado e, em seguida, os dados incrementais de cada dia até o momento da falha.",
+      "fundamentacao_erradas": {
+        "A": "Perderia os dados dos dias anteriores.",
+        "C": "O incremental não acumula os dados de dias anteriores.",
+        "D": "Perderia todos os dados criados/alterados durante a semana."
+      }
+    },
+    {
+      "id": 138,
+      "tema": "Excel",
+      "pergunta": "No Excel, para transformar uma referência relativa (Ex: A1) em uma referência absoluta (Ex: $A$1) durante a edição da fórmula, pode-se utilizar a tecla de atalho:",
+      "alternativas": {
+        "A": "F2.",
+        "B": "F4.",
+        "C": "F5.",
+        "D": "F9."
+      },
+      "resposta_correta": "B",
+      "fundamentacao_correta": "A apostila menciona no tópico de referências que a tecla F4 é utilizada para fixar linhas e colunas na fórmula, alternando os tipos de referência.",
+      "fundamentacao_erradas": {
+        "A": "F2 permite editar o conteúdo da célula.",
+        "C": "F5 abre a caixa 'Ir para'.",
+        "D": "F9 recalcula as fórmulas."
+      }
+    },
+    {
+      "id": 139,
+      "tema": "Segurança da Informação (Malwares)",
+      "pergunta": "Um ataque que utiliza uma rede de computadores zumbis (botnet) para sobrecarregar um servidor com uma quantidade excessiva de solicitações, tornando-o indisponível, é classificado como:",
+      "alternativas": {
+        "A": "Phishing.",
+        "B": "DDoS (Distributed Denial of Service).",
+        "C": "Defacement.",
+        "D": "Man-in-the-Middle."
+      },
+      "resposta_correta": "B",
+      "fundamentacao_correta": "A apostila define que, quando a negação de serviço (DoS) é utilizada de forma coordenada e distribuída, ou seja, usando um conjunto de equipamentos (botnet), recebe o nome de Ataque Distribuído de Negação de Serviço (DDoS).",
+      "fundamentacao_erradas": {
+        "A": "Phishing busca enganar o usuário para obter dados.",
+        "C": "Defacement altera o conteúdo de páginas web.",
+        "D": "Man-in-the-Middle intercepta a comunicação."
+      }
+    },
+    {
+      "id": 140,
+      "tema": "Windows 11",
+      "pergunta": "No Windows, o recurso BitLocker pode ser utilizado para:",
+      "alternativas": {
+        "A": "Criptografar unidades de disco, protegendo os dados contra roubo ou exposição.",
+        "B": "Criar uma rede privada virtual (VPN) para navegação segura.",
+        "C": "Gerenciar as atualizações do sistema operacional.",
+        "D": "Bloquear o acesso à Internet de programas não autorizados."
+      },
+      "resposta_correta": "A",
+      "fundamentacao_correta": "A apostila define o BitLocker como um recurso de proteção de dados utilizado para criptografia de unidades de disco e proteção de dados.",
+      "fundamentacao_erradas": {
+        "B": "VPN é outro tipo de tecnologia.",
+        "C": "Atualizações são gerenciadas pelo Windows Update.",
+        "D": "O bloqueio de programas é feito pelo Firewall ou AppLocker."
+      }
+    },
+    {
+      "id": 141,
+      "tema": "Word",
+      "pergunta": "No Microsoft Word, qual é o atalho de teclado para abrir a caixa de diálogo 'Fonte'?",
+      "alternativas": {
+        "A": "Ctrl + F.",
+        "B": "Ctrl + D.",
+        "C": "Ctrl + A.",
+        "D": "Ctrl + B."
+      },
+      "resposta_correta": "B",
+      "fundamentacao_correta": "A apostila lista na tabela de atalhos que CTRL + D abre a caixa de diálogo Fonte para alterar a formatação ou caracteres.",
+      "fundamentacao_erradas": {
+        "A": "Ctrl + F é usado para localizar texto.",
+        "C": "Ctrl + A é usado para abrir um documento.",
+        "D": "Ctrl + B é usado para salvar."
+      }
+    },
+    {
+      "id": 142,
+      "tema": "Redes Sociais",
+      "pergunta": "No LinkedIn, o recurso de 'endosso' (endorsement) serve para:",
+      "alternativas": {
+        "A": "Enviar mensagens privadas para outros profissionais.",
+        "B": "Dar credibilidade ao conteúdo ou às habilidades de um profissional em seu perfil.",
+        "C": "Curtir as publicações de empresas.",
+        "D": "Bloquear usuários indesejados."
+      },
+      "resposta_correta": "B",
+      "fundamentacao_correta": "A apostila explica que o LinkedIn é utilizado como rede de negócios de forma que outros profissionais da mesma empresa possam endossar, dando credibilidade ao conteúdo.",
+      "fundamentacao_erradas": {
+        "A": "Mensagens privadas são outra funcionalidade.",
+        "C": "Curtir publicações é diferente de endossar competências.",
+        "D": "Bloquear usuários é uma ação de segurança, não o endosso."
+      }
+    },
+    {
+      "id": 143,
+      "tema": "PowerPoint",
+      "pergunta": "No PowerPoint, as animações podem ter seu início configurado para ocorrer de diferentes maneiras. Qual dessas opções NÃO é um tipo de gatilho (início) padrão para uma animação?",
+      "alternativas": {
+        "A": "Ao Clicar (com o mouse).",
+        "B": "Com a Anterior (em conjunto).",
+        "C": "Após a Anterior (em sequência).",
+        "D": "Ao Abrir o arquivo."
+      },
+      "resposta_correta": "D",
+      "fundamentacao_correta": "A apostila cita as opções Iniciar: Ao Clicar, Com a Anterior e Após a Anterior. 'Ao Abrir o arquivo' não é um gatilho de animação.",
+      "fundamentacao_erradas": {
+        "A": "É um gatilho válido (Ao Clicar).",
+        "B": "É um gatilho válido (Com a Anterior).",
+        "C": "É um gatilho válido (Após a Anterior)."
+      }
+    },
+    {
+      "id": 144,
+      "tema": "Excel",
+      "pergunta": "A ferramenta 'Validação de Dados' no Excel é utilizada para:",
+      "alternativas": {
+        "A": "Aumentar a velocidade de cálculo das fórmulas.",
+        "B": "Definir regras e restrições para os valores inseridos em uma célula, garantindo a consistência dos dados.",
+        "C": "Criar gráficos dinâmicos a partir de uma tabela.",
+        "D": "Proteger a planilha com senha."
+      },
+      "resposta_correta": "B",
+      "fundamentacao_correta": "A apostila define a validação de dados como um recurso que permite definir regras e restrições para os valores inseridos, ajudando a garantir que os dados estejam corretos e consistentes.",
+      "fundamentacao_erradas": {
+        "A": "Não tem relação com velocidade de cálculo.",
+        "C": "Gráficos dinâmicos são criados pela guia Inserir.",
+        "D": "Proteção por senha é feita na guia Revisão."
+      }
+    },
+    {
+      "id": 145,
+      "tema": "Segurança da Informação (Malwares)",
+      "pergunta": "Assinale a alternativa que diferencia corretamente Phishing de Pharming:",
+      "alternativas": {
+        "A": "O Phishing utiliza o envenenamento de DNS, enquanto o Pharming usa e-mails falsos.",
+        "B": "O Phishing usa iscas (e-mails, links) para induzir a vítima, enquanto o Pharming redireciona a navegação através da corrupção do DNS.",
+        "C": "Ambos são sinônimos, mas o Pharming atua apenas em redes sociais.",
+        "D": "O Pharming é um tipo de ataque DDoS, enquanto o Phishing é um malware."
+      },
+      "resposta_correta": "B",
+      "fundamentacao_correta": "A apostila define Phishing como uma fraude que usa mensagens eletrônicas (iscas) para enganar o usuário. Já o Pharming é definido como um tipo específico de Phishing que envolve redirecionamento por meio de alterações no serviço de DNS.",
+      "fundamentacao_erradas": {
+        "A": "Inverte os conceitos.",
+        "C": "Não são sinônimos e o Pharming não se restringe a redes sociais.",
+        "D": "Nenhum dos dois é DDoS ou malware no sentido estrito."
+      }
+    },
+    {
+      "id": 146,
+      "tema": "Windows 11",
+      "pergunta": "Sobre a Área de Trabalho do Windows, assinale a alternativa correta:",
+      "alternativas": {
+        "A": "A Barra de Tarefas, por padrão, localiza-se na parte superior da tela.",
+        "B": "O Papel de Parede (Wallpaper) é a imagem que cobre a Área de Trabalho e pode ser alterado pelo usuário.",
+        "C": "Os atalhos na Área de Trabalho não podem ser movidos ou excluídos.",
+        "D": "A Área de Trabalho só pode conter arquivos, não sendo possível criar pastas."
+      },
+      "resposta_correta": "B",
+      "fundamentacao_correta": "A apostila define o Papel de Parede como a imagem que cobre a sua área de trabalho, e explica como alterá-la através das configurações de personalização.",
+      "fundamentacao_erradas": {
+        "A": "Por padrão, a Barra de Tarefas localiza-se na parte inferior.",
+        "C": "Atalhos podem ser criados, movidos e excluídos normalmente.",
+        "D": "É possível criar arquivos e pastas na Área de Trabalho."
+      }
+    },
+    {
+      "id": 147,
+      "tema": "Word",
+      "pergunta": "Qual é a extensão de arquivo que indica um documento do Word habilitado para a execução de macros?",
+      "alternativas": {
+        "A": ".docx",
+        "B": ".dotx",
+        "C": ".docm",
+        "D": ".pdf"
+      },
+      "resposta_correta": "C",
+      "fundamentacao_correta": "A apostila explica que as extensões terminadas com M (.docm) habilitam o suporte a macros, enquanto as terminadas com X (.docx) não suportam.",
+      "fundamentacao_erradas": {
+        "A": ".docx não suporta macros.",
+        "B": ".dotx é um modelo sem macros.",
+        "D": ".pdf é um formato de documento portátil."
+      }
+    },
+    {
+      "id": 148,
+      "tema": "Excel",
+      "pergunta": "Qual é o principal objetivo de uma Tabela Dinâmica no Excel?",
+      "alternativas": {
+        "A": "Formatar automaticamente as bordas e cores das células.",
+        "B": "Realizar cálculos complexos de engenharia.",
+        "C": "Resumir, analisar e organizar grandes volumes de dados de forma rápida e interativa.",
+        "D": "Criar apresentações de slides."
+      },
+      "resposta_correta": "C",
+      "fundamentacao_correta": "A apostila define a Tabela Dinâmica como uma poderosa ferramenta de análise de dados que permite resumir e organizar grandes volumes de informações de forma rápida e eficiente.",
+      "fundamentacao_erradas": {
+        "A": "A formatação é uma característica secundária.",
+        "B": "Cálculos de engenharia não são o objetivo principal.",
+        "D": "Apresentações são criadas no PowerPoint."
+      }
+    },
+    {
+      "id": 149,
+      "tema": "Backup",
+      "pergunta": "Sobre o atributo de arquivamento (Bit Archive), pode-se afirmar que:",
+      "alternativas": {
+        "A": "Ele indica se o arquivo é somente leitura.",
+        "B": "Ele é um único bit que indica se o arquivo sofreu ou não backup, sendo desmarcado após um backup incremental.",
+        "C": "Ele é utilizado para criptografar o arquivo.",
+        "D": "Ele indica se o arquivo está oculto no sistema."
+      },
+      "resposta_correta": "B",
+      "fundamentacao_correta": "A apostila explica que o atributo de arquivamento é um bit (0 ou 1) que indica se o arquivo não sofreu backup (1) ou sofreu backup (0). O backup incremental desmarca esse atributo.",
+      "fundamentacao_erradas": {
+        "A": "Somente leitura é o atributo R.",
+        "C": "Criptografia é outro recurso.",
+        "D": "Oculto é o atributo H."
+      }
+    },
+    {
+      "id": 150,
+      "tema": "Segurança da Informação (Malwares)",
+      "pergunta": "O malware que tem como objetivo principal apresentar propagandas indesejadas, muitas vezes direcionadas com base nos hábitos de navegação do usuário, é o:",
+      "alternativas": {
+        "A": "Spyware.",
+        "B": "Adware.",
+        "C": "Rootkit.",
+        "D": "Ransomware."
+      },
+      "resposta_correta": "B",
+      "fundamentacao_correta": "A apostila define o Adware como um software projetado especificamente para apresentar propagandas, podendo ser usado para fins maliciosos quando as propagandas são direcionadas de acordo com a navegação do usuário sem o seu consentimento.",
+      "fundamentacao_erradas": {
+        "A": "Spyware espiona atividades.",
+        "C": "Rootkit esconde a presença de invasores.",
+        "D": "Ransomware criptografa dados e exige resgate."
+      }
+    },
+    {
+      "id": 151,
+      "tema": "PowerPoint",
+      "pergunta": "No PowerPoint, o recurso que permite modificar o layout e os elementos gráficos de todos os slides de uma só vez é o:",
+      "alternativas": {
+        "A": "Modo de Exibição Normal.",
+        "B": "Slide Mestre.",
+        "C": "Classificação de Slides.",
+        "D": "Anotações do Orador."
+      },
+      "resposta_correta": "B",
+      "fundamentacao_correta": "A apostila informa que o Slide Mestre controla a aparência da apresentação inteira, incluindo cores, fontes, segundo plano e efeitos, permitindo alterações globais.",
+      "fundamentacao_erradas": {
+        "A": "É o modo de edição padrão.",
+        "C": "É uma visão em miniatura dos slides.",
+        "D": "São os textos de apoio do apresentador."
+      }
+    },
+    {
+      "id": 152,
+      "tema": "Word",
+      "pergunta": "Na Mala Direta do Word, o arquivo que contém os dados (nomes, endereços, etc.) que serão mesclados ao documento principal é chamado de:",
+      "alternativas": {
+        "A": "Documento Principal.",
+        "B": "Documento Mesclado.",
+        "C": "Lista de Endereçamento (fonte de dados).",
+        "D": "Modelo .dotx."
+      },
+      "resposta_correta": "C",
+      "fundamentacao_correta": "A apostila descreve a Lista de Endereçamento como a fonte de dados usada para preencher as informações no documento principal.",
+      "fundamentacao_erradas": {
+        "A": "O documento principal contém o texto padrão.",
+        "B": "O documento mesclado é o resultado final da junção.",
+        "D": "O .dotx é um modelo de documento."
+      }
+    },
+    {
+      "id": 153,
+      "tema": "Excel",
+      "pergunta": "No Excel, a função financeira =PGTO(taxa; nper; vp) é utilizada para:",
+      "alternativas": {
+        "A": "Calcular o valor futuro de um investimento.",
+        "B": "Calcular o pagamento (prestação) de um empréstimo com base em pagamentos e taxa de juros constantes.",
+        "C": "Calcular a taxa de juros de um empréstimo.",
+        "D": "Calcular o número de períodos de um investimento."
+      },
+      "resposta_correta": "B",
+      "fundamentacao_correta": "A apostila define a função PGTO como aquela que calcula o pagamento de um empréstimo de acordo com pagamentos constantes e com uma taxa de juros constante.",
+      "fundamentacao_erradas": {
+        "A": "Para valor futuro, usa-se VF().",
+        "C": "Para taxa de juros, usa-se TAXA().",
+        "D": "Para número de períodos, usa-se NPER()."
+      }
+    },
+    {
+      "id": 154,
+      "tema": "Redes Sociais",
+      "pergunta": "Sobre o Telegram, é correto afirmar que:",
+      "alternativas": {
+        "A": "É um serviço de mensagens instantâneas baseado na nuvem, semelhante ao WhatsApp, com criptografia ponta a ponta opcional e clientes de código aberto.",
+        "B": "Foi criado pela Microsoft e é integrado ao Windows 11.",
+        "C": "Permite apenas o envio de mensagens de texto, não suportando arquivos.",
+        "D": "Não permite a criação de grupos."
+      },
+      "resposta_correta": "A",
+      "fundamentacao_correta": "A apostila afirma que o Telegram é um serviço de mensagens instantâneas baseado na nuvem, com criptografia ponta-a-ponta opcional, e que seus clientes possuem código aberto (embora os servidores sejam proprietários).",
+      "fundamentacao_erradas": {
+        "B": "O Telegram não foi criado pela Microsoft.",
+        "C": "Ele permite trocar fotos, vídeos, stickers e arquivos de qualquer tipo.",
+        "D": "Ele permite a criação de grupos."
+      }
+    },
+    {
+      "id": 155,
+      "tema": "Windows 11",
+      "pergunta": "No Prompt de Comando do Windows, qual comando exibe a árvore de diretórios de um disco ou pasta?",
+      "alternativas": {
+        "A": "DIR",
+        "B": "LIST",
+        "C": "TREE",
+        "D": "SHOW"
+      },
+      "resposta_correta": "C",
+      "fundamentacao_correta": "Conforme a tabela da apostila, o comando TREE exibe a árvore de diretórios.",
+      "fundamentacao_erradas": {
+        "A": "DIR lista o conteúdo de um diretório (não em árvore).",
+        "B": "LIST não é um comando padrão do MS-DOS/Windows.",
+        "D": "SHOW não é um comando de listagem de diretórios."
+      }
+    },
+    {
+      "id": 156,
+      "tema": "Segurança da Informação (Malwares)",
+      "pergunta": "O Ransomware é um tipo de código malicioso que:",
+      "alternativas": {
+        "A": "Apenas exibe propagandas e redireciona o navegador.",
+        "B": "Torna inacessíveis os dados armazenados em um equipamento, geralmente por meio de criptografia, e exige pagamento de resgate.",
+        "C": "Captura as teclas digitadas para roubar senhas.",
+        "D": "É um programa autorreplicante que se espalha pela rede."
+      },
+      "resposta_correta": "B",
+      "fundamentacao_correta": "A apostila define Ransomware como um tipo de código malicioso que torna inacessíveis os dados armazenados, geralmente utilizando criptografia, e exige pagamento de resgate para restabelecer o acesso.",
+      "fundamentacao_erradas": {
+        "A": "Essa é uma característica do Adware/Hijacker.",
+        "C": "Essa é a função do Keylogger.",
+        "D": "Essa é a característica do Worm."
+      }
+    },
+    {
+      "id": 157,
+      "tema": "Excel",
+      "pergunta": "No Excel, qual erro é exibido quando uma fórmula se refere a uma célula que foi excluída?",
+      "alternativas": {
+        "A": "#VALOR!",
+        "B": "#REF!",
+        "C": "#DIV/0!",
+        "D": "#NOME?"
+      },
+      "resposta_correta": "B",
+      "fundamentacao_correta": "A apostila informa que o erro #REF! é apresentado quando se apaga um intervalo de células cujas referências estão incluídas em uma fórmula.",
+      "fundamentacao_erradas": {
+        "A": "#VALOR! ocorre quando há tipo de dado incorreto.",
+        "C": "#DIV/0! ocorre na divisão por zero.",
+        "D": "#NOME? ocorre quando o nome da função está digitado incorretamente."
+      }
+    },
+    {
+      "id": 158,
+      "tema": "Word",
+      "pergunta": "No Word, para copiar apenas a formatação de um texto selecionado (e não o texto em si), utiliza-se o atalho:",
+      "alternativas": {
+        "A": "Ctrl + C.",
+        "B": "Ctrl + Shift + C.",
+        "C": "Ctrl + X.",
+        "D": "Ctrl + V."
+      },
+      "resposta_correta": "B",
+      "fundamentacao_correta": "A apostila informa que Ctrl + Shift + C copia a formatação do texto (Pincel de Formatação), e Ctrl + Shift + V aplica.",
+      "fundamentacao_erradas": {
+        "A": "Ctrl + C copia o texto.",
+        "C": "Ctrl + X recorta o texto.",
+        "D": "Ctrl + V cola o conteúdo."
+      }
+    },
+    {
+      "id": 159,
+      "tema": "PowerPoint",
+      "pergunta": "No PowerPoint, ao ocultar um slide, o que acontece durante a apresentação de slides?",
+      "alternativas": {
+        "A": "O slide é exibido com uma tarja preta.",
+        "B": "O slide é pulado e não é exibido.",
+        "C": "O slide é exibido em modo de edição.",
+        "D": "O slide é convertido em imagem."
+      },
+      "resposta_correta": "B",
+      "fundamentacao_correta": "A apostila explica que o slide oculto não é exibido durante a apresentação, e sua numeração fica cortada no painel de slides.",
+      "fundamentacao_erradas": {
+        "A": "Ele simplesmente não é mostrado.",
+        "C": "O modo de edição é fora da apresentação.",
+        "D": "Não há conversão em imagem."
+      }
+    },
+    {
+      "id": 160,
+      "tema": "Backup",
+      "pergunta": "Qual é a definição de Backup Diferencial?",
+      "alternativas": {
+        "A": "Cópia de todos os dados de uma unidade, independentemente de alteração.",
+        "B": "Cópia de todos os dados que foram criados ou modificados desde o último backup completo ou incremental anterior, sem remover o atributo de arquivamento.",
+        "C": "Cópia apenas dos arquivos novos, removendo o atributo de arquivamento.",
+        "D": "Cópia de arquivos modificados apenas no dia da execução, sem remover o atributo."
+      },
+      "resposta_correta": "B",
+      "fundamentacao_correta": "A apostila define o backup diferencial como a cópia de todos os dados criados ou modificados desde o último backup completo ou incremental anterior, e que não remove o atributo de arquivamento (Bit Archive = 1).",
+      "fundamentacao_erradas": {
+        "A": "Essa é a definição do Backup Completo.",
+        "C": "Essa é a definição do Backup Incremental (que remove o atributo).",
+        "D": "Essa é a definição do Backup Diário."
+      }
+    }
+  ]
+}

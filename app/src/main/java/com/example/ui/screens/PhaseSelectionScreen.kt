@@ -5,6 +5,7 @@ import androidx.compose.foundation.BorderStroke
 import androidx.compose.foundation.background
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
+import androidx.compose.foundation.layout.BoxWithConstraints
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.PaddingValues
 import androidx.compose.foundation.layout.Row
@@ -13,12 +14,15 @@ import androidx.compose.foundation.layout.defaultMinSize
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.height
+import androidx.compose.foundation.layout.offset
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.size
+import androidx.compose.foundation.layout.width
 import androidx.compose.foundation.lazy.LazyColumn
 import androidx.compose.foundation.lazy.items
 import androidx.compose.foundation.shape.CircleShape
 import androidx.compose.foundation.shape.RoundedCornerShape
+import androidx.compose.ui.draw.clip
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.automirrored.filled.ArrowBack
 import androidx.compose.material.icons.filled.CheckCircle
@@ -123,9 +127,12 @@ fun PhaseSelectionScreen(
             contentPadding = PaddingValues(horizontal = 16.dp, vertical = 12.dp),
             verticalArrangement = Arrangement.spacedBy(14.dp)
         ) {
-            // 70% Rule Explanation Banner
+            // 70% Rule Mastery Banner
             item {
-                Rule70Banner()
+                Rule70Banner(
+                    disciplineTitle = discipline?.title,
+                    phases = phases
+                )
             }
 
             // Section Header
@@ -171,55 +178,160 @@ fun PhaseSelectionScreen(
 }
 
 @Composable
-private fun Rule70Banner() {
+private fun Rule70Banner(
+    disciplineTitle: String? = null,
+    phases: List<PhaseEntity> = emptyList()
+) {
+    val totalPhases = phases.size
+    val masteredPhases = phases.count { it.completed || it.bestScorePercent >= 70 }
+    val masteryPercent = if (totalPhases > 0) {
+        ((masteredPhases.toDouble() / totalPhases.toDouble()) * 100).toInt()
+    } else 0
+    val isApprovedMastery = masteryPercent >= 70
+    val progressFraction = (masteryPercent / 100f).coerceIn(0f, 1f)
+
     Card(
         modifier = Modifier
             .fillMaxWidth()
             .testTag("rule_70_banner"),
-        shape = RoundedCornerShape(16.dp),
+        shape = RoundedCornerShape(18.dp),
         colors = CardDefaults.cardColors(
             containerColor = TacticalSurface
         ),
-        border = BorderStroke(1.dp, PoliceGold.copy(alpha = 0.5f))
+        border = BorderStroke(
+            1.dp,
+            if (isApprovedMastery) PoliceSuccess.copy(alpha = 0.6f) else PoliceGold.copy(alpha = 0.5f)
+        )
     ) {
-        Row(
+        Column(
             modifier = Modifier
                 .fillMaxWidth()
                 .padding(16.dp),
-            verticalAlignment = Alignment.Top,
-            horizontalArrangement = Arrangement.spacedBy(12.dp)
+            verticalArrangement = Arrangement.spacedBy(12.dp)
         ) {
-            Surface(
-                modifier = Modifier.size(36.dp),
-                shape = CircleShape,
-                color = PoliceGold.copy(alpha = 0.2f)
+            Row(
+                modifier = Modifier.fillMaxWidth(),
+                verticalAlignment = Alignment.CenterVertically,
+                horizontalArrangement = Arrangement.SpaceBetween
             ) {
-                Box(contentAlignment = Alignment.Center) {
-                    Icon(
-                        imageVector = Icons.Default.Info,
-                        contentDescription = "Regra dos 70%",
-                        tint = PoliceGold,
-                        modifier = Modifier.size(20.dp)
+                Row(
+                    verticalAlignment = Alignment.CenterVertically,
+                    horizontalArrangement = Arrangement.spacedBy(10.dp),
+                    modifier = Modifier.weight(1f)
+                ) {
+                    Surface(
+                        modifier = Modifier.size(38.dp),
+                        shape = RoundedCornerShape(10.dp),
+                        color = if (isApprovedMastery) PoliceSuccess.copy(alpha = 0.2f) else PoliceGold.copy(alpha = 0.2f)
+                    ) {
+                        Box(contentAlignment = Alignment.Center) {
+                            Icon(
+                                imageVector = if (isApprovedMastery) Icons.Default.CheckCircle else Icons.Default.Info,
+                                contentDescription = "Regra dos 70%",
+                                tint = if (isApprovedMastery) PoliceSuccess else PoliceGold,
+                                modifier = Modifier.size(20.dp)
+                            )
+                        }
+                    }
+
+                    Column {
+                        Text(
+                            text = "Regra dos 70% • Domínio",
+                            style = MaterialTheme.typography.titleMedium.copy(
+                                fontWeight = FontWeight.Bold,
+                                color = if (isApprovedMastery) PoliceSuccess else PoliceGold
+                            )
+                        )
+                        Text(
+                            text = if (isApprovedMastery) "Meta de domínio atingida nesta matéria!" else "Acerte 70%+ em cada fase para avançar",
+                            style = MaterialTheme.typography.bodySmall.copy(
+                                color = TextSecondary,
+                                fontSize = 11.sp
+                            )
+                        )
+                    }
+                }
+
+                Surface(
+                    shape = RoundedCornerShape(10.dp),
+                    color = if (isApprovedMastery) PoliceSuccess.copy(alpha = 0.15f) else PoliceGold.copy(alpha = 0.15f),
+                    border = BorderStroke(
+                        1.dp,
+                        if (isApprovedMastery) PoliceSuccess.copy(alpha = 0.4f) else PoliceGold.copy(alpha = 0.4f)
+                    )
+                ) {
+                    Text(
+                        text = "$masteryPercent% Domínio",
+                        style = MaterialTheme.typography.labelMedium.copy(
+                            fontWeight = FontWeight.ExtraBold,
+                            color = if (isApprovedMastery) PoliceSuccess else PoliceGold
+                        ),
+                        modifier = Modifier.padding(horizontal = 8.dp, vertical = 4.dp)
                     )
                 }
             }
 
-            Column(modifier = Modifier.weight(1f)) {
-                Text(
-                    text = "Regra dos 70% de Aprovação",
-                    style = MaterialTheme.typography.titleMedium.copy(
-                        fontWeight = FontWeight.Bold,
-                        color = PoliceGold
+            // Barra com ponto de corte 70%
+            Column(verticalArrangement = Arrangement.spacedBy(4.dp)) {
+                BoxWithConstraints(
+                    modifier = Modifier
+                        .fillMaxWidth()
+                        .height(18.dp)
+                ) {
+                    val fullW = maxWidth
+                    val cutoffX = fullW * 0.70f
+
+                    Box(
+                        modifier = Modifier
+                            .fillMaxWidth()
+                            .height(8.dp)
+                            .align(Alignment.CenterStart)
+                            .clip(RoundedCornerShape(4.dp))
+                            .background(MaterialTheme.colorScheme.surfaceVariant)
+                    ) {
+                        Box(
+                            modifier = Modifier
+                                .fillMaxWidth(fraction = progressFraction.coerceAtLeast(0f))
+                                .fillMaxSize()
+                                .clip(RoundedCornerShape(4.dp))
+                                .background(
+                                    if (isApprovedMastery) PoliceSuccess else PoliceGold
+                                )
+                        )
+                    }
+
+                    // Marcador de 70%
+                    Box(
+                        modifier = Modifier
+                            .offset(x = cutoffX - 1.dp)
+                            .width(2.dp)
+                            .height(16.dp)
+                            .align(Alignment.CenterStart)
+                            .clip(RoundedCornerShape(1.dp))
+                            .background(PoliceGold)
                     )
-                )
-                Spacer(modifier = Modifier.height(4.dp))
-                Text(
-                    text = "Para desbloquear o próximo nível nesta matéria, você deve atingir no mínimo 70% de acerto na fase atual. Cada questão conta!",
-                    style = MaterialTheme.typography.bodySmall.copy(
-                        color = TextSecondary,
-                        lineHeight = 18.sp
+                }
+
+                Row(
+                    modifier = Modifier.fillMaxWidth(),
+                    horizontalArrangement = Arrangement.SpaceBetween
+                ) {
+                    Text(
+                        text = "$masteredPhases de $totalPhases fases com nota ≥ 70%",
+                        style = MaterialTheme.typography.labelSmall.copy(
+                            color = TextSecondary,
+                            fontSize = 10.sp
+                        )
                     )
-                )
+                    Text(
+                        text = "Meta de Aprovação: 70%",
+                        style = MaterialTheme.typography.labelSmall.copy(
+                            color = PoliceGold,
+                            fontWeight = FontWeight.Bold,
+                            fontSize = 10.sp
+                        )
+                    )
+                }
             }
         }
     }

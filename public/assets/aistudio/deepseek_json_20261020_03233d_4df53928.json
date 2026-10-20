@@ -1,0 +1,364 @@
+{
+  "questoes": [
+    {
+      "id": 1,
+      "tema": "Redes Sociais",
+      "pergunta": "São exemplos de redes sociais na Internet:",
+      "alternativas": {
+        "A": "Hotmail, Facebook e Twitter.",
+        "B": "Facebook, Instagram, LinkedIn e Twitter.",
+        "C": "Skype, Facebook e YouTube.",
+        "D": "Bing, Instagram e Gmail."
+      },
+      "resposta_correta": "B",
+      "fundamentacao_correta": "Facebook, Instagram, LinkedIn e Twitter são redes sociais. A apostila cita redes de relacionamento e rede profissional, como o LinkedIn.",
+      "fundamentacao_erradas": {
+        "A": "Hotmail é um serviço de webmail, não uma rede social.",
+        "C": "Skype é software de videoconferência, não rede social.",
+        "D": "Bing é ferramenta de busca e Gmail é webmail."
+      }
+    },
+    {
+      "id": 2,
+      "tema": "Redes Sociais Corporativas",
+      "pergunta": "Sobre redes sociais corporativas, assinale a alternativa correta.",
+      "alternativas": {
+        "A": "São redes públicas usadas para divulgar conteúdo para qualquer pessoa da Internet.",
+        "B": "São ambientes digitais privados que reúnem colaboradores, fornecedores, clientes e parceiros para melhorar a comunicação.",
+        "C": "São serviços de webmail corporativo usados apenas para envio de e-mails.",
+        "D": "São ferramentas que substituem obrigatoriamente o firewall da empresa."
+      },
+      "resposta_correta": "B",
+      "fundamentacao_correta": "A apostila define rede social corporativa como uma rede social privada que reúne, em ambiente digital, colaboradores, fornecedores, clientes e parceiros, com o objetivo de melhorar a comunicação.",
+      "fundamentacao_erradas": {
+        "A": "Redes sociais corporativas são privadas, não públicas.",
+        "C": "Webmail é serviço de correio eletrônico, não rede social corporativa.",
+        "D": "A rede social corporativa não substitui firewall; são ferramentas com finalidades diferentes."
+      }
+    },
+    {
+      "id": 3,
+      "tema": "Windows 11",
+      "pergunta": "Quais são os requisitos mínimos do Windows 11 apresentados na apostila?",
+      "alternativas": {
+        "A": "Arquitetura de 32 bits, processador de 2 GHz, 2 GB de RAM e 32 GB de espaço livre.",
+        "B": "Arquitetura x64, processador de 1 GHz, 4 GB de RAM e 64 GB de espaço livre.",
+        "C": "Arquitetura x86, processador de 1 GHz, 8 GB de RAM e 128 GB de espaço livre.",
+        "D": "Arquitetura x64, processador de 2 GHz, 4 GB de RAM e 32 GB de espaço livre."
+      },
+      "resposta_correta": "B",
+      "fundamentacao_correta": "A apostila informa os requisitos mínimos do Windows 11: arquitetura x64, processador de 1 GHz, 4 GB de RAM e 64 GB de espaço livre.",
+      "fundamentacao_erradas": {
+        "A": "O Windows 11 não tem suporte a 32 bits; os requisitos também estão incorretos.",
+        "C": "A arquitetura mínima é x64, não x86, e os valores de RAM e disco estão incorretos.",
+        "D": "O espaço livre mínimo é 64 GB, não 32 GB."
+      }
+    },
+    {
+      "id": 4,
+      "tema": "Windows 11",
+      "pergunta": "Qual atalho abre o Gerenciador de Tarefas do Windows?",
+      "alternativas": {
+        "A": "Ctrl+Esc.",
+        "B": "Ctrl+Shift+Esc.",
+        "C": "Win+E.",
+        "D": "Alt+F4."
+      },
+      "resposta_correta": "B",
+      "fundamentacao_correta": "A apostila lista Ctrl+Shift+Esc como atalho para abrir o Gerenciador de Tarefas do Windows.",
+      "fundamentacao_erradas": {
+        "A": "Ctrl+Esc aciona o Menu Iniciar.",
+        "C": "Win+E abre o Explorador de Arquivos.",
+        "D": "Alt+F4 fecha a janela atual."
+      }
+    },
+    {
+      "id": 5,
+      "tema": "Windows 11",
+      "pergunta": "No Windows, como são representados os ícones de atalho na Área de Trabalho?",
+      "alternativas": {
+        "A": "Com uma seta no canto inferior esquerdo, indicando que é um link para um item.",
+        "B": "Com um cadeado no centro do ícone, indicando criptografia.",
+        "C": "Com uma estrela no canto superior direito, indicando que é um arquivo original.",
+        "D": "Sem qualquer marcação, pois atalhos não se diferenciam de arquivos comuns."
+      },
+      "resposta_correta": "A",
+      "fundamentacao_correta": "A apostila informa que atalhos são links para acesso direto a itens e são representados com uma seta no canto inferior esquerdo.",
+      "fundamentacao_erradas": {
+        "B": "Cadeado está mais associado a permissões/criptografia, não à representação padrão de atalho.",
+        "C": "Atalhos não são indicados por estrela; a seta é a marca típica.",
+        "D": "Atalhos possuem marca visual específica para diferenciá-los do arquivo original."
+      }
+    },
+    {
+      "id": 6,
+      "tema": "Word",
+      "pergunta": "No Microsoft Word, qual é o atalho para salvar um documento?",
+      "alternativas": {
+        "A": "Ctrl+S.",
+        "B": "Ctrl+A.",
+        "C": "Ctrl+B.",
+        "D": "Ctrl+P."
+      },
+      "resposta_correta": "C",
+      "fundamentacao_correta": "A apostila destaca que, no Word, Ctrl+B salva o documento. Ela alerta que Ctrl+S é sublinhado.",
+      "fundamentacao_erradas": {
+        "A": "Ctrl+S é usado para sublinhar o texto na apostila.",
+        "B": "Ctrl+A é o atalho para abrir documento.",
+        "D": "Ctrl+P é o atalho para imprimir."
+      }
+    },
+    {
+      "id": 7,
+      "tema": "Word",
+      "pergunta": "No Word, qual atalho ativa o Pincel de Formatação?",
+      "alternativas": {
+        "A": "Ctrl+C.",
+        "B": "Ctrl+Shift+C.",
+        "C": "Ctrl+V.",
+        "D": "Ctrl+X."
+      },
+      "resposta_correta": "B",
+      "fundamentacao_correta": "A apostila informa que o Pincel de Formatação é acionado por Ctrl+Shift+C e aplicado por Ctrl+Shift+V.",
+      "fundamentacao_erradas": {
+        "A": "Ctrl+C copia o conteúdo selecionado.",
+        "C": "Ctrl+V cola o conteúdo.",
+        "D": "Ctrl+X recorta o conteúdo."
+      }
+    },
+    {
+      "id": 8,
+      "tema": "Word",
+      "pergunta": "Sobre quebra de página e quebra de seção no Word, assinale a correta.",
+      "alternativas": {
+        "A": "A quebra de página cria nova página mantendo a formatação da seção; a quebra de seção permite aplicar nova formatação a partir do ponto.",
+        "B": "A quebra de seção apenas cria nova página sem permitir mudança de formatação.",
+        "C": "A quebra de página permite alterar margens e orientação apenas da página seguinte, sem criar seção.",
+        "D": "Quebra de página e quebra de seção são sinônimos e produzem sempre os mesmos efeitos."
+      },
+      "resposta_correta": "A",
+      "fundamentacao_correta": "A apostila explica que a quebra de página cria uma nova página mantendo a mesma formatação, pois continua na mesma seção; a quebra de seção permite aplicar nova formatação a partir de um ponto.",
+      "fundamentacao_erradas": {
+        "B": "A quebra de seção pode permitir mudanças de formatação; não é apenas nova página.",
+        "C": "A quebra de página não é o recurso próprio para alterar margens/orientação por parte do documento; isso envolve seção.",
+        "D": "São recursos diferentes, com finalidades diferentes."
+      }
+    },
+    {
+      "id": 9,
+      "tema": "Word",
+      "pergunta": "Sobre a Mala Direta no Word, é correto afirmar que:",
+      "alternativas": {
+        "A": "É um serviço de webmail para enviar e-mails em massa sem usar documento principal.",
+        "B": "Mescla um documento principal com uma fonte de dados, permitindo personalizar cartas, etiquetas ou e-mails com campos como <<nome>>.",
+        "C": "Serve exclusivamente para criar planilhas eletrônicas com fórmulas.",
+        "D": "É o recurso usado para gerar sumário automático a partir de estilos de título."
+      },
+      "resposta_correta": "B",
+      "fundamentacao_correta": "A apostila define Mala Direta como correspondência em massa personalizada, que mescla documento principal com arquivo de dados e usa campos de mesclagem, como <<nome>>.",
+      "fundamentacao_erradas": {
+        "A": "Mala Direta não é webmail; ela pode enviar e-mails, mas é recurso do Word baseado em documento principal e fonte de dados.",
+        "C": "Planilhas eletrônicas são tarefa do Excel.",
+        "D": "Sumário automático é recurso de Referências no Word, não Mala Direta."
+      }
+    },
+    {
+      "id": 10,
+      "tema": "PowerPoint",
+      "pergunta": "No PowerPoint, qual atalho inclui um novo slide na apresentação?",
+      "alternativas": {
+        "A": "Ctrl+N.",
+        "B": "Ctrl+M.",
+        "C": "Ctrl+P.",
+        "D": "F5."
+      },
+      "resposta_correta": "B",
+      "fundamentacao_correta": "A apostila informa que o atalho para incluir um novo slide no PowerPoint é Ctrl+M.",
+      "fundamentacao_erradas": {
+        "A": "No PowerPoint, Ctrl+N é associado a negrito na apostila.",
+        "C": "Ctrl+P abre a opção de impressão.",
+        "D": "F5 inicia a apresentação do começo."
+      }
+    },
+    {
+      "id": 11,
+      "tema": "PowerPoint",
+      "pergunta": "Qual é a diferença entre transição e animação no PowerPoint?",
+      "alternativas": {
+        "A": "Transição é efeito entre slides; animação é efeito aplicado a objetos dentro de um slide.",
+        "B": "Transição é efeito em objetos; animação é efeito entre slides.",
+        "C": "Ambas são iguais e só podem ser aplicadas a textos.",
+        "D": "Transição serve para imprimir slides; animação serve para salvar em PDF."
+      },
+      "resposta_correta": "A",
+      "fundamentacao_correta": "A apostila define transições como efeitos que ocorrem na passagem de um slide para outro e animações como efeitos aplicados a objetos no slide.",
+      "fundamentacao_erradas": {
+        "B": "Inverte os conceitos.",
+        "C": "Não são iguais e podem ser aplicadas a diversos elementos.",
+        "D": "Não têm relação com impressão ou PDF."
+      }
+    },
+    {
+      "id": 12,
+      "tema": "PowerPoint",
+      "pergunta": "No PowerPoint, o que acontece ao ocultar um slide?",
+      "alternativas": {
+        "A": "O slide é excluído definitivamente da apresentação.",
+        "B": "O slide não é exibido durante a apresentação, mas continua editável no modo de edição.",
+        "C": "O slide é bloqueado para edição e não pode ser alterado.",
+        "D": "O slide é convertido automaticamente em imagem."
+      },
+      "resposta_correta": "B",
+      "fundamentacao_correta": "A apostila explica que o slide oculto não será exibido durante a apresentação, mas poderá ser modificado no modo de edição e sua numeração aparece cortada.",
+      "fundamentacao_erradas": {
+        "A": "Ocultar não exclui o slide.",
+        "C": "O slide continua editável.",
+        "D": "Não há conversão automática em imagem."
+      }
+    },
+    {
+      "id": 13,
+      "tema": "Excel",
+      "pergunta": "No Excel, o que caracteriza a referência absoluta $A$1?",
+      "alternativas": {
+        "A": "Ao copiar a fórmula, a coluna e a linha permanecem inalteradas.",
+        "B": "Ao copiar a fórmula, apenas a linha permanece inalterada.",
+        "C": "Ao copiar a fórmula, apenas a coluna permanece inalterada.",
+        "D": "Ao copiar a fórmula, coluna e linha são sempre atualizadas."
+      },
+      "resposta_correta": "A",
+      "fundamentacao_correta": "A apostila define $A$1 como referência absoluta: linha e coluna ficam congeladas e não mudam ao copiar a fórmula.",
+      "fundamentacao_erradas": {
+        "B": "Isso corresponde a uma referência mista, como A$1.",
+        "C": "Isso corresponde a uma referência mista, como $A1.",
+        "D": "Isso corresponde à referência relativa, como A1."
+      }
+    },
+    {
+      "id": 14,
+      "tema": "Excel",
+      "pergunta": "Sobre a função PROCV no Excel, assinale a alternativa correta.",
+      "alternativas": {
+        "A": "Procura um valor em qualquer coluna do intervalo e retorna a linha inteira.",
+        "B": "Procura um valor na primeira coluna do intervalo e retorna o valor da coluna indicada; com FALSO, exige correspondência exata.",
+        "C": "Sempre retorna valores aproximados, independentemente do último argumento.",
+        "D": "Serve exclusivamente para contar células não vazias de uma planilha."
+      },
+      "resposta_correta": "B",
+      "fundamentacao_correta": "A apostila explica que o PROCV procura na primeira coluna da matriz/intervalo e retorna o valor da coluna especificada. O último parâmetro FALSO exige correspondência exata; VERDADEIRO permite aproximada.",
+      "fundamentacao_erradas": {
+        "A": "O PROCV não procura em qualquer coluna inicial; o valor procurado deve estar na primeira coluna do intervalo.",
+        "C": "O comportamento depende do último argumento; FALSO exige exatidão.",
+        "D": "Contagem é feita por funções como CONT.VALORES, CONT.NÚM ou CONT.SE."
+      }
+    },
+    {
+      "id": 15,
+      "tema": "Excel",
+      "pergunta": "Qual é a sintaxe correta da função SE no Excel?",
+      "alternativas": {
+        "A": "=SE(valor se verdadeiro; teste lógico; valor se falso).",
+        "B": "=SE(teste lógico; valor se falso; valor se verdadeiro).",
+        "C": "=SE(teste lógico; valor se verdadeiro; valor se falso).",
+        "D": "=SE(teste lógico, valor se verdadeiro, valor se falso), usando apenas vírgulas."
+      },
+      "resposta_correta": "C",
+      "fundamentacao_correta": "A apostila apresenta a sintaxe =SE(teste lógico; valor se verdadeiro; valor se falso).",
+      "fundamentacao_erradas": {
+        "A": "Inverte a ordem dos argumentos.",
+        "B": "Também inverte a ordem dos retornos.",
+        "D": "Na configuração em português apresentada, usa-se ponto e vírgula como separador."
+      }
+    },
+    {
+      "id": 16,
+      "tema": "Excel",
+      "pergunta": "Considere A1=10 e A2=20. Ao selecionar A1 e A2 e arrastar a alça de preenchimento até A5, qual será o valor de A4?",
+      "alternativas": {
+        "A": "20.",
+        "B": "30.",
+        "C": "40.",
+        "D": "50."
+      },
+      "resposta_correta": "C",
+      "fundamentacao_correta": "A apostila explica que, ao selecionar duas células e arrastar a alça, o Excel calcula a diferença entre os valores (20-10=10) e aplica progressão: A3=30, A4=40 e A5=50.",
+      "fundamentacao_erradas": {
+        "A": "20 é o valor de A2; a alça cria progressão, não mantém o valor.",
+        "B": "30 seria o valor de A3.",
+        "D": "50 seria o valor de A5."
+      }
+    },
+    {
+      "id": 17,
+      "tema": "Backup",
+      "pergunta": "Qual é a característica do backup incremental?",
+      "alternativas": {
+        "A": "Copia todos os arquivos, independentemente de alteração, e desmarca o atributo de arquivamento.",
+        "B": "Copia arquivos criados ou alterados desde o último backup completo e não desmarca o atributo de arquivamento.",
+        "C": "Copia arquivos criados ou alterados desde o último backup completo ou incremental e desmarca o atributo de arquivamento.",
+        "D": "Copia apenas arquivos que não foram modificados desde o último backup."
+      },
+      "resposta_correta": "C",
+      "fundamentacao_correta": "A apostila define backup incremental como cópia dos dados criados ou modificados desde o último backup completo ou incremental anterior, com desmarcação do atributo de arquivamento (Bit Archive de 1 para 0).",
+      "fundamentacao_erradas": {
+        "A": "Copia tudo é backup completo/normal.",
+        "B": "Não desmarcar o atributo de arquivamento é característica do backup diferencial.",
+        "D": "O incremental copia os criados/alterados, não os não modificados."
+      }
+    },
+    {
+      "id": 18,
+      "tema": "Backup",
+      "pergunta": "Para restaurar dados com uma política de backup diferencial, quais conjuntos são necessários?",
+      "alternativas": {
+        "A": "Apenas o último backup diferencial.",
+        "B": "O último backup completo e o último backup diferencial.",
+        "C": "Todos os backups diferenciais realizados.",
+        "D": "Apenas o último backup completo."
+      },
+      "resposta_correta": "B",
+      "fundamentacao_correta": "A apostila informa que a recuperação de um backup diferencial exige o último backup completo e o último backup diferencial.",
+      "fundamentacao_erradas": {
+        "A": "Sem o backup completo não se restaura o conjunto completo.",
+        "C": "Basta o último diferencial, pois ele acumula as alterações desde o backup completo/incremental de referência.",
+        "D": "O backup completo sozinho não inclui as alterações posteriores."
+      }
+    },
+    {
+      "id": 19,
+      "tema": "Malwares",
+      "pergunta": "Qual malware é um programa completo, autorreplicante, que não precisa de arquivo hospedeiro para se propagar e costuma espalhar cópias pela rede automaticamente?",
+      "alternativas": {
+        "A": "Vírus.",
+        "B": "Worm.",
+        "C": "Trojan.",
+        "D": "Backdoor."
+      },
+      "resposta_correta": "B",
+      "fundamentacao_correta": "A apostila define worm como programa capaz de se replicar automaticamente, enviando cópias de si mesmo pela rede, sem infectar arquivos hospedeiros e sem depender da execução de outro programa.",
+      "fundamentacao_erradas": {
+        "A": "Vírus precisa de arquivo/programa hospedeiro e depende de execução para se propagar.",
+        "C": "Trojan se passa por aplicativo útil e executa funções maliciosas ocultas; não é definido pela autorreplicação autônoma.",
+        "D": "Backdoor permite retorno/acesso remoto do invasor; não é definido como autorreplicante pela rede."
+      }
+    },
+    {
+      "id": 20,
+      "tema": "Malwares",
+      "pergunta": "Qual malware torna dados inacessíveis, geralmente por criptografia, e exige pagamento de resgate para restabelecer o acesso?",
+      "alternativas": {
+        "A": "Phishing.",
+        "B": "Ransomware.",
+        "C": "Adware.",
+        "D": "Worm."
+      },
+      "resposta_correta": "B",
+      "fundamentacao_correta": "A apostila define ransomware como código malicioso que torna inacessíveis os dados armazenados, geralmente com criptografia, e exige pagamento de resgate para restabelecer o acesso.",
+      "fundamentacao_erradas": {
+        "A": "Phishing é fraude por engenharia social para obtenção de dados, não criptografia com resgate.",
+        "C": "Adware apresenta propagandas; não é definido por exigir resgate.",
+        "D": "Worm é autorreplicante e se espalha pela rede; não é definido por sequestro de dados com resgate."
+      }
+    }
+  ]
+}

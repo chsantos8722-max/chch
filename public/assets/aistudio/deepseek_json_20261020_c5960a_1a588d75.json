@@ -1,0 +1,544 @@
+{
+  "questoes": [
+    {
+      "id": 41,
+      "tema": "Redes Sociais",
+      "pergunta": "No contexto de redes sociais, o aplicativo WhatsApp permite a troca de mensagens instantâneas. Sobre o seu funcionamento, é correto afirmar que o WhatsApp Web:",
+      "alternativas": {
+        "A": "É uma extensão da conta do celular para o computador, exigindo a leitura de um QR Code para sincronização.",
+        "B": "Permite o uso independente do celular, bastando criar uma conta de e-mail no site oficial.",
+        "C": "Sincroniza as mensagens apenas se o celular e o computador estiverem na mesma rede Bluetooth.",
+        "D": "Funciona apenas em navegadores que possuem a extensão oficial instalada."
+      },
+      "resposta_correta": "A",
+      "fundamentacao_correta": "A apostila afirma que o WhatsApp Web é uma extensão da conta do celular para o computador, acessada via navegador, e o pareamento é feito pela leitura de um código QR Code.",
+      "fundamentacao_erradas": {
+        "B": "Não é necessário criar uma conta de e-mail; a autenticação é via QR Code no celular.",
+        "C": "A sincronização ocorre via internet, não sendo necessária conexão Bluetooth entre os aparelhos.",
+        "D": "O acesso é feito via navegador web (web.whatsapp.com) sem necessidade de extensões."
+      }
+    },
+    {
+      "id": 42,
+      "tema": "Redes Sociais",
+      "pergunta": "Segundo a apostila, assinale a alternativa que apresenta uma rede social cujo principal propósito é o compartilhamento de fotos e vídeos, permitindo a aplicação de filtros digitais.",
+      "alternativas": {
+        "A": "LinkedIn.",
+        "B": "Twitter.",
+        "C": "Instagram.",
+        "D": "Ask.fm."
+      },
+      "resposta_correta": "C",
+      "fundamentacao_correta": "A apostila define o Instagram como uma rede social online de compartilhamento de fotos e vídeos entre seus usuários, que permite aplicar filtros digitais.",
+      "fundamentacao_erradas": {
+        "A": "LinkedIn é uma rede social voltada para negócios e fins profissionais.",
+        "B": "Twitter é um microblog focado em textos curtos.",
+        "D": "Ask.fm é uma rede social de perguntas e respostas."
+      }
+    },
+    {
+      "id": 43,
+      "tema": "Windows 11",
+      "pergunta": "Sobre os sistemas de arquivos no Windows 11, assinale a alternativa correta a respeito do NTFS e do FAT32.",
+      "alternativas": {
+        "A": "O NTFS permite a criptografia de arquivos (EFS) e o controle de permissões de segurança, recursos indisponíveis no FAT32.",
+        "B": "O FAT32 é o sistema de arquivos padrão do Windows 11 por ser mais seguro e permitir arquivos maiores que 4 GB.",
+        "C": "Ambos os sistemas de arquivos possuem as mesmas limitações de tamanho de arquivo e partição.",
+        "D": "O NTFS é indicado apenas para dispositivos removíveis (pen drives), enquanto o FAT32 é usado em discos rígidos internos."
+      },
+      "resposta_correta": "A",
+      "fundamentacao_correta": "A apostila informa que o NTFS oferece permissões de arquivo e pasta, cotas de disco e criptografia EFS. O FAT32 é limitado a arquivos de no máximo 4 GB e não possui esses recursos avançados.",
+      "fundamentacao_erradas": {
+        "B": "O FAT32 não é o padrão e limita arquivos a 4 GB.",
+        "C": "As limitações são totalmente diferentes: FAT32 tem limite de 4 GB por arquivo.",
+        "D": "O NTFS é o padrão para o sistema operacional em discos internos; o FAT32 é comum em mídias removíveis por compatibilidade."
+      }
+    },
+    {
+      "id": 44,
+      "tema": "Windows 11",
+      "pergunta": "No Windows 11, a combinação de teclas WinKey + E é utilizada para:",
+      "alternativas": {
+        "A": "Abrir a janela de Configurações.",
+        "B": "Abrir o Explorador de Arquivos.",
+        "C": "Bloquear o computador.",
+        "D": "Abrir a Caixa de Pesquisa."
+      },
+      "resposta_correta": "B",
+      "fundamentacao_correta": "A apostila lista expressamente o atalho WinKey + E para abrir o Explorador de Arquivos.",
+      "fundamentacao_erradas": {
+        "A": "A janela de Configurações é aberta com WinKey + I.",
+        "C": "Bloquear o computador é feito com WinKey + L.",
+        "D": "A caixa de pesquisa da barra de tarefas é aberta com WinKey + S."
+      }
+    },
+    {
+      "id": 45,
+      "tema": "Windows 11",
+      "pergunta": "No Prompt de Comando do Windows, qual comando é utilizado para excluir um diretório que já está vazio?",
+      "alternativas": {
+        "A": "DEL.",
+        "B": "RD.",
+        "C": "MD.",
+        "D": "TREE."
+      },
+      "resposta_correta": "B",
+      "fundamentacao_correta": "Conforme a tabela de comandos da apostila, o comando RD (Remove Directory) exclui diretórios vazios.",
+      "fundamentacao_erradas": {
+        "A": "DEL (ERASE) é utilizado para excluir arquivos, não diretórios.",
+        "C": "MD (Make Directory) é utilizado para criar diretórios.",
+        "D": "TREE exibe a árvore de diretórios."
+      }
+    },
+    {
+      "id": 46,
+      "tema": "Word",
+      "pergunta": "No Microsoft Word, a extensão de arquivo .dotx refere-se a:",
+      "alternativas": {
+        "A": "Um documento de texto comum.",
+        "B": "Um arquivo de modelo (template) do Word.",
+        "C": "Um arquivo de suplemento.",
+        "D": "Um documento habilitado para macros."
+      },
+      "resposta_correta": "B",
+      "fundamentacao_correta": "A apostila cita que os modelos são arquivos com extensão .dotx ou .dotm que já possuem um layout predefinido.",
+      "fundamentacao_erradas": {
+        "A": "Documentos de texto comuns usam a extensão .docx.",
+        "C": "Arquivos de suplemento têm outras extensões específicas.",
+        "D": "Documentos habilitados para macro usam a extensão .docm ou .dotm (no caso de modelos)."
+      }
+    },
+    {
+      "id": 47,
+      "tema": "Word",
+      "pergunta": "Em relação à diferenciação entre Sumário e Índice no Word, é correto afirmar que:",
+      "alternativas": {
+        "A": "O sumário é uma lista de palavras-chave localizada ao final do documento, enquanto o índice fica no início.",
+        "B": "O sumário (índice analítico) é uma divisão em seções lógicas do documento, enquanto o índice (remissivo) é uma relação de termos que remete às informações no texto.",
+        "C": "Ambos são idênticos e criados exclusivamente pela ferramenta \"Inserir Índice\".",
+        "D": "O índice é gerado automaticamente a partir dos estilos de título, e o sumário a partir de palavras-chave."
+      },
+      "resposta_correta": "B",
+      "fundamentacao_correta": "A apostila esclarece que o sumário é a divisão em seções lógicas (índice analítico) e o índice é uma relação de termos/tópicos para localizar informações (índice remissivo).",
+      "fundamentacao_erradas": {
+        "A": "Inverte as definições e as posições usuais.",
+        "C": "São recursos diferentes, gerados por ferramentas diferentes.",
+        "D": "O sumário é gerado pelos estilos de título; o índice remissivo pelas entradas de índice (palavras-chave marcadas)."
+      }
+    },
+    {
+      "id": 48,
+      "tema": "Word",
+      "pergunta": "No Microsoft Word, qual é o atalho para aplicar a formatação copiada pelo Pincel de Formatação?",
+      "alternativas": {
+        "A": "Ctrl + Shift + C.",
+        "B": "Ctrl + Shift + V.",
+        "C": "Ctrl + V.",
+        "D": "Ctrl + Alt + V."
+      },
+      "resposta_correta": "B",
+      "fundamentacao_correta": "A apostila informa que o Pincel de Formatação é acionado por Ctrl + Shift + C (copiar formatação) e aplicado por Ctrl + Shift + V (colar formatação).",
+      "fundamentacao_erradas": {
+        "A": "Ctrl + Shift + C copia a formatação.",
+        "C": "Ctrl + V cola o conteúdo normal.",
+        "D": "Ctrl + Alt + V abre o diálogo de Colar Especial."
+      }
+    },
+    {
+      "id": 49,
+      "tema": "Excel",
+      "pergunta": "No Excel, a referência $B2 é classificada como:",
+      "alternativas": {
+        "A": "Relativa.",
+        "B": "Absoluta.",
+        "C": "Mista (coluna absoluta e linha relativa).",
+        "D": "Mista (linha absoluta e coluna relativa)."
+      },
+      "resposta_correta": "C",
+      "fundamentacao_correta": "A apostila define que $B2 congela a coluna (absoluta) mas permite que a linha varie (relativa) ao copiar a fórmula.",
+      "fundamentacao_erradas": {
+        "A": "A referência relativa seria B2.",
+        "B": "A referência absoluta seria $B$2.",
+        "D": "A referência mista com linha absoluta seria B$2."
+      }
+    },
+    {
+      "id": 50,
+      "tema": "Excel",
+      "pergunta": "Sobre a função PROCV no Excel, analise as afirmativas: I. O valor procurado deve estar na primeira coluna da matriz. II. O último argumento (FALSO) permite encontrar valores aproximados. III. É possível retornar o valor da mesma linha de uma coluna especificada. Está(ão) correta(s):",
+      "alternativas": {
+        "A": "Apenas I.",
+        "B": "Apenas I e III.",
+        "C": "Apenas II e III.",
+        "D": "I, II e III."
+      },
+      "resposta_correta": "B",
+      "fundamentacao_correta": "I está correta (busca na primeira coluna). III está correta (retorna valor de outra coluna da mesma linha). II está errada, pois FALSO exige correspondência exata; VERDADEIRO é o que permite aproximação.",
+      "fundamentacao_erradas": {
+        "A": "A III também está correta.",
+        "C": "A II está incorreta e a I está correta.",
+        "D": "A II está incorreta (FALSO = exato)."
+      }
+    },
+    {
+      "id": 51,
+      "tema": "Excel",
+      "pergunta": "A função =CONT.NÚM(A1:A10) tem como objetivo:",
+      "alternativas": {
+        "A": "Contar quantas células possuem algum valor (texto ou número).",
+        "B": "Contar apenas as células que contêm números.",
+        "C": "Somar os valores numéricos do intervalo.",
+        "D": "Contar as células vazias no intervalo."
+      },
+      "resposta_correta": "B",
+      "fundamentacao_correta": "A apostila afirma que CONT.NÚM conta todas as células de um intervalo que contêm números, ignorando textos e células vazias.",
+      "fundamentacao_erradas": {
+        "A": "Para contar células não vazias (texto ou número), usa-se CONT.VALORES.",
+        "C": "Para somar, usa-se a função SOMA.",
+        "D": "Para contar células vazias, usa-se CONTAR.VAZIO."
+      }
+    },
+    {
+      "id": 52,
+      "tema": "Excel",
+      "pergunta": "Qual é o resultado da fórmula =2 + 3 * 4 ^ 2 no Excel, respeitando a ordem de precedência dos operadores?",
+      "alternativas": {
+        "A": "50.",
+        "B": "100.",
+        "C": "144.",
+        "D": "256."
+      },
+      "resposta_correta": "A",
+      "fundamentacao_correta": "A ordem de precedência é: exponenciação (^), depois multiplicação (*), depois soma (+). Logo, 4^2 = 16; 3 * 16 = 48; 2 + 48 = 50.",
+      "fundamentacao_erradas": {
+        "B": "O valor 100 seria se a soma fosse feita antes (5 * 4 ^ 2 = 5 * 16 = 80, ou similar, dependendo do erro).",
+        "C": "O valor 144 seria se fosse (2+3) * (4^2) = 5 * 16 = 80, ou outros erros de cálculo.",
+        "D": "Não condiz com a aplicação das regras matemáticas."
+      }
+    },
+    {
+      "id": 53,
+      "tema": "PowerPoint",
+      "pergunta": "No PowerPoint, qual recurso permite controlar a aparência da apresentação inteira, incluindo cores, fontes, segundo plano e posicionamento de objetos em todos os slides?",
+      "alternativas": {
+        "A": "Layout de Slide.",
+        "B": "Slide Mestre.",
+        "C": "Anotação do Orador.",
+        "D": "Transição de Slides."
+      },
+      "resposta_correta": "B",
+      "fundamentacao_correta": "A apostila define o Slide Mestre como o recurso que controla a aparência da apresentação inteira, armazenando informações sobre tema, layouts, plano de fundo, cores, fontes, etc.",
+      "fundamentacao_erradas": {
+        "A": "O Layout define a disposição dos elementos em um slide específico, mas não controla o tema global.",
+        "C": "As anotações são para o apresentador e não mudam a aparência visual da apresentação.",
+        "D": "As transições são efeitos visuais entre um slide e outro."
+      }
+    },
+    {
+      "id": 54,
+      "tema": "PowerPoint",
+      "pergunta": "Assinale a alternativa que diferencia corretamente Transição de Animação no PowerPoint:",
+      "alternativas": {
+        "A": "Transição é o efeito entre um slide e outro; Animação é o efeito aplicado a objetos dentro de um único slide.",
+        "B": "Animação é o efeito entre um slide e outro; Transição é o efeito aplicado a objetos dentro de um slide.",
+        "C": "Ambos são sinônimos e aplicam efeitos a objetos.",
+        "D": "Transição aplica-se apenas a textos e Animação apenas a imagens."
+      },
+      "resposta_correta": "A",
+      "fundamentacao_correta": "A apostila afirma que as transições de slides são efeitos que ocorrem na passagem de um slide para outro, enquanto a animação é aplicada a objetos (textos, imagens) dentro do slide.",
+      "fundamentacao_erradas": {
+        "B": "Inverte os conceitos.",
+        "C": "Não são sinônimos; têm funções diferentes.",
+        "D": "Ambos podem ser aplicados a diversos elementos, não se restringindo a textos ou imagens."
+      }
+    },
+    {
+      "id": 55,
+      "tema": "Backup",
+      "pergunta": "Qual é a principal diferença entre o backup incremental e o backup diferencial no que tange à marcação do atributo de arquivamento (Bit Archive)?",
+      "alternativas": {
+        "A": "O incremental desmarca o atributo; o diferencial não o desmarca.",
+        "B": "O diferencial desmarca o atributo; o incremental não o desmarca.",
+        "C": "Ambos desmarcam o atributo após a cópia.",
+        "D": "Nenhum dos dois altera o atributo de arquivamento."
+      },
+      "resposta_correta": "A",
+      "fundamentacao_correta": "A apostila explica que o backup incremental desmarca o atributo de arquivamento (Bit Archive = 1 -> 0), enquanto o backup diferencial não remove esse atributo (Bit Archive = 1).",
+      "fundamentacao_erradas": {
+        "B": "Inverte os conceitos.",
+        "C": "Apenas o incremental desmarca.",
+        "D": "O incremental altera o atributo para indicar que o arquivo já foi copiado."
+      }
+    },
+    {
+      "id": 56,
+      "tema": "Backup",
+      "pergunta": "Sobre a velocidade e o espaço ocupado, assinale a alternativa correta em relação ao Backup Completo:",
+      "alternativas": {
+        "A": "É o mais rápido para copiar e o que ocupa menos espaço.",
+        "B": "É o mais lento para copiar e o que ocupa mais espaço, porém tem a restauração mais rápida.",
+        "C": "É o mais rápido para copiar, mas tem a restauração mais lenta.",
+        "D": "É o mais lento para copiar e ocupa menos espaço, mas a restauração é complexa."
+      },
+      "resposta_correta": "B",
+      "fundamentacao_correta": "A tabela comparativa da apostila indica que o backup completo tem a velocidade de cópia mais lenta, gasta o maior espaço de armazenamento, mas tem a restauração mais rápida.",
+      "fundamentacao_erradas": {
+        "A": "Ele é o mais lento e o que ocupa mais espaço.",
+        "C": "A restauração do backup completo é a mais rápida.",
+        "D": "A restauração é a mais simples e rápida, pois basta um único conjunto."
+      }
+    },
+    {
+      "id": 57,
+      "tema": "Segurança da Informação",
+      "pergunta": "Qual é a diferença conceitual entre um Rootkit e um Backdoor?",
+      "alternativas": {
+        "A": "O Backdoor é um conjunto de técnicas mais complexas para se esconder, enquanto o Rootkit apenas abre portas TCP.",
+        "B": "O Rootkit é um conjunto de programas/ técnicas para se esconder e assegurar a presença do invasor; o Backdoor é um programa que permite o retorno do invasor ao computador comprometido.",
+        "C": "Ambos são sinônimos, mas o Rootkit atua em redes e o Backdoor em máquinas isoladas.",
+        "D": "O Rootkit impede o acesso do usuário aos dados, e o Backdoor criptografa os arquivos."
+      },
+      "resposta_correta": "B",
+      "fundamentacao_correta": "A apostila define o Rootkit como um conjunto de programas e técnicas que permite esconder e assegurar a presença do invasor. Já o Backdoor é um programa que permite o retorno/acesso remoto do invasor a um computador comprometido.",
+      "fundamentacao_erradas": {
+        "A": "Inverte as complexidades: o Rootkit é mais avançado e complexo.",
+        "C": "Não são sinônimos.",
+        "D": "Ransomware é o que criptografa os dados."
+      }
+    },
+    {
+      "id": 58,
+      "tema": "Segurança da Informação",
+      "pergunta": "O ataque que busca corromper o DNS para redirecionar o usuário a uma página falsa, mesmo que ele tenha digitado o endereço correto do site, é conhecido como:",
+      "alternativas": {
+        "A": "Phishing.",
+        "B": "Pharming.",
+        "C": "Sniffing.",
+        "D": "Spoofing."
+      },
+      "resposta_correta": "B",
+      "fundamentacao_correta": "A apostila define Pharming como um tipo específico de Phishing que envolve o redirecionamento da navegação para sites falsos por meio de alterações no serviço de DNS (envenenamento de cache).",
+      "fundamentacao_erradas": {
+        "A": "Phishing geralmente usa iscas (e-mails, mensagens) para induzir o clique do usuário, sem necessariamente alterar o DNS.",
+        "C": "Sniffing é a interceptação de tráfego de dados.",
+        "D": "Spoofing é a falsificação de identidade (ex: IP, e-mail)."
+      }
+    },
+    {
+      "id": 59,
+      "tema": "Segurança da Informação",
+      "pergunta": "Assinale a alternativa que descreve corretamente um ataque de negação de serviço distribuído (DDoS):",
+      "alternativas": {
+        "A": "Um único computador envia pacotes maliciosos para sobrecarregar um servidor.",
+        "B": "Um conjunto de computadores zumbis (botnet) é utilizado para sobrecarregar um alvo, tirando seus serviços de operação.",
+        "C": "Um invasor intercepta os dados trocados entre um usuário e o banco.",
+        "D": "Um vírus criptografa os dados do servidor e exige pagamento de resgate."
+      },
+      "resposta_correta": "B",
+      "fundamentacao_correta": "A apostila explica que, quando a negação de serviço é utilizada de forma coordenada e distribuída (com um conjunto de equipamentos, como uma botnet), recebe o nome de DDoS.",
+      "fundamentacao_erradas": {
+        "A": "Isso descreve um ataque DoS simples, não distribuído.",
+        "C": "Isso descreve um ataque Man-in-the-Middle.",
+        "D": "Isso descreve um ataque Ransomware."
+      }
+    },
+    {
+      "id": 60,
+      "tema": "Segurança da Informação",
+      "pergunta": "A técnica que consiste em alterar os campos do cabeçalho de um e-mail para fazer parecer que ele partiu de outra pessoa é chamada de:",
+      "alternativas": {
+        "A": "IP Spoofing.",
+        "B": "E-mail Spoofing.",
+        "C": "Pharming.",
+        "D": "Defacement."
+      },
+      "resposta_correta": "B",
+      "fundamentacao_correta": "A apostila define E-mail Spoofing (Falsificação de E-mail) como a técnica que altera campos do cabeçalho para aparentar que o e-mail foi enviado de uma origem quando, na verdade, foi de outra.",
+      "fundamentacao_erradas": {
+        "A": "IP Spoofing falsifica o endereço IP de origem em pacotes de rede.",
+        "C": "Pharming corrompe o DNS para redirecionar o usuário.",
+        "D": "Defacement é a desfiguração de páginas web."
+      }
+    },
+    {
+      "id": 61,
+      "tema": "Windows 11",
+      "pergunta": "Sobre a Lixeira no Windows 11, assinale a alternativa correta:",
+      "alternativas": {
+        "A": "Arquivos excluídos de um pen drive são movidos para a Lixeira do computador.",
+        "B": "A Lixeira armazena temporariamente os arquivos excluídos do disco rígido, mas pode ter seu tamanho configurado ou ser esvaziada.",
+        "C": "A Lixeira aloca um único espaço no sistema para todos os discos, não sendo possível configurar seu tamanho por partição.",
+        "D": "Arquivos excluídos com Shift + Delete são movidos para a Lixeira e podem ser restaurados."
+      },
+      "resposta_correta": "B",
+      "fundamentacao_correta": "A apostila explica que a Lixeira armazena temporariamente os arquivos excluídos do disco rígido, podendo ter tamanho configurado, ser esvaziada e permitir a restauração.",
+      "fundamentacao_erradas": {
+        "A": "Itens excluídos de pendrives ou unidades de rede não vão para a Lixeira; são excluídos permanentemente.",
+        "C": "O Windows aloca uma Lixeira para cada partição, com tamanho configurável de forma independente.",
+        "D": "Shift + Delete exclui o arquivo permanentemente, sem enviá-lo à Lixeira."
+      }
+    },
+    {
+      "id": 62,
+      "tema": "Windows 11",
+      "pergunta": "Sobre o BitLocker no Windows 11, é incorreto afirmar que:",
+      "alternativas": {
+        "A": "É um recurso de criptografia de unidades de disco que protege contra roubo ou exposição de dados.",
+        "B": "Está disponível em todas as edições do Windows 11, incluindo a Home Edition.",
+        "C": "Pode ser usado para proteger unidades removíveis como pendrives (BitLocker To Go).",
+        "D": "Utiliza o TPM (Trusted Platform Module) em alguns casos para autenticação de hardware."
+      },
+      "resposta_correta": "B",
+      "fundamentacao_correta": "A apostila informa que o BitLocker não está disponível em todas as versões (geralmente requer as versões Pro ou Enterprise). A Home Edition não possui o BitLocker completo.",
+      "fundamentacao_erradas": {
+        "A": "Esta é uma afirmação correta sobre a função do BitLocker.",
+        "C": "O BitLocker To Go é a funcionalidade para unidades removíveis, e é uma afirmação correta.",
+        "D": "A apostila menciona o uso do chip TPM em alguns casos, o que é uma afirmação correta."
+      }
+    },
+    {
+      "id": 63,
+      "tema": "Word",
+      "pergunta": "No Word, a Quebra de Seção é utilizada principalmente para:",
+      "alternativas": {
+        "A": "Criar uma nova página mantendo a formatação da página anterior.",
+        "B": "Aplicar uma nova formatação (como orientação, margens ou colunas diferentes) a partir de um ponto do documento.",
+        "C": "Inserir uma linha horizontal no meio do texto.",
+        "D": "Excluir o cabeçalho e o rodapé de todo o documento."
+      },
+      "resposta_correta": "B",
+      "fundamentacao_correta": "A apostila explica que a Quebra de Seção visa a aplicação de uma nova formatação em um documento a partir de um ponto, permitindo modificar layout, margens, colunas, etc.",
+      "fundamentacao_erradas": {
+        "A": "Isso é a função da Quebra de Página.",
+        "C": "Não é a função da quebra de seção.",
+        "D": "A quebra de seção não exclui o cabeçalho, mas permite criar seções com cabeçalhos independentes."
+      }
+    },
+    {
+      "id": 64,
+      "tema": "Word",
+      "pergunta": "Qual ferramenta do Word é utilizada para remover metadados ocultos, como informações pessoais e propriedades do documento, antes de compartilhá-lo?",
+      "alternativas": {
+        "A": "Verificador de Acessibilidade.",
+        "B": "Inspetor de Documentos.",
+        "C": "Criptografar com Senha.",
+        "D": "Pincel de Formatação."
+      },
+      "resposta_correta": "B",
+      "fundamentacao_correta": "A apostila cita o Inspetor de Documentos como a ferramenta que verifica e remove propriedades ocultas, informações pessoais e metadados do arquivo.",
+      "fundamentacao_erradas": {
+        "A": "O Verificador de Acessibilidade busca problemas de leitura para pessoas com deficiência.",
+        "C": "Criptografar com senha protege o arquivo, mas não remove os metadados.",
+        "D": "Pincel de Formatação copia a formatação de um texto para outro."
+      }
+    },
+    {
+      "id": 65,
+      "tema": "Excel",
+      "pergunta": "No Excel, a função =PROCV(A1; B1:D10; 3; FALSO) irá:",
+      "alternativas": {
+        "A": "Buscar o valor de A1 na primeira coluna do intervalo B1:D10 e retornar o valor correspondente na terceira coluna, exigindo correspondência exata.",
+        "B": "Buscar o valor de A1 em qualquer coluna e retornar o valor da coluna B.",
+        "C": "Retornar o valor aproximado da coluna D, mesmo que não encontre A1.",
+        "D": "Contar quantas vezes o valor de A1 aparece no intervalo."
+      },
+      "resposta_correta": "A",
+      "fundamentacao_correta": "A função PROCV busca A1 na primeira coluna do intervalo (B), e retorna o valor da 3ª coluna do intervalo (D), exigindo correspondência exata por usar FALSO.",
+      "fundamentacao_erradas": {
+        "B": "A busca é sempre na primeira coluna do intervalo.",
+        "C": "FALSO exige correspondência exata; não retorna aproximado se não encontrar.",
+        "D": "Para contar, utiliza-se CONT.SE ou CONT.VALORES."
+      }
+    },
+    {
+      "id": 66,
+      "tema": "Excel",
+      "pergunta": "No Excel, qual é o significado do erro #VALOR!?",
+      "alternativas": {
+        "A": "A célula possui uma referência quebrada.",
+        "B": "A fórmula contém um argumento ou operando com o tipo de dado incorreto (ex: somar texto com número).",
+        "C": "Ocorreu uma divisão por zero.",
+        "D": "A função não foi reconhecida pelo Excel."
+      },
+      "resposta_correta": "B",
+      "fundamentacao_correta": "A apostila define #VALOR! como erro apresentado quando a fórmula possui um VALOR errado de argumento, como tentar somar texto com número.",
+      "fundamentacao_erradas": {
+        "A": "A referência quebrada gera o erro #REF!.",
+        "C": "A divisão por zero gera o erro #DIV/0!.",
+        "D": "A função não reconhecida gera o erro #NOME?."
+      }
+    },
+    {
+      "id": 67,
+      "tema": "PowerPoint",
+      "pergunta": "No PowerPoint, qual ferramenta permite copiar um efeito de animação de um objeto para outro?",
+      "alternativas": {
+        "A": "Pincel de Formatação.",
+        "B": "Pincel de Animação.",
+        "C": "Transição.",
+        "D": "Designer do PowerPoint."
+      },
+      "resposta_correta": "B",
+      "fundamentacao_correta": "A apostila informa que o Pincel de Animação é a ferramenta usada para aplicar o efeito de animação de um objeto a outros objetos na apresentação.",
+      "fundamentacao_erradas": {
+        "A": "O Pincel de Formatação copia formatação de texto/objetos, não animações.",
+        "C": "Transição é o efeito entre slides.",
+        "D": "O Designer sugere ideias de design, não copia animações."
+      }
+    },
+    {
+      "id": 68,
+      "tema": "Segurança da Informação",
+      "pergunta": "No contexto de segurança da informação, um Sniffer é um software que:",
+      "alternativas": {
+        "A": "Criptografa todos os dados da rede impedindo a interceptação.",
+        "B": "Monitora e intercepta o tráfego de dados na rede, podendo ser usado legitimamente por administradores ou maliciosamente por atacantes.",
+        "C": "Apenas exclui arquivos corrompidos do sistema.",
+        "D": "Substitui a necessidade de um firewall na rede."
+      },
+      "resposta_correta": "B",
+      "fundamentacao_correta": "A apostila define o Sniffer como um analisador de pacotes capaz de monitorar, interceptar e registrar tráfego de dados, podendo ser usado de forma legítima ou maliciosa.",
+      "fundamentacao_erradas": {
+        "A": "Ele não criptografa os dados; ele captura o que trafega (se estiver criptografado, continuará criptografado).",
+        "C": "Ele não tem função de excluir arquivos.",
+        "D": "Sniffer e firewall são ferramentas diferentes, com funções distintas."
+      }
+    },
+    {
+      "id": 69,
+      "tema": "Segurança da Informação",
+      "pergunta": "Sobre o malware do tipo Worm, assinale a afirmativa correta:",
+      "alternativas": {
+        "A": "Necessita de um arquivo hospedeiro para se propagar.",
+        "B": "Propaga-se automaticamente pela rede, sem necessitar da execução de um arquivo hospedeiro ou da interação do usuário.",
+        "C": "É um tipo de vírus que apenas infecta a área de boot do sistema.",
+        "D": "É focado exclusivamente em exibir propagandas."
+      },
+      "resposta_correta": "B",
+      "fundamentacao_correta": "A apostila diferencia o Worm dos vírus, afirmando que ele é um programa completo e autorreplicante, que não se propaga pela inclusão de cópias em outros programas, mas sim pela exploração de vulnerabilidades na rede ou execução direta de suas cópias.",
+      "fundamentacao_erradas": {
+        "A": "Isso é característica dos vírus.",
+        "C": "Isso descreve o vírus de boot.",
+        "D": "Isso descreve o adware."
+      }
+    },
+    {
+      "id": 70,
+      "tema": "Backup",
+      "pergunta": "Em uma rotina de backup, após um backup completo (domingo), foram realizados backups incrementais de segunda a sexta. Se o sistema falhar no sábado, quantos conjuntos (mídias) serão necessários para restaurar todos os dados?",
+      "alternativas": {
+        "A": "Apenas o último backup incremental (sexta-feira).",
+        "B": "O backup completo e o último backup incremental (sexta-feira).",
+        "C": "O backup completo e todos os backups incrementais de segunda a sexta.",
+        "D": "Apenas o backup completo de domingo."
+      },
+      "resposta_correta": "C",
+      "fundamentacao_correta": "A apostila explica que a restauração de um backup incremental é mais trabalhosa, exigindo o último backup completo e todos os backups incrementais subsequentes (no caso, de segunda a sexta).",
+      "fundamentacao_erradas": {
+        "A": "Apenas o último incremental não recupera os dados anteriores.",
+        "B": "O incremental não acumula as alterações de dias anteriores, por isso precisa de todos.",
+        "D": "O backup completo de domingo não contém os dados criados/alterados durante a semana."
+      }
+    }
+  ]
+}
