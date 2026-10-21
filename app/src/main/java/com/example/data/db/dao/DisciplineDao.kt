@@ -15,6 +15,9 @@ interface DisciplineDao {
     @Query("SELECT * FROM disciplines ORDER BY displayOrder ASC")
     fun getAllDisciplines(): Flow<List<DisciplineEntity>>
 
+    @Query("SELECT * FROM disciplines ORDER BY displayOrder ASC")
+    suspend fun getAllDisciplinesSync(): List<DisciplineEntity>
+
     @Query("SELECT * FROM disciplines WHERE categoryId = :categoryId ORDER BY displayOrder ASC")
     fun getDisciplinesByCategory(categoryId: String): Flow<List<DisciplineEntity>>
 

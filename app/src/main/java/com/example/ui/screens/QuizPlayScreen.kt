@@ -21,6 +21,8 @@ import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.size
 import androidx.compose.foundation.lazy.LazyColumn
 import androidx.compose.foundation.lazy.items
+import androidx.compose.foundation.clickable
+import androidx.compose.foundation.layout.width
 import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.automirrored.filled.ArrowBack
@@ -28,6 +30,8 @@ import androidx.compose.material.icons.automirrored.filled.ArrowForward
 import androidx.compose.material.icons.filled.Check
 import androidx.compose.material.icons.filled.Close
 import androidx.compose.material.icons.filled.Gavel
+import androidx.compose.material.icons.filled.Lock
+import androidx.compose.material.icons.filled.Timer
 import androidx.compose.material3.Button
 import androidx.compose.material3.ButtonDefaults
 import androidx.compose.material3.Card
@@ -42,8 +46,13 @@ import androidx.compose.material3.Text
 import androidx.compose.material3.TopAppBar
 import androidx.compose.material3.TopAppBarDefaults
 import androidx.compose.runtime.Composable
+import androidx.compose.runtime.getValue
+import androidx.compose.runtime.mutableStateOf
+import androidx.compose.runtime.saveable.rememberSaveable
+import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
+import androidx.compose.ui.draw.clip
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.platform.testTag
 import androidx.compose.ui.text.font.FontWeight
@@ -54,7 +63,9 @@ import com.example.data.db.entity.PhaseEntity
 import com.example.data.db.entity.QuestionEntity
 import com.example.ui.components.AlternativeItem
 import com.example.ui.components.LegalJustificationPanel
+import com.example.ui.components.PomodoroTimerWidget
 import com.example.ui.components.QuestionProgressBar
+import com.example.ui.components.SimuladoModeTimerWidget
 import com.example.ui.theme.PoliceGold
 import com.example.ui.theme.PoliceSuccess
 import com.example.ui.theme.TacticalBorder
@@ -63,6 +74,11 @@ import com.example.ui.theme.TacticalSurface
 import com.example.ui.theme.TacticalSurfaceVariant
 import com.example.ui.theme.TextPrimary
 import com.example.ui.theme.TextSecondary
+
+enum class StudyTimerMode {
+    POMODORO,
+    SIMULADO
+}
 
 @OptIn(ExperimentalMaterial3Api::class)
 @Composable
@@ -79,6 +95,7 @@ fun QuizPlayScreen(
     onSelectAlternative: (String) -> Unit,
     onNextQuestion: () -> Unit,
     onBackClick: () -> Unit,
+    onForceSubmit: () -> Unit = {},
     modifier: Modifier = Modifier
 ) {
     BackHandler {
@@ -103,6 +120,7 @@ fun QuizPlayScreen(
 
     val isCorrect = selectedAlternative?.equals(question.correctLetter, ignoreCase = true) == true
     val isLastQuestion = currentIndex >= totalQuestions - 1
+    var activeTimerMode by rememberSaveable { mutableStateOf(StudyTimerMode.POMODORO) }
 
     Scaffold(
         modifier = modifier
@@ -210,6 +228,92 @@ fun QuizPlayScreen(
                 elapsedSeconds = elapsedSeconds,
                 correctCount = correctCount
             )
+
+            // Seletor de Modo: Foco Pomodoro vs Simulado Oficial com Tempo Limite
+            Row(
+                modifier = Modifier
+                    .fillMaxWidth()
+                    .padding(horizontal = 16.dp, vertical = 4.dp),
+                horizontalArrangement = Arrangement.spacedBy(8.dp)
+            ) {
+                Surface(
+                    modifier = Modifier
+                        .weight(1f)
+                        .clip(RoundedCornerShape(8.dp))
+                        .clickable { activeTimerMode = StudyTimerMode.POMODORO }
+                        .testTag("mode_pomodoro_tab"),
+                    shape = RoundedCornerShape(8.dp),
+                    color = if (activeTimerMode == StudyTimerMode.POMODORO) PoliceGold.copy(alpha = 0.2f) else TacticalSurfaceVariant.copy(alpha = 0.5f),
+                    border = BorderStroke(1.dp, if (activeTimerMode == StudyTimerMode.POMODORO) PoliceGold else TacticalBorder)
+                ) {
+                    Row(
+                        modifier = Modifier.padding(vertical = 6.dp),
+                        horizontalArrangement = Arrangement.Center,
+                        verticalAlignment = Alignment.CenterVertically
+                    ) {
+                        Icon(
+                            imageVector = Icons.Default.Timer,
+                            contentDescription = null,
+                            tint = if (activeTimerMode == StudyTimerMode.POMODORO) PoliceGold else MaterialTheme.colorScheme.onSurfaceVariant,
+                            modifier = Modifier.size(14.dp)
+                        )
+                        Spacer(modifier = Modifier.width(4.dp))
+                        Text(
+                            text = "Foco Pomodoro",
+                            style = MaterialTheme.typography.labelSmall.copy(
+                                fontWeight = if (activeTimerMode == StudyTimerMode.POMODORO) FontWeight.Bold else FontWeight.Normal,
+                                color = if (activeTimerMode == StudyTimerMode.POMODORO) PoliceGold else MaterialTheme.colorScheme.onSurfaceVariant
+                            )
+                        )
+                    }
+                }
+
+                Surface(
+                    modifier = Modifier
+                        .weight(1f)
+                        .clip(RoundedCornerShape(8.dp))
+                        .clickable { activeTimerMode = StudyTimerMode.SIMULADO }
+                        .testTag("mode_simulado_tab"),
+                    shape = RoundedCornerShape(8.dp),
+                    color = if (activeTimerMode == StudyTimerMode.SIMULADO) Color(0xFFEF4444).copy(alpha = 0.2f) else TacticalSurfaceVariant.copy(alpha = 0.5f),
+                    border = BorderStroke(1.dp, if (activeTimerMode == StudyTimerMode.SIMULADO) Color(0xFFEF4444) else TacticalBorder)
+                ) {
+                    Row(
+                        modifier = Modifier.padding(vertical = 6.dp),
+                        horizontalArrangement = Arrangement.Center,
+                        verticalAlignment = Alignment.CenterVertically
+                    ) {
+                        Icon(
+                            imageVector = Icons.Default.Lock,
+                            contentDescription = null,
+                            tint = if (activeTimerMode == StudyTimerMode.SIMULADO) Color(0xFFEF4444) else MaterialTheme.colorScheme.onSurfaceVariant,
+                            modifier = Modifier.size(14.dp)
+                        )
+                        Spacer(modifier = Modifier.width(4.dp))
+                        Text(
+                            text = "Simulado (Tempo Limite)",
+                            style = MaterialTheme.typography.labelSmall.copy(
+                                fontWeight = if (activeTimerMode == StudyTimerMode.SIMULADO) FontWeight.Bold else FontWeight.Normal,
+                                color = if (activeTimerMode == StudyTimerMode.SIMULADO) Color(0xFFEF4444) else MaterialTheme.colorScheme.onSurfaceVariant
+                            )
+                        )
+                    }
+                }
+            }
+
+            AnimatedVisibility(visible = activeTimerMode == StudyTimerMode.POMODORO) {
+                PomodoroTimerWidget(
+                    modifier = Modifier.padding(horizontal = 16.dp, vertical = 2.dp)
+                )
+            }
+
+            AnimatedVisibility(visible = activeTimerMode == StudyTimerMode.SIMULADO) {
+                SimuladoModeTimerWidget(
+                    totalQuestions = totalQuestions,
+                    onTimeExpiredForceSubmit = onForceSubmit,
+                    modifier = Modifier.padding(horizontal = 16.dp, vertical = 2.dp)
+                )
+            }
 
             LazyColumn(
                 modifier = Modifier

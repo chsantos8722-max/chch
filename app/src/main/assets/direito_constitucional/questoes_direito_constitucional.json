@@ -1,0 +1,50 @@
+[
+  {
+    "id": 1,
+    "tema": "Direito Constitucional",
+    "enunciado": "Após a instauração de inquérito policial e a colheita de depoimentos, o Delegado de Polícia constata que o indiciado agiu acobertado por legítima defesa inequívoca. Diante disso, nos termos estritos do Código de Processo Penal, a Autoridade Policial:",
+    "alternativas": {
+      "A": "Alternativa A",
+      "B": "Alternativa B",
+      "C": "Alternativa C",
+      "D": "Alternativa D",
+      "E": "Alternativa E"
+    },
+    "resposta": "B",
+    "resposta_correta": "B",
+    "fundamentacao_correta": "O Art. 17 do Código de Processo Penal estabelece expressamente o princípio da indisponibilidade do inquérito policial pela autoridade policial: 'A autoridade policial não poderá mandar arquivar autos de inquérito'. O arquivamento é ato complexo dependente de manifestação do Ministério Público e decisão judicial.",
+    "fundamentacao_erradas": {}
+  },
+  {
+    "id": 2,
+    "tema": "Direito Constitucional",
+    "enunciado": "Policiais recebem denúncia anônima de tráfico e invadem um domicílio à noite sem mandado judicial e sem justa causa prévia demonstrada em elementos objetivos. No local, encontram 500g de cocaína. Conforme a tese fixada pelo Supremo Tribunal Federal no Tema 280 com repercussão geral:",
+    "alternativas": {
+      "A": "Alternativa A",
+      "B": "Alternativa B",
+      "C": "Alternativa C",
+      "D": "Alternativa D",
+      "E": "Alternativa E"
+    },
+    "resposta": "C",
+    "resposta_correta": "C",
+    "fundamentacao_correta": "Tema 280/STF: 'A entrada forçada em domicílio sem mandado judicial só é lícita, mesmo em período noturno, quando amparada em fundadas razões, devidamente justificadas a posteriori, que indiquem que dentro da casa ocorre situação de flagrante delito, sob pena de responsabilidade disciplinar, civil e penal do agente ou da autoridade e de nulidade dos atos praticados'.",
+    "fundamentacao_erradas": {}
+  },
+  {
+    "id": 3,
+    "tema": "Direito Constitucional",
+    "enunciado": "Nos termos do Artigo 144 da Constituição Federal de 1988, integram os órgãos responsáveis pela Segurança Pública, no âmbito estadual, subordinados ao Governador do Estado:",
+    "alternativas": {
+      "A": "Alternativa A",
+      "B": "Alternativa B",
+      "C": "Alternativa C",
+      "D": "Alternativa D",
+      "E": "Alternativa E"
+    },
+    "resposta": "B",
+    "resposta_correta": "B",
+    "fundamentacao_correta": "Art. 144 da CF/88, § 6º: 'As polícias militares e os corpos de bombeiros militares, forças auxiliares e reserva do Exército subordinam-se, juntamente com as polícias civis e as polícias penais estaduais e distrital, aos Governadores dos Estados, do Distrito Federal e dos Territórios'. (Redação dada pela EC 104/2019).",
+    "fundamentacao_erradas": {}
+  }
+]

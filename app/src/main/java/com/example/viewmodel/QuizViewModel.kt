@@ -344,6 +344,11 @@ class QuizViewModel(
         }
     }
 
+    fun forceSubmitSimulado() {
+        stopTimer()
+        finishPhase()
+    }
+
     fun retryCurrentPhase() {
         val currentPhaseId = _uiState.value.selectedPhase?.id ?: return
         startPhase(currentPhaseId)

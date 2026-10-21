@@ -1,0 +1,34 @@
+[
+  {
+    "id": 1,
+    "tema": "Legislação Extravagante",
+    "enunciado": "Após a instauração de inquérito policial e a colheita de depoimentos, o Delegado de Polícia constata que o indiciado agiu acobertado por legítima defesa inequívoca. Diante disso, nos termos estritos do Código de Processo Penal, a Autoridade Policial:",
+    "alternativas": {
+      "A": "Alternativa A",
+      "B": "Alternativa B",
+      "C": "Alternativa C",
+      "D": "Alternativa D",
+      "E": "Alternativa E"
+    },
+    "resposta": "B",
+    "resposta_correta": "B",
+    "fundamentacao_correta": "O Art. 17 do Código de Processo Penal estabelece expressamente o princípio da indisponibilidade do inquérito policial pela autoridade policial: 'A autoridade policial não poderá mandar arquivar autos de inquérito'. O arquivamento é ato complexo dependente de manifestação do Ministério Público e decisão judicial.",
+    "fundamentacao_erradas": {}
+  },
+  {
+    "id": 2,
+    "tema": "Legislação Extravagante",
+    "enunciado": "De acordo com a Lei de Abuso de Autoridade (Lei nº 13.869/2019), para a caracterização de crime de abuso de autoridade é indispensável:",
+    "alternativas": {
+      "A": "Alternativa A",
+      "B": "Alternativa B",
+      "C": "Alternativa C",
+      "D": "Alternativa D",
+      "E": "Alternativa E"
+    },
+    "resposta": "B",
+    "resposta_correta": "B",
+    "fundamentacao_correta": "O Art. 1º, § 1º da Lei 13.869/2019 exige o dolo específico: 'As condutas descritas nesta Lei constituem crime de abuso de autoridade quando praticadas pelo agente com a finalidade específica de prejudicar outrem ou beneficiar a si mesmo ou a terceiro, ou, ainda, por mero capricho ou satisfação pessoal'. Ademais, o § 2º esclarece que a divergência interpretativa não configura abuso.",
+    "fundamentacao_erradas": {}
+  }
+]

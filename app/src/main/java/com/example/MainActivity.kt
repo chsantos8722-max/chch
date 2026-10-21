@@ -39,7 +39,7 @@ class MainActivity : ComponentActivity() {
         enableEdgeToEdge()
 
         val repository = (application as? FasePolicialApplication)?.repository
-            ?: QuestionRepository(AppDatabase.buildDatabase(applicationContext))
+            ?: QuestionRepository(AppDatabase.buildDatabase(applicationContext), applicationContext)
         val checkInManager = DailyCheckInManager(applicationContext)
 
         setContent {
@@ -132,6 +132,9 @@ class MainActivity : ComponentActivity() {
                                     },
                                     onBackClick = {
                                         viewModel.backToPhaseSelection()
+                                    },
+                                    onForceSubmit = {
+                                        viewModel.forceSubmitSimulado()
                                     }
                                 )
                             }

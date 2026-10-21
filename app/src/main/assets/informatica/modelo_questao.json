@@ -1,0 +1,23 @@
+[
+  {
+    "id": 1,
+    "tema": "Tema da Questão",
+    "enunciado": "Enunciado da questão para o concurso policial...",
+    "alternativas": {
+      "A": "Texto da alternativa A",
+      "B": "Texto da alternativa B",
+      "C": "Texto da alternativa C",
+      "D": "Texto da alternativa D",
+      "E": "Texto da alternativa E"
+    },
+    "resposta": "A",
+    "resposta_correta": "A",
+    "fundamentacao_correta": "Explicação fundamentada do gabarito oficial com base na lei ou doutrina.",
+    "fundamentacao_erradas": {
+      "B": "Motivo pelo qual a alternativa B está incorreta.",
+      "C": "Motivo pelo qual a alternativa C está incorreta.",
+      "D": "Motivo pelo qual a alternativa D está incorreta.",
+      "E": "Motivo pelo qual a alternativa E está incorreta."
+    }
+  }
+]

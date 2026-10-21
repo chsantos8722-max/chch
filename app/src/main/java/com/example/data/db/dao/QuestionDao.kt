@@ -59,4 +59,7 @@ interface QuestionDao {
 
     @Query("SELECT COUNT(*) FROM questions")
     suspend fun getQuestionCount(): Int
+
+    @Query("SELECT COUNT(*) FROM questions WHERE disciplineId = :disciplineId")
+    suspend fun getQuestionsByDisciplineCount(disciplineId: String): Int
 }

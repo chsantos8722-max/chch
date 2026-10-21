@@ -19,7 +19,8 @@ import kotlinx.coroutines.flow.Flow
 import kotlinx.coroutines.withContext
 
 class QuestionRepository(
-    private val database: AppDatabase
+    private val database: AppDatabase,
+    private val context: android.content.Context? = null
 ) {
     private val categoryDao = database.categoryDao()
     private val disciplineDao = database.disciplineDao()
@@ -236,6 +237,7 @@ class QuestionRepository(
                 phaseDao.insertPhases(InformaticaQuestionsSeed.getPhases())
                 questionDao.insertQuestions(InformaticaQuestionsSeed.getQuestions())
             }
+            loadDynamicDisciplineAssets()
             ensureCadernoDeErrosInitialData()
             return@withContext
         }
@@ -741,7 +743,32 @@ class QuestionRepository(
 
         phaseDao.insertPhases(phases)
         questionDao.insertQuestions(questions)
+        loadDynamicDisciplineAssets()
         ensureCadernoDeErrosInitialData()
+    }
+
+    private suspend fun loadDynamicDisciplineAssets() {
+        val ctx = context ?: return
+        try {
+            val disciplines = disciplineDao.getAllDisciplinesSync()
+            for (discipline in disciplines) {
+                val assetQuestions = AssetQuestionsLoader.loadQuestionsForDiscipline(ctx, discipline.disciplineId)
+                if (assetQuestions.isNotEmpty()) {
+                    val currentCount = questionDao.getQuestionsByDisciplineCount(discipline.disciplineId)
+                    if (currentCount < assetQuestions.size) {
+                        val phases = AssetQuestionsLoader.buildPhasesForQuestions(
+                            disciplineId = discipline.disciplineId,
+                            disciplineTitle = discipline.title,
+                            questions = assetQuestions
+                        )
+                        phaseDao.insertPhases(phases)
+                        questionDao.insertQuestions(assetQuestions)
+                    }
+                }
+            }
+        } catch (e: Exception) {
+            android.util.Log.e("QuestionRepository", "Error in loadDynamicDisciplineAssets", e)
+        }
     }
 
     private suspend fun ensureCadernoDeErrosInitialData() {

@@ -1,0 +1,1032 @@
+[
+  {
+    "id": 1,
+    "tema": "Direito Penal",
+    "enunciado": "Durante patrulhamento ostensivo, o policial militar Carlos é atacado com faca por um indivíduo descontrolado. Carlos efetua um disparo que atinge a perna do agressor, cessando o perigo. De acordo com o Código Penal Brasileiro, a conduta de Carlos caracteriza:",
+    "alternativas": {},
+    "resposta": "C",
+    "resposta_correta": "C",
+    "fundamentacao_correta": "Art. 25 do Código Penal: 'Entende-se em legítima defesa quem, usando moderadamente dos meios necessários, repele injusta agressão, atual ou iminente, a direito seu ou de outrem'. Jurisprudência pacífica do STJ e STF reconhece a excludente de ilicitude quando os meios moderados cessam agressão letal iminente.",
+    "fundamentacao_erradas": {}
+  },
+  {
+    "id": 2,
+    "tema": "Direito Penal",
+    "enunciado": "No Direito Penal Brasileiro, com relação ao crime de Violação de Domicílio (Art. 150 do CP) e às excludentes de ilicitude durante diligência policial noturna, o ingresso forçado em habitação alheia sem mandado judicial é admitido e não configura infração penal quando:",
+    "alternativas": {},
+    "resposta": "A",
+    "resposta_correta": "A",
+    "fundamentacao_correta": "Art. 150, § 3º, II do CP ('Não constitui crime a entrada ou permanência em casa alheia ou em suas dependências: a qualquer hora do dia ou da noite, quando algum crime está sendo ali praticado ou na iminência de o ser') c/c Tema 280 da Repercussão Geral do STF.",
+    "fundamentacao_erradas": {}
+  },
+  {
+    "id": 3,
+    "tema": "Direito Penal",
+    "enunciado": "No Direito Penal (Crimes praticados por funcionário público contra a Administração em Geral), caso o servidor policial retarde ou deixe de praticar, indevidamente, ato de ofício para satisfazer interesse ou sentimento pessoal, incide nas penas do crime de:",
+    "alternativas": {},
+    "resposta": "A",
+    "resposta_correta": "A",
+    "fundamentacao_correta": "Art. 319 do Código Penal: 'Retardar ou deixar de praticar, indevidamente, ato de ofício, ou praticá-lo contra disposição expressa de lei, para satisfazer interesse ou sentimento pessoal: Pena - detenção, de três meses a um ano, e multa'.",
+    "fundamentacao_erradas": {}
+  },
+  {
+    "id": 4,
+    "tema": "Direito Penal",
+    "enunciado": "No ordenamento jurídico brasileiro, a única fonte formal imediata do Direito Penal é a lei em sentido estrito (lei ordinária), sendo as medidas provisórias consideradas fontes formais mediatas.",
+    "alternativas": {},
+    "resposta": "E",
+    "resposta_correta": "E",
+    "fundamentacao_correta": "O erro reside em classificar a medida provisória como fonte formal mediata. As fontes formais mediatas são os costumes, os princípios gerais do Direito e os atos administrativos. A lei em sentido estrito é, de facto, a única fonte formal imediata, mas a medida provisória não se insere em nenhuma das duas categorizações regulares para criação originária de matéria incriminadora, não fazendo parte das fontes formais mediatas no esquema clássico.",
+    "fundamentacao_erradas": {}
+  },
+  {
+    "id": 5,
+    "tema": "Direito Penal",
+    "enunciado": "Apesar da vedação constitucional genérica, a corrente que prevalece no Supremo Tribunal Federal admite a edição de Medida Provisória sobre matéria penal, desde que o seu conteúdo seja favorável ao arguido.",
+    "alternativas": {},
+    "resposta": "C",
+    "resposta_correta": "C",
+    "fundamentacao_correta": "Existe uma forte divergência doutrinária e jurisprudencial sobre o tema. A primeira corrente rejeita em absoluto o uso de MP em matéria penal, contudo, a segunda corrente (adotada pelo STF) pacifica que é admitido o seu uso desde que regule matéria favorável ao réu, como a descriminalização de condutas.",
+    "fundamentacao_erradas": {}
+  },
+  {
+    "id": 6,
+    "tema": "Direito Penal",
+    "enunciado": "As normas penais em branco em sentido estrito, também denominadas de heterogéneas, são aquelas cujo complemento normativo é ditado pelo mesmo órgão legislativo que produziu a norma penal primária.",
+    "alternativas": {},
+    "resposta": "E",
+    "resposta_correta": "E",
+    "fundamentacao_correta": "As normas penais em branco em sentido estrito (heterogéneas) são aquelas cuja complementação é originada por uma fonte heteróloga, ou seja, por um órgão diverso (como uma portaria da ANVISA) daquele que emanou a lei principal.",
+    "fundamentacao_erradas": {}
+  },
+  {
+    "id": 7,
+    "tema": "Direito Penal",
+    "enunciado": "Enquanto a analogia in malam partem é proibida em homenagem à reserva legal, a interpretação extensiva, de acordo com o STF, pode ser aplicada no Direito Penal mesmo quando for prejudicial ao réu.",
+    "alternativas": {},
+    "resposta": "C",
+    "resposta_correta": "C",
+    "fundamentacao_correta": "A assertiva capta uma distinção técnica primordial: a analogia suprimi lacunas, sendo defesa quando prejudica o agente ('in malam partem'). Por sua vez, a interpretação extensiva não cria normas, apenas extrai o alcance máximo de uma lei já escrita de forma estrita. O entendimento do Supremo Tribunal Federal tem admitido esta modalidade interpretativa mesmo sob efeitos desfavoráveis ao arguido.",
+    "fundamentacao_erradas": {}
+  },
+  {
+    "id": 8,
+    "tema": "Direito Penal",
+    "enunciado": "Se a lei penal for alterada de forma favorável ao condenado após o trânsito em julgado da sentença que impôs pena privativa de liberdade, a referida condenação torna-se imutável e a nova lei não retroagirá.",
+    "alternativas": {},
+    "resposta": "E",
+    "resposta_correta": "E",
+    "fundamentacao_correta": "A retroatividade de uma lei mais branda ('lex mitior') opera de forma absoluta. A Carta Magna consagra (art. 5º, XL) que a retroação benéfica aplica-se a factos pretéritos e alcança mesmo os réus que já cumprem pena definitiva por sentença com trânsito em julgado.",
+    "fundamentacao_erradas": {}
+  },
+  {
+    "id": 9,
+    "tema": "Direito Penal",
+    "enunciado": "A edição de uma nova lei que cessa de considerar determinado facto como crime (abolitio criminis) aplica-se aos processos em curso, gerando a imediata extinção da punibilidade do agente.",
+    "alternativas": {},
+    "resposta": "C",
+    "resposta_correta": "C",
+    "fundamentacao_correta": "A 'abolitio criminis' afigura-se como a consagração máxima da lei retroativa benéfica. Se o aparelho estatal compreende que dada conduta deixou de exigir reprimenda criminal, não subsiste fundamento lógico para preservar persecuções penais ou execuções sobre a mesma, fulminando toda e qualquer punibilidade inerente.",
+    "fundamentacao_erradas": {}
+  },
+  {
+    "id": 10,
+    "tema": "Direito Penal",
+    "enunciado": "As leis temporárias consagram uma hipótese anómala de abolitio criminis imediata, uma vez que, findo o seu prazo de validade, a conduta proibida torna-se lícita e os processos abertos são arquivados.",
+    "alternativas": {},
+    "resposta": "E",
+    "resposta_correta": "E",
+    "fundamentacao_correta": "As normas de vigência precária (leis temporárias e excecionais) gozam do atributo da ultra-atividade. Quando esgotam o seu intervalo de vida jurídica, não ocorre descriminalização ('abolitio criminis'). O sujeito que cometeu o delito enquanto a lei vigorava continua adstrito à responsabilidade penal mesmo após o termo do referido decreto legal.",
+    "fundamentacao_erradas": {}
+  },
+  {
+    "id": 11,
+    "tema": "Direito Penal",
+    "enunciado": "Na primeira fase da individualização da pena (esfera legislativa), cabe ao juiz determinar as agravantes e atenuantes do réu, ao passo que a fase judicial se limita à progressão de regime.",
+    "alternativas": {},
+    "resposta": "E",
+    "resposta_correta": "E",
+    "fundamentacao_correta": "O esquema delineia incorretamente a matriz trifásica. A esfera legislativa (1.ª fase) é efetuada abstratamente pelos legisladores que fixam as penas mínimas e máximas da conduta. É na fase judicial (2.ª fase) que o magistrado avalia antecedentes, agravantes e a cominação direta; relegando-se para a fase de execução (administrativa/3.ª fase) a progressão de regimes carcerários.",
+    "fundamentacao_erradas": {}
+  },
+  {
+    "id": 12,
+    "tema": "Direito Penal",
+    "enunciado": "O ditame constitucional que estabelece o cumprimento da pena em estabelecimentos distintos, orientados consoante a natureza do delito, a idade e o sexo do condenado, é corolário material do princípio da individualização da pena.",
+    "alternativas": {},
+    "resposta": "C",
+    "resposta_correta": "C",
+    "fundamentacao_correta": "O arranjo do art. 5º, XLVIII da Carta Magna brasileira cristaliza-se como uma emanação evidente da individualização sancionatória na sua dimensão de cumprimento (execução). Ditar restrições apartadas conforme os perfis protege o condenado e rege a resposta corretiva na medida exata e particular da sua demografia criminal.",
+    "fundamentacao_erradas": {}
+  },
+  {
+    "id": 13,
+    "tema": "Direito Penal",
+    "enunciado": "Por força do princípio da intranscendência da pena, na eventualidade de morte do réu, é vedado transferir para os herdeiros quer a pena privativa de liberdade quer a pena de multa, extinguindo-se integralmente a punibilidade.",
+    "alternativas": {},
+    "resposta": "C",
+    "resposta_correta": "C",
+    "fundamentacao_correta": "A asserção descreve na plenitude os efeitos excludentes advindos do óbito do infrator. As penas, quer o encarceramento, quer a multa (sendo esta uma espécie legal de pena), detêm caráter manifestamente pessoal e perecem automaticamente na ocorrência mortuária. Não existe viabilidade de cobrança ou execução face aos ascendentes ou descendentes.",
+    "fundamentacao_erradas": {}
+  },
+  {
+    "id": 14,
+    "tema": "Direito Penal",
+    "enunciado": "O princípio da humanidade consagra, sob a figura de cláusula pétrea na Constituição, que é defeso forçar o recluso a exercer atividade laboral dentro das instalações prisionais se não houver a correspondente remuneração e mitigação penal.",
+    "alternativas": {},
+    "resposta": "C",
+    "resposta_correta": "C",
+    "fundamentacao_correta": "As amarras constitucionais face aos castigos degradantes vetaram as chamadas sentenças de trabalhos forçados. Consequentemente, as funções desempenhadas pelos detentos no âmbito penal geram para o Estado a vinculação de remuneração compulsória e a conceção dos respetivos descontos temporais no plano da reclusão efetiva, sendo um direito cimeiro e irredutível.",
+    "fundamentacao_erradas": {}
+  },
+  {
+    "id": 15,
+    "tema": "Direito Penal",
+    "enunciado": "O princípio do in dubio pro societate afasta inteiramente a presunção de inocência nas fases iniciais do processo penal, operando nas decisões de pronúncia, onde a menor dúvida condena o réu cautelarmente.",
+    "alternativas": {},
+    "resposta": "E",
+    "resposta_correta": "E",
+    "fundamentacao_correta": "A adoção pontual do princípio in dubio pro societate aquando da receção da queixa ou sentença de pronúncia baliza-se pela autorização da prossecução da investigação com amparo em provas da materialidade e simples indícios de autoria do crime. Tal prerrogativa, de modo nenhum, revoga ou 'afasta inteiramente' a presunção de não culpabilidade, dado que não inflige, de per si, castigos, reprimendas definitivas ou sentenças condenatórias antecipadas contra o pronunciado.",
+    "fundamentacao_erradas": {}
+  },
+  {
+    "id": 16,
+    "tema": "Direito Penal",
+    "enunciado": "Na sua dimensão externa, a presunção de inocência protege o indivíduo que responde a processos-crime ainda em decurso, inibindo que entidades públicas o alijem preliminarmente de certames ou provas para ingresso em quadros do funcionalismo.",
+    "alternativas": {},
+    "resposta": "C",
+    "resposta_correta": "C",
+    "fundamentacao_correta": "O alicerce não-culpabilístico fragmenta-se em esferas inter-processuais (internas) e na sua amplitude de garantias externas. Por esta vertente externa, o facto de suportar persecuções cíveis ou penais sem julgamento definitivo extingue os pretextos para valorações deletérias extrajudiciais, prevenindo perdas arbitrárias de garantias nos certames governamentais por presunção ilícita de ilicitude.",
+    "fundamentacao_erradas": {}
+  },
+  {
+    "id": 17,
+    "tema": "Direito Penal",
+    "enunciado": "O princípio da ofensividade pressupõe, como exigência inabalável, que todas as infrações penais produzam forçosamente lesões concretas (consumadas) sobre os bens jurídicos, tornando os ditos crimes de mero perigo inconstitucionais.",
+    "alternativas": {},
+    "resposta": "E",
+    "resposta_correta": "E",
+    "fundamentacao_correta": "A doutrina pátria orientada ao axioma de lesividade encerra na sua conceção o abarcamento não unicamente das ofendentes diretas, admitindo plenamente as incursões que precipitam os interesses vitais para limiares de incerteza (exposição ao risco e ao perigo). Por força desta premissa, os crimes de perigo são idóneos à ótica da fragmentariedade, não contundindo contra a Carta Magna.",
+    "fundamentacao_erradas": {}
+  },
+  {
+    "id": 18,
+    "tema": "Direito Penal",
+    "enunciado": "Um magistrado detém a capacidade de absolver integralmente um infrator se certificar que a conduta, outrora penalizada gravemente por lei, padece atualmente de plena adequação social nos quadros de conduta coletiva modernos.",
+    "alternativas": {},
+    "resposta": "C",
+    "resposta_correta": "C",
+    "fundamentacao_correta": "O conceito vertido amolda-se à mecânica da excludente de tipicidade em materialidade forjada pela adequação social. Ainda que um dispositivo conste positivamente na compilação legislativa vigente (tipicidade formal intacta), o magistrado que aferir uma absoluta banalização complacente do ato (v.g. caso primitivo do crime de adultério no passado) profere juízos absolutórios escudados nesse mesmo vazio material do dolo.",
+    "fundamentacao_erradas": {}
+  },
+  {
+    "id": 19,
+    "tema": "Direito Penal",
+    "enunciado": "A Constituição da República assegura que a competência magna do Tribunal do Júri se prolonga também para os crimes paralelos e conexos associados aos crimes dolosos contra a vida.",
+    "alternativas": {},
+    "resposta": "C",
+    "resposta_correta": "C",
+    "fundamentacao_correta": "A soberania dos julgamentos levados a escrutínio comunitário absorve imperativamente não apenas o foco nuclear do seu âmbito preestabelecido (crimes dolosos contra a vida - v.g. homicídios e abortos). O corpo jurado arrasta consigo o domínio analítico para todas as eventuais atuações penais justapostas à execução primeira, num fenómeno tipicamente cognominado 'atração por conexão' processual.",
+    "fundamentacao_erradas": {}
+  },
+  {
+    "id": 20,
+    "tema": "Direito Penal",
+    "enunciado": "Em virtude do rol fechado de vedações da Carta Magna, o ilícito relativo ao terrorismo partilha com os crimes de preconceito de raça as categorias restritas da inafiançabilidade, insuscetibilidade de graça e da imprescritibilidade perene.",
+    "alternativas": {},
+    "resposta": "E",
+    "resposta_correta": "E",
+    "fundamentacao_correta": "A norma basilar afixada (artigo 5º, incisos XLII, XLIII e XLIV da CF) cria ilhas incomunicáveis entre os crimes gravíssimos. Por um prisma, o racismo atrai fiança negada e imprescritibilidade rigorosa. Por outro bordo, o terrorismo (inserido no feixe TTTH) incorpora unicamente a inafiançabilidade acompanhada de veto incontestável de privilégios como graça e anistia, mas sem deter o epíteto da imprescritibilidade perene.",
+    "fundamentacao_erradas": {}
+  },
+  {
+    "id": 21,
+    "tema": "Direito Penal",
+    "enunciado": "No silêncio intencional da Constituição, a União dispõe de prerrogativa excludente para decretar leis primárias punitivas no Brasil, sendo formalmente inviável que um Estado-membro interceda normativamente em áreas de tipologia penal.",
+    "alternativas": {},
+    "resposta": "E",
+    "resposta_correta": "E",
+    "fundamentacao_correta": "A competência principal incriminadora e legislativa pertence privativamente à União, amparada no art. 22 do documento constitucional. Não obstante, a preclusão não se revela hermética e inviável. Admite-se com lastro jurídico excecional que o Governo e as Assembleias Estaduais estatuam matérias restritamente focadas nos seus provimentos locais se a União transferir a batuta dessa alçada por via legislativa expressa e complementar.",
+    "fundamentacao_erradas": {}
+  },
+  {
+    "id": 22,
+    "tema": "Direito Penal",
+    "enunciado": "A despeito da insignificância do prejuízo e do valor do entorpecente transacionado por um utente miúdo no tráfico local, o vetor da infração bagatelar reveste-se de compatibilidade formal perante o crime tipificado de comercialização de drogas.",
+    "alternativas": {},
+    "resposta": "E",
+    "resposta_correta": "E",
+    "fundamentacao_correta": "A hermenêutica estatuída à escala da Jurisprudência assentou entendimento peremptório repudiando in totum as pretensões que conclamam isenção material despenalizadora em negócios circunscritos aos compostos narcóticos. Não existem divisórias atenuantes sobre o tráfico ilícito; o dano foca-se na macro-estrutura de proteção da Saúde Pública, não restando margem para avaliações de pequenas quotas quantitativas neste postulado bagatelar.",
+    "fundamentacao_erradas": {}
+  },
+  {
+    "id": 23,
+    "tema": "Direito Penal",
+    "enunciado": "Nos idos hodiernos, a Súmula nº 09 do STJ mantém-se amplamente eficaz perante o Superior Tribunal de Justiça, sustentando a premissa de que o prévio aprisionamento cautelar do arguido ofende abertamente os ditames da admissibilidade recursal para intentar manobras de recurso e apelo nos autos.",
+    "alternativas": {},
+    "resposta": "E",
+    "resposta_correta": "E",
+    "fundamentacao_correta": "A exegese subjacente à Súmula nº 09 ditava que o encarceramento como pré-requisito obrigatório para apelabilidade era condizente com a Inocência de base. Todavia, com a evolução da marcha garantista, a sobredita tese sumular quedou-se manifestamente por superada, abolindo de modo cabal a exigência opressiva do recolhimento coercivo físico do cidadão aos meandros prisionais para efeito singular de impulsionar a sua defesa nas instâncias de segundo grau do pleito.",
+    "fundamentacao_erradas": {}
+  },
+  {
+    "id": 24,
+    "tema": "Direito Penal",
+    "enunciado": "O princípio da legalidade divide-se em duas vertentes essenciais: o princípio da reserva legal e o princípio da anterioridade da lei penal.",
+    "alternativas": {},
+    "resposta": "C",
+    "resposta_correta": "C",
+    "fundamentacao_correta": "O princípio da legalidade comporta dois desdobramentos lógicos fundamentais. Por um lado, a reserva legal, que impõe a elaboração de normas incriminadoras exclusivamente por meio de lei em sentido estrito (emanada do legislativo). Por outro, a anterioridade da lei penal, ditando que a referida lei deve existir antes da ocorrência do facto criminoso.",
+    "fundamentacao_erradas": {}
+  },
+  {
+    "id": 25,
+    "tema": "Direito Penal",
+    "enunciado": "As normas penais em branco classificadas como homogéneas (em sentido amplo) são aquelas cujo complemento normativo provém de um órgão distinto daquele que produziu a norma penal originária.",
+    "alternativas": {},
+    "resposta": "E",
+    "resposta_correta": "E",
+    "fundamentacao_correta": "A doutrina categoriza as normas penais em branco como heterogéneas (ou em sentido estrito) quando o seu complemento é editado por um órgão distinto (fonte heteróloga) daquele que criou a lei criminal. As normas homogéneas ocorrem quando a complementação brota da mesma instância legislativa (fonte homóloga).",
+    "fundamentacao_erradas": {}
+  },
+  {
+    "id": 26,
+    "tema": "Direito Penal",
+    "enunciado": "É absolutamente vedado, no ordenamento jurídico penal, o recurso a qualquer espécie de analogia, seja ela in malam partem ou in bonam partem.",
+    "alternativas": {},
+    "resposta": "E",
+    "resposta_correta": "E",
+    "fundamentacao_correta": "Em virtude da salvaguarda garantida pela reserva legal, o ordenamento proíbe terminantemente apenas a analogia in malam partem, ou seja, aquela efetuada em desfavor do arguido para criar condutas criminosas ou agravar sanções.",
+    "fundamentacao_erradas": {}
+  },
+  {
+    "id": 27,
+    "tema": "Direito Penal",
+    "enunciado": "Uma lei penal superveniente que estabeleça sanções menos gravosas para um determinado crime possui efeitos retroativos, alcançando factos ocorridos antes da sua entrada em vigor.",
+    "alternativas": {},
+    "resposta": "C",
+    "resposta_correta": "C",
+    "fundamentacao_correta": "Embora o princípio-regra obste à retroatividade da lei penal (proteção decorrente da anterioridade), existe uma exceção inabalável disposta no art. 5º, XL da Constituição Federal. A legislação que beneficie o agente (lex mitior) tem força retroativa obrigatória, regendo factos consolidados no passado.",
+    "fundamentacao_erradas": {}
+  },
+  {
+    "id": 28,
+    "tema": "Direito Penal",
+    "enunciado": "O término do período de vigência de uma lei temporária configura uma hipótese de abolitio criminis, extinguindo-se a punibilidade dos indivíduos que nela incorreram durante o seu vigor.",
+    "alternativas": {},
+    "resposta": "E",
+    "resposta_correta": "E",
+    "fundamentacao_correta": "As normas temporárias possuem ultra-atividade. Significa que a cessação do prazo da sua vigência não constitui abolitio criminis, e os infratores que cometeram delitos na janela temporal em que a norma vigorava responderão perante as suas sanções posteriormente.",
+    "fundamentacao_erradas": {}
+  },
+  {
+    "id": 29,
+    "tema": "Direito Penal",
+    "enunciado": "A regra probatória do in dubio pro reo é absoluta no processo penal, devendo o juiz aplicá-la em todas as fases, incluindo no momento de receber a denúncia ou de pronunciar o réu para o Tribunal do Júri.",
+    "alternativas": {},
+    "resposta": "E",
+    "resposta_correta": "E",
+    "fundamentacao_correta": "No quadro dogmático, a regra in dubio pro reo sofre exceções em estádios específicos do andamento processual, mormente naqueles sem reflexo condenatório definitivo. Na fase de receção de denúncia e na pronúncia ao Tribunal do Júri impera a tese in dubio pro societate, determinando-se o seguimento do pleito com alicerce em indícios e materialidade, visando a resolução da dúvida na fase de provas subsequente.",
+    "fundamentacao_erradas": {}
+  },
+  {
+    "id": 30,
+    "tema": "Direito Penal",
+    "enunciado": "A decretação de prisões provisórias ou cautelares, devidamente fundamentadas, não representa uma violação do princípio da presunção de inocência.",
+    "alternativas": {},
+    "resposta": "C",
+    "resposta_correta": "C",
+    "fundamentacao_correta": "A jurisprudência concilia de forma sólida o encarceramento cautelar com a presunção de não culpabilidade. Contanto que baseada nos fundamentos legalmente dispostos para a prisão preventiva (necessidade da instrução, evitar fuga iminente, etc.), a prisão provisória funciona em regime de salvaguarda do processo e nunca como uma penalização criminal antecipada.",
+    "fundamentacao_erradas": {}
+  },
+  {
+    "id": 31,
+    "tema": "Direito Penal",
+    "enunciado": "A regressão de um recluso para um regime de cumprimento de pena mais severo pressupõe, obrigatoriamente, o trânsito em julgado da condenação referente ao novo crime cometido no decorrer da execução.",
+    "alternativas": {},
+    "resposta": "E",
+    "resposta_correta": "E",
+    "fundamentacao_correta": "É de jurisprudência sumulada e firmada (STJ e STF) que a simples consumação de falta grave ou a prática fática que corresponda a infração penal dolosa basta para que o juízo executório determine a regressão imediata de regime disciplinar prisional (ex. recuo do semiaberto ao fechado).",
+    "fundamentacao_erradas": {}
+  },
+  {
+    "id": 32,
+    "tema": "Direito Penal",
+    "enunciado": "Uma conduta enquadrada num tipo penal legal configura sempre infração criminal material, sendo dispensável a aferição do grau de ofensa ou exposição a perigo do bem jurídico protegido.",
+    "alternativas": {},
+    "resposta": "E",
+    "resposta_correta": "E",
+    "fundamentacao_correta": "O princípio garantista da ofensividade estatui que a tipicidade formal (meramente preencher os requisitos redigidos na lei) afigura-se categoricamente insuficiente. Impondo-se uma lesão palpável ou de exposição efetiva a perigo (tipicidade material) do bem amparado na norma sob pretexto de evitar sanções drásticas sobre fatos banais.",
+    "fundamentacao_erradas": {}
+  },
+  {
+    "id": 33,
+    "tema": "Direito Penal",
+    "enunciado": "O princípio da adequação social pressupõe que uma conduta formalmente típica pode perder a sua relevância criminal material caso se torne amplamente aceite e tolerada pelo tecido social, perdendo a sua reprovabilidade penal.",
+    "alternativas": {},
+    "resposta": "C",
+    "resposta_correta": "C",
+    "fundamentacao_correta": "A assertiva molda, na perfeição, a matriz conceptual da adequação social no crime. Pautas comportamentais de aceitação universal (como historicamente adveio com os furos nas orelhas ou a abolição do adultério) elidem a essência da proibição, demonstrando o declínio fático do vigor sancionatório social sobre o preceito legalmente escrito.",
+    "fundamentacao_erradas": {}
+  },
+  {
+    "id": 34,
+    "tema": "Direito Penal",
+    "enunciado": "Enquanto o princípio da fragmentariedade seleciona os bens jurídicos mais importantes a tutelar, o princípio da subsidiariedade estipula que a intervenção penal atua como ultima ratio, intervindo apenas quando outros ramos do direito se revelarem ineficazes.",
+    "alternativas": {},
+    "resposta": "C",
+    "resposta_correta": "C",
+    "fundamentacao_correta": "A formulação procede a uma destrinça perfeitamente exata entre os dois vetores primários que, fundidos, criam o apanágio do princípio maior da Intervenção Mínima: fragmentariedade lida com a seleção da importância do bem tutelado; e a subsidiariedade atua sobre a falência prévia de respostas não sancionatórias civis.",
+    "fundamentacao_erradas": {}
+  },
+  {
+    "id": 35,
+    "tema": "Direito Penal",
+    "enunciado": "O princípio do non bis in idem impede que uma mesma circunstância fática, como o motivo torpe, seja valorada simultaneamente como qualificadora do crime e como agravante genérica na dosimetria da pena.",
+    "alternativas": {},
+    "resposta": "C",
+    "resposta_correta": "C",
+    "fundamentacao_correta": "A asserção transcreve de modo claro o reflexo do non bis in idem aquando da etapa judiciária da aferição e dosimetria quantitativa do castigo penal. O juiz encontra-se coartado de contabilizar o exato mesmo enquadramento (v.g. torpeza no homicídio qualificado) duas ou mais vezes no ato decisório penal, prevenindo uma repressão injustamente dupla sobre o autor.",
+    "fundamentacao_erradas": {}
+  },
+  {
+    "id": 36,
+    "tema": "Direito Penal",
+    "enunciado": "O princípio da confiança no direito penal determina que as autoridades persecutórias atuem sempre no pressuposto da boa-fé objetiva dos arguidos, até prova em contrário.",
+    "alternativas": {},
+    "resposta": "E",
+    "resposta_correta": "E",
+    "fundamentacao_correta": "O conceito dogmático de 'confiança', conforme concebido primariamente no seio dos delitos por negligência ou responsabilidade, dirige-se à expectativa lícita entre administrados perante os regimentos da vida moderna (por exemplo: um peão atravessa uma passadeira crente que o tráfego rodoviário suspenderá o rumo).",
+    "fundamentacao_erradas": {}
+  },
+  {
+    "id": 37,
+    "tema": "Direito Penal",
+    "enunciado": "De acordo com o entendimento recente do Supremo Tribunal Federal, o reconhecimento da reincidência de um infrator obsta, de modo automático e absoluto, a aplicação do princípio da insignificância.",
+    "alternativas": {},
+    "resposta": "E",
+    "resposta_correta": "E",
+    "fundamentacao_correta": "O STF consolidou recentemente entendimentos orientados numa perspetiva que não repele, com foros apriorísticos e inexoráveis, a benevolência do vetor bagatelar em torno de executantes reincidentes. A averiguação recai sobre minúcias casuísticas atinentes a não dedicação vitalícia a crimes patrimoniais violentos.",
+    "fundamentacao_erradas": {}
+  },
+  {
+    "id": 38,
+    "tema": "Direito Penal",
+    "enunciado": "Ao abrigo do princípio da presunção de inocência, o STJ sumulou entendimento vedando expressamente a utilização de inquéritos policiais ou ações penais em curso para justificar o agravamento da pena-base.",
+    "alternativas": {},
+    "resposta": "C",
+    "resposta_correta": "C",
+    "fundamentacao_correta": "Tal estipulação figura sacramentada pela Súmula nº 444 promanada pelo Tribunal do STJ. Em obediência e homenagem irrestrita ao pilar constitucional atinente à não culpabilidade declarada sem trânsito da decisão final de condenação, recusa-se categoricamente a inflação das fixações condenatórias baseada meramente em registos provisórios de inquérito e certidões procedimentais incipientes.",
+    "fundamentacao_erradas": {}
+  },
+  {
+    "id": 39,
+    "tema": "Direito Penal",
+    "enunciado": "A lei ordinária federal e os diplomas legislativos emanados pelo Congresso Nacional constituem o que a doutrina classifica como as únicas fontes materiais do Direito Penal no Brasil.",
+    "alternativas": {},
+    "resposta": "E",
+    "resposta_correta": "E",
+    "fundamentacao_correta": "A premissa exibe um manifesto intercâmbio de classes doutrinais. Fontes ditas materiais reportam-se às entidades/órgãos detentores de atribuição criadora (União/Parlamento na generalidade da lei criminal no país). As produções legislativas, como as leis ordinárias votadas, designam-se perante o espetro académico de fontes formais de revelação do diploma estrito legal.",
+    "fundamentacao_erradas": {}
+  },
+  {
+    "id": 40,
+    "tema": "Direito Penal",
+    "enunciado": "No Direito Penal brasileiro, os costumes e os princípios gerais do Direito figuram como fontes formais imediatas de conformação do poder punitivo estatal.",
+    "alternativas": {},
+    "resposta": "E",
+    "resposta_correta": "E",
+    "fundamentacao_correta": "O corpo dogmático aponta no Brasil a subordinação singular da fonte formal cognoscitiva estrita apenas à feição de lei estatuída formalmente em parlamento (lei em sentido lato/rito ordinário). Práticas cívicas (costumes) em sinergia com os princípios elementares exercem a função complementar na órbita das fontes formais estritamente mediatas (secundárias).",
+    "fundamentacao_erradas": {}
+  },
+  {
+    "id": 41,
+    "tema": "Direito Penal",
+    "enunciado": "O tráfico ilícito de entorpecentes, a prática de tortura e os crimes hediondos são constitucionalmente classificados como inafiançáveis e imprescritíveis.",
+    "alternativas": {},
+    "resposta": "E",
+    "resposta_correta": "E",
+    "fundamentacao_correta": "A disposição alocada no art. 5º da CF dita com precisão os rótulos associados ao tráfico ilícito, tortura, terrorismo e hediondos, designando os contornos rigorosos da inafiançabilidade acumulada da insuscetibilidade de graça ou anistia. Eles não albergam a classificação da figura da imprescritibilidade na pena punitiva temporal do Estado, como preceituado para racismo e esquadrões golpistas.",
+    "fundamentacao_erradas": {}
+  },
+  {
+    "id": 42,
+    "tema": "Direito Penal",
+    "enunciado": "Dada a ocorrência do evento morte, o crime de lesão corporal seguida de morte (lesão corporal com resultado letal) está afeto à competência constitucional do Tribunal do Júri, tal como o homicídio.",
+    "alternativas": {},
+    "resposta": "E",
+    "resposta_correta": "E",
+    "fundamentacao_correta": "O fórum do júri cidadão destina-se irrevogavelmente à tutela restrita de atentados de cariz doloso intentados, fundamental e singularmente, para extrair a vida biológica (ex: homicídio doloso ou induções ao enforcamento). A lesão corporal na qual escorraça a morte a título de culpa ou resultado derivado secundário e fortuito (crime preterdoloso) evade esse foro, transitando para trâmites no julgamento singular.",
+    "fundamentacao_erradas": {}
+  },
+  {
+    "id": 43,
+    "tema": "Direito Penal",
+    "enunciado": "A legislação constitucional brasileira consagra a inimputabilidade penal dos menores de dezoito anos, submetendo as infrações cometidas por estes à alçada de legislação e sanções de natureza socioeducativa próprias.",
+    "alternativas": {},
+    "resposta": "C",
+    "resposta_correta": "C",
+    "fundamentacao_correta": "Consagrado incontornavelmente no artigo 228 da Carta Magna, estipula-se no plano basilar do crivo etário e da culpa social que toda a franja populacional em degrau etário inframenor dos 18 anos detém perfil alheio a imputações penais de castigo formalizado. Assumindo tais eventos na conformação reguladora perante a tutela garantista do preceito singular designado no Estatuto da Criança e do Adolescente (ECA).",
+    "fundamentacao_erradas": {}
+  },
+  {
+    "id": 44,
+    "tema": "Direito Penal",
+    "enunciado": "O princípio da reserva legal admite a criação de figuras criminosas por meio de Medida Provisória, desde que haja manifesta relevância e urgência, conforme pacificado pelo STF.",
+    "alternativas": {},
+    "resposta": "E",
+    "resposta_correta": "E",
+    "fundamentacao_correta": "O princípio da reserva legal dita que apenas a lei em sentido estrito (aprovada pelo Poder Legislativo) possui o condão de definir crimes e impor penas. Embora a corrente prevalecente no Supremo Tribunal Federal autorize o uso de Medidas Provisórias em matérias penais, tal admissibilidade é rigidamente restringida a diplomas de caráter favorável ao arguido (como a descriminalização).",
+    "fundamentacao_erradas": {}
+  },
+  {
+    "id": 45,
+    "tema": "Direito Penal",
+    "enunciado": "A interpretação extensiva em matéria penal é absolutamente vedada, equiparando-se à analogia in malam partem, conforme o entendimento adotado pelo Supremo Tribunal Federal.",
+    "alternativas": {},
+    "resposta": "E",
+    "resposta_correta": "E",
+    "fundamentacao_correta": "Ao contrário da analogia prejudicial (que colmata uma lacuna criando penalização), a interpretação extensiva procura o alcance autêntico de uma norma cujo texto legal ficou aquém da vontade do legislador. Para efeitos de resolução em exames, o entendimento firmado pelo STF admite a interpretação extensiva, inclusivamente quando esta resulta num juízo desfavorável ao arguido.",
+    "fundamentacao_erradas": {}
+  },
+  {
+    "id": 46,
+    "tema": "Direito Penal",
+    "enunciado": "Se o legislador editar uma nova lei retirando o caráter criminoso de uma conduta (abolitio criminis), a lei nova será aplicada retroativamente, desde que o réu não tenha sido ainda condenado por sentença transitada em julgado.",
+    "alternativas": {},
+    "resposta": "E",
+    "resposta_correta": "E",
+    "fundamentacao_correta": "O fenómeno da abolitio criminis rege-se pelo princípio da retroatividade benéfica, sendo esta dotada de eficácia absoluta no espaço e no tempo processual. A supressão da figura penal atinge retroativamente o facto ilícito sem quaisquer amarras inerentes ao trânsito em julgado.",
+    "fundamentacao_erradas": {}
+  },
+  {
+    "id": 47,
+    "tema": "Direito Penal",
+    "enunciado": "A declaração de inconstitucionalidade do regime integralmente fechado para crimes hediondos fundamentou-se na violação da terceira fase da individualização da pena.",
+    "alternativas": {},
+    "resposta": "C",
+    "resposta_correta": "C",
+    "fundamentacao_correta": "O modelo da individualização sancionatória estipula três esferas: abstrata/legislativa, concreta/judicial e executória/administrativa. O STF anulou o regime integralmente fechado previsto na Lei de Crimes Hediondos porque essa imposição hermética e apriorística extinguia o processo natural de flexibilização durante a terceira etapa (progressão de regimes no cumprimento), ferindo a matriz constitucional da reabilitação penal.",
+    "fundamentacao_erradas": {}
+  },
+  {
+    "id": 48,
+    "tema": "Direito Penal",
+    "enunciado": "Em face do princípio da intranscendência da pena, é absolutamente vedado que a obrigação de reparar o dano causado por um crime ultrapasse a pessoa do infrator e atinja os seus sucessores.",
+    "alternativas": {},
+    "resposta": "E",
+    "resposta_correta": "E",
+    "fundamentacao_correta": "A proibição imposta pelo artigo 5º, XLV da Constituição atrela-se estritamente à pena criminal (ex: prisão, sanções pecuniárias estatais). Contudo, a norma exceciona categoricamente que a obrigação patrimonial cível de reparação do dano à vítima passa sim aos herdeiros (até à quota recebida na herança).",
+    "fundamentacao_erradas": {}
+  },
+  {
+    "id": 49,
+    "tema": "Direito Penal",
+    "enunciado": "Segundo a jurisprudência consolidada do STF e do STJ, a regressão cautelar de regime prisional exige o prévio trânsito em julgado de sentença penal condenatória pelo novo crime cometido.",
+    "alternativas": {},
+    "resposta": "E",
+    "resposta_correta": "E",
+    "fundamentacao_correta": "Tanto o Supremo Tribunal Federal quanto o Superior Tribunal de Justiça repudiam a espera pelo desenlace irrecorrível nos casos de transgressão disciplinar continuada. A mera ocorrência de um facto correspondente a crime doloso no gozo da pena deflagra o mecanismo de sanção executiva e regride de imediato o arguido, sem que tal ato constitua violação da inocência presumida.",
+    "fundamentacao_erradas": {}
+  },
+  {
+    "id": 50,
+    "tema": "Direito Penal",
+    "enunciado": "A revogação do benefício da suspensão condicional do processo, justificada pela prática de um novo crime pelo acusado, não viola o princípio da presunção de inocência, mesmo sem sentença transitada em julgado.",
+    "alternativas": {},
+    "resposta": "C",
+    "resposta_correta": "C",
+    "fundamentacao_correta": "O acordo da suspensão estipula o compromisso solene de isenção delitiva. O STJ e o STF harmonizaram as suas posições estabelecendo que basta o cometimento superveniente de conduta criminal para romper os pressupostos desse favor legal (previsto na Lei 9.099/95), sem dependência protelatória de um trânsito em julgado vindouro, restabelecendo-se o regular andamento do processo pretérito.",
+    "fundamentacao_erradas": {}
+  },
+  {
+    "id": 51,
+    "tema": "Direito Penal",
+    "enunciado": "O princípio da alteridade estabelece que a ofensa deve atingir bens de terceiros, de modo que o indivíduo que se automutila para obter indevidamente um prêmio de seguro responde apenas pelo crime de fraude, e não por lesão corporal.",
+    "alternativas": {},
+    "resposta": "C",
+    "resposta_correta": "C",
+    "fundamentacao_correta": "No limiar do postulado da alteridade, exige-se a externalização ofensiva, não merecendo relevo criminal o facto que agride o património material ou físico pertencente ao agente (autolesão). Logo, o sujeito que destrói o seu corpo foge ao delito de ofensa corporal, incriminando-se, no máximo, a fraude consumada contra as entidades seguradoras (terceiros lesados materialmente).",
+    "fundamentacao_erradas": {}
+  },
+  {
+    "id": 52,
+    "tema": "Direito Penal",
+    "enunciado": "A revogação do crime de adultério no ordenamento jurídico brasileiro materializou a adoção legislativa da adequação social, pois a sociedade já não via tal conduta com o status de infração penal.",
+    "alternativas": {},
+    "resposta": "C",
+    "resposta_correta": "C",
+    "fundamentacao_correta": "O adultério perfaz o arquétipo doutrinário mais célere a comprovar a desuetude das normas perante as transições do tecido social. Esgotada a valoração social de lesividade, a tipicidade resumia-se a um arcabouço morto, suprimindo o legislador essa proibição penal exata pelo decaimento fático providenciado pela adequação social preexistente.",
+    "fundamentacao_erradas": {}
+  },
+  {
+    "id": 53,
+    "tema": "Direito Penal",
+    "enunciado": "O princípio da fragmentariedade dita que o Direito Penal só deverá intervir quando os outros ramos do Direito forem insuficientes; por sua vez, a subsidiariedade orienta a tutela apenas para os bens jurídicos mais relevantes.",
+    "alternativas": {},
+    "resposta": "E",
+    "resposta_correta": "E",
+    "fundamentacao_correta": "A assertiva confunde propositadamente os dois pilares formadores da intervenção penal estrita. A fragmentariedade confere ao Direito Penal a premissa de que a proteção confina-se a ilhas e fragmentos, abarcando unicamente as lesões gravíssimas aos valores cardeais da sociedade. Já a subsidiariedade atua consoante o axioma do 'último rácio', entrando em marcha quando a tutela cível, laborai ou administrativa naufraga e se revela impotente.",
+    "fundamentacao_erradas": {}
+  },
+  {
+    "id": 54,
+    "tema": "Direito Penal",
+    "enunciado": "No ordenamento jurídico penal brasileiro, consagra-se a revisão criminal pro societate, permitindo o duplo processamento de um réu se surgirem novas provas inequívocas após a absolvição transitada em julgado.",
+    "alternativas": {},
+    "resposta": "E",
+    "resposta_correta": "E",
+    "fundamentacao_correta": "A imutabilidade oriunda da absolvição consolida-se em pleno respeito à proibição imperiosa do duplo constrangimento (ne bis in idem). Ainda que a comunidade sofra abalos após descobertas de culpa irrefutáveis, subsiste a nulidade da repetição de instâncias inquisitoriais sobre eventos findos, repelindo liminarmente em toda a sua amplitude as denominadas revisões pro societate desfavoráveis.",
+    "fundamentacao_erradas": {}
+  },
+  {
+    "id": 55,
+    "tema": "Direito Penal",
+    "enunciado": "O magistrado ofende o princípio do non bis in idem se utilizar o motivo torpe simultaneamente para qualificar o crime de homicídio e, na segunda fase da dosimetria, para agravar a pena baseada na mesma circunstância genérica.",
+    "alternativas": {},
+    "resposta": "C",
+    "resposta_correta": "C",
+    "fundamentacao_correta": "Para além das vedações recaídas na duplicação de processos (duplo processo pelo mesmo facto) e da punição repetida em acórdãos díspares, o axioma do non bis in idem irradia os seus vetos para a atividade jurisdicional na dosimetria, inviabilizando o castigo quantitativo e sobreposto baseando-se nas mesmas variantes de base ou qualificadoras em fases subsequentes da individualização (ex: o mesmo motivo agravar na primeira e na segunda fase).",
+    "fundamentacao_erradas": {}
+  },
+  {
+    "id": 56,
+    "tema": "Direito Penal",
+    "enunciado": "Para além dos requisitos objetivos estipulados pelo Supremo Tribunal Federal, o STJ exige um requisito de ordem subjetiva para a insignificância: a importância do objeto material do crime para a vítima.",
+    "alternativas": {},
+    "resposta": "C",
+    "resposta_correta": "C",
+    "fundamentacao_correta": "Embora partilhem os pilares consabidos erigidos pelo STF (ofensa nula, inexpressividade de danos, ausência absoluta de periculosidade e leveza reprovativa), os julgadores do STJ densificaram a matriz de verificação através da indagação da condição pessoal da vítima ofendida, sopesando o impacto pecuniário à escala das suas posses – requisito rotulado como avaliador da real expressividade perante a casuística material do processo.",
+    "fundamentacao_erradas": {}
+  },
+  {
+    "id": 57,
+    "tema": "Direito Penal",
+    "enunciado": "Por ser considerado crime contra a Administração Pública, não se aplica o princípio da insignificância ao delito de descaminho, segundo pacificado nas Súmulas do STJ.",
+    "alternativas": {},
+    "resposta": "E",
+    "resposta_correta": "E",
+    "fundamentacao_correta": "A tese cinge uma exclusão de relevo notável. Embora inserto no capítulo dos atentados funcionais e lesões administrativas estaduais, a jurisprudência uniformizou a categorização do descaminho primacialmente como um delito de raiz tributária e fiscal. Tal feição exceciona o dogma severo da Súmula 599 do STJ e legitima a benesse bagatelar para sonegações dentro dos patamares legalizados (designadamente infrações não superiores a vinte mil reais).",
+    "fundamentacao_erradas": {}
+  },
+  {
+    "id": 58,
+    "tema": "Direito Penal",
+    "enunciado": "Nos precisos termos da Constituição Federal, são categorizados simultaneamente como imprescritíveis, inafiançáveis e insuscetíveis de graça ou anistia a tortura, o terrorismo e os crimes hediondos.",
+    "alternativas": {},
+    "resposta": "E",
+    "resposta_correta": "E",
+    "fundamentacao_correta": "A leitura rigorosa das normas magnas dita que apenas o recrudescimento da figura de ação de esquadrões armados contra o Estado e as incidências relativas ao preconceito racial acolhem a blindagem da imprescritibilidade. O rol que engloba delitos de perversidade hedionda e tráfico acolhe apenas a negação irrevogável das indulgências penais de graça/anistia em consórcio com a rejeição da caução (fiança).",
+    "fundamentacao_erradas": {}
+  },
+  {
+    "id": 59,
+    "tema": "Direito Penal",
+    "enunciado": "O crime de latrocínio encontra-se submetido à competência do Tribunal do Júri por consubstanciar um resultado que ofende o bem jurídico tutelado da vida.",
+    "alternativas": {},
+    "resposta": "E",
+    "resposta_correta": "E",
+    "fundamentacao_correta": "O alicerce da jurisdição popular assenta imperativamente no desígnio doloso do agente contra a proteção da vida como fim primordial (crimes dolosos contra a vida - ex: homicídio, aborto, instigação ao suicídio). A ofensa no latrocínio possui matriz ontologicamente patrimonial com um epílogo letal (dolo no roubo, culpa ou dolo face à morte em resultado conexo do ataque à propriedade), ficando relegado na íntegra para as barras judiciais monocráticas (singulares).",
+    "fundamentacao_erradas": {}
+  },
+  {
+    "id": 60,
+    "tema": "Direito Penal",
+    "enunciado": "Pelo princípio limitador das penas, é terminantemente defeso obrigar o condenado ao trabalho sem a respetiva remuneração, o que caracterizaria pena de trabalhos forçados proibida pela CF.",
+    "alternativas": {},
+    "resposta": "C",
+    "resposta_correta": "C",
+    "fundamentacao_correta": "Inserido na grelha dos princípios humanistas da interdição das crueldades (que rejeitam perpetuidade e banimentos), a constituição veda qualquer aproveitamento escravagista da mão de obra prisional. A execução da tarefa do apenado deságua, coercivamente, numa prestação pecuniária compensatória bem como no decréscimo efetivo dos dias de punição decretados perante o tribunal competente (remição temporal).",
+    "fundamentacao_erradas": {}
+  },
+  {
+    "id": 61,
+    "tema": "Direito Penal",
+    "enunciado": "Os estados-membros detêm competência legislativa concorrente plena para criar normas penais, figurando em pé de igualdade com a União enquanto fontes materiais da legislação penal.",
+    "alternativas": {},
+    "resposta": "E",
+    "resposta_correta": "E",
+    "fundamentacao_correta": "O texto magno do país afasta a plenitude concursal na lavra de leis punitivas, circunscrevendo a matéria penal, de forma restrita e preferencial, à competência legiferante da esfera da União (art. 22 da CF). A intervenção emanada do estado-membro pauta-se pelo caráter acessório excecional, balizado irrevogavelmente a pormenores locais urgentes cujo assentimento deriva de autorização por via de Lei Complementar.",
+    "fundamentacao_erradas": {}
+  },
+  {
+    "id": 62,
+    "tema": "Direito Penal",
+    "enunciado": "No sistema jurídico brasileiro, os costumes, os atos administrativos e os princípios gerais do Direito constituem fontes formais mediatas (ou secundárias) que amparam a conformação do Direito Penal.",
+    "alternativas": {},
+    "resposta": "C",
+    "resposta_correta": "C",
+    "fundamentacao_correta": "Sendo do foro dogmático pacífico que apenas os editalistas formais produzem matéria estrita punitiva de modo perentório (fontes imediatas ligadas unicamente à lei legislativa stricto sensu), os vetores consuetudinários e os ditames da administração, aliados ao espiríto de princípio basilar, operam de modo conexo. A sua capacidade expressa atua apenas pela periferia (fontes de conhecimento mediato), amparando lacunas interpretativas perante o julgador.",
+    "fundamentacao_erradas": {}
+  },
+  {
+    "id": 63,
+    "tema": "Direito Penal",
+    "enunciado": "Em prol do princípio da individualização, a Súmula 492 do STJ preconiza que o ato infracional análogo ao tráfico de drogas acarreta de forma impositiva e automática a imposição de internação ao adolescente.",
+    "alternativas": {},
+    "resposta": "E",
+    "resposta_correta": "E",
+    "fundamentacao_correta": "O tribunal Superior afixou no texto das sumulações a doutrina contra as automatizações de punição nas faixas da menoridade imputável. Em abono irrestrito à individualização socioeducativa preconizada pelo Estatuto (ECA), a referida súmula repudia que o simples ilícito de tráfico acione automaticamente a imposição da reclusão e privações do menor perante instalações de correção fechada (internamento).",
+    "fundamentacao_erradas": {}
+  },
+  {
+    "id": 64,
+    "tema": "Direito Penal",
+    "enunciado": "O princípio da insignificância no direito penal dispõe que nenhuma vida humana será considerada insignificante, sendo que todas deverão ser protegidas.",
+    "alternativas": {},
+    "resposta": "E",
+    "resposta_correta": "E",
+    "fundamentacao_correta": "O reconhecimento da insignificância da conduta implica a assunção de que a conduta não é materialmente típica. Ou seja, reconhece-se que a ação não se enquadra no conceito material de crime por não gerar lesão relevante.",
+    "fundamentacao_erradas": {}
+  },
+  {
+    "id": 65,
+    "tema": "Direito Penal",
+    "enunciado": "O princípio da ultima ratio ou da intervenção mínima do direito penal significa que a pessoa só cometerá um crime se a pessoa a ser prejudicada por esse crime o permitir.",
+    "alternativas": {},
+    "resposta": "E",
+    "resposta_correta": "E",
+    "fundamentacao_correta": "O princípio da intervenção mínima (ultima ratio) sustenta que o Direito Penal somente deve ser utilizado em último caso. A sua aplicação ocorre apenas quando for estritamente necessária para a proteção de bens jurídicos relevantes, decorrendo da fragmentariedade e da subsidiariedade.",
+    "fundamentacao_erradas": {}
+  },
+  {
+    "id": 66,
+    "tema": "Direito Penal",
+    "enunciado": "Um dos princípios basilares do direito penal diz respeito à não transcendência da pena, que significa que a pena deve estar expressamente prevista no tipo penal, não havendo possibilidade de aplicar pena cominada a outro crime.",
+    "alternativas": {},
+    "resposta": "E",
+    "resposta_correta": "E",
+    "fundamentacao_correta": "O princípio da intranscendência (ou não transcendência) da pena determina a impossibilidade de a pena passar da pessoa do infrator. Assim, a pena criminal não pode ser aplicada a pessoa diversa daquela que efetivamente praticou o delito, de acordo com o art. 5º, XLV da CRFB/88.",
+    "fundamentacao_erradas": {}
+  },
+  {
+    "id": 67,
+    "tema": "Direito Penal",
+    "enunciado": "É legítima a criação de tipos penais por meio de decreto.",
+    "alternativas": {},
+    "resposta": "E",
+    "resposta_correta": "E",
+    "fundamentacao_correta": "A tipificação de crimes por decretos violaria o princípio da reserva legal. O ordenamento jurídico brasileiro exige que apenas diplomas emanados do Poder Legislativo (leis em sentido estrito) possam criar figuras criminosas e cominar sanções penais.",
+    "fundamentacao_erradas": {}
+  },
+  {
+    "id": 68,
+    "tema": "Direito Penal",
+    "enunciado": "Conforme o STF, viola o princípio da presunção de inocência a exclusão de certame público de candidato que responda a inquérito policial ou a ação penal sem trânsito em julgado de sentença condenatória.",
+    "alternativas": {},
+    "resposta": "C",
+    "resposta_correta": "C",
+    "fundamentacao_correta": "A asserção reflete rigorosamente a tese do Supremo Tribunal Federal. O STF firmou jurisprudência (como no ARE 753331 AgR) de que fere a presunção de inocência prejudicar um candidato em certame público baseando-se unicamente em inquéritos ou processos que ainda não transitaram em julgado.",
+    "fundamentacao_erradas": {}
+  },
+  {
+    "id": 69,
+    "tema": "Direito Penal",
+    "enunciado": "Conforme o STF, para que incida o princípio da insignificância e, consequentemente, seja afastada a recriminação penal, é indispensável que a conduta do agente seja marcada por ofensividade mínima ao bem jurídico tutelado, reduzido grau de reprovabilidade, inexpressividade da lesão, e nenhuma periculosidade social.",
+    "alternativas": {},
+    "resposta": "C",
+    "resposta_correta": "C",
+    "fundamentacao_correta": "A assertiva enumera corretamente os quatro vetores fixados pela jurisprudência do STF (como exposto no HC 114097). Exige-se cumulativamente: a) mínima ofensividade da conduta; b) ausência de periculosidade social da ação; c) reduzido grau de reprovabilidade do comportamento; d) inexpressividade da lesão jurídica.",
+    "fundamentacao_erradas": {}
+  },
+  {
+    "id": 70,
+    "tema": "Direito Penal",
+    "enunciado": "De acordo com o entendimento pacificado no STJ e no STF, a venda de CDs e DVDs piratas é conduta atípica, devido à incidência do princípio da adequação social.",
+    "alternativas": {},
+    "resposta": "E",
+    "resposta_correta": "E",
+    "fundamentacao_correta": "A jurisprudência brasileira superior não admite a descriminalização da venda de produtos piratas sob o pretexto de adequação social. A conduta está consubstanciada na Súmula 502 do STJ, que assenta como típica, material e formalmente, a conduta prevista no art. 184, § 2º, do CP (exposição à venda de CDs e DVDs piratas).",
+    "fundamentacao_erradas": {}
+  },
+  {
+    "id": 71,
+    "tema": "Direito Penal",
+    "enunciado": "Dado o princípio da fragmentariedade, o direito penal só deve ser utilizado quando insuficientes as outras formas de controle social.",
+    "alternativas": {},
+    "resposta": "E",
+    "resposta_correta": "E",
+    "fundamentacao_correta": "A formulação conceitual da frase refere-se ao caráter subsidiário inerente ao princípio da intervenção mínima (o Direito Penal atua apenas quando as demais vertentes do direito falham). O princípio da fragmentariedade estipula que a tutela penal dirige-se exclusivamente aos bens jurídicos e fragmentos sociais mais relevantes.",
+    "fundamentacao_erradas": {}
+  },
+  {
+    "id": 72,
+    "tema": "Direito Penal",
+    "enunciado": "Em consequência da fragmentariedade do direito penal, ainda que haja outras formas de sanção ou outros meios de controle social para a tutela de determinado bem jurídico, a criminalização, pelo direito penal, de condutas que invistam contra esse bem será adequada e recomendável.",
+    "alternativas": {},
+    "resposta": "E",
+    "resposta_correta": "E",
+    "fundamentacao_correta": "Dado o caráter subsidiário (vertente da intervenção mínima) do Direito Penal, este ramo atua como 'ultima ratio'. Isto significa que o Direito Penal apenas atua perante bens jurídicos muito relevantes quando os demais ramos do Direito falham. Se as sanções alternativas são eficazes, a ação penal passa a ser inadmissível.",
+    "fundamentacao_erradas": {}
+  },
+  {
+    "id": 73,
+    "tema": "Direito Penal",
+    "enunciado": "Depreende-se do princípio da lesividade que a autolesão, via de regra, não é punível.",
+    "alternativas": {},
+    "resposta": "C",
+    "resposta_correta": "C",
+    "fundamentacao_correta": "O princípio da lesividade assenta na premissa de que a relevância penal surge unicamente aquando da afetação a bens jurídicos pertencentes a terceiros. Consequentemente, o facto de lesar bens do próprio sujeito afasta qualquer ilicitude penal para a conduta (autolesão não pune).",
+    "fundamentacao_erradas": {}
+  },
+  {
+    "id": 74,
+    "tema": "Direito Penal",
+    "enunciado": "Depreende-se da aplicação do princípio da insignificância a determinado caso que a conduta em questão é formal e materialmente atípica.",
+    "alternativas": {},
+    "resposta": "E",
+    "resposta_correta": "E",
+    "fundamentacao_correta": "Quando se reconhece a conduta como abrangida pela insignificância criminal, cessa unicamente a sua tipicidade MATERIAL (incapacidade da conduta ofender efetivamente o bem tutelado). A tipicidade FORMAL, definida pela subsunção literal do facto à previsão na lei (por exemplo, apropriação indevida), mantém-se inviolada.",
+    "fundamentacao_erradas": {}
+  },
+  {
+    "id": 75,
+    "tema": "Direito Penal",
+    "enunciado": "A respeito dos princípios aplicáveis ao direito penal, assinale a opção correta.",
+    "alternativas": {},
+    "resposta": "B",
+    "resposta_correta": "B",
+    "fundamentacao_correta": "A alínea B encerra a formulação doutrinária exata do Princípio da Intervenção Mínima: consubstanciado nos aspetos de subsidiariedade (atuar perante falência de outros ramos do Direito) e da fragmentariedade (apenas sobre factos vitais à paz social).",
+    "fundamentacao_erradas": {}
+  },
+  {
+    "id": 76,
+    "tema": "Direito Penal",
+    "enunciado": "Decorre do princípio da ofensividade a vedação ao legislador de criminalizar condutas que causem potencial lesão a bem jurídico relevante.",
+    "alternativas": {},
+    "resposta": "E",
+    "resposta_correta": "E",
+    "fundamentacao_correta": "O princípio da ofensividade pressupõe que as sanções recaiam quer em atos que efetivem lesões ou que criem perigo de lesão (lesões em potência) sobre o bem em análise. Não existe, deste modo, restrição que iniba o poder legislativo de tipificar ofensas pontuais não culminadas em dano.",
+    "fundamentacao_erradas": {}
+  },
+  {
+    "id": 77,
+    "tema": "Direito Penal",
+    "enunciado": "De acordo com o entendimento do STF, para a incidência do princípio da insignificância, basta que a conduta do agente tenha mínima ofensividade.",
+    "alternativas": {},
+    "resposta": "E",
+    "resposta_correta": "E",
+    "fundamentacao_correta": "Os julgados do STF impõem como obrigatória a cumulação irrevogável de quatro parâmetros centrais, os quais têm de estar forçosamente reunidos: mínima ofensividade da conduta, nula periculosidade, reduzida reprovabilidade e lesão materialmente inexpressiva.",
+    "fundamentacao_erradas": {}
+  },
+  {
+    "id": 78,
+    "tema": "Direito Penal",
+    "enunciado": "A respeito dos princípios do direito penal e da aplicação da lei penal no espaço e no tempo, assinale a opção correta. É permitida a criação de tipos penais por meio de medida provisória.",
+    "alternativas": {},
+    "resposta": "E",
+    "resposta_correta": "E",
+    "fundamentacao_correta": "Por imperativo basilar exposto no princípio da reserva legal (ramificação da legalidade), as infrações punitivas no Brasil devem ser aprovadas na Assembleia legislativa através do formato exclusivo de Lei em Sentido Estrito.",
+    "fundamentacao_erradas": {}
+  },
+  {
+    "id": 79,
+    "tema": "Direito Penal",
+    "enunciado": "Considere que Manoel, penalmente imputável, tenha sequestrado uma criança com o intuito de receber certa quantia como resgate. Um mês depois, estando a vítima ainda em cativeiro, nova lei entrou em vigor, prevendo pena mais severa para o delito. Nessa situação, a lei mais gravosa não incidirá sobre a conduta de Manoel.",
+    "alternativas": {},
+    "resposta": "E",
+    "resposta_correta": "E",
+    "fundamentacao_correta": "Tendo o crime de sequestro um perfil permanente, a continuidade da detenção estende os contornos materiais do ato ao longo do tempo. Com a Súmula 711 do Supremo Tribunal, ficou ditado que a legislação nova de tom agravante ser-lhe-á infligida, isto caso as regras se iniciem com o evento ainda inacabado (a continuidade na consumação).",
+    "fundamentacao_erradas": {}
+  },
+  {
+    "id": 80,
+    "tema": "Direito Penal",
+    "enunciado": "A prática constante de comportamentos contrários à lei penal, ainda que insignificantes, implica a perda da característica de bagatela desses comportamentos, devendo o agente submeter- se ao direito penal, dada a reprovabilidade da conduta.",
+    "alternativas": {},
+    "resposta": "E",
+    "resposta_correta": "E",
+    "fundamentacao_correta": "Num posicionamento mais recente (visível na deliberação HC 114.723/MG), o órgão Supremo determinou que a prática delitiva reiterada e a reincidência per si não revogam automaticamente o atributo da insignificância do objeto lesado (mormente em delitos sem cariz patrimonial severo).",
+    "fundamentacao_erradas": {}
+  },
+  {
+    "id": 81,
+    "tema": "Direito Penal",
+    "enunciado": "Segundo a jurisprudência do STF e do STJ, a aplicação do princípio da insignificância no direito penal está condicionada ao atendimento, concomitante, dos seguintes requisitos: primariedade do agente, valor do objeto material da infração inferior a um salário mínimo, não contribuição da vítima para a deflagração da ação criminosa, ausência de violência ou grave ameaça à pessoa.",
+    "alternativas": {},
+    "resposta": "E",
+    "resposta_correta": "E",
+    "fundamentacao_correta": "Os quatro requisitos consagrados pela ordem do STJ e STF abrigam balizas puramente objetivas na conduta: Ofensividade em escala diminuta, nulidade do perigo inerente, grau de reprovação ameno no facto executado e inexpressividade visível de danos provocados na esfera jurídica.",
+    "fundamentacao_erradas": {}
+  },
+  {
+    "id": 82,
+    "tema": "Direito Penal",
+    "enunciado": "O direito penal só deve se preocupar com a proteção dos bens jurídicos mais essenciais à vida em sociedade, constituindo a sua intervenção a ultima ratio, ou seja, tal intervenção somente será exigida quando não se fizer suficiente a proteção proporcionada pelos demais ramos do direito. Tal conceito tem relação com o princípio da",
+    "alternativas": {},
+    "resposta": "C",
+    "resposta_correta": "C",
+    "fundamentacao_correta": "O texto transcreve na perfeição as delimitações dogmáticas do princípio da intervenção mínima (traduzido como ultima ratio), impondo limites à jurisdição punitiva que recai de maneira seletiva perante falhas notórias no crivo das instâncias jurídicas não-penais.",
+    "fundamentacao_erradas": {}
+  },
+  {
+    "id": 83,
+    "tema": "Direito Penal",
+    "enunciado": "É inaplicável o princípio da insignificância aos crimes contra a administração pública, pois a punição do agente, nesse caso, tem o propósito de resguardar não apenas o aspecto patrimonial, mas, principalmente, a moral administrativa.",
+    "alternativas": {},
+    "resposta": "C",
+    "resposta_correta": "C",
+    "fundamentacao_correta": "Esta tese sustém alicerces sólidos que provêm do Supremo Tribunal de Justiça, cuja edição sumulada (Súmula 599) exclui de modo terminante o abrigo deste princípio na seara dos crimes orientados no desfavorecimento das finanças e moral públicas do Estado.",
+    "fundamentacao_erradas": {}
+  },
+  {
+    "id": 84,
+    "tema": "Direito Penal",
+    "enunciado": "O princípio da insignificância ou bagatela própria é uma causa supralegal de exclusão da tipicidade material.",
+    "alternativas": {},
+    "resposta": "C",
+    "resposta_correta": "C",
+    "fundamentacao_correta": "A assertiva está correta. A jurisprudência consolidou que o princípio da insignificância atua como causa supralegal de exclusão da tipicidade material. Isso ocorre porque, no caso concreto, a conduta não ofende de forma significativa o bem jurídico tutelado pela norma penal, restando apenas a tipicidade formal.",
+    "fundamentacao_erradas": {}
+  },
+  {
+    "id": 85,
+    "tema": "Direito Penal",
+    "enunciado": "De acordo com o princípio da bagatela imprópria, julgue o item que se segue. Merece reprimenda penal a agressão que afetar os bens jurídicos de forma relevante.",
+    "alternativas": {},
+    "resposta": "E",
+    "resposta_correta": "E",
+    "fundamentacao_correta": "O princípio que isenta a reprimenda em agressões insignificantes é o da bagatela PRÓPRIA (insignificância). O princípio da bagatela imprópria, por sua vez, ocorre quando a conduta nasce típica (material e formalmente), mas fatores posteriores (ex: arrependimento, reparação) tornam a aplicação da pena criminal desnecessária.",
+    "fundamentacao_erradas": {}
+  },
+  {
+    "id": 86,
+    "tema": "Direito Penal",
+    "enunciado": "O princípio penal da alteridade expressa",
+    "alternativas": {},
+    "resposta": "C",
+    "resposta_correta": "C",
+    "fundamentacao_correta": "A alternativa C está correta. O princípio da alteridade determina que a criminalização de uma conduta só é legítima quando ofende bem jurídico de terceiro (não pertencente ao próprio agente). Desse princípio decorre a proibição da intervenção penal em atitudes puramente subjetivas ou de autolesão.",
+    "fundamentacao_erradas": {}
+  },
+  {
+    "id": 87,
+    "tema": "Direito Penal",
+    "enunciado": "Nenhum dos princípios que regem o direito penal veda a criminalização, pelo legislador, da tentativa de suicídio, embora, no momento, esta conduta não esteja tipificada.",
+    "alternativas": {},
+    "resposta": "E",
+    "resposta_correta": "E",
+    "fundamentacao_correta": "Existe sim um princípio que veda tal criminalização: o princípio da alteridade. Este princípio exige que a ofensa atinja bens jurídicos de terceiros para ser legítima.",
+    "fundamentacao_erradas": {}
+  },
+  {
+    "id": 88,
+    "tema": "Direito Penal",
+    "enunciado": "O princípio da lesividade impede que motivações e disposições internas sejam consideradas tanto para a caracterização da tipicidade da conduta quanto para a dosimetria da pena.",
+    "alternativas": {},
+    "resposta": "E",
+    "resposta_correta": "E",
+    "fundamentacao_correta": "Embora o princípio da lesividade (exteriorização do fato) exija ofensa ou risco de lesão a um bem jurídico e impeça a punição de meros pensamentos na fase da tipicidade, as disposições internas do agente não são totalmente descartadas pelo direito penal. Na fase da dosimetria da pena, estabelecida pelas regras do CP, as motivações (ex: fútil, torpe, nobre) devem ser valoradas pelo magistrado.",
+    "fundamentacao_erradas": {}
+  },
+  {
+    "id": 89,
+    "tema": "Direito Penal",
+    "enunciado": "Pelo princípio da fragmentariedade, o direito penal só deve intervir em ofensas realmente graves aos bens jurídicos mais relevantes.",
+    "alternativas": {},
+    "resposta": "C",
+    "resposta_correta": "C",
+    "fundamentacao_correta": "A assertiva está correta. Pela fragmentariedade, nem todos os fatos ilícitos devem ser infrações penais. Sendo o ramo mais drástico e invasivo de atuação do Estado, o Direito Penal deve tutelar apenas fragmentos das relações jurídicas: os bens jurídicos de maior relevância social contra as ofensas mais graves.",
+    "fundamentacao_erradas": {}
+  },
+  {
+    "id": 90,
+    "tema": "Direito Penal",
+    "enunciado": "O desvio punível não é o que, por características intrínsecas ou ontológicas, é reconhecido em cada ocasião como imoral, como naturalmente anormal, como socialmente lesivo ou coisa semelhante. É aquele formal e previamente indicado pela lei como pressuposto necessário para a aplicação de uma pena. (Luigi Ferrajoli. Direito e razão...). O texto precedente faz referência, principalmente, aos princípios penais da",
+    "alternativas": {},
+    "resposta": "A",
+    "resposta_correta": "A",
+    "fundamentacao_correta": "A alternativa A é a correta. Ao dizer que o crime é o fato 'formal e previamente indicado pela lei', o autor refere-se diretamente ao princípio da legalidade (o fato deve estar previsto em lei) e ao seu subprincípio da anterioridade penal (a indicação deve ser prévia à conduta) previstos no art. 1º do CP.",
+    "fundamentacao_erradas": {}
+  },
+  {
+    "id": 91,
+    "tema": "Direito Penal",
+    "enunciado": "Aplicado no direito penal brasileiro, o princípio da alteridade",
+    "alternativas": {},
+    "resposta": "E",
+    "resposta_correta": "E",
+    "fundamentacao_correta": "A alternativa correta é a E. O princípio da alteridade exige que haja ofensa a bens de terceiros, vedando categoricamente a criminalização de atitudes que restrinjam a lesão ao âmbito do próprio autor, como é o caso da autolesão.",
+    "fundamentacao_erradas": {}
+  },
+  {
+    "id": 92,
+    "tema": "Direito Penal",
+    "enunciado": "O art. 1.º do Código Penal brasileiro dispõe que 'não há crime sem lei anterior que o defina. Não há pena sem prévia cominação legal'. O presidente da República, em caso de extrema relevância e urgência, pode editar medida provisória para agravar a pena de determinado crime, desde que a aplicação da pena agravada ocorra somente após a aprovação da medida pelo Congresso Nacional.",
+    "alternativas": {},
+    "resposta": "E",
+    "resposta_correta": "E",
+    "fundamentacao_correta": "O poder punitivo submete-se ao rigoroso princípio da reserva legal. Este princípio estabelece que somente Lei em Sentido Estrito (produzida formalmente pelo Poder Legislativo) pode criminalizar condutas, criar tipos penais ou agravar penas.",
+    "fundamentacao_erradas": {}
+  },
+  {
+    "id": 93,
+    "tema": "Direito Penal",
+    "enunciado": "A fim de garantir o sustento de sua família, Pedro adquiriu 500 CDs e DVDs piratas para posteriormente revendê-los. Certo dia, enquanto expunha os produtos para venda em determinada praça pública de uma cidade brasileira, Pedro foi surpreendido por policiais, que apreenderam a mercadoria e o conduziram coercitivamente até a delegacia. Com referência a essa situação hipotética, julgue o item subsequente. O princípio da adequação social se aplica à conduta de Pedro, de modo que se revoga o tipo penal incriminador em razão de se tratar de comportamento socialmente aceito.",
+    "alternativas": {},
+    "resposta": "E",
+    "resposta_correta": "E",
+    "fundamentacao_correta": "O Superior Tribunal de Justiça (STJ) firmou entendimento sumulado rejeitando a aplicação do princípio da adequação social para a venda de mídias piratas. Nos termos da Súmula 502 do STJ, demonstrada materialidade e autoria, é típica a conduta do art. 184, § 2º do CP (pirataria).",
+    "fundamentacao_erradas": {}
+  },
+  {
+    "id": 94,
+    "tema": "Direito Penal",
+    "enunciado": "O princípio da legalidade compreende",
+    "alternativas": {},
+    "resposta": "D",
+    "resposta_correta": "D",
+    "fundamentacao_correta": "A letra D está correta. A legalidade exige respeito ao processo legislativo formal de criação da lei (reserva legal, originada por lei em sentido estrito) e exatidão no conteúdo normativo, para que seja claro e taxativo, vedando previsões incriminadoras genéricas ou imprecisas.",
+    "fundamentacao_erradas": {}
+  },
+  {
+    "id": 95,
+    "tema": "Direito Penal",
+    "enunciado": "O princípio da individualização da pena determina que nenhuma pena passará da pessoa do condenado, razão pela qual as sanções relativas à restrição de liberdade não alcançarão parentes do autor do delito.",
+    "alternativas": {},
+    "resposta": "E",
+    "resposta_correta": "E",
+    "fundamentacao_correta": "O conceito que assegura que a pena criminal recairá exclusivamente sobre o autor do delito é o Princípio da INTRANSCENDÊNCIA DA PENA (ou pessoalidade da pena), previsto constitucionalmente. A individualização da pena, por outro lado, diz respeito à correspondência proporcional da sanção às características e histórico do réu.",
+    "fundamentacao_erradas": {}
+  },
+  {
+    "id": 96,
+    "tema": "Direito Penal",
+    "enunciado": "Em razão do princípio da legalidade penal, a tipificação de conduta como crime deve ser feita por meio de lei em sentido material, não se exigindo, em regra, a lei em sentido formal.",
+    "alternativas": {},
+    "resposta": "E",
+    "resposta_correta": "E",
+    "fundamentacao_correta": "É exatamente o oposto: pelo princípio da legalidade (vertente da reserva legal), exige-se lei em SENTIDO FORMAL (lei em sentido estrito), sendo aquela que tramitou pelo processo legislativo regular do Congresso Nacional (Lei Ordinária ou Complementar).",
+    "fundamentacao_erradas": {}
+  },
+  {
+    "id": 97,
+    "tema": "Direito Penal",
+    "enunciado": "É possível a aplicação do princípio da insignificância nos crimes contra a administração pública, desde que o prejuízo seja em valor inferior a um salário mínimo.",
+    "alternativas": {},
+    "resposta": "E",
+    "resposta_correta": "E",
+    "fundamentacao_correta": "A jurisprudência do STJ sumulou (Súmula 599) a absoluta IMPOSSIBILIDADE de aplicação do princípio da insignificância aos crimes praticados em detrimento da Administração Pública (como peculato, corrupção, concussão), haja vista que a moralidade administrativa suplanta o mero valor financeiro do desvio.",
+    "fundamentacao_erradas": {}
+  },
+  {
+    "id": 98,
+    "tema": "Direito Penal",
+    "enunciado": "De acordo com o entendimento do STF, a aplicação do princípio da insignificância pressupõe a constatação de certos vetores para se caracterizar a atipicidade material do delito. Tais vetores incluem o(a)",
+    "alternativas": {},
+    "resposta": "A",
+    "resposta_correta": "A",
+    "fundamentacao_correta": "A letra A está correta. O STF estabelece quatro vetores objetivos cumulativos para incidência da insignificância: (M) Mínima ofensividade da conduta, (A) Ausência de periculosidade social da ação, (R) Reduzido grau de reprovabilidade do comportamento, e (I) Inexpressividade da lesão jurídica (método mnemônico MARI).",
+    "fundamentacao_erradas": {}
+  },
+  {
+    "id": 99,
+    "tema": "Direito Penal",
+    "enunciado": "João, aproveitando-se de distração de Marcos, juiz de direito, subtraiu para si uma sacola de roupas usadas a ele pertencentes. Marcos pretendia doá-las a instituição de caridade. (...) O fato de a vítima ser juiz de direito demonstra maior reprovabilidade da conduta de João, o que impede o reconhecimento do princípio da insignificância.",
+    "alternativas": {},
+    "resposta": "E",
+    "resposta_correta": "E",
+    "fundamentacao_correta": "A aplicação do princípio da bagatela baseia-se na relevância material da lesão ao bem patrimonial (valor irrisório das roupas usadas e mínima ofensividade do agente). A condição social ou cargo da vítima não altera os requisitos objetivos firmados pelos Tribunais Superiores para a atipicidade material.",
+    "fundamentacao_erradas": {}
+  },
+  {
+    "id": 100,
+    "tema": "Direito Penal",
+    "enunciado": "Segundo o princípio da intervenção mínima, o direito penal somente deverá cuidar da proteção dos bens mais relevantes e imprescindíveis à vida social.",
+    "alternativas": {},
+    "resposta": "C",
+    "resposta_correta": "C",
+    "fundamentacao_correta": "O item é preciso. O princípio da intervenção mínima conjuga as noções de fragmentariedade (protege apenas fragmentos/bens de suma importância) e subsidiariedade (atua só quando outros ramos do direito não resolvem), justificando-se apenas na proteção dos bens mais relevantes e imprescindíveis à sociedade.",
+    "fundamentacao_erradas": {}
+  },
+  {
+    "id": 101,
+    "tema": "Direito Penal",
+    "enunciado": "O princípio da legalidade pode ser desdobrado em três: princípio da reserva legal, princípio da taxatividade e princípio da retroatividade como regra, a fim de garantir justiça na aplicação de qualquer norma.",
+    "alternativas": {},
+    "resposta": "E",
+    "resposta_correta": "E",
+    "fundamentacao_correta": "O princípio da legalidade bifurca-se classicamente em Reserva Legal e Anterioridade da Lei Penal. No que atine à lei no tempo, a regra geral absoluta do CP e da CF é a IRRETROATIVIDADE; a retroatividade é apenas a exceção restrita às hipóteses que beneficiam o réu.",
+    "fundamentacao_erradas": {}
+  },
+  {
+    "id": 102,
+    "tema": "Direito Penal",
+    "enunciado": "Em razão do princípio da legalidade, a analogia não pode ser usada em matéria penal.",
+    "alternativas": {},
+    "resposta": "E",
+    "resposta_correta": "E",
+    "fundamentacao_correta": "O ordenamento jurídico penal, pautado pela legalidade, apenas proíbe a analogia prejudicial ('in malam partem'), pois ninguém pode ser penalizado por lacuna na lei ou via interpretação ampliativa que desfavoreça a defesa. A analogia benéfica ('in bonam partem') é totalmente autorizada.",
+    "fundamentacao_erradas": {}
+  },
+  {
+    "id": 103,
+    "tema": "Direito Penal",
+    "enunciado": "O princípio da fragmentariedade ou o caráter fragmentário do direito penal quer dizer que a pessoa cometerá o crime se sua conduta coincidir com qualquer verbo da descrição desse crime, ou seja, com qualquer fragmento de seu tipo penal.",
+    "alternativas": {},
+    "resposta": "E",
+    "resposta_correta": "E",
+    "fundamentacao_correta": "A fragmentariedade assevera que, de todo o arcabouço de ilícitos (civis, trabalhistas, tributários), o Direito Penal só se ocupa de um pequeno fragmento, destinado às ofensas graves dirigidas aos bens jurídicos de excelência na sociedade.",
+    "fundamentacao_erradas": {}
+  }
+]

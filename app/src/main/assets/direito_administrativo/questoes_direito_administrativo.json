@@ -1,0 +1,34 @@
+[
+  {
+    "id": 1,
+    "tema": "Direito Administrativo",
+    "enunciado": "Após a instauração de inquérito policial e a colheita de depoimentos, o Delegado de Polícia constata que o indiciado agiu acobertado por legítima defesa inequívoca. Diante disso, nos termos estritos do Código de Processo Penal, a Autoridade Policial:",
+    "alternativas": {
+      "A": "Alternativa A",
+      "B": "Alternativa B",
+      "C": "Alternativa C",
+      "D": "Alternativa D",
+      "E": "Alternativa E"
+    },
+    "resposta": "B",
+    "resposta_correta": "B",
+    "fundamentacao_correta": "O Art. 17 do Código de Processo Penal estabelece expressamente o princípio da indisponibilidade do inquérito policial pela autoridade policial: 'A autoridade policial não poderá mandar arquivar autos de inquérito'. O arquivamento é ato complexo dependente de manifestação do Ministério Público e decisão judicial.",
+    "fundamentacao_erradas": {}
+  },
+  {
+    "id": 2,
+    "tema": "Direito Administrativo",
+    "enunciado": "Viaduto público mantido pelo Estado colapsa em virtude de falha estrutural e atinge três veículos particulares. De acordo com a teoria da responsabilidade civil objetiva adotada no Art. 37, § 6º da Constituição Federal:",
+    "alternativas": {
+      "A": "Alternativa A",
+      "B": "Alternativa B",
+      "C": "Alternativa C",
+      "D": "Alternativa D",
+      "E": "Alternativa E"
+    },
+    "resposta": "B",
+    "resposta_correta": "B",
+    "fundamentacao_correta": "Art. 37, § 6º da CF: 'As pessoas jurídicas de direito público e as de direito privado prestadoras de serviços públicos responderão pelos danos que seus agentes, nessa qualidade, causarem a terceiros, assegurado o direito de regresso contra o responsável nos casos de dolo ou culpa'. A responsabilidade é regida pela teoria do risco administrativo (objetiva).",
+    "fundamentacao_erradas": {}
+  }
+]

@@ -17,7 +17,7 @@ class FasePolicialApplication : Application() {
     }
 
     val repository by lazy {
-        QuestionRepository(database)
+        QuestionRepository(database, this)
     }
 
     override fun onCreate() {

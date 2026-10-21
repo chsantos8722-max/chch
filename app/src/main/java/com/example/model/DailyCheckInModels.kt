@@ -26,11 +26,13 @@ data class DailyCheckInState(
     val totalPatenteXp: Int = 0,
     val lastCheckInDate: String? = null,
     val lastDismissedDate: String? = null,
+    val lastShownDate: String? = null,
+    val shouldShowOnStartup: Boolean = false,
     val isTimerRunning: Boolean = false,
     val weekDays: List<CheckInDayStatus> = emptyList()
 ) {
     val isFirstOpenOfTheDay: Boolean
-        get() = (lastDismissedDate != DailyCheckInHelper.getTodayDateString()) && !isCheckedInToday
+        get() = shouldShowOnStartup && (lastDismissedDate != DailyCheckInHelper.getTodayDateString()) && !isCheckedInToday
 
     val requiredSeconds: Int = 15 * 60 // 15 minutos = 900 segundos
 
