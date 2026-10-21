@@ -34,6 +34,9 @@ interface PhaseDao {
     @Query("UPDATE phases SET isUnlocked = :isUnlocked WHERE id = :id")
     suspend fun updatePhaseUnlock(id: String, isUnlocked: Boolean)
 
+    @Query("UPDATE phases SET isUnlocked = :isUnlocked WHERE id IN (:ids)")
+    suspend fun updatePhasesUnlock(ids: List<String>, isUnlocked: Boolean)
+
     @Query("""
         UPDATE phases 
         SET bestScorePercent = CASE WHEN :scorePercent > bestScorePercent THEN :scorePercent ELSE bestScorePercent END,
@@ -59,4 +62,7 @@ interface PhaseDao {
             isUnlocked = CASE WHEN phaseNumber = 1 THEN 1 ELSE 0 END
     """)
     suspend fun resetAllPhasesAdmin()
+
+    @Query("DELETE FROM phases WHERE id = :id")
+    suspend fun deletePhaseById(id: String)
 }

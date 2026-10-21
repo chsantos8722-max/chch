@@ -225,19 +225,24 @@ object AssetQuestionsLoader {
                 .ifBlank { obj.optString("comentario") }
                 .ifBlank { "Fundamentação técnica e jurídica oficial da banca examinadora." }
 
-            val tema = obj.optString("tema", "Conhecimentos Específicos")
+            val tema = obj.optString("tema")
+                .ifBlank { obj.optString("topico") }
+                .ifBlank { "Conhecimentos Específicos" }
             val legalArticle = if (tema.isNotBlank()) "Tópico: $tema" else "Carreiras Policiais"
 
             // Motivos de alternativas erradas
             val wrongReasons = mutableMapOf<String, String>()
-            if (obj.has("fundamentacao_erradas")) {
-                val wrongRaw = obj.get("fundamentacao_erradas")
-                if (wrongRaw is JSONObject) {
-                    val keys = wrongRaw.keys()
-                    while (keys.hasNext()) {
-                        val k = keys.next()
-                        wrongReasons[k.uppercase()] = wrongRaw.optString(k, "")
-                    }
+            val wrongRaw = when {
+                obj.has("fundamentacao_erradas") -> obj.get("fundamentacao_erradas")
+                obj.has("fundamentacao_incorretas") -> obj.get("fundamentacao_incorretas")
+                obj.has("fundamentacaoIncorretas") -> obj.get("fundamentacaoIncorretas")
+                else -> null
+            }
+            if (wrongRaw is JSONObject) {
+                val keys = wrongRaw.keys()
+                while (keys.hasNext()) {
+                    val k = keys.next()
+                    wrongReasons[k.uppercase()] = wrongRaw.optString(k, "")
                 }
             } else if (obj.has("fundamentacaoErrada")) {
                 val erradaText = obj.optString("fundamentacaoErrada", "").trim()

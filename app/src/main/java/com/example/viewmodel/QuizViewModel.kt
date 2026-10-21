@@ -9,13 +9,17 @@ import com.example.data.db.entity.DisciplineEntity
 import com.example.data.db.entity.PhaseEntity
 import com.example.data.db.entity.QuestionEntity
 import com.example.data.db.entity.ProgressRecordEntity
+import com.example.model.DesbloqueioFasesResult
 import com.example.model.EditalProgressStats
 import com.example.model.EditalProgressoCompleto
+import com.example.model.MateriaAproveitamento
 import com.example.model.PatenteProgressoCalculator
 import com.example.model.PhaseSummary
+import com.example.model.Regra70BusinessCalculator
 import com.example.model.Regra70Calculator
 import com.example.model.Regra70DominioStats
 import com.example.model.Screen
+import com.example.model.StatusRegra70
 import kotlinx.coroutines.Job
 import kotlinx.coroutines.delay
 import kotlinx.coroutines.flow.MutableStateFlow
@@ -35,6 +39,8 @@ data class QuizUiState(
     val progressRecords: List<ProgressRecordEntity> = emptyList(),
     val editalStats: EditalProgressStats = EditalProgressStats(),
     val regra70Stats: Regra70DominioStats = Regra70DominioStats(),
+    val materiasAproveitamento: Map<String, MateriaAproveitamento> = emptyMap(),
+    val selectedMateriaAproveitamento: MateriaAproveitamento? = null,
     val currentQuestions: List<QuestionEntity> = emptyList(),
     val currentQuestionIndex: Int = 0,
     val selectedAlternative: String? = null,
@@ -98,6 +104,8 @@ class QuizViewModel(
             repository.ensureSeeded()
         }
 
+        // Helper para recalcular o aproveitamento por matéria e a Regra dos 70%
+        // sempre que disciplinas, fases ou histórico de progresso forem alterados
         // Collect disciplines from Room
         viewModelScope.launch {
             repository.getAllDisciplines().collectLatest { disciplinesList ->
@@ -106,10 +114,17 @@ class QuizViewModel(
                         totalDisciplines = disciplinesList.size
                     )
                     val r70 = Regra70Calculator.calculate(disciplinesList, current.allPhases)
+                    val materiasMap = recomputeMateriasAproveitamento(
+                        disciplines = disciplinesList,
+                        phases = current.allPhases,
+                        records = current.progressRecords
+                    )
                     current.copy(
                         disciplines = disciplinesList,
                         editalStats = updatedStats,
-                        regra70Stats = r70
+                        regra70Stats = r70,
+                        materiasAproveitamento = materiasMap,
+                        selectedMateriaAproveitamento = current.selectedDiscipline?.let { materiasMap[it.disciplineId] }
                     )
                 }
             }
@@ -140,10 +155,17 @@ class QuizViewModel(
                         masteredDisciplines = masteredDisciplines
                     )
                     val r70 = Regra70Calculator.calculate(current.disciplines, allPhasesList)
+                    val materiasMap = recomputeMateriasAproveitamento(
+                        disciplines = current.disciplines,
+                        phases = allPhasesList,
+                        records = current.progressRecords
+                    )
                     current.copy(
                         allPhases = allPhasesList,
                         editalStats = stats,
-                        regra70Stats = r70
+                        regra70Stats = r70,
+                        materiasAproveitamento = materiasMap,
+                        selectedMateriaAproveitamento = current.selectedDiscipline?.let { materiasMap[it.disciplineId] }
                     )
                 }
             }
@@ -171,9 +193,102 @@ class QuizViewModel(
         // Collect progress records for phase completion timestamps
         viewModelScope.launch {
             repository.getAllProgressRecords().collectLatest { records ->
-                _uiState.update { it.copy(progressRecords = records) }
+                _uiState.update { current ->
+                    val materiasMap = recomputeMateriasAproveitamento(
+                        disciplines = current.disciplines,
+                        phases = current.allPhases,
+                        records = records
+                    )
+                    current.copy(
+                        progressRecords = records,
+                        materiasAproveitamento = materiasMap,
+                        selectedMateriaAproveitamento = current.selectedDiscipline?.let { materiasMap[it.disciplineId] }
+                    )
+                }
             }
         }
+    }
+
+    private fun recomputeMateriasAproveitamento(
+        disciplines: List<DisciplineEntity>,
+        phases: List<PhaseEntity>,
+        records: List<ProgressRecordEntity>
+    ): Map<String, MateriaAproveitamento> {
+        if (disciplines.isEmpty()) return emptyMap()
+        return disciplines.associate { disc ->
+            disc.disciplineId to Regra70BusinessCalculator.calcularPorcentagemAcertosMateria(
+                discipline = disc,
+                phases = phases,
+                records = records
+            )
+        }
+    }
+
+    /**
+     * LÓGICA DE NEGÓCIO: Calcula a porcentagem de acertos da matéria especificada (0 a 100%).
+     */
+    fun calcularPorcentagemAcertosPorMateria(disciplineId: String): Int {
+        val materia = _uiState.value.materiasAproveitamento[disciplineId]
+        return materia?.aproveitamentoGeral ?: 0
+    }
+
+    /**
+     * Retorna o modelo completo de aproveitamento de uma disciplina.
+     */
+    fun getMateriaAproveitamento(disciplineId: String): MateriaAproveitamento? {
+        return _uiState.value.materiasAproveitamento[disciplineId]
+    }
+
+    /**
+     * LÓGICA DE NEGÓCIO: Verifica se a matéria atende à 'Regra dos 70%' para liberar fases avançadas.
+     */
+    fun verificarRegra70FasesAvancadas(disciplineId: String): Boolean {
+        val materia = _uiState.value.materiasAproveitamento[disciplineId] ?: return false
+        return materia.atingeRegra70 || materia.aproveitamentoGeral >= Regra70BusinessCalculator.PONTO_DE_CORTE_REGRA_70
+    }
+
+    /**
+     * LÓGICA DE NEGÓCIO: Aplica a 'Regra dos 70%' sobre a matéria para liberar o acesso às fases avançadas.
+     * Desbloqueia as fases avançadas no banco Room e reflete instantaneamente no StateFlow.
+     */
+    fun aplicarRegra70EDesbloquearFasesAvancadas(disciplineId: String): DesbloqueioFasesResult {
+        val state = _uiState.value
+        val discPhases = state.allPhases.filter { it.disciplineId == disciplineId }.sortedBy { it.phaseNumber }
+        val materia = state.materiasAproveitamento[disciplineId]
+
+        val isEligible = materia?.atingeRegra70 == true ||
+                (materia != null && materia.aproveitamentoGeral >= Regra70BusinessCalculator.PONTO_DE_CORTE_REGRA_70) ||
+                discPhases.any { it.phaseNumber >= 3 && (it.completed || it.bestScorePercent >= 70) }
+
+        val thresholdAvancada = if (discPhases.size >= 4) Regra70BusinessCalculator.NUMERO_PRIMEIRA_FASE_AVANCADA else 3
+        val phasesToUnlock = if (isEligible) {
+            discPhases.filter { it.phaseNumber >= thresholdAvancada && !it.isUnlocked }.map { it.id }
+        } else emptyList()
+
+        if (phasesToUnlock.isNotEmpty()) {
+            viewModelScope.launch {
+                repository.updatePhasesUnlock(phasesToUnlock, true)
+            }
+        }
+
+        val result = DesbloqueioFasesResult(
+            isApproved = isEligible,
+            scorePercent = materia?.aproveitamentoGeral ?: 0,
+            unlockedAdvancedPhaseIds = phasesToUnlock,
+            fasesAvancadasLiberadas = phasesToUnlock.isNotEmpty() || (materia?.temFaseAvancadaLiberada == true),
+            mensagemNotificacao = if (isEligible) {
+                if (phasesToUnlock.isNotEmpty()) {
+                    "Regra dos 70% validada! ${phasesToUnlock.size} fase(s) avançada(s) liberada(s) nesta matéria."
+                } else {
+                    "Regra dos 70% ativa! Fases avançadas já estavam liberadas."
+                }
+            } else {
+                "Aproveitamento insuficiente (${materia?.aproveitamentoGeral ?: 0}%). Requer 70% de acertos para desbloqueio das Fases Avançadas."
+            },
+            aproveitamentoAtualizado = materia
+        )
+
+        return result
     }
 
     fun resetPhasesAdmin() {
@@ -186,10 +301,12 @@ class QuizViewModel(
         viewModelScope.launch {
             val disc = _uiState.value.disciplines.firstOrNull { it.disciplineId == disciplineId }
                 ?: repository.getDisciplineSync(disciplineId)
+            val selectedMateria = _uiState.value.materiasAproveitamento[disciplineId]
 
             _uiState.update {
                 it.copy(
                     selectedDiscipline = disc,
+                    selectedMateriaAproveitamento = selectedMateria,
                     screen = Screen.PhaseSelection(disciplineId)
                 )
             }
@@ -198,7 +315,9 @@ class QuizViewModel(
             phasesJob?.cancel()
             phasesJob = viewModelScope.launch {
                 repository.getPhasesByDiscipline(disciplineId).collectLatest { phasesList ->
-                    _uiState.update { it.copy(phases = phasesList) }
+                    _uiState.update { current ->
+                        current.copy(phases = phasesList)
+                    }
                 }
             }
         }
@@ -315,7 +434,7 @@ class QuizViewModel(
             val phaseTitle = state.selectedPhase?.title ?: "Fase"
             val discTitle = state.selectedDiscipline?.title ?: "Disciplina"
 
-            val (isApproved, nextPhaseId) = repository.savePhaseResult(
+            val (isApproved, savedNextPhaseId) = repository.savePhaseResult(
                 disciplineId = discId,
                 phaseId = phaseId,
                 scorePercent = scorePercent,
@@ -323,6 +442,22 @@ class QuizViewModel(
                 totalQuestions = totalQuestions,
                 correctCount = correctCount
             )
+
+            // Avaliação de negócio da Regra dos 70% para liberação de Fases Avançadas
+            val materia = state.materiasAproveitamento[discId]
+            val discPhases = state.allPhases.filter { it.disciplineId == discId }
+            val desbloqueioDecision = Regra70BusinessCalculator.avaliarDesbloqueio(
+                scorePercent = scorePercent,
+                currentPhaseNumber = phaseNum,
+                allPhases = discPhases,
+                aproveitamentoMateria = materia
+            )
+
+            val resolvedNextPhaseId = desbloqueioDecision.unlockedNextPhaseId ?: savedNextPhaseId
+
+            if (desbloqueioDecision.unlockedAdvancedPhaseIds.isNotEmpty()) {
+                repository.updatePhasesUnlock(desbloqueioDecision.unlockedAdvancedPhaseIds, true)
+            }
 
             val summary = PhaseSummary(
                 disciplineId = discId,
@@ -335,12 +470,20 @@ class QuizViewModel(
                 scorePercent = scorePercent,
                 isApproved = isApproved,
                 durationSeconds = duration,
-                nextPhaseId = nextPhaseId
+                nextPhaseId = resolvedNextPhaseId,
+                unlockedAdvancedPhases = desbloqueioDecision.unlockedAdvancedPhaseIds.isNotEmpty(),
+                advancedPhasesCount = desbloqueioDecision.unlockedAdvancedPhaseIds.size
             )
 
             _uiState.update {
                 it.copy(screen = Screen.PhaseResult(summary))
             }
+        }
+    }
+
+    fun showPhaseResult(summary: PhaseSummary) {
+        _uiState.update {
+            it.copy(screen = Screen.PhaseResult(summary))
         }
     }
 

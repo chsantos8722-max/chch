@@ -75,9 +75,89 @@ import com.example.ui.theme.TacticalSurfaceVariant
 import com.example.ui.theme.TextPrimary
 import com.example.ui.theme.TextSecondary
 
+import androidx.compose.material3.CircularProgressIndicator
+import androidx.compose.runtime.LaunchedEffect
+import androidx.lifecycle.compose.collectAsStateWithLifecycle
+import com.example.model.PhaseSummary
+import com.example.viewmodel.SimuladoNavigationEvent
+import com.example.viewmodel.SimuladoViewModel
+import kotlinx.coroutines.flow.collectLatest
+
 enum class StudyTimerMode {
     POMODORO,
     SIMULADO
+}
+
+/**
+ * Sobrecarga reativa que consome o SimuladoViewModel via StateFlow.
+ * Permite que a tela reaja diretamente e em tempo real às alterações de progresso, pontuação e cronômetro.
+ */
+@Composable
+fun QuizPlayScreen(
+    viewModel: SimuladoViewModel,
+    onBackClick: () -> Unit,
+    onPhaseFinished: (PhaseSummary) -> Unit,
+    modifier: Modifier = Modifier
+) {
+    val uiState by viewModel.uiState.collectAsStateWithLifecycle()
+
+    LaunchedEffect(viewModel) {
+        viewModel.navigationEvents.collectLatest { event ->
+            when (event) {
+                is SimuladoNavigationEvent.PhaseCompleted -> onPhaseFinished(event.summary)
+                is SimuladoNavigationEvent.ExitSimulado -> onBackClick()
+            }
+        }
+    }
+
+    if (uiState.isLoading) {
+        Box(
+            modifier = modifier
+                .fillMaxSize()
+                .background(MaterialTheme.colorScheme.background),
+            contentAlignment = Alignment.Center
+        ) {
+            CircularProgressIndicator(color = PoliceGold)
+        }
+        return
+    }
+
+    val currentQ = uiState.currentQuestion
+    if (currentQ == null) {
+        Box(
+            modifier = modifier
+                .fillMaxSize()
+                .background(MaterialTheme.colorScheme.background),
+            contentAlignment = Alignment.Center
+        ) {
+            Text(
+                text = uiState.errorMessage ?: "Carregando questões do simulado...",
+                color = MaterialTheme.colorScheme.onBackground.copy(alpha = 0.7f),
+                style = MaterialTheme.typography.bodyLarge
+            )
+        }
+        return
+    }
+
+    QuizPlayScreen(
+        discipline = uiState.discipline,
+        phase = uiState.phase,
+        question = currentQ,
+        currentIndex = uiState.progress.currentIndex,
+        totalQuestions = uiState.progress.totalQuestions,
+        selectedAlternative = uiState.selectedAlternative,
+        hasAnswered = uiState.hasAnswered,
+        correctCount = uiState.score.correctCount,
+        wrongCount = uiState.score.wrongCount,
+        scorePercentage = uiState.score.scorePercentage,
+        cespeNetScore = uiState.score.pontosLiquidosCespe,
+        elapsedSeconds = uiState.timer.elapsedSeconds,
+        onSelectAlternative = { letter -> viewModel.selectAlternative(letter) },
+        onNextQuestion = { viewModel.nextQuestion() },
+        onBackClick = onBackClick,
+        onForceSubmit = { viewModel.forceSubmit() },
+        modifier = modifier
+    )
 }
 
 @OptIn(ExperimentalMaterial3Api::class)
@@ -96,6 +176,9 @@ fun QuizPlayScreen(
     onNextQuestion: () -> Unit,
     onBackClick: () -> Unit,
     onForceSubmit: () -> Unit = {},
+    wrongCount: Int = 0,
+    scorePercentage: Int? = null,
+    cespeNetScore: Int? = null,
     modifier: Modifier = Modifier
 ) {
     BackHandler {
@@ -221,12 +304,15 @@ fun QuizPlayScreen(
                 .fillMaxSize()
                 .padding(innerPadding)
         ) {
-            // Thin horizontal progress bar at top + pacing timer
+            // Thin horizontal progress bar at top + pacing timer + reactive score
             QuestionProgressBar(
                 currentIndex = currentIndex,
                 totalQuestions = totalQuestions,
                 elapsedSeconds = elapsedSeconds,
-                correctCount = correctCount
+                correctCount = correctCount,
+                wrongCount = wrongCount,
+                scorePercentage = scorePercentage,
+                cespeNetScore = cespeNetScore
             )
 
             // Seletor de Modo: Foco Pomodoro vs Simulado Oficial com Tempo Limite

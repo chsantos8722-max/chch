@@ -19,26 +19,186 @@ enum class PatenteExercitoBrasileiro(
     val titulo: String,
     val nivel: Int,
     val insignia: String,
-    val categoriaMilitar: String
+    val categoriaMilitar: String,
+    val nomeQuadro: String,
+    val descricaoDivisa: String,
+    val chevronCount: Int = 0,
+    val hasLosango: Boolean = false,
+    val estrelaCount: Int = 0,
+    val estrelaOficialCount: Int = 0,
+    val rosetaCount: Int = 0,
+    val hasResplendor: Boolean = false
 ) {
-    RECRUTA("Recruta", 0, "🔰 RECRUTA", "Praça Especial"),
-    SOLDADO("Soldado", 1, "⭐ SOLDADO", "Praça"),
-    CABO("Cabo", 2, "⭐⭐ CABO", "Praça"),
-    TERCEIRO_SARGENTO("3º Sargento", 3, "🥉 3º SARGENTO", "Graduado"),
-    SEGUNDO_SARGENTO("2º Sargento", 4, "🥈 2º SARGENTO", "Graduado"),
-    PRIMEIRO_SARGENTO("1º Sargento", 5, "🥇 1º SARGENTO", "Graduado"),
-    SUBTENENTE("Subtenente", 6, "🎖️ SUBTENENTE", "Praça Especial / Graduado"),
-    ASPIRANTE_A_OFICIAL("Aspirante a Oficial", 7, "⭐ ASPIRANTE A OFICIAL", "Praça Especial"),
-    SEGUNDO_TENENTE("2º Tenente", 8, "⭐⭐ 2º TENENTE", "Oficial Subalterno"),
-    PRIMEIRO_TENENTE("1º Tenente", 9, "⭐⭐⭐ 1º TENENTE", "Oficial Subalterno"),
-    CAPITAO("Capitão", 10, "⚔️ CAPITÃO", "Oficial Intermediário"),
-    MAJOR("Major", 11, "🛡️ MAJOR", "Oficial Superior"),
-    TENENTE_CORONEL("Tenente-Coronel", 12, "🦅 TENENTE-CORONEL", "Oficial Superior"),
-    CORONEL("Coronel", 13, "🦅👑 CORONEL", "Oficial Superior"),
-    GENERAL_DE_BRIGADA("General de Brigada", 14, "⭐⭐ GENERAL DE BRIGADA", "Oficial General"),
-    GENERAL_DE_DIVISAO("General de Divisão", 15, "⭐⭐⭐ GENERAL DE DIVISÃO", "Oficial General"),
-    GENERAL_DE_EXERCITO("General de Exército", 16, "⭐⭐⭐⭐ GENERAL DE EXÉRCITO", "Oficial General"),
-    MARECHAL("Marechal", 17, "🎖️👑 MARECHAL", "Dignidade Máxima Militar");
+    RECRUTA(
+        titulo = "Recruta",
+        nivel = 0,
+        insignia = "🔰 RECRUTA",
+        categoriaMilitar = "Praça Especial",
+        nomeQuadro = "RECRUTA",
+        descricaoDivisa = "Praça inicial em formação sem divisas. Início da jornada policial e militar.",
+        chevronCount = 0
+    ),
+    SOLDADO(
+        titulo = "Soldado",
+        nivel = 1,
+        insignia = "⭐ SOLDADO",
+        categoriaMilitar = "Praça",
+        nomeQuadro = "SOLDADO",
+        descricaoDivisa = "1ª Divisa conquistada (1 chevron). Primeira promoção concedida após vencer a 1ª fase com êxito.",
+        chevronCount = 1
+    ),
+    CABO(
+        titulo = "Cabo",
+        nivel = 2,
+        insignia = "⭐⭐ CABO",
+        categoriaMilitar = "Praça",
+        nomeQuadro = "CABO",
+        descricaoDivisa = "2ª Divisa conquistada (2 chevrons sobrepostos). Promoção de praça do Exército.",
+        chevronCount = 2
+    ),
+    TERCEIRO_SARGENTO(
+        titulo = "3º Sargento",
+        nivel = 3,
+        insignia = "🥉 3º SARGENTO",
+        categoriaMilitar = "Graduado",
+        nomeQuadro = "3º SARGENTO",
+        descricaoDivisa = "3ª Divisa conquistada (3 chevrons sobrepostos). Ingresso no corpo de graduados.",
+        chevronCount = 3
+    ),
+    SEGUNDO_SARGENTO(
+        titulo = "2º Sargento",
+        nivel = 4,
+        insignia = "🥈 2º SARGENTO",
+        categoriaMilitar = "Graduado",
+        nomeQuadro = "2º SARGENTO",
+        descricaoDivisa = "4ª Divisa conquistada (4 chevrons sobrepostos). Graduado experiente de operações.",
+        chevronCount = 4
+    ),
+    PRIMEIRO_SARGENTO(
+        titulo = "1º Sargento",
+        nivel = 5,
+        insignia = "🥇 1º SARGENTO",
+        categoriaMilitar = "Graduado",
+        nomeQuadro = "1º SARGENTO",
+        descricaoDivisa = "5ª Divisa conquistada (5 chevrons sobrepostos). Grau máximo de sargentos.",
+        chevronCount = 5
+    ),
+    SUBTENENTE(
+        titulo = "Subtenente",
+        nivel = 6,
+        insignia = "🎖️ SUBTENENTE",
+        categoriaMilitar = "Praça Especial / Graduado",
+        nomeQuadro = "SUBTENENTE",
+        descricaoDivisa = "Losango vazado prateado. A mais alta graduação de praça do Exército Brasileiro.",
+        hasLosango = true
+    ),
+    ASPIRANTE_A_OFICIAL(
+        titulo = "Aspirante a Oficial",
+        nivel = 7,
+        insignia = "⭐ ASPIRANTE A OFICIAL",
+        categoriaMilitar = "Praça Especial",
+        nomeQuadro = "ASPIRANTE",
+        descricaoDivisa = "1 Estrela cheia prateada. Transição para o oficialato das forças armadas.",
+        estrelaCount = 1
+    ),
+    SEGUNDO_TENENTE(
+        titulo = "2º Tenente",
+        nivel = 8,
+        insignia = "⭐⭐ 2º TENENTE",
+        categoriaMilitar = "Oficial Subalterno",
+        nomeQuadro = "2º TENENTE",
+        descricaoDivisa = "1 Estrela de oficial do Exército com núcleo circular.",
+        estrelaOficialCount = 1
+    ),
+    PRIMEIRO_TENENTE(
+        titulo = "1º Tenente",
+        nivel = 9,
+        insignia = "⭐⭐⭐ 1º TENENTE",
+        categoriaMilitar = "Oficial Subalterno",
+        nomeQuadro = "1º TENENTE",
+        descricaoDivisa = "2 Estrelas de oficial alinhadas verticalmente.",
+        estrelaOficialCount = 2
+    ),
+    CAPITAO(
+        titulo = "Capitão",
+        nivel = 10,
+        insignia = "⚔️ CAPITÃO",
+        categoriaMilitar = "Oficial Intermediário",
+        nomeQuadro = "CAPITÃO",
+        descricaoDivisa = "3 Estrelas de oficial alinhadas verticalmente. Posto de comando de companhia.",
+        estrelaOficialCount = 3
+    ),
+    MAJOR(
+        titulo = "Major",
+        nivel = 11,
+        insignia = "🛡️ MAJOR",
+        categoriaMilitar = "Oficial Superior",
+        nomeQuadro = "MAJOR",
+        descricaoDivisa = "1 Roseta militar de oficial superior + 2 estrelas alinhadas.",
+        estrelaOficialCount = 2,
+        rosetaCount = 1
+    ),
+    TENENTE_CORONEL(
+        titulo = "Tenente-Coronel",
+        nivel = 12,
+        insignia = "🦅 TENENTE-CORONEL",
+        categoriaMilitar = "Oficial Superior",
+        nomeQuadro = "TENENTE CORONEL",
+        descricaoDivisa = "2 Rosetas militares + 1 estrela de oficial.",
+        estrelaOficialCount = 1,
+        rosetaCount = 2
+    ),
+    CORONEL(
+        titulo = "Coronel",
+        nivel = 13,
+        insignia = "🦅👑 CORONEL",
+        categoriaMilitar = "Oficial Superior",
+        nomeQuadro = "CORONEL",
+        descricaoDivisa = "3 Rosetas militares alinhadas verticalmente. Posto máximo de oficial superior.",
+        rosetaCount = 3
+    ),
+    GENERAL_DE_BRIGADA(
+        titulo = "General de Brigada",
+        nivel = 14,
+        insignia = "⭐⭐ GENERAL DE BRIGADA",
+        categoriaMilitar = "Oficial General",
+        nomeQuadro = "GENERAL DE BRIGADA",
+        descricaoDivisa = "Resplendor das Armas Nacionais da República + 2 estrelas prateadas.",
+        estrelaOficialCount = 2,
+        hasResplendor = true
+    ),
+    GENERAL_DE_DIVISAO(
+        titulo = "General de Divisão",
+        nivel = 15,
+        insignia = "⭐⭐⭐ GENERAL DE DIVISÃO",
+        categoriaMilitar = "Oficial General",
+        nomeQuadro = "GEN DE DIVISÃO",
+        descricaoDivisa = "Resplendor das Armas Nacionais + 3 estrelas prateadas.",
+        estrelaOficialCount = 3,
+        hasResplendor = true
+    ),
+    GENERAL_DE_EXERCITO(
+        titulo = "General de Exército",
+        nivel = 16,
+        insignia = "⭐⭐⭐⭐ GENERAL DE EXÉRCITO",
+        categoriaMilitar = "Oficial General",
+        nomeQuadro = "GENERAL DE EXÉRCITO",
+        descricaoDivisa = "Resplendor das Armas Nacionais + 4 estrelas em cruz.",
+        estrelaOficialCount = 4,
+        hasResplendor = true
+    ),
+    MARECHAL(
+        titulo = "Marechal",
+        nivel = 17,
+        insignia = "🎖️👑 MARECHAL",
+        categoriaMilitar = "Dignidade Máxima Militar",
+        nomeQuadro = "MARECHAL",
+        descricaoDivisa = "Resplendor das Armas Nacionais + 5 estrelas em coroa. Dignidade e glória máxima.",
+        estrelaOficialCount = 5,
+        hasResplendor = true
+    );
+
+    val fasesNecessarias: Int get() = nivel
 
     companion object {
         val hierarquiaOrdenada: List<PatenteExercitoBrasileiro> = entries

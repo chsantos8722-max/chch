@@ -1,0 +1,2002 @@
+[
+  {
+    "id": 301,
+    "topico": "Improbidade Administrativa",
+    "enunciado": "Sobre a Lei 14.230/2021 e a responsabilização por atos de improbidade, assinale a alternativa correta.",
+    "alternativas": {
+      "A": "A modalidade culposa permanece admitida para os atos de lesão ao erário.",
+      "B": "Exige-se dolo específico, consistente na vontade livre e consciente de alcançar o resultado ilícito tipificado, não bastando a mera voluntariedade do agente.",
+      "C": "O dolo genérico é suficiente para a configuração de qualquer ato ímprobo.",
+      "D": "A responsabilidade por improbidade é objetiva, dispensando a análise do elemento subjetivo.",
+      "E": "A lei admite a responsabilização por culpa grave apenas nos atos que atentam contra os princípios da administração pública."
+    },
+    "resposta": "B",
+    "fundamentacao_correta": "O STF, no julgamento do Tema 1.199 da repercussão geral, consolidou que a Lei 14.230/2021 exige a comprovação de dolo específico para todas as modalidades de improbidade (arts. 9º, 10 e 11). O dolo consiste na vontade livre e consciente de alcançar o resultado ilícito tipificado, não sendo suficiente a mera voluntariedade ou o dolo genérico[reference:6][reference:7].",
+    "fundamentacao_incorretas": {
+      "A": "Incorreta. A Lei 14.230/2021 suprimiu a modalidade culposa de todo o sistema de improbidade, não se admitindo mais a responsabilização por culpa, nem mesmo para a lesão ao erário.",
+      "C": "Incorreta. O dolo genérico não é suficiente; a jurisprudência exige o dolo específico, com a finalidade de obter proveito ou benefício indevido.",
+      "D": "Incorreta. A responsabilidade por improbidade é subjetiva, exigindo a comprovação do dolo.",
+      "E": "Incorreta. A Lei 14.230/2021 não admite culpa grave em nenhuma modalidade."
+    }
+  },
+  {
+    "id": 302,
+    "topico": "Improbidade Administrativa",
+    "enunciado": "Sobre o prazo prescricional na ação de improbidade administrativa após a Lei 14.230/2021 e o julgamento da ADI 7236 pelo STF, assinale a alternativa correta.",
+    "alternativas": {
+      "A": "O prazo geral é de 5 anos, contados da ocorrência do fato.",
+      "B": "O prazo geral é de 8 anos, e o STF fixou o entendimento de que a ação de improbidade está sujeita a um prazo máximo de 20 anos de tramitação, tendo sido declarada inconstitucional a redução do prazo pela metade após a interrupção.",
+      "C": "O prazo é de 4 anos de prescrição intercorrente, contados entre os marcos interruptivos, conforme redação original da Lei 14.230/2021.",
+      "D": "A ação de improbidade é imprescritível.",
+      "E": "O prazo é de 3 anos, contados da instauração do processo administrativo disciplinar."
+    },
+    "resposta": "B",
+    "fundamentacao_correta": "O art. 23, caput, da LIA fixa o prazo de 8 anos. No julgamento definitivo da ADI 7236 (concluído em 01/07/2026), o STF declarou inconstitucional a regra que reduzia o prazo pela metade após a interrupção (art. 23, §5º) e fixou um prazo máximo de 20 anos para a tramitação total da ação de improbidade, como parâmetro de segurança jurídica[reference:8][reference:9].",
+    "fundamentacao_incorretas": {
+      "A": "Incorreta. O prazo é de 8 anos.",
+      "C": "Incorreta. A redução do prazo pela metade foi declarada inconstitucional pelo STF na ADI 7236.",
+      "D": "Incorreta. A ação é prescritível, observado o prazo máximo de 20 anos fixado pelo STF.",
+      "E": "Incorreta. O prazo não se conta da instauração de PAD."
+    }
+  },
+  {
+    "id": 303,
+    "topico": "Improbidade Administrativa",
+    "enunciado": "Sobre as sanções previstas na Lei de Improbidade Administrativa para os atos que atentam contra os princípios da administração pública, assinale a alternativa correta.",
+    "alternativas": {
+      "A": "A perda da função pública e a suspensão dos direitos políticos são sanções aplicáveis também aos atos contra princípios.",
+      "B": "Os atos contra princípios não mais importam em perda da função pública e suspensão dos direitos políticos, mas admitem multa civil e proibição de contratar com o poder público.",
+      "C": "A única sanção aplicável aos atos contra princípios é a advertência.",
+      "D": "Os atos contra princípios não são mais puníveis após a Lei 14.230/2021.",
+      "E": "A perda da função pública é sanção exclusiva dos atos contra princípios."
+    },
+    "resposta": "B",
+    "fundamentacao_correta": "Com a Lei 14.230/2021, o art. 11 sofreu alteração: a perda da função pública e a suspensão dos direitos políticos deixaram de ser sanções previstas para os atos contra princípios. Permanecem sanções como multa civil e proibição de contratar ou receber benefícios do poder público.",
+    "fundamentacao_incorretas": {
+      "A": "Incorreta. As sanções de perda da função e suspensão política não estão mais previstas para os atos contra princípios.",
+      "C": "Incorreta. A lei prevê outras sanções além da advertência.",
+      "D": "Incorreta. Os atos contra princípios continuam puníveis, com sanções diversas.",
+      "E": "Incorreta. A perda da função é sanção dos atos de enriquecimento ilícito e lesão ao erário."
+    }
+  },
+  {
+    "id": 304,
+    "topico": "Improbidade Administrativa",
+    "enunciado": "Sobre a responsabilidade dos herdeiros na Lei de Improbidade Administrativa, assinale a alternativa correta.",
+    "alternativas": {
+      "A": "Os herdeiros respondem ilimitadamente por todas as sanções aplicadas ao falecido.",
+      "B": "Os herdeiros respondem apenas até o limite do valor da herança ou do patrimônio transferido, quanto à reparação do dano ou à perda de bens.",
+      "C": "Não há qualquer responsabilidade dos herdeiros na LIA.",
+      "D": "Os herdeiros respondem solidariamente pela multa civil, sem limite.",
+      "E": "A responsabilidade dos herdeiros alcança a perda da função pública e a suspensão dos direitos políticos."
+    },
+    "resposta": "B",
+    "fundamentacao_correta": "O art. 8º da LIA estabelece que a responsabilidade dos herdeiros está limitada à obrigação de reparar o dano ou à perda de bens até o limite do valor da herança ou do patrimônio transferido. Sanções personalíssimas não se transmitem.",
+    "fundamentacao_incorretas": {
+      "A": "Incorreta. A responsabilidade é limitada ao valor da herança.",
+      "C": "Incorreta. Há responsabilidade limitada.",
+      "D": "Incorreta. A multa civil não se transmite de forma ilimitada.",
+      "E": "Incorreta. Perda da função e suspensão política são personalíssimas."
+    }
+  },
+  {
+    "id": 305,
+    "topico": "Improbidade Administrativa",
+    "enunciado": "Sobre a participação de terceiros na Lei de Improbidade Administrativa, assinale a alternativa correta.",
+    "alternativas": {
+      "A": "O terceiro pode responder isoladamente, sem qualquer vínculo com agente público.",
+      "B": "O terceiro responde apenas se induzir ou concorrer dolosamente para a prática do ato de improbidade.",
+      "C": "O terceiro responde por culpa leve.",
+      "D": "O terceiro que apenas se beneficia do ato sempre responde como agente público.",
+      "E": "A LIA não prevê responsabilização de terceiros."
+    },
+    "resposta": "B",
+    "fundamentacao_correta": "O art. 3º da LIA dispõe que suas disposições se aplicam àquele que, mesmo não sendo agente público, induza ou concorra dolosamente para a prática do ato de improbidade. A participação do terceiro exige dolo.",
+    "fundamentacao_incorretas": {
+      "A": "Incorreta. O terceiro não responde isoladamente.",
+      "C": "Incorreta. Exige-se dolo, não culpa.",
+      "D": "Incorreta. A figura do beneficiário foi revogada pela Lei 14.230/2021.",
+      "E": "Incorreta. A LIA prevê expressamente a responsabilização de terceiros."
+    }
+  },
+  {
+    "id": 306,
+    "topico": "Processo Administrativo",
+    "enunciado": "Sobre o princípio da oficialidade no processo administrativo federal (Lei 9.784/1999), assinale a alternativa correta.",
+    "alternativas": {
+      "A": "O processo só pode ser iniciado por provocação do interessado.",
+      "B": "A Administração pode instaurar o processo de ofício e dar-lhe impulso até a decisão final, sem prejuízo da atuação dos interessados.",
+      "C": "O processo depende sempre de autorização judicial para ter início.",
+      "D": "O processo deve ser sigiloso em todas as fases.",
+      "E": "A Administração não pode rever seus próprios atos de ofício."
+    },
+    "resposta": "B",
+    "fundamentacao_correta": "O art. 2º, parágrafo único, I e II, da Lei 9.784/1999 consagra a oficialidade, permitindo que a Administração instaure o processo de ofício e impulse sua tramitação até a decisão final.",
+    "fundamentacao_incorretas": {
+      "A": "Incorreta. O processo pode ser iniciado de ofício.",
+      "C": "Incorreta. Não há dependência de autorização judicial.",
+      "D": "Incorreta. A regra é a publicidade.",
+      "E": "Incorreta. A Administração pode rever seus atos de ofício (autotutela)."
+    }
+  },
+  {
+    "id": 307,
+    "topico": "Processo Administrativo",
+    "enunciado": "Sobre o prazo para a Administração decidir o processo administrativo após concluída a instrução, assinale a alternativa correta, nos termos da Lei 9.784/1999.",
+    "alternativas": {
+      "A": "30 dias, improrrogáveis.",
+      "B": "45 dias, improrrogáveis.",
+      "C": "60 dias, prorrogáveis por igual período mediante justificativa.",
+      "D": "30 dias, prorrogáveis por mais 30 dias, mediante justificativa.",
+      "E": "Não há prazo legal para decisão."
+    },
+    "resposta": "D",
+    "fundamentacao_correta": "O art. 49 da Lei 9.784/1999 determina que, concluída a instrução, a Administração tem o prazo de até 30 dias para decidir, admitida a prorrogação por igual período, desde que expressamente motivada.",
+    "fundamentacao_incorretas": {
+      "A": "Incorreta. O prazo é prorrogável.",
+      "B": "Incorreta. O prazo não é de 45 dias.",
+      "C": "Incorreta. O prazo é de 30 dias.",
+      "E": "Incorreta. Há prazo legal expresso."
+    }
+  },
+  {
+    "id": 308,
+    "topico": "Processo Administrativo",
+    "enunciado": "Sobre o recurso hierárquico próprio e o impróprio no processo administrativo, assinale a alternativa correta.",
+    "alternativas": {
+      "A": "O recurso hierárquico próprio é dirigido a órgão de outro Poder.",
+      "B": "O recurso hierárquico impróprio é dirigido a órgão especializado, não integrado na hierarquia, e depende de previsão legal.",
+      "C": "O recurso hierárquico próprio é dirigido à mesma autoridade que proferiu o ato.",
+      "D": "O recurso hierárquico impróprio é sempre vedado no direito brasileiro.",
+      "E": "Não há distinção entre recurso próprio e impróprio."
+    },
+    "resposta": "B",
+    "fundamentacao_correta": "O recurso hierárquico próprio é dirigido à autoridade superior. O impróprio é dirigido a órgão estranho à hierarquia, dependendo de previsão legal específica.",
+    "fundamentacao_incorretas": {
+      "A": "Incorreta. O próprio é dirigido à autoridade superior.",
+      "C": "Incorreta. O próprio é dirigido à autoridade superior.",
+      "D": "Incorreta. O impróprio é admitido quando houver previsão legal.",
+      "E": "Incorreta. Há distinção."
+    }
+  },
+  {
+    "id": 309,
+    "topico": "Processo Administrativo",
+    "enunciado": "Sobre o dever de decidir e a motivação no processo administrativo, assinale a alternativa correta.",
+    "alternativas": {
+      "A": "A Administração pode deixar de decidir quando não houver interesse público.",
+      "B": "A decisão deve ser motivada, com indicação dos fatos e dos fundamentos jurídicos, salvo quando se tratar de ato de mero expediente.",
+      "C": "A motivação é facultativa em todos os casos.",
+      "D": "A decisão imotivada é válida, desde que assinada pela autoridade competente.",
+      "E": "O dever de motivação aplica-se apenas aos atos punitivos."
+    },
+    "resposta": "B",
+    "fundamentacao_correta": "O art. 50 da Lei 9.784/1999 exige a motivação das decisões administrativas, ressalvados os atos de mero expediente.",
+    "fundamentacao_incorretas": {
+      "A": "Incorreta. A Administração tem o dever de decidir.",
+      "C": "Incorreta. A motivação é regra.",
+      "D": "Incorreta. A decisão imotivada é inválida.",
+      "E": "Incorreta. A motivação aplica-se à generalidade dos atos."
+    }
+  },
+  {
+    "id": 310,
+    "topico": "Processo Administrativo",
+    "enunciado": "Sobre a intimação no processo administrativo, assinale a alternativa correta.",
+    "alternativas": {
+      "A": "A intimação deve ser feita exclusivamente por meio eletrônico.",
+      "B": "Quando for exigido o comparecimento do interessado, a intimação deve observar antecedência mínima de 3 dias úteis.",
+      "C": "A intimação pode ser feita sem qualquer prazo mínimo.",
+      "D": "A intimação é dispensável em todos os casos.",
+      "E": "A intimação deve observar antecedência mínima de 30 dias."
+    },
+    "resposta": "B",
+    "fundamentacao_correta": "O art. 26, § 2º, da Lei 9.784/1999 exige antecedência mínima de 3 dias úteis para o comparecimento do interessado.",
+    "fundamentacao_incorretas": {
+      "A": "Incorreta. A lei admite outras formas.",
+      "C": "Incorreta. Há prazo mínimo de 3 dias úteis.",
+      "D": "Incorreta. A intimação é, em regra, obrigatória.",
+      "E": "Incorreta. O prazo é de 3 dias úteis."
+    }
+  },
+  {
+    "id": 311,
+    "topico": "Agentes Públicos",
+    "enunciado": "Sobre as funções de confiança e os cargos em comissão, assinale a alternativa correta.",
+    "alternativas": {
+      "A": "As funções de confiança podem ser exercidas por qualquer pessoa, independentemente de vínculo.",
+      "B": "As funções de confiança são privativas de servidores efetivos, enquanto os cargos em comissão podem ser ocupados por pessoas sem vínculo efetivo.",
+      "C": "Os cargos em comissão destinam-se exclusivamente a servidores efetivos.",
+      "D": "As funções de confiança e os cargos em comissão destinam-se a atribuições meramente executivas.",
+      "E": "Não há distinção entre funções de confiança e cargos em comissão."
+    },
+    "resposta": "B",
+    "fundamentacao_correta": "O art. 37, V, da CF/88 estabelece que as funções de confiança são exercidas exclusivamente por servidores efetivos, enquanto os cargos em comissão podem ser preenchidos por qualquer pessoa, para atribuições de direção, chefia e assessoramento.",
+    "fundamentacao_incorretas": {
+      "A": "Incorreta. As funções de confiança são privativas de efetivos.",
+      "C": "Incorreta. Os cargos em comissão são de livre nomeação.",
+      "D": "Incorreta. Destinam-se a direção, chefia e assessoramento.",
+      "E": "Incorreta. Há distinção constitucional."
+    }
+  },
+  {
+    "id": 312,
+    "topico": "Agentes Públicos",
+    "enunciado": "Sobre a estabilidade do servidor público, assinale a alternativa correta.",
+    "alternativas": {
+      "A": "É adquirida após 2 anos de efetivo exercício, independentemente de avaliação.",
+      "B": "Exige aprovação em concurso público, cargo de provimento efetivo, 3 anos de efetivo exercício e avaliação especial de desempenho por comissão instituída para essa finalidade.",
+      "C": "Aplica-se aos empregados públicos celetistas.",
+      "D": "É adquirida após 5 anos de exercício.",
+      "E": "Não existe no ordenamento brasileiro."
+    },
+    "resposta": "B",
+    "fundamentacao_correta": "O art. 41 da CF/88 exige concurso público, cargo efetivo, 3 anos de efetivo exercício e avaliação especial de desempenho.",
+    "fundamentacao_incorretas": {
+      "A": "Incorreta. O prazo é de 3 anos e exige avaliação.",
+      "C": "Incorreta. A estabilidade é dos servidores efetivos.",
+      "D": "Incorreta. O prazo é de 3 anos.",
+      "E": "Incorreta. A estabilidade existe."
+    }
+  },
+  {
+    "id": 313,
+    "topico": "Agentes Públicos",
+    "enunciado": "Sobre a vitaliciedade, assinale a alternativa correta.",
+    "alternativas": {
+      "A": "É adquirida por todos os servidores efetivos após 3 anos.",
+      "B": "Admite perda do cargo, em regra, apenas por sentença judicial transitada em julgado, além das hipóteses constitucionais específicas.",
+      "C": "É sinônimo de estabilidade.",
+      "D": "Aplica-se aos empregados públicos celetistas.",
+      "E": "Não existe no direito brasileiro."
+    },
+    "resposta": "B",
+    "fundamentacao_correta": "A vitaliciedade garante a permanência no cargo, sendo a perda, em regra, apenas por sentença judicial transitada em julgado.",
+    "fundamentacao_incorretas": {
+      "A": "Incorreta. A vitaliciedade é própria de carreiras específicas.",
+      "C": "Incorreta. São institutos distintos.",
+      "D": "Incorreta. Não se aplica aos celetistas.",
+      "E": "Incorreta. A vitaliciedade existe."
+    }
+  },
+  {
+    "id": 314,
+    "topico": "Agentes Públicos",
+    "enunciado": "Sobre a acumulação remunerada de cargos públicos, considerando a EC 138/2025, assinale a alternativa correta.",
+    "alternativas": {
+      "A": "É sempre permitida, desde que haja compatibilidade de horários.",
+      "B": "É vedada, salvo, entre outras hipóteses, dois cargos de professor; um de professor com outro de qualquer natureza (incluindo técnico ou científico); ou dois cargos ou empregos privativos de profissionais de saúde, com profissões regulamentadas.",
+      "C": "É permitida para três cargos de qualquer natureza.",
+      "D": "Não se aplica às autarquias.",
+      "E": "Só é vedada para cargos em comissão."
+    },
+    "resposta": "B",
+    "fundamentacao_correta": "A EC 138/2025 alterou o art. 37, XVI, 'b', da CF/88, permitindo a acumulação de um cargo de professor com outro de qualquer natureza, desde que haja compatibilidade de horários e respeito ao teto remuneratório. Permanecem as hipóteses de dois cargos de professor e dois cargos de saúde[reference:10][reference:11].",
+    "fundamentacao_incorretas": {
+      "A": "Incorreta. A regra é a vedação.",
+      "C": "Incorreta. A Constituição só admite dois cargos.",
+      "D": "Incorreta. Aplica-se a autarquias.",
+      "E": "Incorreta. Vale para todos os cargos."
+    }
+  },
+  {
+    "id": 315,
+    "topico": "Agentes Públicos",
+    "enunciado": "Sobre os servidores temporários, assinale a alternativa correta.",
+    "alternativas": {
+      "A": "Ocupam cargo público efetivo.",
+      "B": "São regidos pela CLT.",
+      "C": "Exercem função pública em regime especial, sem cargo ou emprego público, e a lide com a Administração é, em regra, da Justiça Comum.",
+      "D": "Têm estabilidade após três anos.",
+      "E": "Só podem ser contratados por concurso público de provas e títulos."
+    },
+    "resposta": "C",
+    "fundamentacao_correta": "Os servidores temporários (art. 37, IX, CF/88) exercem função pública em regime especial, não ocupam cargo ou emprego público, e a competência é da Justiça Comum.",
+    "fundamentacao_incorretas": {
+      "A": "Incorreta. Não ocupam cargo efetivo.",
+      "B": "Incorreta. Não são celetistas.",
+      "D": "Incorreta. Não adquirem estabilidade.",
+      "E": "Incorreta. O processo seletivo simplificado é a regra."
+    }
+  },
+  {
+    "id": 316,
+    "topico": "Responsabilidade Civil do Estado",
+    "enunciado": "Sobre a teoria do risco administrativo, assinale a alternativa correta.",
+    "alternativas": {
+      "A": "Implica responsabilidade objetiva do Estado, mas admite excludentes como culpa exclusiva da vítima, caso fortuito e força maior.",
+      "B": "Implica responsabilidade subjetiva, dependendo de comprovação de culpa do agente.",
+      "C": "Não admite qualquer excludente de responsabilidade.",
+      "D": "É a teoria adotada apenas para os atos omissivos do Estado.",
+      "E": "É incompatível com o art. 37, § 6º, da CF/88."
+    },
+    "resposta": "A",
+    "fundamentacao_correta": "A teoria do risco administrativo fundamenta a responsabilidade objetiva (art. 37, § 6º, CF/88), mas admite excludentes do nexo causal.",
+    "fundamentacao_incorretas": {
+      "B": "Incorreta. A responsabilidade é objetiva.",
+      "C": "Incorreta. Admite excludentes.",
+      "D": "Incorreta. Aplica-se a condutas comissivas e omissivas.",
+      "E": "Incorreta. É a teoria compatível."
+    }
+  },
+  {
+    "id": 317,
+    "topico": "Responsabilidade Civil do Estado",
+    "enunciado": "Sobre a responsabilidade civil do Estado por omissão, assinale a alternativa correta.",
+    "alternativas": {
+      "A": "É sempre objetiva.",
+      "B": "Em regra, é subjetiva (faute du service), mas em hipóteses de dever específico de proteção (ex.: morte de detento - Tema 592/STF) a responsabilidade é objetiva.",
+      "C": "Nunca existe.",
+      "D": "É sempre baseada no risco integral.",
+      "E": "Depende apenas do nexo causal, sem culpa, em qualquer caso."
+    },
+    "resposta": "B",
+    "fundamentacao_correta": "A regra na omissão é a responsabilidade subjetiva. Contudo, o STF, no Tema 592, firmou que há responsabilidade objetiva na inobservância do dever específico de proteção ao detento (art. 5º, XLIX, CF/88)[reference:12].",
+    "fundamentacao_incorretas": {
+      "A": "Incorreta. A regra é a subjetiva.",
+      "C": "Incorreta. Existe responsabilidade por omissão.",
+      "D": "Incorreta. Não se aplica o risco integral.",
+      "E": "Incorreta. Em regra, exige culpa."
+    }
+  },
+  {
+    "id": 318,
+    "topico": "Responsabilidade Civil do Estado",
+    "enunciado": "Sobre a responsabilidade civil do Estado por atos jurisdicionais, assinale a alternativa correta.",
+    "alternativas": {
+      "A": "O Estado responde objetivamente por qualquer decisão judicial.",
+      "B": "Em regra, não há responsabilidade, salvo erro judiciário, prisão além do tempo fixado na sentença e condutas dolosas do juiz que causem prejuízo.",
+      "C": "A responsabilidade é sempre subjetiva, mesmo em decisões regulares.",
+      "D": "Não há qualquer hipótese de responsabilidade.",
+      "E": "A responsabilidade depende de aprovação do Congresso Nacional."
+    },
+    "resposta": "B",
+    "fundamentacao_correta": "A responsabilidade por atos jurisdicionais é excepcional, restrita ao erro judiciário, prisão além do tempo e dolo do juiz.",
+    "fundamentacao_incorretas": {
+      "A": "Incorreta. Não é objetiva para qualquer decisão.",
+      "C": "Incorreta. A regra é a irresponsabilidade.",
+      "D": "Incorreta. Há hipóteses excepcionais.",
+      "E": "Incorreta. Não depende do Congresso."
+    }
+  },
+  {
+    "id": 319,
+    "topico": "Responsabilidade Civil do Estado",
+    "enunciado": "Sobre a responsabilidade civil do Estado por atos de notários e registradores, assinale a alternativa correta.",
+    "alternativas": {
+      "A": "O Estado não responde em nenhuma hipótese.",
+      "B": "O Estado responde objetivamente pelos danos causados por tabeliães e oficiais de registro no exercício de suas funções, assegurado o direito de regresso em caso de dolo ou culpa (Tema 777/STF).",
+      "C": "A responsabilidade é sempre subjetiva do Estado.",
+      "D": "A responsabilidade é exclusiva do notário, sem qualquer responsabilidade estatal.",
+      "E": "A responsabilidade depende de autorização do CNJ."
+    },
+    "resposta": "B",
+    "fundamentacao_correta": "O STF, no Tema 777, fixou a responsabilidade objetiva e primária do Estado pelos atos de notários e registradores, com direito de regresso em caso de dolo ou culpa[reference:13].",
+    "fundamentacao_incorretas": {
+      "A": "Incorreta. O Estado responde objetivamente.",
+      "C": "Incorreta. A responsabilidade é objetiva.",
+      "D": "Incorreta. O Estado responde primariamente.",
+      "E": "Incorreta. Não depende do CNJ."
+    }
+  },
+  {
+    "id": 320,
+    "topico": "Responsabilidade Civil do Estado",
+    "enunciado": "Sobre o prazo prescricional da ação de indenização contra a Fazenda Pública, assinale a alternativa correta.",
+    "alternativas": {
+      "A": "3 anos.",
+      "B": "5 anos, nos termos do Decreto 20.910/32.",
+      "C": "10 anos.",
+      "D": "20 anos.",
+      "E": "Imprescritível."
+    },
+    "resposta": "B",
+    "fundamentacao_correta": "O prazo é de 5 anos, conforme o art. 1º do Decreto 20.910/32.",
+    "fundamentacao_incorretas": {
+      "A": "Incorreta. O prazo é de 5 anos.",
+      "C": "Incorreta. O prazo é de 5 anos.",
+      "D": "Incorreta. O prazo é de 5 anos.",
+      "E": "Incorreta. A pretensão é prescritível."
+    }
+  },
+  {
+    "id": 321,
+    "topico": "Controle da Administração Pública",
+    "enunciado": "Sobre a sustação de contrato administrativo ilegal pelo Tribunal de Contas, assinale a alternativa correta.",
+    "alternativas": {
+      "A": "O TCU pode sustar diretamente o contrato em qualquer caso.",
+      "B": "No caso de contrato, a sustação cabe ao Congresso Nacional; se este ou o Executivo não agirem em 90 dias, o TCU poderá decidir a respeito.",
+      "C": "A sustação é competência exclusiva do Judiciário.",
+      "D": "O TCU não pode examinar contratos.",
+      "E": "A sustação depende de autorização do contratado."
+    },
+    "resposta": "B",
+    "fundamentacao_correta": "O art. 71, § 1º, da CF/88 atribui ao Congresso Nacional a sustação de contratos, cabendo ao TCU decidir se, em 90 dias, não houver providência.",
+    "fundamentacao_incorretas": {
+      "A": "Incorreta. O TCU não susta diretamente.",
+      "C": "Incorreta. Não é exclusiva do Judiciário.",
+      "D": "Incorreta. O TCU examina contratos.",
+      "E": "Incorreta. Não depende do contratado."
+    }
+  },
+  {
+    "id": 322,
+    "topico": "Controle da Administração Pública",
+    "enunciado": "Sobre o mandado de segurança, assinale a alternativa correta.",
+    "alternativas": {
+      "A": "Cabe mandado de segurança contra lei em tese.",
+      "B": "Não cabe mandado de segurança contra lei em tese, sendo cabível para proteger direito líquido e certo não amparado por habeas corpus ou habeas data.",
+      "C": "O mandado de segurança substitui a ação popular.",
+      "D": "Cabe mandado de segurança para cobrança de valores atrasados como substituto de ação de cobrança.",
+      "E": "O mandado de segurança é sempre coletivo."
+    },
+    "resposta": "B",
+    "fundamentacao_correta": "O MS protege direito líquido e certo e não cabe contra lei em tese, nem como substituto de ação de cobrança.",
+    "fundamentacao_incorretas": {
+      "A": "Incorreta. Não cabe contra lei em tese.",
+      "C": "Incorreta. Não substitui a ação popular.",
+      "D": "Incorreta. Não é substituto de cobrança.",
+      "E": "Incorreta. Pode ser individual ou coletivo."
+    }
+  },
+  {
+    "id": 323,
+    "topico": "Controle da Administração Pública",
+    "enunciado": "São legitimados para impetrar mandado de segurança coletivo, entre outros:",
+    "alternativas": {
+      "A": "Apenas o Ministério Público.",
+      "B": "Partido político com representação no Congresso Nacional e organização sindical, entidade de classe ou associação legalmente constituída e em funcionamento há pelo menos um ano.",
+      "C": "Qualquer cidadão isoladamente.",
+      "D": "Apenas a Defensoria Pública.",
+      "E": "Apenas a Ordem dos Advogados do Brasil."
+    },
+    "resposta": "B",
+    "fundamentacao_correta": "O art. 5º, LXX, da CF/88 legitima partido político com representação no CN e entidades sindicais, de classe ou associações com pelo menos 1 ano.",
+    "fundamentacao_incorretas": {
+      "A": "Incorreta. Não é exclusivo do MP.",
+      "C": "Incorreta. O cidadão isolado não tem legitimidade coletiva.",
+      "D": "Incorreta. Não é exclusivo da DP.",
+      "E": "Incorreta. A OAB não é a única."
+    }
+  },
+  {
+    "id": 324,
+    "topico": "Controle da Administração Pública",
+    "enunciado": "Sobre a ação popular, assinale a alternativa correta.",
+    "alternativas": {
+      "A": "Qualquer pessoa jurídica pode propô-la.",
+      "B": "Qualquer cidadão é parte legítima para propor ação popular que vise anular ato lesivo ao patrimônio público, à moralidade administrativa, ao meio ambiente e ao patrimônio histórico e cultural.",
+      "C": "Somente o Ministério Público pode propô-la.",
+      "D": "Ela substitui o mandado de segurança.",
+      "E": "Ela é sempre gratuita para pessoas jurídicas."
+    },
+    "resposta": "B",
+    "fundamentacao_correta": "A CF/88 (art. 5º, LXXIII) legitima qualquer cidadão para propor ação popular.",
+    "fundamentacao_incorretas": {
+      "A": "Incorreta. Só cidadão (pessoa física).",
+      "C": "Incorreta. Não é exclusiva do MP.",
+      "D": "Incorreta. Não substitui o MS.",
+      "E": "Incorreta. A gratuidade é para o autor cidadão."
+    }
+  },
+  {
+    "id": 325,
+    "topico": "Controle da Administração Pública",
+    "enunciado": "Sobre o parecer prévio do Tribunal de Contas, assinale a alternativa correta.",
+    "alternativas": {
+      "A": "O parecer prévio do TCU sobre as contas do Presidente da República é vinculante.",
+      "B": "O parecer prévio é emitido pelo TCU e serve de subsídio para o julgamento das contas pelo Congresso Nacional, que não está a ele vinculado.",
+      "C": "O parecer prévio é emitido pelo Congresso Nacional.",
+      "D": "O parecer prévio é dispensável em qualquer caso.",
+      "E": "O parecer prévio é emitido pelo Ministério Público de Contas."
+    },
+    "resposta": "B",
+    "fundamentacao_correta": "O art. 71, I, da CF/88 atribui ao TCU a emissão de parecer prévio, que não é vinculante.",
+    "fundamentacao_incorretas": {
+      "A": "Incorreta. O parecer não é vinculante.",
+      "C": "Incorreta. O parecer é do TCU.",
+      "D": "Incorreta. É necessário, em regra.",
+      "E": "Incorreta. É emitido pelo TCU."
+    }
+  },
+  {
+    "id": 326,
+    "topico": "Serviços Públicos",
+    "enunciado": "Sobre a encampação na concessão de serviço público, assinale a alternativa correta.",
+    "alternativas": {
+      "A": "É a extinção por inadimplência do concessionário.",
+      "B": "É a retomada do serviço pelo poder concedente durante o prazo da concessão, por motivo de interesse público, mediante lei autorizativa específica e após prévio pagamento de indenização.",
+      "C": "É a extinção por falência da concessionária.",
+      "D": "É a rescisão judicial por inadimplência da Administração.",
+      "E": "É a anulação por ilegalidade na licitação."
+    },
+    "resposta": "B",
+    "fundamentacao_correta": "O art. 37 da Lei 8.987/1995 define a encampação como retomada por interesse público, com lei autorizativa e indenização prévia.",
+    "fundamentacao_incorretas": {
+      "A": "Incorreta. Inadimplência gera caducidade.",
+      "C": "Incorreta. Falência é outra hipótese.",
+      "D": "Incorreta. Inadimplência da Administração gera rescisão.",
+      "E": "Incorreta. Ilegalidade gera anulação."
+    }
+  },
+  {
+    "id": 327,
+    "topico": "Serviços Públicos",
+    "enunciado": "Sobre a caducidade na concessão de serviço público, assinale a alternativa correta.",
+    "alternativas": {
+      "A": "É a retomada do serviço por motivo de interesse público.",
+      "B": "É a extinção da concessão por inadimplemento ou descumprimento de obrigações pelo concessionário, após processo administrativo com contraditório e ampla defesa.",
+      "C": "É a extinção por acordo entre as partes.",
+      "D": "É a anulação por vício de legalidade.",
+      "E": "É a extinção por falência da concessionária."
+    },
+    "resposta": "B",
+    "fundamentacao_correta": "O art. 38 da Lei 8.987/1995 define a caducidade como extinção por inadimplemento, após processo administrativo.",
+    "fundamentacao_incorretas": {
+      "A": "Incorreta. Interesse público gera encampação.",
+      "C": "Incorreta. Não é por acordo.",
+      "D": "Incorreta. Vício de legalidade gera anulação.",
+      "E": "Incorreta. Falência é hipótese autônoma."
+    }
+  },
+  {
+    "id": 328,
+    "topico": "Serviços Públicos",
+    "enunciado": "Sobre a permissão de serviço público, assinale a alternativa correta.",
+    "alternativas": {
+      "A": "É contrato administrativo de longo prazo, precedido de licitação na modalidade concorrência.",
+      "B": "É a delegação da prestação de serviços públicos, formalizada por contrato de adesão, a título precário, sendo, em regra, dispensada a licitação.",
+      "C": "É ato administrativo unilateral, vinculado e definitivo.",
+      "D": "Confere estabilidade ao permissionário.",
+      "E": "Não pode ser extinta unilateralmente pela Administração."
+    },
+    "resposta": "B",
+    "fundamentacao_correta": "O art. 40 da Lei 8.987/1995 define a permissão como contrato de adesão, precário, em regra sem licitação.",
+    "fundamentacao_incorretas": {
+      "A": "Incorreta. É precária e, em regra, sem licitação.",
+      "C": "Incorreta. É precária.",
+      "D": "Incorreta. Não confere estabilidade.",
+      "E": "Incorreta. Pode ser extinta unilateralmente."
+    }
+  },
+  {
+    "id": 329,
+    "topico": "Serviços Públicos",
+    "enunciado": "Sobre a autorização de serviço público, assinale a alternativa correta.",
+    "alternativas": {
+      "A": "É contrato administrativo de longo prazo.",
+      "B": "É ato administrativo unilateral, discricionário e precário, em regra sem necessidade de licitação.",
+      "C": "Exige sempre concorrência.",
+      "D": "É modalidade de concessão.",
+      "E": "Confere estabilidade ao autorizatário."
+    },
+    "resposta": "B",
+    "fundamentacao_correta": "A autorização é ato unilateral, discricionário e precário, em regra sem licitação.",
+    "fundamentacao_incorretas": {
+      "A": "Incorreta. É ato, não contrato.",
+      "C": "Incorreta. Em regra, não exige licitação.",
+      "D": "Incorreta. É diferente da concessão.",
+      "E": "Incorreta. Não confere estabilidade."
+    }
+  },
+  {
+    "id": 330,
+    "topico": "Serviços Públicos",
+    "enunciado": "Sobre a interrupção do serviço público por inadimplemento do usuário, assinale a alternativa correta.",
+    "alternativas": {
+      "A": "É sempre descontinuidade ilegal.",
+      "B": "Não se caracteriza como descontinuidade a interrupção após prévio aviso, por inadimplemento do usuário, considerado o interesse da coletividade.",
+      "C": "Depende sempre de autorização judicial.",
+      "D": "É vedada em qualquer hipótese.",
+      "E": "Só pode ocorrer em serviço não essencial."
+    },
+    "resposta": "B",
+    "fundamentacao_correta": "O art. 6º, § 3º, da Lei 8.987/1995 admite a interrupção após aviso, por inadimplemento, sem caracterizar descontinuidade.",
+    "fundamentacao_incorretas": {
+      "A": "Incorreta. Não é ilegal se observados os requisitos.",
+      "C": "Incorreta. Não depende de autorização judicial.",
+      "D": "Incorreta. É admitida.",
+      "E": "Incorreta. Pode ocorrer em serviços essenciais."
+    }
+  },
+  {
+    "id": 331,
+    "topico": "Licitações e Contratos - Lei 8.666/1993",
+    "enunciado": "São modalidades de licitação previstas na Lei 8.666/1993:",
+    "alternativas": {
+      "A": "Concorrência, tomada de preços, convite, concurso e leilão.",
+      "B": "Concorrência, pregão, leilão e consulta.",
+      "C": "Convite, pregão, concurso e autorização.",
+      "D": "Tomada de preços, leilão, dispensa e inexigibilidade.",
+      "E": "Concorrência, pregão, convite e credenciamento."
+    },
+    "resposta": "A",
+    "fundamentacao_correta": "O art. 22 da Lei 8.666/1993 enumera: concorrência, tomada de preços, convite, concurso e leilão.",
+    "fundamentacao_incorretas": {
+      "B": "Incorreta. O pregão é de lei especial.",
+      "C": "Incorreta. Pregão e autorização não são modalidades da Lei 8.666/93.",
+      "D": "Incorreta. Dispensa e inexigibilidade não são modalidades.",
+      "E": "Incorreta. Pregão e credenciamento não são modalidades."
+    }
+  },
+  {
+    "id": 332,
+    "topico": "Licitações e Contratos - Lei 8.666/1993",
+    "enunciado": "Na Lei 8.666/1993, o convite é cabível para obras e serviços de engenharia até:",
+    "alternativas": {
+      "A": "R$ 176 mil.",
+      "B": "R$ 330 mil.",
+      "C": "R$ 1,43 milhão.",
+      "D": "R$ 3,3 milhões.",
+      "E": "Qualquer valor."
+    },
+    "resposta": "B",
+    "fundamentacao_correta": "O art. 23, I, 'a', fixa o limite de R$ 330 mil para o convite em obras e serviços de engenharia.",
+    "fundamentacao_incorretas": {
+      "A": "Incorreta. É o limite para compras.",
+      "C": "Incorreta. É o limite da tomada de preços.",
+      "D": "Incorreta. É o limite da concorrência.",
+      "E": "Incorreta. O convite tem limite."
+    }
+  },
+  {
+    "id": 333,
+    "topico": "Licitações e Contratos - Lei 8.666/1993",
+    "enunciado": "A tomada de preços, na Lei 8.666/1993, admite interessados devidamente cadastrados ou que atenderem às condições de cadastramento até:",
+    "alternativas": {
+      "A": "O dia da abertura das propostas.",
+      "B": "O segundo dia anterior.",
+      "C": "O terceiro dia anterior à data do recebimento das propostas.",
+      "D": "O quinto dia anterior.",
+      "E": "24 horas antes."
+    },
+    "resposta": "C",
+    "fundamentacao_correta": "O art. 22, § 2º, exige cadastramento até o terceiro dia anterior.",
+    "fundamentacao_incorretas": {
+      "A": "Incorreta. Não é no dia da abertura.",
+      "B": "Incorreta. O prazo é de 3 dias.",
+      "D": "Incorreta. O prazo é de 3 dias.",
+      "E": "Incorreta. O prazo é de 3 dias."
+    }
+  },
+  {
+    "id": 334,
+    "topico": "Licitações e Contratos - Lei 8.666/1993",
+    "enunciado": "Sobre a dispensa e a inexigibilidade de licitação na Lei 8.666/1993, assinale a alternativa correta.",
+    "alternativas": {
+      "A": "A dispensa decorre sempre de inviabilidade de competição.",
+      "B": "A inexigibilidade ocorre quando há inviabilidade de competição, em rol exemplificativo, enquanto a dispensa está em rol taxativo na lei.",
+      "C": "Ambas são taxativas.",
+      "D": "A inexigibilidade é taxativa e a dispensa é exemplificativa.",
+      "E": "Não há diferença entre os institutos."
+    },
+    "resposta": "B",
+    "fundamentacao_correta": "A inexigibilidade (art. 25) tem rol exemplificativo; a dispensa (art. 24) tem rol taxativo.",
+    "fundamentacao_incorretas": {
+      "A": "Incorreta. A dispensa não decorre necessariamente de inviabilidade.",
+      "C": "Incorreta. A inexigibilidade é exemplificativa.",
+      "D": "Incorreta. Há inversão.",
+      "E": "Incorreta. São distintos."
+    }
+  },
+  {
+    "id": 335,
+    "topico": "Licitações e Contratos - Lei 8.666/1993",
+    "enunciado": "A contratação de profissional de setor artístico consagrado pela crítica ou opinião pública, diretamente ou por empresário exclusivo, é hipótese de:",
+    "alternativas": {
+      "A": "Dispensa de licitação.",
+      "B": "Inexigibilidade de licitação.",
+      "C": "Licitação dispensada.",
+      "D": "Concorrência.",
+      "E": "Convite."
+    },
+    "resposta": "B",
+    "fundamentacao_correta": "O art. 25, III, prevê a inexigibilidade para artista consagrado. O STJ (Informativo 857) reforçou que a mera intermediação, sem dolo específico ou superfaturamento, não gera improbidade[reference:14].",
+    "fundamentacao_incorretas": {
+      "A": "Incorreta. Não é dispensa.",
+      "C": "Incorreta. Não é licitação dispensada.",
+      "D": "Incorreta. Não é concorrência.",
+      "E": "Incorreta. Não é convite."
+    }
+  },
+  {
+    "id": 336,
+    "topico": "Licitações e Contratos - Lei 8.666/1993",
+    "enunciado": "A dispensa de licitação por emergência ou calamidade pública limita as parcelas de obras e serviços a serem concluídas no prazo máximo de:",
+    "alternativas": {
+      "A": "30 dias.",
+      "B": "60 dias.",
+      "C": "90 dias.",
+      "D": "180 dias, vedada prorrogação.",
+      "E": "365 dias."
+    },
+    "resposta": "D",
+    "fundamentacao_correta": "O art. 24, IV, limita a 180 dias, vedada a prorrogação.",
+    "fundamentacao_incorretas": {
+      "A": "Incorreta. O prazo é de 180 dias.",
+      "B": "Incorreta. O prazo é de 180 dias.",
+      "C": "Incorreta. O prazo é de 180 dias.",
+      "E": "Incorreta. O prazo é de 180 dias."
+    }
+  },
+  {
+    "id": 337,
+    "topico": "Licitações e Contratos - Lei 8.666/1993",
+    "enunciado": "Na contratação de remanescente de obra em consequência de rescisão, a dispensa exige que:",
+    "alternativas": {
+      "A": "Seja contratado qualquer interessado.",
+      "B": "Seja atendida a ordem de classificação e aceitas as mesmas condições do vencedor.",
+      "C": "Haja nova licitação obrigatória.",
+      "D": "Seja dispensada a avaliação.",
+      "E": "O preço seja livremente negociado."
+    },
+    "resposta": "B",
+    "fundamentacao_correta": "O art. 24, XI, exige a ordem de classificação e as mesmas condições do vencedor.",
+    "fundamentacao_incorretas": {
+      "A": "Incorreta. Não é qualquer interessado.",
+      "C": "Incorreta. A dispensa afasta a nova licitação.",
+      "D": "Incorreta. Exige avaliação.",
+      "E": "Incorreta. O preço é o do vencedor."
+    }
+  },
+  {
+    "id": 338,
+    "topico": "Licitações e Contratos - Lei 8.666/1993",
+    "enunciado": "A publicação resumida do instrumento de contrato ou de seus aditamentos na imprensa oficial é:",
+    "alternativas": {
+      "A": "Facultativa em qualquer caso.",
+      "B": "Condição indispensável para a eficácia, ainda que sem ônus.",
+      "C": "Exigida apenas para contratos acima de R$ 1 milhão.",
+      "D": "Dispensada quando houver licitação.",
+      "E": "Substituída pela nota de empenho."
+    },
+    "resposta": "B",
+    "fundamentacao_correta": "O art. 61, parágrafo único, exige a publicação como condição de eficácia.",
+    "fundamentacao_incorretas": {
+      "A": "Incorreta. É obrigatória.",
+      "C": "Incorreta. Para qualquer valor.",
+      "D": "Incorreta. Não é dispensada.",
+      "E": "Incorreta. A nota de empenho não substitui."
+    }
+  },
+  {
+    "id": 339,
+    "topico": "Licitações e Contratos - Lei 8.666/1993",
+    "enunciado": "Na Lei 8.666/1993, o contrato verbal com a Administração é nulo, salvo para pequenas compras de pronto pagamento de valor não superior a:",
+    "alternativas": {
+      "A": "R$ 1.000,00.",
+      "B": "R$ 4.000,00.",
+      "C": "R$ 8.800,00.",
+      "D": "R$ 17.600,00.",
+      "E": "R$ 33.000,00."
+    },
+    "resposta": "C",
+    "fundamentacao_correta": "O art. 60, parágrafo único, admite o contrato verbal até R$ 8.800,00.",
+    "fundamentacao_incorretas": {
+      "A": "Incorreta. O valor é R$ 8.800,00.",
+      "B": "Incorreta. O valor é R$ 8.800,00.",
+      "D": "Incorreta. O valor é R$ 8.800,00.",
+      "E": "Incorreta. O valor é R$ 8.800,00."
+    }
+  },
+  {
+    "id": 340,
+    "topico": "Licitações e Contratos - Lei 8.666/1993",
+    "enunciado": "Na Lei 8.666/1993, a garantia contratual, em regra, não poderá exceder:",
+    "alternativas": {
+      "A": "1% do valor do contrato.",
+      "B": "5% do valor do contrato, salvo hipóteses de grande vulto e alta complexidade em que pode chegar a 10%.",
+      "C": "10% do valor do contrato em qualquer caso.",
+      "D": "20% do valor do contrato.",
+      "E": "30% do valor do contrato."
+    },
+    "resposta": "B",
+    "fundamentacao_correta": "O art. 56, § 2º, fixa a garantia em até 5%, podendo chegar a 10% em casos de grande vulto.",
+    "fundamentacao_incorretas": {
+      "A": "Incorreta. O limite é 5%.",
+      "C": "Incorreta. O limite é 5% ou 10%.",
+      "D": "Incorreta. O limite é 5% ou 10%.",
+      "E": "Incorreta. O limite é 5% ou 10%."
+    }
+  },
+  {
+    "id": 341,
+    "topico": "Licitações e Contratos - Lei 14.133/2021",
+    "enunciado": "São modalidades de licitação previstas na Lei 14.133/2021:",
+    "alternativas": {
+      "A": "Pregão, concorrência, concurso, leilão e diálogo competitivo.",
+      "B": "Concorrência, tomada de preços, convite, concurso e leilão.",
+      "C": "Pregão, concorrência, convite e leilão.",
+      "D": "Concorrência, pregão, consulta e credenciamento.",
+      "E": "Tomada de preços, convite, concurso e leilão."
+    },
+    "resposta": "A",
+    "fundamentacao_correta": "O art. 28 da Lei 14.133/2021 enumera cinco modalidades, incluindo o diálogo competitivo.",
+    "fundamentacao_incorretas": {
+      "B": "Incorreta. Tomada de preços e convite não existem.",
+      "C": "Incorreta. O convite foi extinto.",
+      "D": "Incorreta. Consulta e credenciamento não são modalidades.",
+      "E": "Incorreta. Tomada de preços e convite foram extintos."
+    }
+  },
+  {
+    "id": 342,
+    "topico": "Licitações e Contratos - Lei 14.133/2021",
+    "enunciado": "Sobre o diálogo competitivo na Lei 14.133/2021, assinale a alternativa correta.",
+    "alternativas": {
+      "A": "É modalidade restrita a obras de grande vulto.",
+      "B": "Destina-se, entre outras hipóteses, a contratações em que a Administração não consegue definir, com precisão suficiente, as especificações técnicas do objeto.",
+      "C": "Não existe na nova lei.",
+      "D": "É sinônimo de pregão.",
+      "E": "Só pode ser utilizada para compras de bens comuns."
+    },
+    "resposta": "B",
+    "fundamentacao_correta": "O art. 32 da Lei 14.133/2021 prevê o diálogo competitivo para objetos complexos.",
+    "fundamentacao_incorretas": {
+      "A": "Incorreta. Não se restringe a obras.",
+      "C": "Incorreta. É previsto.",
+      "D": "Incorreta. É modalidade autônoma.",
+      "E": "Incorreta. Destina-se a objetos complexos."
+    }
+  },
+  {
+    "id": 343,
+    "topico": "Licitações e Contratos - Lei 14.133/2021",
+    "enunciado": "Sobre a inexigibilidade de licitação na Lei 14.133/2021, assinale a alternativa correta.",
+    "alternativas": {
+      "A": "Tem rol taxativo.",
+      "B": "Decorre da inviabilidade de competição, em rol exemplificativo, incluindo a aquisição de materiais ou serviços de fornecedor exclusivo.",
+      "C": "É sinônimo de dispensa.",
+      "D": "Só se aplica a serviços de publicidade.",
+      "E": "Não existe na nova lei."
+    },
+    "resposta": "B",
+    "fundamentacao_correta": "O art. 74 prevê a inexigibilidade em rol exemplificativo por inviabilidade de competição.",
+    "fundamentacao_incorretas": {
+      "A": "Incorreta. O rol é exemplificativo.",
+      "C": "Incorreta. São institutos distintos.",
+      "D": "Incorreta. Aplica-se a diversas hipóteses.",
+      "E": "Incorreta. Está prevista."
+    }
+  },
+  {
+    "id": 344,
+    "topico": "Licitações e Contratos - Lei 14.133/2021",
+    "enunciado": "Sobre a dispensa de licitação na Lei 14.133/2021, assinale a alternativa correta.",
+    "alternativas": {
+      "A": "Tem rol exemplificativo, permitindo a criação de novas hipóteses por ato administrativo.",
+      "B": "Tem rol taxativo, não se admitindo a ampliação por analogia ou ato administrativo.",
+      "C": "Só existe para obras e serviços de engenharia.",
+      "D": "Não se aplica a compras.",
+      "E": "Foi revogada pela nova lei."
+    },
+    "resposta": "B",
+    "fundamentacao_correta": "O art. 75 estabelece hipóteses taxativas de dispensa.",
+    "fundamentacao_incorretas": {
+      "A": "Incorreta. O rol é taxativo.",
+      "C": "Incorreta. Aplica-se a obras, serviços e compras.",
+      "D": "Incorreta. Aplica-se a compras.",
+      "E": "Incorreta. Continua prevista."
+    }
+  },
+  {
+    "id": 345,
+    "topico": "Licitações e Contratos - Lei 14.133/2021",
+    "enunciado": "São critérios de julgamento previstos na Lei 14.133/2021, entre outros:",
+    "alternativas": {
+      "A": "Menor preço, maior desconto, melhor técnica ou conteúdo artístico, técnica e preço, maior lance (leilão) e maior retorno econômico.",
+      "B": "Menor preço, melhor técnica, convite e leilão.",
+      "C": "Concorrência, tomada de preços e convite.",
+      "D": "Dispensa, inexigibilidade e pregão.",
+      "E": "Apenas menor preço."
+    },
+    "resposta": "A",
+    "fundamentacao_correta": "O art. 33 enumera os critérios de julgamento, incluindo o maior retorno econômico.",
+    "fundamentacao_incorretas": {
+      "B": "Incorreta. Convite não é critério.",
+      "C": "Incorreta. São modalidades.",
+      "D": "Incorreta. São hipóteses de contratação direta.",
+      "E": "Incorreta. Há diversos critérios."
+    }
+  },
+  {
+    "id": 346,
+    "topico": "Licitações e Contratos - Lei 14.133/2021",
+    "enunciado": "Sobre a duração dos contratos de serviços e fornecimentos contínuos na Lei 14.133/2021, assinale a alternativa correta.",
+    "alternativas": {
+      "A": "Prazo inicial de até 5 anos, prorrogável até o limite de 10 anos, observadas as condições legais.",
+      "B": "Prazo único de 12 meses, improrrogável.",
+      "C": "Prazo inicial de até 10 anos, prorrogável até 20 anos.",
+      "D": "Prazo indeterminado em qualquer caso.",
+      "E": "Prazo de até 2 anos, prorrogável uma vez."
+    },
+    "resposta": "A",
+    "fundamentacao_correta": "O art. 107 admite prazo inicial de até 5 anos, prorrogável até 10 anos.",
+    "fundamentacao_incorretas": {
+      "B": "Incorreta. O prazo não é único de 12 meses.",
+      "C": "Incorreta. Os prazos são de 5 e 10 anos.",
+      "D": "Incorreta. O prazo é determinado.",
+      "E": "Incorreta. Os prazos são de 5 e 10 anos."
+    }
+  },
+  {
+    "id": 347,
+    "topico": "Licitações e Contratos - Lei 14.133/2021",
+    "enunciado": "Sobre a garantia contratual na Lei 14.133/2021, assinale a alternativa correta.",
+    "alternativas": {
+      "A": "A exigência de garantia é obrigatória em todos os contratos.",
+      "B": "A garantia é, em regra, de até 5% do valor inicial do contrato, podendo chegar a 10% em razão de complexidade técnica e riscos, e a até 30% em obras e serviços de engenharia de grande vulto na modalidade seguro-garantia.",
+      "C": "A garantia é sempre de 50% do contrato.",
+      "D": "A modalidade de garantia é sempre escolhida pela Administração.",
+      "E": "Não existe garantia contratual na nova lei."
+    },
+    "resposta": "B",
+    "fundamentacao_correta": "O art. 98 estabelece os limites de 5%, 10% e 30% (seguro-garantia).",
+    "fundamentacao_incorretas": {
+      "A": "Incorreta. É facultativa.",
+      "C": "Incorreta. O limite é 5%, 10% ou 30%.",
+      "D": "Incorreta. O contratado pode escolher.",
+      "E": "Incorreta. Está prevista."
+    }
+  },
+  {
+    "id": 348,
+    "topico": "Licitações e Contratos - Lei 14.133/2021",
+    "enunciado": "Sobre o pagamento antecipado na Lei 14.133/2021, assinale a alternativa correta.",
+    "alternativas": {
+      "A": "É sempre permitido, independentemente de justificativa.",
+      "B": "Em regra, não é permitido, salvo se propiciar sensível economia de recursos ou representar condição indispensável para a obtenção do bem ou prestação do serviço, com justificativa e previsão no edital ou instrumento de contratação direta.",
+      "C": "É vedado em qualquer hipótese.",
+      "D": "Depende apenas de autorização verbal do gestor.",
+      "E": "Só é admitido para obras de grande vulto."
+    },
+    "resposta": "B",
+    "fundamentacao_correta": "O art. 145 admite o pagamento antecipado em caráter excepcional, com justificativa.",
+    "fundamentacao_incorretas": {
+      "A": "Incorreta. Exige justificativa.",
+      "C": "Incorreta. É admitido em hipóteses legais.",
+      "D": "Incorreta. Exige previsão formal.",
+      "E": "Incorreta. Aplica-se a outras hipóteses."
+    }
+  },
+  {
+    "id": 349,
+    "topico": "Licitações e Contratos - Lei 14.133/2021",
+    "enunciado": "A divulgação do contrato no Portal Nacional de Contratações Públicas (PNCP) é condição de eficácia e deverá ocorrer, em regra, no prazo de:",
+    "alternativas": {
+      "A": "5 dias úteis na licitação e 5 dias úteis na contratação direta.",
+      "B": "10 dias úteis na licitação e 5 dias úteis na contratação direta.",
+      "C": "20 dias úteis na licitação e 10 dias úteis na contratação direta.",
+      "D": "30 dias corridos em ambos.",
+      "E": "45 dias corridos em ambos."
+    },
+    "resposta": "C",
+    "fundamentacao_correta": "O art. 94 fixa 20 dias úteis para licitação e 10 dias úteis para contratação direta.",
+    "fundamentacao_incorretas": {
+      "A": "Incorreta. Os prazos são de 20 e 10 dias úteis.",
+      "B": "Incorreta. Os prazos são de 20 e 10 dias úteis.",
+      "D": "Incorreta. Os prazos são em dias úteis.",
+      "E": "Incorreta. Os prazos são de 20 e 10 dias úteis."
+    }
+  },
+  {
+    "id": 350,
+    "topico": "Licitações e Contratos - Lei 14.133/2021",
+    "enunciado": "Sobre a responsabilidade pelos encargos trabalhistas, previdenciários, fiscais e comerciais nos contratos administrativos da Lei 14.133/2021, assinale a alternativa correta.",
+    "alternativas": {
+      "A": "A Administração e o contratado são solidariamente responsáveis em qualquer caso.",
+      "B": "Somente o contratado é responsável, em regra, por esses encargos, não transferindo à Administração a responsabilidade pelo seu pagamento.",
+      "C": "A Administração é sempre a responsável principal.",
+      "D": "A responsabilidade é sempre subsidiária da Administração.",
+      "E": "Não há responsabilidade do contratado."
+    },
+    "resposta": "B",
+    "fundamentacao_correta": "O art. 121 dispõe que somente o contratado é responsável, em regra, pelos encargos.",
+    "fundamentacao_incorretas": {
+      "A": "Incorreta. A regra é a exclusividade do contratado.",
+      "C": "Incorreta. A Administração não é a principal.",
+      "D": "Incorreta. A subsidiariedade é exceção.",
+      "E": "Incorreta. O contratado responde."
+    }
+  },
+  {
+    "id": 351,
+    "topico": "Licitações e Contratos - Lei 14.133/2021",
+    "enunciado": "Sobre o recebimento do objeto do contrato na Lei 14.133/2021, assinale a alternativa correta.",
+    "alternativas": {
+      "A": "O recebimento provisório de obras e serviços é feito por comissão designada pela autoridade competente.",
+      "B": "O recebimento definitivo de compras é feito de forma sumária pelo fiscal do contrato.",
+      "C": "O recebimento provisório de obras e serviços é feito pelo responsável pelo acompanhamento e fiscalização, mediante termo detalhado.",
+      "D": "O recebimento definitivo não exime o contratado da responsabilidade pela solidez da obra.",
+      "E": "Não há distinção entre recebimento provisório e definitivo."
+    },
+    "resposta": "C",
+    "fundamentacao_correta": "O art. 140, I, 'a', dispõe que o recebimento provisório é feito pelo fiscal, mediante termo detalhado.",
+    "fundamentacao_incorretas": {
+      "A": "Incorreta. O provisório é feito pelo fiscal.",
+      "B": "Incorreta. O definitivo é feito por comissão/servidor.",
+      "D": "Incorreta. O recebimento não exime a responsabilidade.",
+      "E": "Incorreta. Há distinção."
+    }
+  },
+  {
+    "id": 352,
+    "topico": "Licitações e Contratos - Lei 14.133/2021",
+    "enunciado": "Sobre a exceção do contrato não cumprido na Lei 14.133/2021, assinale a alternativa correta.",
+    "alternativas": {
+      "A": "O contratado pode suspendê-lo imediatamente em caso de atraso de pagamento.",
+      "B": "O contratado deve suportar atrasos de pagamento por até 2 meses, contados da emissão da nota fiscal, para então pleitear a suspensão ou extinção.",
+      "C": "O contratado deve suportar atrasos por até 90 dias.",
+      "D": "Não se aplica restrição à exceção do contrato não cumprido.",
+      "E": "O contratado nunca pode suspender o contrato."
+    },
+    "resposta": "B",
+    "fundamentacao_correta": "O art. 137, § 2º, IV, exige atraso superior a 2 meses para pleitear a suspensão.",
+    "fundamentacao_incorretas": {
+      "A": "Incorreta. Não é imediato.",
+      "C": "Incorreta. O prazo é de 2 meses.",
+      "D": "Incorreta. Há restrição legal.",
+      "E": "Incorreta. Pode suspender após o prazo."
+    }
+  },
+  {
+    "id": 353,
+    "topico": "Licitações e Contratos - Lei 14.133/2021",
+    "enunciado": "Sobre a duração dos contratos que gerem receita ou de eficiência na Lei 14.133/2021, assinale a alternativa correta.",
+    "alternativas": {
+      "A": "Até 5 anos sem investimento e 10 anos com investimento.",
+      "B": "Até 10 anos sem investimento e 35 anos com investimento.",
+      "C": "Até 15 anos sem investimento e 20 anos com investimento.",
+      "D": "Até 30 anos em qualquer caso.",
+      "E": "Prazo indeterminado."
+    },
+    "resposta": "B",
+    "fundamentacao_correta": "O art. 110 fixa até 10 anos sem investimento e 35 anos com investimento.",
+    "fundamentacao_incorretas": {
+      "A": "Incorreta. Os prazos são de 10 e 35 anos.",
+      "C": "Incorreta. Os prazos são de 10 e 35 anos.",
+      "D": "Incorreta. Os prazos são de 10 e 35 anos.",
+      "E": "Incorreta. O prazo é determinado."
+    }
+  },
+  {
+    "id": 354,
+    "topico": "Licitações e Contratos - Lei 14.133/2021",
+    "enunciado": "Sobre as cláusulas exorbitantes nos contratos administrativos da Lei 14.133/2021, assinale a alternativa correta.",
+    "alternativas": {
+      "A": "São cláusulas comuns a todos os contratos privados.",
+      "B": "São prerrogativas de direito público, como alteração e extinção unilateral, fiscalização, aplicação de sanções e ocupação provisória.",
+      "C": "São vedadas pela Lei 14.133/2021.",
+      "D": "Só existem em contratos de concessão.",
+      "E": "Não podem ser aplicadas em contratos de serviços."
+    },
+    "resposta": "B",
+    "fundamentacao_correta": "As cláusulas exorbitantes (arts. 104 e 106) incluem alteração e extinção unilateral, fiscalização e sanções.",
+    "fundamentacao_incorretas": {
+      "A": "Incorreta. Não são comuns em contratos privados.",
+      "C": "Incorreta. São previstas na lei.",
+      "D": "Incorreta. Existem em todos os contratos administrativos.",
+      "E": "Incorreta. Aplicam-se a serviços."
+    }
+  },
+  {
+    "id": 355,
+    "topico": "Licitações e Contratos - Lei 14.133/2021",
+    "enunciado": "Sobre a responsabilidade pela execução do contrato na Lei 14.133/2021, assinale a alternativa correta.",
+    "alternativas": {
+      "A": "O contratado só responde por vícios se comprovado dolo.",
+      "B": "O contratado é obrigado a reparar, corrigir, remover, reconstruir ou substituir, às suas expensas, o objeto do contrato em que se verificarem vícios, defeitos ou incorreções resultantes de sua execução ou de materiais empregados.",
+      "C": "A fiscalização da Administração exclui a responsabilidade do contratado.",
+      "D": "O recebimento definitivo exclui qualquer responsabilidade futura.",
+      "E": "A responsabilidade do contratado é subjetiva em todos os casos."
+    },
+    "resposta": "B",
+    "fundamentacao_correta": "O art. 119 determina a obrigação de reparar vícios e defeitos.",
+    "fundamentacao_incorretas": {
+      "A": "Incorreta. A lei não exige dolo.",
+      "C": "Incorreta. A fiscalização não exclui a responsabilidade.",
+      "D": "Incorreta. O recebimento não exime a responsabilidade.",
+      "E": "Incorreta. Em obras, a responsabilidade é objetiva."
+    }
+  },
+  {
+    "id": 356,
+    "topico": "Poderes Administrativos",
+    "enunciado": "Sobre o poder de polícia, assinale a alternativa correta.",
+    "alternativas": {
+      "A": "É a atividade do Estado que limita o exercício dos direitos individuais em benefício do interesse público.",
+      "B": "É sinônimo de poder hierárquico.",
+      "C": "Não admite autoexecutoriedade.",
+      "D": "Só pode ser exercido pelo Poder Judiciário.",
+      "E": "É sempre vinculado."
+    },
+    "resposta": "A",
+    "fundamentacao_correta": "O poder de polícia condiciona e restringe direitos individuais em prol do interesse público.",
+    "fundamentacao_incorretas": {
+      "B": "Incorreta. São poderes distintos.",
+      "C": "Incorreta. Admite autoexecutoriedade.",
+      "D": "Incorreta. É exercido pela Administração.",
+      "E": "Incorreta. Pode ser discricionário."
+    }
+  },
+  {
+    "id": 357,
+    "topico": "Poderes Administrativos",
+    "enunciado": "Sobre a autoexecutoriedade do poder de polícia, assinale a alternativa correta.",
+    "alternativas": {
+      "A": "Dispensa sempre autorização judicial para a execução das medidas.",
+      "B": "Permite à Administração executar diretamente suas decisões, sem necessidade de intervenção judicial prévia, nos casos previstos em lei.",
+      "C": "É vedada no ordenamento brasileiro.",
+      "D": "Só existe no poder hierárquico.",
+      "E": "Impede o contraditório e a ampla defesa."
+    },
+    "resposta": "B",
+    "fundamentacao_correta": "A autoexecutoriedade permite a execução direta, sem autorização judicial prévia, nos casos legais.",
+    "fundamentacao_incorretas": {
+      "A": "Incorreta. Não dispensa sempre.",
+      "C": "Incorreta. É admitida.",
+      "D": "Incorreta. É atributo do poder de polícia.",
+      "E": "Incorreta. Não impede o contraditório."
+    }
+  },
+  {
+    "id": 358,
+    "topico": "Atos Administrativos",
+    "enunciado": "São atributos dos atos administrativos, entre outros:",
+    "alternativas": {
+      "A": "Presunção de legitimidade, imperatividade, autoexecutoriedade e tipicidade.",
+      "B": "Competência, finalidade, forma, motivo e objeto.",
+      "C": "Discricionariedade e vinculação.",
+      "D": "Anulação e revogação.",
+      "E": "Hierarquia e disciplina."
+    },
+    "resposta": "A",
+    "fundamentacao_correta": "São atributos: presunção de legitimidade, imperatividade, autoexecutoriedade e tipicidade.",
+    "fundamentacao_incorretas": {
+      "B": "Incorreta. São elementos.",
+      "C": "Incorreta. São classificações.",
+      "D": "Incorreta. São formas de extinção.",
+      "E": "Incorreta. São princípios ou poderes."
+    }
+  },
+  {
+    "id": 359,
+    "topico": "Atos Administrativos",
+    "enunciado": "Sobre a presunção de legitimidade do ato administrativo, assinale a alternativa correta.",
+    "alternativas": {
+      "A": "É absoluta, não admitindo prova em contrário.",
+      "B": "É relativa (juris tantum), admitindo prova em contrário, e decorre da conformidade do ato com a lei.",
+      "C": "Não existe no direito brasileiro.",
+      "D": "Aplica-se apenas aos atos vinculados.",
+      "E": "Impede a anulação do ato pela própria Administração."
+    },
+    "resposta": "B",
+    "fundamentacao_correta": "A presunção é relativa, admitindo prova em contrário.",
+    "fundamentacao_incorretas": {
+      "A": "Incorreta. É relativa.",
+      "C": "Incorreta. É atributo reconhecido.",
+      "D": "Incorreta. Aplica-se a atos vinculados e discricionários.",
+      "E": "Incorreta. A Administração pode anular."
+    }
+  },
+  {
+    "id": 360,
+    "topico": "Organização Administrativa",
+    "enunciado": "Sobre a administração indireta, assinale a alternativa correta.",
+    "alternativas": {
+      "A": "É composta por órgãos públicos sem personalidade jurídica.",
+      "B": "É composta por entidades com personalidade jurídica própria, como autarquias, fundações públicas, empresas públicas e sociedades de economia mista.",
+      "C": "É composta apenas por autarquias.",
+      "D": "Não se sujeita a controle.",
+      "E": "É sinônimo de administração direta."
+    },
+    "resposta": "B",
+    "fundamentacao_correta": "A administração indireta é composta por entidades com personalidade jurídica própria.",
+    "fundamentacao_incorretas": {
+      "A": "Incorreta. Os órgãos compõem a administração direta.",
+      "C": "Incorreta. Há outras entidades.",
+      "D": "Incorreta. Sujeita-se a controle.",
+      "E": "Incorreta. São conceitos distintos."
+    }
+  },
+  {
+    "id": 361,
+    "topico": "Organização Administrativa",
+    "enunciado": "Sobre a descentralização administrativa, assinale a alternativa correta.",
+    "alternativas": {
+      "A": "É a distribuição de competências dentro de uma mesma pessoa jurídica.",
+      "B": "É a transferência da execução de atividade administrativa para outra pessoa jurídica, pública ou privada.",
+      "C": "É sinônimo de concentração.",
+      "D": "Não existe no direito brasileiro.",
+      "E": "Só ocorre para entidades da administração direta."
+    },
+    "resposta": "B",
+    "fundamentacao_correta": "A descentralização transfere a execução para outra pessoa jurídica.",
+    "fundamentacao_incorretas": {
+      "A": "Incorreta. Isso é desconcentração.",
+      "C": "Incorreta. Concentração é o oposto.",
+      "D": "Incorreta. É fenômeno comum.",
+      "E": "Incorreta. Pode ocorrer para a indireta ou particulares."
+    }
+  },
+  {
+    "id": 362,
+    "topico": "Bens Públicos",
+    "enunciado": "São características dos bens públicos, entre outras:",
+    "alternativas": {
+      "A": "Imprescritibilidade, impenhorabilidade e alienabilidade condicionada.",
+      "B": "Prescritibilidade, penhorabilidade e alienabilidade livre.",
+      "C": "Imprescritibilidade, penhorabilidade e oneração.",
+      "D": "Prescritibilidade, impenhorabilidade e doação.",
+      "E": "Não possuem regime jurídico especial."
+    },
+    "resposta": "A",
+    "fundamentacao_correta": "Os bens públicos são imprescritíveis, impenhoráveis e de alienação condicionada.",
+    "fundamentacao_incorretas": {
+      "B": "Incorreta. São imprescritíveis e impenhoráveis.",
+      "C": "Incorreta. São impenhoráveis.",
+      "D": "Incorreta. São imprescritíveis.",
+      "E": "Incorreta. Possuem regime especial."
+    }
+  },
+  {
+    "id": 363,
+    "topico": "Bens Públicos",
+    "enunciado": "Sobre a classificação dos bens públicos, assinale a alternativa correta.",
+    "alternativas": {
+      "A": "Os bens de uso comum do povo podem ser alienados livremente.",
+      "B": "Os bens dominicais são os afetados a uma finalidade pública específica.",
+      "C": "Os bens de uso especial são os destinados à prestação de serviços públicos.",
+      "D": "Os bens de uso comum do povo são inalienáveis enquanto mantida a afetação.",
+      "E": "Não há distinção entre bens de uso comum, especial e dominical."
+    },
+    "resposta": "C",
+    "fundamentacao_correta": "Os bens de uso especial destinam-se à prestação de serviços públicos (art. 99, II, CC).",
+    "fundamentacao_incorretas": {
+      "A": "Incorreta. São inalienáveis enquanto afetados.",
+      "B": "Incorreta. Bens dominicais não têm afetação específica.",
+      "D": "Incorreta. A assertiva é verdadeira, mas a pergunta pede a definição clássica; a letra C é a mais precisa.",
+      "E": "Incorreta. Há distinção legal."
+    }
+  },
+  {
+    "id": 364,
+    "topico": "Intervenção do Estado na Propriedade",
+    "enunciado": "Sobre a desapropriação, assinale a alternativa correta.",
+    "alternativas": {
+      "A": "É a transferência compulsória da propriedade privada para o Estado, mediante prévia e justa indenização em dinheiro, salvo as exceções constitucionais.",
+      "B": "É sempre indenizada em títulos da dívida pública.",
+      "C": "Não admite desistência pelo poder público.",
+      "D": "Só pode ocorrer por decisão judicial.",
+      "E": "É vedada pela Constituição."
+    },
+    "resposta": "A",
+    "fundamentacao_correta": "A regra é a indenização prévia em dinheiro (art. 5º, XXIV, CF/88).",
+    "fundamentacao_incorretas": {
+      "B": "Incorreta. A regra é dinheiro.",
+      "C": "Incorreta. Admite desistência.",
+      "D": "Incorreta. Pode ocorrer por acordo.",
+      "E": "Incorreta. É admitida."
+    }
+  },
+  {
+    "id": 365,
+    "topico": "Intervenção do Estado na Propriedade",
+    "enunciado": "Sobre a desapropriação indireta, assinale a alternativa correta.",
+    "alternativas": {
+      "A": "É a desapropriação realizada sem observância do devido processo legal, configurando esbulho administrativo.",
+      "B": "É a desapropriação amigável.",
+      "C": "É a desapropriação por zona.",
+      "D": "É a desapropriação sancionatória.",
+      "E": "Não existe no direito brasileiro."
+    },
+    "resposta": "A",
+    "fundamentacao_correta": "A desapropriação indireta é o esbulho administrativo, sem due process.",
+    "fundamentacao_incorretas": {
+      "B": "Incorreta. A amigável é regular.",
+      "C": "Incorreta. A por zona é regular.",
+      "D": "Incorreta. A sancionatória é a do art. 243.",
+      "E": "Incorreta. É reconhecida."
+    }
+  },
+  {
+    "id": 366,
+    "topico": "Improbidade Administrativa",
+    "enunciado": "Sobre a prescrição na Lei de Improbidade Administrativa após a ADI 7236, assinale a alternativa correta.",
+    "alternativas": {
+      "A": "A prescrição intercorrente de 4 anos foi declarada inconstitucional, prevalecendo o prazo máximo total de 20 anos fixado pelo STF.",
+      "B": "O prazo é de 8 anos em qualquer fase, sem limite total.",
+      "C": "Não existe prescrição na LIA.",
+      "D": "O prazo é de 2 anos.",
+      "E": "O prazo é de 5 anos."
+    },
+    "resposta": "A",
+    "fundamentacao_correta": "O STF declarou inconstitucional a redução pela metade (prescrição intercorrente de 4 anos) e fixou o prazo máximo de 20 anos para a tramitação[reference:15][reference:16].",
+    "fundamentacao_incorretas": {
+      "B": "Incorreta. Há o limite máximo de 20 anos.",
+      "C": "Incorreta. Existe prescrição.",
+      "D": "Incorreta. O prazo não é de 2 anos.",
+      "E": "Incorreta. O prazo não é de 5 anos."
+    }
+  },
+  {
+    "id": 367,
+    "topico": "Improbidade Administrativa",
+    "enunciado": "Sobre a perda da função pública na Lei de Improbidade Administrativa, assinale a alternativa correta.",
+    "alternativas": {
+      "A": "Aplica-se aos atos contra princípios.",
+      "B": "Aplica-se ao enriquecimento ilícito e à lesão ao erário, mas não aos atos contra princípios.",
+      "C": "Nunca se aplica.",
+      "D": "É sempre aplicada cumulativamente com a multa.",
+      "E": "É sanção administrativa aplicada por PAD."
+    },
+    "resposta": "B",
+    "fundamentacao_correta": "A perda da função é sanção dos arts. 9º e 10, não do art. 11.",
+    "fundamentacao_incorretas": {
+      "A": "Incorreta. Não está prevista para o art. 11.",
+      "C": "Incorreta. É prevista.",
+      "D": "Incorreta. Pode ser isolada.",
+      "E": "Incorreta. É sanção judicial."
+    }
+  },
+  {
+    "id": 368,
+    "topico": "Processo Administrativo",
+    "enunciado": "Sobre a consulta pública no processo administrativo, assinale a alternativa correta.",
+    "alternativas": {
+      "A": "O comparecimento à consulta pública, por si só, confere a condição de interessado no processo.",
+      "B": "O comparecimento à consulta pública não confere, por si só, a condição de interessado, mas confere o direito de obter resposta fundamentada, que poderá ser comum a alegações substancialmente iguais.",
+      "C": "A consulta pública é vedada.",
+      "D": "A consulta pública substitui a decisão administrativa.",
+      "E": "A consulta pública só pode ocorrer após a decisão final."
+    },
+    "resposta": "B",
+    "fundamentacao_correta": "O art. 31, parágrafo único, da Lei 9.784/1999 garante resposta fundamentada sem conferir a condição de interessado.",
+    "fundamentacao_incorretas": {
+      "A": "Incorreta. Não confere a condição de interessado.",
+      "C": "Incorreta. É admitida.",
+      "D": "Incorreta. Não substitui a decisão.",
+      "E": "Incorreta. Ocorre antes da decisão."
+    }
+  },
+  {
+    "id": 369,
+    "topico": "Processo Administrativo",
+    "enunciado": "Sobre a cobrança de despesas processuais no processo administrativo, assinale a alternativa correta.",
+    "alternativas": {
+      "A": "É vedada a cobrança de despesas processuais, ressalvadas as previstas em lei.",
+      "B": "A cobrança é sempre permitida.",
+      "C": "A cobrança depende de autorização judicial.",
+      "D": "Somente pessoas jurídicas podem ser cobradas.",
+      "E": "A lei não trata do tema."
+    },
+    "resposta": "A",
+    "fundamentacao_correta": "O art. 2º, parágrafo único, XI, veda a cobrança, salvo previsão legal.",
+    "fundamentacao_incorretas": {
+      "B": "Incorreta. A regra é a vedação.",
+      "C": "Incorreta. Não depende de autorização judicial.",
+      "D": "Incorreta. Vale para todos.",
+      "E": "Incorreta. É tratado."
+    }
+  },
+  {
+    "id": 370,
+    "topico": "Agentes Públicos",
+    "enunciado": "Sobre a acumulação remunerada de cargos públicos, considerando a EC 138/2025, assinale a alternativa correta.",
+    "alternativas": {
+      "A": "É sempre permitida.",
+      "B": "É vedada, salvo, entre outras hipóteses, dois cargos de professor; um de professor com outro de qualquer natureza; ou dois cargos ou empregos privativos de profissionais de saúde.",
+      "C": "É permitida para três cargos de qualquer natureza.",
+      "D": "Não se aplica a autarquias.",
+      "E": "Só é vedada para cargos em comissão."
+    },
+    "resposta": "B",
+    "fundamentacao_correta": "A EC 138/2025 permitiu a acumulação de um cargo de professor com outro de qualquer natureza, além das hipóteses já existentes[reference:17].",
+    "fundamentacao_incorretas": {
+      "A": "Incorreta. A regra é a vedação.",
+      "C": "Incorreta. Só permite dois cargos.",
+      "D": "Incorreta. Aplica-se a autarquias.",
+      "E": "Incorreta. Vale para todos."
+    }
+  },
+  {
+    "id": 371,
+    "topico": "Responsabilidade Civil do Estado",
+    "enunciado": "Sobre a responsabilidade civil do Estado por atos de notários e registradores, o STF entende que:",
+    "alternativas": {
+      "A": "O Estado não responde em nenhuma hipótese.",
+      "B": "O Estado responde objetivamente pelos danos causados por tabeliães e oficiais de registro no exercício de suas funções, assegurado o direito de regresso em caso de dolo ou culpa (Tema 777).",
+      "C": "A responsabilidade é sempre subjetiva do Estado.",
+      "D": "A responsabilidade é exclusiva do notário, sem qualquer responsabilidade estatal.",
+      "E": "A responsabilidade depende de autorização do CNJ."
+    },
+    "resposta": "B",
+    "fundamentacao_correta": "O STF fixou a responsabilidade objetiva e primária do Estado (Tema 777)[reference:18].",
+    "fundamentacao_incorretas": {
+      "A": "Incorreta. Responde objetivamente.",
+      "C": "Incorreta. É objetiva.",
+      "D": "Incorreta. O Estado responde primariamente.",
+      "E": "Incorreta. Não depende do CNJ."
+    }
+  },
+  {
+    "id": 372,
+    "topico": "Controle da Administração Pública",
+    "enunciado": "Sobre a ação popular, assinale a alternativa correta.",
+    "alternativas": {
+      "A": "Qualquer pessoa jurídica pode propô-la.",
+      "B": "Qualquer cidadão é parte legítima para propor ação popular que vise anular ato lesivo ao patrimônio público, à moralidade administrativa, ao meio ambiente e ao patrimônio histórico e cultural.",
+      "C": "Somente o Ministério Público pode propô-la.",
+      "D": "Ela substitui o mandado de segurança.",
+      "E": "Ela é sempre gratuita para pessoas jurídicas."
+    },
+    "resposta": "B",
+    "fundamentacao_correta": "A CF/88 legitima qualquer cidadão para a ação popular.",
+    "fundamentacao_incorretas": {
+      "A": "Incorreta. Só cidadão (pessoa física).",
+      "C": "Incorreta. Não é exclusiva do MP.",
+      "D": "Incorreta. Não substitui o MS.",
+      "E": "Incorreta. A gratuidade é para o autor cidadão."
+    }
+  },
+  {
+    "id": 373,
+    "topico": "Serviços Públicos",
+    "enunciado": "Sobre a encampação na concessão de serviço público, assinale a alternativa correta.",
+    "alternativas": {
+      "A": "É a extinção por inadimplência do concessionário.",
+      "B": "É a retomada do serviço pelo poder concedente durante o prazo da concessão, por motivo de interesse público, mediante lei autorizativa específica e após prévio pagamento de indenização.",
+      "C": "É a extinção por falência da concessionária.",
+      "D": "É a rescisão judicial por inadimplência da Administração.",
+      "E": "É a anulação por ilegalidade na licitação."
+    },
+    "resposta": "B",
+    "fundamentacao_correta": "A encampação exige interesse público, lei autorizativa e indenização prévia.",
+    "fundamentacao_incorretas": {
+      "A": "Incorreta. Inadimplência gera caducidade.",
+      "C": "Incorreta. Falência é outra hipótese.",
+      "D": "Incorreta. Inadimplência da Administração gera rescisão.",
+      "E": "Incorreta. Ilegalidade gera anulação."
+    }
+  },
+  {
+    "id": 374,
+    "topico": "Licitações e Contratos - Lei 14.133/2021",
+    "enunciado": "Sobre a duração dos contratos de serviços e fornecimentos contínuos na Lei 14.133/2021, assinale a alternativa correta.",
+    "alternativas": {
+      "A": "Prazo inicial de até 5 anos, prorrogável até o limite de 10 anos, observadas as condições legais.",
+      "B": "Prazo único de 12 meses, improrrogável.",
+      "C": "Prazo inicial de até 10 anos, prorrogável até 20 anos.",
+      "D": "Prazo indeterminado em qualquer caso.",
+      "E": "Prazo de até 2 anos, prorrogável uma vez."
+    },
+    "resposta": "A",
+    "fundamentacao_correta": "A NLLC admite prazo inicial de até 5 anos, prorrogável até 10 anos.",
+    "fundamentacao_incorretas": {
+      "B": "Incorreta. Prazo incorreto.",
+      "C": "Incorreta. Prazo incorreto.",
+      "D": "Incorreta. Prazo determinado.",
+      "E": "Incorreta. Prazo incorreto."
+    }
+  },
+  {
+    "id": 375,
+    "topico": "Improbidade Administrativa",
+    "enunciado": "Sobre a perda da função pública na Lei de Improbidade, assinale a alternativa correta.",
+    "alternativas": {
+      "A": "Aplica-se aos atos contra princípios.",
+      "B": "Aplica-se ao enriquecimento ilícito e à lesão ao erário, mas não aos atos contra princípios.",
+      "C": "Nunca se aplica.",
+      "D": "É sempre aplicada cumulativamente com a multa.",
+      "E": "É sanção administrativa aplicada por PAD."
+    },
+    "resposta": "B",
+    "fundamentacao_correta": "A perda da função é sanção do enriquecimento ilícito e da lesão ao erário.",
+    "fundamentacao_incorretas": {
+      "A": "Incorreta. Não está prevista para atos contra princípios.",
+      "C": "Incorreta. É prevista.",
+      "D": "Incorreta. Pode ser isolada.",
+      "E": "Incorreta. Na LIA, é sanção judicial."
+    }
+  },
+  {
+    "id": 376,
+    "topico": "Processo Administrativo",
+    "enunciado": "Sobre o recurso contra indeferimento de suspeição no processo administrativo, assinale a alternativa correta.",
+    "alternativas": {
+      "A": "Cabe recurso com efeito suspensivo.",
+      "B": "Cabe recurso sem efeito suspensivo.",
+      "C": "Não cabe recurso.",
+      "D": "Cabe apenas pedido de reconsideração.",
+      "E": "Cabe recurso apenas se houver caução."
+    },
+    "resposta": "B",
+    "fundamentacao_correta": "O art. 21 da Lei 9.784/1999 dispõe que o recurso é sem efeito suspensivo.",
+    "fundamentacao_incorretas": {
+      "A": "Incorreta. O efeito é apenas devolutivo.",
+      "C": "Incorreta. Cabe recurso.",
+      "D": "Incorreta. Cabe recurso.",
+      "E": "Incorreta. Independe de caução."
+    }
+  },
+  {
+    "id": 377,
+    "topico": "Agentes Públicos",
+    "enunciado": "Sobre os empregados públicos, assinale a alternativa correta.",
+    "alternativas": {
+      "A": "São regidos pela CLT e ocupam emprego público, após aprovação em concurso público.",
+      "B": "Ocupam cargo efetivo e são regidos por estatuto próprio.",
+      "C": "Não se submetem ao concurso público.",
+      "D": "Têm estabilidade após 3 anos.",
+      "E": "São sempre celetistas e ocupam cargo em comissão."
+    },
+    "resposta": "A",
+    "fundamentacao_correta": "Os empregados públicos são regidos pela CLT, ocupam emprego público e ingressam por concurso.",
+    "fundamentacao_incorretas": {
+      "B": "Incorreta. Ocupam emprego, não cargo efetivo.",
+      "C": "Incorreta. Submetem-se a concurso.",
+      "D": "Incorreta. Não adquirem estabilidade.",
+      "E": "Incorreta. Não ocupam cargo em comissão."
+    }
+  },
+  {
+    "id": 378,
+    "topico": "Controle da Administração Pública",
+    "enunciado": "Sobre o controle legislativo, assinale a alternativa correta.",
+    "alternativas": {
+      "A": "O controle legislativo é exercido exclusivamente pelo Tribunal de Contas.",
+      "B": "O controle legislativo compreende o controle político e o controle financeiro, exercido pelo Congresso Nacional com o auxílio do TCU.",
+      "C": "O controle legislativo é sempre jurisdicional.",
+      "D": "O Congresso Nacional não exerce controle sobre o Executivo.",
+      "E": "O controle legislativo é vedado pela Constituição."
+    },
+    "resposta": "B",
+    "fundamentacao_correta": "O controle legislativo abrange o político e o financeiro, com auxílio do TCU.",
+    "fundamentacao_incorretas": {
+      "A": "Incorreta. O TCU auxilia.",
+      "C": "Incorreta. O jurisdicional é do Judiciário.",
+      "D": "Incorreta. O Congresso exerce controle.",
+      "E": "Incorreta. É previsto na Constituição."
+    }
+  },
+  {
+    "id": 379,
+    "topico": "Serviços Públicos",
+    "enunciado": "Sobre a concessão de serviço público, assinale a alternativa correta.",
+    "alternativas": {
+      "A": "Pode ser outorgada a pessoa física.",
+      "B": "É formalizada por contrato, por prazo determinado, precedida de licitação, a pessoa jurídica ou consórcio de empresas, por conta e risco do concessionário.",
+      "C": "Dispensa licitação.",
+      "D": "É sempre por prazo indeterminado.",
+      "E": "Não admite fiscalização do poder concedente."
+    },
+    "resposta": "B",
+    "fundamentacao_correta": "A concessão é contrato, por prazo determinado, precedido de licitação.",
+    "fundamentacao_incorretas": {
+      "A": "Incorreta. Exige pessoa jurídica.",
+      "C": "Incorreta. Exige licitação.",
+      "D": "Incorreta. Prazo determinado.",
+      "E": "Incorreta. Admite fiscalização."
+    }
+  },
+  {
+    "id": 380,
+    "topico": "Licitações e Contratos - Lei 8.666/1993",
+    "enunciado": "O leilão, na Lei 8.666/1993, é a modalidade destinada, entre outras hipóteses, à venda de:",
+    "alternativas": {
+      "A": "Bens imóveis em qualquer caso.",
+      "B": "Bens móveis inservíveis para a Administração.",
+      "C": "Obras públicas.",
+      "D": "Serviços comuns.",
+      "E": "Trabalhos técnicos."
+    },
+    "resposta": "B",
+    "fundamentacao_correta": "O leilão destina-se à venda de bens móveis inservíveis (art. 22, §5º).",
+    "fundamentacao_incorretas": {
+      "A": "Incorreta. A regra para imóveis é concorrência.",
+      "C": "Incorreta. Obras usam concorrência/TP/convite.",
+      "D": "Incorreta. Serviços comuns usam pregão.",
+      "E": "Incorreta. Trabalhos técnicos usam concurso."
+    }
+  },
+  {
+    "id": 381,
+    "topico": "Improbidade Administrativa",
+    "enunciado": "Sobre a improbidade administrativa e os agentes políticos, assinale a alternativa correta.",
+    "alternativas": {
+      "A": "Todos os agentes políticos estão imunes à Lei de Improbidade.",
+      "B": "O STF entende que os agentes políticos se submetem ao duplo regime sancionatório (improbidade e crime de responsabilidade), exceto o Presidente da República, que responde apenas por crime de responsabilidade.",
+      "C": "A LIA não se aplica a prefeitos.",
+      "D": "A LIA aplica-se exclusivamente aos servidores efetivos.",
+      "E": "Os ministros de Estado não se submetem à LIA."
+    },
+    "resposta": "B",
+    "fundamentacao_correta": "O STF firmou o duplo regime sancionatório, exceto para o Presidente da República.",
+    "fundamentacao_incorretas": {
+      "A": "Incorreta. Não há imunidade geral.",
+      "C": "Incorreta. Aplica-se a prefeitos.",
+      "D": "Incorreta. Aplica-se a agentes públicos em geral.",
+      "E": "Incorreta. Ministros submetem-se à LIA."
+    }
+  },
+  {
+    "id": 382,
+    "topico": "Processo Administrativo",
+    "enunciado": "Sobre o impedimento e a suspeição no processo administrativo, assinale a alternativa correta.",
+    "alternativas": {
+      "A": "O impedimento possui natureza subjetiva, relacionado à amizade íntima.",
+      "B": "A suspeição trata de hipóteses objetivas, em que a lei já determina a falta de imparcialidade.",
+      "C": "É impedido de atuar o servidor que tenha interesse direto ou indireto na matéria, e a omissão do dever de comunicar o impedimento constitui falta grave.",
+      "D": "O indeferimento de alegação de suspeição poderá ser objeto de recurso com efeito suspensivo.",
+      "E": "A autoridade não tem o dever de comunicar o impedimento."
+    },
+    "resposta": "C",
+    "fundamentacao_correta": "O art. 18, I, e art. 19, parágrafo único, estabelecem o impedimento por interesse e a falta grave pela omissão.",
+    "fundamentacao_incorretas": {
+      "A": "Incorreta. O impedimento é objetivo.",
+      "B": "Incorreta. A suspeição é subjetiva.",
+      "D": "Incorreta. O recurso é sem efeito suspensivo.",
+      "E": "Incorreta. Há o dever de comunicar."
+    }
+  },
+  {
+    "id": 383,
+    "topico": "Agentes Públicos",
+    "enunciado": "Sobre a classificação de Hely Lopes Meirelles para os agentes públicos, assinale a alternativa correta.",
+    "alternativas": {
+      "A": "Agentes políticos, agentes administrativos, agentes honoríficos, agentes delegados e agentes credenciados.",
+      "B": "Agentes políticos, agentes judiciais e agentes legislativos apenas.",
+      "C": "Servidores efetivos e empregados públicos apenas.",
+      "D": "Agentes de fato e agentes putativos apenas.",
+      "E": "Agentes públicos e agentes privados apenas."
+    },
+    "resposta": "A",
+    "fundamentacao_correta": "Hely Lopes Meirelles classifica em políticos, administrativos, honoríficos, delegados e credenciados.",
+    "fundamentacao_incorretas": {
+      "B": "Incorreta. Classificação incompleta.",
+      "C": "Incorreta. Classificação incompleta.",
+      "D": "Incorreta. Classificação incompleta.",
+      "E": "Incorreta. Classificação incorreta."
+    }
+  },
+  {
+    "id": 384,
+    "topico": "Responsabilidade Civil do Estado",
+    "enunciado": "Sobre o caso fortuito e a força maior na responsabilidade civil do Estado, assinale a alternativa correta.",
+    "alternativas": {
+      "A": "Sempre excluem qualquer responsabilidade estatal.",
+      "B": "Excluem a responsabilidade objetiva, mas admitem responsabilização subjetiva por omissão do Poder Público.",
+      "C": "Impedem indenização em qualquer hipótese.",
+      "D": "Equiparam-se à culpa exclusiva do Estado.",
+      "E": "Não são admitidos no direito brasileiro."
+    },
+    "resposta": "B",
+    "fundamentacao_correta": "O caso fortuito e a força maior excluem a responsabilidade objetiva, podendo subsistir a subjetiva.",
+    "fundamentacao_incorretas": {
+      "A": "Incorreta. Admite-se a subjetiva.",
+      "C": "Incorreta. Pode haver indenização.",
+      "D": "Incorreta. São excludentes.",
+      "E": "Incorreta. São admitidos."
+    }
+  },
+  {
+    "id": 385,
+    "topico": "Controle da Administração Pública",
+    "enunciado": "Sobre os recursos administrativos no controle administrativo, assinale a alternativa correta.",
+    "alternativas": {
+      "A": "O recurso hierárquico próprio é dirigido a órgão de outro Poder.",
+      "B": "O recurso hierárquico impróprio é dirigido a órgãos especializados, não relacionados hierarquicamente, e só é possível quando há previsão legal.",
+      "C": "O pedido de reconsideração é dirigido à autoridade superior.",
+      "D": "A revisão é o pedido de reexame dirigido à mesma autoridade.",
+      "E": "A representação é o pedido de reexame de ato que afeta direito próprio."
+    },
+    "resposta": "B",
+    "fundamentacao_correta": "O recurso impróprio é dirigido a órgão especializado, com previsão legal.",
+    "fundamentacao_incorretas": {
+      "A": "Incorreta. O próprio é dirigido à autoridade superior.",
+      "C": "Incorreta. O pedido de reconsideração é dirigido à mesma autoridade.",
+      "D": "Incorreta. A revisão é para fatos novos.",
+      "E": "Incorreta. A representação é denúncia."
+    }
+  },
+  {
+    "id": 386,
+    "topico": "Licitações e Contratos - Lei 14.133/2021",
+    "enunciado": "Sobre a contratação de profissional de setor artístico consagrado na Lei 14.133/2021, assinale a alternativa correta.",
+    "alternativas": {
+      "A": "É hipótese de dispensa de licitação.",
+      "B": "É hipótese de inexigibilidade de licitação, desde que comprovada a consagração pela crítica especializada ou pela opinião pública.",
+      "C": "Exige concorrência.",
+      "D": "É vedada.",
+      "E": "Só pode ocorrer por meio de pregão."
+    },
+    "resposta": "B",
+    "fundamentacao_correta": "O art. 74, III, prevê a inexigibilidade para artista consagrado.",
+    "fundamentacao_incorretas": {
+      "A": "Incorreta. Não é dispensa.",
+      "C": "Incorreta. Não exige concorrência.",
+      "D": "Incorreta. É permitida.",
+      "E": "Incorreta. Não é pregão."
+    }
+  },
+  {
+    "id": 387,
+    "topico": "Improbidade Administrativa",
+    "enunciado": "Sobre a sanção de suspensão dos direitos políticos na Lei de Improbidade Administrativa, assinale a alternativa correta.",
+    "alternativas": {
+      "A": "Aplica-se aos atos contra princípios.",
+      "B": "Aplica-se ao enriquecimento ilícito e à lesão ao erário, mas não aos atos contra princípios.",
+      "C": "Nunca se aplica.",
+      "D": "É sempre aplicada cumulativamente com a multa.",
+      "E": "É sanção administrativa aplicada por PAD."
+    },
+    "resposta": "B",
+    "fundamentacao_correta": "A suspensão política é sanção dos arts. 9º e 10, não do art. 11.",
+    "fundamentacao_incorretas": {
+      "A": "Incorreta. Não está prevista para atos contra princípios.",
+      "C": "Incorreta. É prevista.",
+      "D": "Incorreta. Pode ser isolada.",
+      "E": "Incorreta. É sanção judicial."
+    }
+  },
+  {
+    "id": 388,
+    "topico": "Processo Administrativo",
+    "enunciado": "Sobre a desistência no processo administrativo, assinale a alternativa correta.",
+    "alternativas": {
+      "A": "Havendo vários interessados, a desistência atinge todos, indistintamente.",
+      "B": "A desistência atinge somente quem a formulou, mas não prejudica o prosseguimento do processo se a Administração considerar que o interesse público assim exige.",
+      "C": "A desistência sempre extingue o processo.",
+      "D": "A desistência é vedada.",
+      "E": "A desistência depende de autorização judicial."
+    },
+    "resposta": "B",
+    "fundamentacao_correta": "O art. 51, §§ 1º e 2º, dispõe que a desistência atinge apenas quem a formulou, salvo interesse público.",
+    "fundamentacao_incorretas": {
+      "A": "Incorreta. Atinge apenas quem a formulou.",
+      "C": "Incorreta. Pode haver prosseguimento.",
+      "D": "Incorreta. É admitida.",
+      "E": "Incorreta. Não depende de autorização judicial."
+    }
+  },
+  {
+    "id": 389,
+    "topico": "Agentes Públicos",
+    "enunciado": "Sobre os cargos em comissão, assinale a alternativa correta.",
+    "alternativas": {
+      "A": "São privativos de servidores efetivos.",
+      "B": "São de livre nomeação e exoneração, destinados apenas às atribuições de direção, chefia e assessoramento.",
+      "C": "Exigem concurso público.",
+      "D": "Conferem estabilidade.",
+      "E": "Não podem ser ocupados por pessoas sem vínculo efetivo."
+    },
+    "resposta": "B",
+    "fundamentacao_correta": "O art. 37, II e V, da CF/88 estabelece que os cargos em comissão são de livre nomeação e exoneração.",
+    "fundamentacao_incorretas": {
+      "A": "Incorreta. Não são privativos de efetivos.",
+      "C": "Incorreta. Não exigem concurso.",
+      "D": "Incorreta. Não conferem estabilidade.",
+      "E": "Incorreta. Podem ser ocupados por qualquer pessoa."
+    }
+  },
+  {
+    "id": 390,
+    "topico": "Responsabilidade Civil do Estado",
+    "enunciado": "Sobre a responsabilidade civil do Estado por omissão específica, assinale a alternativa correta.",
+    "alternativas": {
+      "A": "É sempre subjetiva.",
+      "B": "Quando há dever específico de proteção, a responsabilidade pode ser objetiva, como no caso de morte de detento (Tema 592/STF).",
+      "C": "Nunca é objetiva.",
+      "D": "Só existe em caso de dolo.",
+      "E": "Não se aplica a presídios."
+    },
+    "resposta": "B",
+    "fundamentacao_correta": "O STF, no Tema 592, firmou a responsabilidade objetiva pela morte de detento[reference:19].",
+    "fundamentacao_incorretas": {
+      "A": "Incorreta. Pode ser objetiva.",
+      "C": "Incorreta. Há hipóteses de objetiva.",
+      "D": "Incorreta. Não exige dolo.",
+      "E": "Incorreta. Aplica-se a presídios."
+    }
+  },
+  {
+    "id": 391,
+    "topico": "Controle da Administração Pública",
+    "enunciado": "Sobre o controle judicial da Administração Pública, assinale a alternativa correta.",
+    "alternativas": {
+      "A": "O Judiciário pode revogar atos administrativos por conveniência e oportunidade.",
+      "B": "O Judiciário pode anular atos administrativos ilegais, mas não pode revogá-los por mérito administrativo.",
+      "C": "O Judiciário não exerce controle sobre a Administração.",
+      "D": "O controle judicial é sempre de ofício.",
+      "E": "O Judiciário só controla atos vinculados."
+    },
+    "resposta": "B",
+    "fundamentacao_correta": "O Judiciário anula atos ilegais, mas não revoga por mérito.",
+    "fundamentacao_incorretas": {
+      "A": "Incorreta. O Judiciário não revoga por mérito.",
+      "C": "Incorreta. Exerce controle.",
+      "D": "Incorreta. É provocado.",
+      "E": "Incorreta. Controla vinculados e discricionários (legalidade)."
+    }
+  },
+  {
+    "id": 392,
+    "topico": "Serviços Públicos",
+    "enunciado": "Sobre os princípios dos serviços públicos, assinale a alternativa correta.",
+    "alternativas": {
+      "A": "A continuidade é princípio que impede qualquer interrupção do serviço.",
+      "B": "A continuidade do serviço público admite interrupção em situações de emergência, inadimplemento do usuário (após aviso) e razões de ordem técnica ou de segurança.",
+      "C": "A modicidade tarifária é vedada.",
+      "D": "A universalidade não é princípio.",
+      "E": "A eficiência não se aplica aos serviços públicos."
+    },
+    "resposta": "B",
+    "fundamentacao_correta": "O art. 6º, § 3º, da Lei 8.987/95 admite exceções à continuidade.",
+    "fundamentacao_incorretas": {
+      "A": "Incorreta. A continuidade não é absoluta.",
+      "C": "Incorreta. A modicidade é princípio.",
+      "D": "Incorreta. A universalidade é princípio.",
+      "E": "Incorreta. A eficiência aplica-se."
+    }
+  },
+  {
+    "id": 393,
+    "topico": "Licitações e Contratos - Lei 8.666/1993",
+    "enunciado": "Sobre a concorrência na Lei 8.666/1993, assinale a alternativa correta.",
+    "alternativas": {
+      "A": "É a modalidade mais ampla, cabível para obras, serviços, compras e alienações, independentemente de valor.",
+      "B": "É restrita a obras de grande vulto.",
+      "C": "Só pode ser utilizada para compras.",
+      "D": "Foi revogada.",
+      "E": "É sinônimo de pregão."
+    },
+    "resposta": "A",
+    "fundamentacao_correta": "A concorrência é a modalidade mais ampla da Lei 8.666/93.",
+    "fundamentacao_incorretas": {
+      "B": "Incorreta. Não se restringe a grande vulto.",
+      "C": "Incorreta. Também cabe para obras e serviços.",
+      "D": "Incorreta. Continua prevista.",
+      "E": "Incorreta. É distinta do pregão."
+    }
+  },
+  {
+    "id": 394,
+    "topico": "Improbidade Administrativa",
+    "enunciado": "Sobre a competência para julgar ações de improbidade administrativa, assinale a alternativa correta.",
+    "alternativas": {
+      "A": "A competência é sempre do Tribunal de Contas.",
+      "B": "A competência é do Poder Judiciário, observadas as regras de foro previstas na Constituição e na lei.",
+      "C": "A competência é do Congresso Nacional.",
+      "D": "A competência é exclusiva do Ministério Público.",
+      "E": "A competência é da autoridade administrativa."
+    },
+    "resposta": "B",
+    "fundamentacao_correta": "A ação de improbidade é julgada pelo Judiciário, observadas as regras de foro.",
+    "fundamentacao_incorretas": {
+      "A": "Incorreta. O TC não julga ações de improbidade.",
+      "C": "Incorreta. O Congresso não julga.",
+      "D": "Incorreta. O MP atua como parte.",
+      "E": "Incorreta. A autoridade administrativa não julga."
+    }
+  },
+  {
+    "id": 395,
+    "topico": "Processo Administrativo",
+    "enunciado": "Sobre a anulação e a revogação no processo administrativo, assinale a alternativa correta.",
+    "alternativas": {
+      "A": "A anulação decorre de conveniência e oportunidade.",
+      "B": "A revogação decorre de ilegalidade.",
+      "C": "A anulação pode ser declarada pela própria Administração, de ofício ou por provocação, e a revogação é ato discricionário da Administração.",
+      "D": "A revogação é sempre judicial.",
+      "E": "A anulação só pode ocorrer pelo Judiciário."
+    },
+    "resposta": "C",
+    "fundamentacao_correta": "A anulação decorre de ilegalidade e a revogação é ato discricionário (art. 53).",
+    "fundamentacao_incorretas": {
+      "A": "Incorreta. A anulação decorre de ilegalidade.",
+      "B": "Incorreta. A revogação decorre de mérito.",
+      "D": "Incorreta. A revogação é ato administrativo.",
+      "E": "Incorreta. A Administração pode anular."
+    }
+  },
+  {
+    "id": 396,
+    "topico": "Agentes Públicos",
+    "enunciado": "Sobre a responsabilidade civil do servidor público, assinale a alternativa correta.",
+    "alternativas": {
+      "A": "O servidor responde objetivamente pelos danos causados ao erário.",
+      "B": "O servidor responde civil, penal e administrativamente pelo exercício irregular de suas atribuições, com responsabilidade subjetiva.",
+      "C": "O servidor nunca responde civilmente.",
+      "D": "A responsabilidade do servidor é sempre solidária com a Administração.",
+      "E": "O servidor só responde penalmente."
+    },
+    "resposta": "B",
+    "fundamentacao_correta": "O art. 37, §6º, da CF/88 e o art. 122 da Lei 8.112/90 estabelecem a responsabilidade subjetiva do servidor.",
+    "fundamentacao_incorretas": {
+      "A": "Incorreta. A responsabilidade é subjetiva.",
+      "C": "Incorreta. Responde civilmente.",
+      "D": "Incorreta. A responsabilidade é pessoal, com regresso.",
+      "E": "Incorreta. Responde também civil e administrativamente."
+    }
+  },
+  {
+    "id": 397,
+    "topico": "Controle da Administração Pública",
+    "enunciado": "Sobre a autotutela administrativa, assinale a alternativa correta.",
+    "alternativas": {
+      "A": "A Administração não pode rever seus próprios atos.",
+      "B": "A Administração pode anular seus atos ilegais e revogar os atos inconvenientes ou inoportunos, respeitados os direitos adquiridos.",
+      "C": "A autotutela depende de autorização judicial.",
+      "D": "A autotutela é vedada pelo ordenamento.",
+      "E": "A autotutela só se aplica a atos vinculados."
+    },
+    "resposta": "B",
+    "fundamentacao_correta": "A Súmula 473 do STF permite a anulação e a revogação pela Administração.",
+    "fundamentacao_incorretas": {
+      "A": "Incorreta. Pode rever.",
+      "C": "Incorreta. Não depende de autorização judicial.",
+      "D": "Incorreta. É admitida.",
+      "E": "Incorreta. Aplica-se a atos vinculados e discricionários."
+    }
+  },
+  {
+    "id": 398,
+    "topico": "Serviços Públicos",
+    "enunciado": "Sobre a reversão de bens na concessão de serviço público, assinale a alternativa correta.",
+    "alternativas": {
+      "A": "Os bens reversíveis são transferidos ao poder concedente ao final da concessão, sem qualquer indenização.",
+      "B": "A reversão dos bens vinculados à concessão ocorre ao término do contrato, observadas as condições contratuais e a indenização dos investimentos não amortizados.",
+      "C": "A reversão é vedada.",
+      "D": "Os bens não se revertem ao poder concedente.",
+      "E": "A reversão depende de autorização judicial."
+    },
+    "resposta": "B",
+    "fundamentacao_correta": "A reversão observa as condições contratuais e a indenização dos investimentos não amortizados (art. 35, §5º).",
+    "fundamentacao_incorretas": {
+      "A": "Incorreta. Pode haver indenização.",
+      "C": "Incorreta. É prevista.",
+      "D": "Incorreta. Os bens reversíveis retornam.",
+      "E": "Incorreta. Não depende de autorização judicial."
+    }
+  },
+  {
+    "id": 399,
+    "topico": "Licitações e Contratos - Lei 14.133/2021",
+    "enunciado": "Sobre o sistema de registro de preços na Lei 14.133/2021, assinale a alternativa correta.",
+    "alternativas": {
+      "A": "O registro de preços é obrigatório para todas as contratações.",
+      "B": "O registro de preços pode ser realizado por concorrência ou pregão, com critério de julgamento de menor preço ou maior desconto.",
+      "C": "O registro de preços só pode ser feito por concorrência.",
+      "D": "O registro de preços não existe na nova lei.",
+      "E": "O registro de preços dispensa licitação."
+    },
+    "resposta": "B",
+    "fundamentacao_correta": "O art. 82 admite o registro de preços por concorrência ou pregão.",
+    "fundamentacao_incorretas": {
+      "A": "Incorreta. Não é obrigatório.",
+      "C": "Incorreta. Também cabe pregão.",
+      "D": "Incorreta. Está previsto.",
+      "E": "Incorreta. Exige licitação."
+    }
+  },
+  {
+    "id": 400,
+    "topico": "Improbidade Administrativa",
+    "enunciado": "Sobre a Lei de Improbidade Administrativa e a prescrição, após o julgamento da ADI 7236, assinale a alternativa correta.",
+    "alternativas": {
+      "A": "A prescrição intercorrente é de 8 anos.",
+      "B": "O prazo geral é de 8 anos, e o STF declarou inconstitucional a redução pela metade, fixando o prazo máximo de 20 anos para a tramitação.",
+      "C": "Não há prescrição.",
+      "D": "O prazo geral é de 4 anos.",
+      "E": "A prescrição é de 10 anos."
+    },
+    "resposta": "B",
+    "fundamentacao_correta": "O prazo geral é de 8 anos, mas o STF fixou o limite máximo de 20 anos e invalidou a redução pela metade[reference:20][reference:21].",
+    "fundamentacao_incorretas": {
+      "A": "Incorreta. A prescrição intercorrente de 4 anos foi invalidada.",
+      "C": "Incorreta. Há prescrição.",
+      "D": "Incorreta. O prazo geral é de 8 anos.",
+      "E": "Incorreta. O prazo é de 8 anos, com limite de 20."
+    }
+  }
+]

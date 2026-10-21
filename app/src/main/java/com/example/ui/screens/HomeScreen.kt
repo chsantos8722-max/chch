@@ -103,9 +103,12 @@ import com.example.model.Regra70Calculator
 import com.example.model.Regra70DominioStats
 import com.example.ui.components.DailyCheckInCard
 import com.example.ui.components.DominioRegra70Card
+import com.example.ui.components.EditalOficialDialog
 import com.example.ui.components.FasesAbertasCard
 import com.example.ui.components.FasesVencidasCard
+import com.example.ui.components.InsigniaMilitarPlatina
 import com.example.ui.components.PatenteCard
+import com.example.ui.components.QuadroDeMedalhasDialog
 import com.example.ui.theme.PoliceBlue
 import com.example.ui.theme.PoliceError
 import com.example.ui.theme.PoliceGold
@@ -145,6 +148,8 @@ fun HomeScreen(
     var showRegra70Dialog by rememberSaveable { mutableStateOf(false) }
     var showCheckInDialog by rememberSaveable { mutableStateOf(false) }
     var showAdminResetDialog by rememberSaveable { mutableStateOf(false) }
+    var showEditalOficialDialog by rememberSaveable { mutableStateOf(false) }
+    var showQuadroMedalhasDialog by rememberSaveable { mutableStateOf(false) }
     val drawerState = rememberDrawerState(initialValue = DrawerValue.Closed)
     val scope = rememberCoroutineScope()
 
@@ -234,6 +239,7 @@ fun HomeScreen(
                 Spacer(modifier = Modifier.height(12.dp))
 
                 // Navigation Items
+                // Início & Disciplinas
                 NavigationDrawerItem(
                     icon = { Icon(Icons.Default.Home, contentDescription = null, tint = PoliceGold) },
                     label = { Text("Início & Disciplinas", fontWeight = FontWeight.Bold) },
@@ -248,6 +254,96 @@ fun HomeScreen(
                         selectedContainerColor = PoliceGold.copy(alpha = 0.15f),
                         selectedTextColor = if (isDarkMode) PoliceGoldLight else PoliceGold
                     )
+                )
+
+                // Edital Oficial do Concurso (Escondido no menu lateral conforme solicitado)
+                NavigationDrawerItem(
+                    icon = { Icon(Icons.AutoMirrored.Filled.ReceiptLong, contentDescription = null, tint = PoliceGold) },
+                    label = { Text("Edital Oficial do Concurso", fontWeight = FontWeight.Bold) },
+                    badge = {
+                        Surface(
+                            shape = RoundedCornerShape(4.dp),
+                            color = PoliceGold.copy(alpha = 0.2f)
+                        ) {
+                            Text(
+                                text = "${disciplines.size} Matérias",
+                                style = MaterialTheme.typography.labelSmall.copy(
+                                    color = if (isDarkMode) PoliceGoldLight else PoliceGold,
+                                    fontWeight = FontWeight.Bold,
+                                    fontSize = 10.sp
+                                ),
+                                modifier = Modifier.padding(horizontal = 6.dp, vertical = 2.dp)
+                            )
+                        }
+                    },
+                    selected = false,
+                    onClick = {
+                        scope.launch { drawerState.close() }
+                        showEditalOficialDialog = true
+                    },
+                    modifier = Modifier
+                        .padding(horizontal = 12.dp, vertical = 4.dp)
+                        .testTag("drawer_edital_oficial_item")
+                )
+
+                // Vade Mecum (Legislação - 809 Páginas)
+                NavigationDrawerItem(
+                    icon = { Icon(Icons.AutoMirrored.Filled.MenuBook, contentDescription = null, tint = PoliceGold) },
+                    label = { Text("Vade Mecum (Legislação)", fontWeight = FontWeight.Bold) },
+                    badge = {
+                        Surface(
+                            shape = RoundedCornerShape(4.dp),
+                            color = PoliceGold.copy(alpha = 0.2f)
+                        ) {
+                            Text(
+                                text = "809 PÁGS",
+                                style = MaterialTheme.typography.labelSmall.copy(
+                                    color = PoliceGold,
+                                    fontWeight = FontWeight.ExtraBold,
+                                    fontSize = 10.sp
+                                ),
+                                modifier = Modifier.padding(horizontal = 6.dp, vertical = 2.dp)
+                            )
+                        }
+                    },
+                    selected = false,
+                    onClick = {
+                        scope.launch { drawerState.close() }
+                        onOpenVadeMecum(1)
+                    },
+                    modifier = Modifier
+                        .padding(horizontal = 12.dp, vertical = 4.dp)
+                        .testTag("drawer_vade_mecum_item")
+                )
+
+                // Quadro de Medalhas & Patentes do Exército
+                NavigationDrawerItem(
+                    icon = { Icon(Icons.Default.MilitaryTech, contentDescription = null, tint = PoliceGold) },
+                    label = { Text("Quadro de Medalhas & Patentes", fontWeight = FontWeight.Bold) },
+                    badge = {
+                        Surface(
+                            shape = RoundedCornerShape(4.dp),
+                            color = PoliceGold.copy(alpha = 0.2f)
+                        ) {
+                            Text(
+                                text = editalProgresso.patenteInfo.patenteAtual.titulo,
+                                style = MaterialTheme.typography.labelSmall.copy(
+                                    color = if (isDarkMode) PoliceGoldLight else PoliceGold,
+                                    fontWeight = FontWeight.Bold,
+                                    fontSize = 10.sp
+                                ),
+                                modifier = Modifier.padding(horizontal = 6.dp, vertical = 2.dp)
+                            )
+                        }
+                    },
+                    selected = false,
+                    onClick = {
+                        scope.launch { drawerState.close() }
+                        showQuadroMedalhasDialog = true
+                    },
+                    modifier = Modifier
+                        .padding(horizontal = 12.dp, vertical = 4.dp)
+                        .testTag("drawer_patente_item")
                 )
 
                 // Fases Vencidas no Menu Lateral
@@ -374,64 +470,6 @@ fun HomeScreen(
                 )
 
                 NavigationDrawerItem(
-                    icon = { Icon(Icons.Default.MilitaryTech, contentDescription = null, tint = PoliceGold) },
-                    label = { Text("Patente", fontWeight = FontWeight.Bold) },
-                    badge = {
-                        Surface(
-                            shape = RoundedCornerShape(4.dp),
-                            color = PoliceGold.copy(alpha = 0.2f)
-                        ) {
-                            Text(
-                                text = editalProgresso.patenteInfo.patenteAtual.titulo,
-                                style = MaterialTheme.typography.labelSmall.copy(
-                                    color = if (isDarkMode) PoliceGoldLight else PoliceGold,
-                                    fontWeight = FontWeight.Bold,
-                                    fontSize = 10.sp
-                                ),
-                                modifier = Modifier.padding(horizontal = 6.dp, vertical = 2.dp)
-                            )
-                        }
-                    },
-                    selected = false,
-                    onClick = {
-                        scope.launch { drawerState.close() }
-                        showPatenteCard = true
-                    },
-                    modifier = Modifier
-                        .padding(horizontal = 12.dp, vertical = 4.dp)
-                        .testTag("drawer_patente_item")
-                )
-
-                NavigationDrawerItem(
-                    icon = { Icon(Icons.AutoMirrored.Filled.MenuBook, contentDescription = null, tint = PoliceGold) },
-                    label = { Text("Vade Mecum (Legislação)", fontWeight = FontWeight.Bold) },
-                    badge = {
-                        Surface(
-                            shape = RoundedCornerShape(4.dp),
-                            color = PoliceGold.copy(alpha = 0.2f)
-                        ) {
-                            Text(
-                                text = "809 PÁGS",
-                                style = MaterialTheme.typography.labelSmall.copy(
-                                    color = PoliceGold,
-                                    fontWeight = FontWeight.ExtraBold,
-                                    fontSize = 10.sp
-                                ),
-                                modifier = Modifier.padding(horizontal = 6.dp, vertical = 2.dp)
-                            )
-                        }
-                    },
-                    selected = false,
-                    onClick = {
-                        scope.launch { drawerState.close() }
-                        onOpenVadeMecum(1)
-                    },
-                    modifier = Modifier
-                        .padding(horizontal = 12.dp, vertical = 4.dp)
-                        .testTag("drawer_vade_mecum_item")
-                )
-
-                NavigationDrawerItem(
                     icon = { Icon(Icons.Default.Bookmark, contentDescription = null, tint = PoliceError) },
                     label = { Text("Caderno de Erros") },
                     badge = {
@@ -555,17 +593,16 @@ fun HomeScreen(
             contentPadding = PaddingValues(horizontal = 16.dp, vertical = 20.dp),
             verticalArrangement = Arrangement.spacedBy(14.dp)
         ) {
-            // App Header Banner com botão do menu lateral e botão do tema
+            // App Header Banner com botão do menu lateral, Recruta e no canto a patente
             item {
                 HeaderCard(
                     isDarkMode = isDarkMode,
                     isSelectorVisible = showThemeSelector,
                     onToggleSelector = { showThemeSelector = !showThemeSelector },
                     onOpenDrawer = { scope.launch { drawerState.open() } },
-                    onOpenVadeMecum = { onOpenVadeMecum(1) },
+                    patenteAtual = editalProgresso.patenteInfo.patenteAtual,
                     patenteInsignia = editalProgresso.patenteInfo.patenteAtual.insignia,
-                    isPatenteVisible = showPatenteCard,
-                    onTogglePatente = { showPatenteCard = !showPatenteCard }
+                    onOpenQuadroMedalhas = { showQuadroMedalhasDialog = true }
                 )
             }
 
@@ -595,7 +632,8 @@ fun HomeScreen(
                         PatenteCard(
                             patenteInfo = editalProgresso.patenteInfo,
                             isDarkMode = isDarkMode,
-                            onClose = { showPatenteCard = false }
+                            onClose = { showPatenteCard = false },
+                            onOpenQuadroMedalhas = { showQuadroMedalhasDialog = true }
                         )
                     }
                 }
@@ -1015,6 +1053,34 @@ fun HomeScreen(
             }
         )
     }
+
+    // Diálogo: Quadro de Medalhas & Postos do Exército
+    if (showQuadroMedalhasDialog) {
+        QuadroDeMedalhasDialog(
+            patenteInfo = editalProgresso.patenteInfo,
+            isDarkMode = isDarkMode,
+            onDismiss = { showQuadroMedalhasDialog = false }
+        )
+    }
+
+    // Diálogo: Edital Oficial do Concurso (Acessado via menu lateral)
+    if (showEditalOficialDialog) {
+        EditalOficialDialog(
+            disciplines = disciplines,
+            allPhases = allPhases,
+            editalStats = editalStats,
+            isDarkMode = isDarkMode,
+            onOpenVadeMecum = {
+                showEditalOficialDialog = false
+                onOpenVadeMecum(1)
+            },
+            onSelectDiscipline = { discId ->
+                showEditalOficialDialog = false
+                onSelectDiscipline(discId)
+            },
+            onDismiss = { showEditalOficialDialog = false }
+        )
+    }
 }
 
 @Composable
@@ -1023,10 +1089,9 @@ private fun HeaderCard(
     isSelectorVisible: Boolean,
     onToggleSelector: () -> Unit,
     onOpenDrawer: () -> Unit = {},
-    onOpenVadeMecum: () -> Unit = {},
+    patenteAtual: com.example.model.PatenteExercitoBrasileiro = com.example.model.PatenteExercitoBrasileiro.RECRUTA,
     patenteInsignia: String = "🔰 RECRUTA",
-    isPatenteVisible: Boolean = false,
-    onTogglePatente: () -> Unit = {}
+    onOpenQuadroMedalhas: () -> Unit = {}
 ) {
     Card(
         modifier = Modifier
@@ -1049,25 +1114,25 @@ private fun HeaderCard(
                         )
                     )
                 )
-                .padding(horizontal = 14.dp, vertical = 10.dp)
+                .padding(horizontal = 14.dp, vertical = 8.dp)
         ) {
             Row(
                 modifier = Modifier.fillMaxWidth(),
                 verticalAlignment = Alignment.CenterVertically,
                 horizontalArrangement = Arrangement.SpaceBetween
             ) {
-                // Grupo Esquerdo: Menu Drawer + EDITAL OFICIAL + Insígnia da Patente
+                // Grupo Esquerdo: Menu Drawer + "RECRUTA" (ou graduação atual)
                 Row(
                     verticalAlignment = Alignment.CenterVertically,
-                    horizontalArrangement = Arrangement.spacedBy(6.dp)
+                    horizontalArrangement = Arrangement.spacedBy(10.dp)
                 ) {
-                    // Botão do Menu Lateral (Drawer)
+                    // Botão do Menu Lateral (Drawer onde ficam Edital e Vade Mecum)
                     Surface(
                         shape = CircleShape,
                         color = MaterialTheme.colorScheme.surfaceVariant,
                         border = BorderStroke(1.dp, MaterialTheme.colorScheme.outline.copy(alpha = 0.5f)),
                         modifier = Modifier
-                            .size(34.dp)
+                            .size(38.dp)
                             .clip(CircleShape)
                             .clickable { onOpenDrawer() }
                             .testTag("drawer_menu_button")
@@ -1080,63 +1145,36 @@ private fun HeaderCard(
                                 imageVector = Icons.Default.Menu,
                                 contentDescription = "Abrir menu lateral",
                                 tint = MaterialTheme.colorScheme.onSurface,
-                                modifier = Modifier.size(18.dp)
+                                modifier = Modifier.size(20.dp)
                             )
                         }
                     }
 
-                    // Amarelo 1: EDITAL OFICIAL
+                    // Apenas RECRUTA (ou graduação atual) em destaque na parte amarela
                     Surface(
-                        shape = RoundedCornerShape(8.dp),
-                        color = PoliceGold.copy(alpha = 0.18f),
-                        border = BorderStroke(1.dp, PoliceGold.copy(alpha = 0.45f)),
-                        modifier = Modifier.height(34.dp)
-                    ) {
-                        Box(
-                            modifier = Modifier
-                                .fillMaxHeight()
-                                .padding(horizontal = 10.dp),
-                            contentAlignment = Alignment.Center
-                        ) {
-                            Text(
-                                text = "EDITAL OFICIAL",
-                                style = MaterialTheme.typography.labelSmall.copy(
-                                    color = if (isDarkMode) PoliceGoldLight else PoliceGold,
-                                    fontWeight = FontWeight.Bold,
-                                    fontSize = 11.sp,
-                                    letterSpacing = 0.5.sp
-                                ),
-                                maxLines = 1
-                            )
-                        }
-                    }
-
-                    // Amarelo 2: Insígnia da Patente (ex: 🔰 RECRUTA) - Clica para mostrar/ocultar a patente
-                    Surface(
-                        shape = RoundedCornerShape(8.dp),
-                        color = if (isPatenteVisible) PoliceGold.copy(alpha = 0.32f) else PoliceGold.copy(alpha = 0.18f),
-                        border = BorderStroke(
-                            width = if (isPatenteVisible) 1.5.dp else 1.dp,
-                            color = if (isPatenteVisible) PoliceGold else PoliceGold.copy(alpha = 0.45f)
-                        ),
+                        shape = RoundedCornerShape(10.dp),
+                        color = PoliceGold.copy(alpha = 0.20f),
+                        border = BorderStroke(1.dp, PoliceGold.copy(alpha = 0.55f)),
                         modifier = Modifier
-                            .height(34.dp)
-                            .clip(RoundedCornerShape(8.dp))
-                            .clickable { onTogglePatente() }
+                            .height(38.dp)
+                            .clip(RoundedCornerShape(10.dp))
+                            .clickable { onOpenQuadroMedalhas() }
                             .testTag("header_patente_badge")
                     ) {
-                        Box(
+                        Row(
                             modifier = Modifier
                                 .fillMaxHeight()
-                                .padding(horizontal = 10.dp),
-                            contentAlignment = Alignment.Center
+                                .padding(horizontal = 12.dp),
+                            verticalAlignment = Alignment.CenterVertically,
+                            horizontalArrangement = Arrangement.spacedBy(6.dp)
                         ) {
                             Text(
                                 text = patenteInsignia,
                                 style = MaterialTheme.typography.labelSmall.copy(
                                     color = if (isDarkMode) PoliceGoldLight else PoliceGold,
-                                    fontWeight = FontWeight.Bold,
-                                    fontSize = 11.sp
+                                    fontWeight = FontWeight.ExtraBold,
+                                    fontSize = 12.sp,
+                                    letterSpacing = 0.5.sp
                                 ),
                                 maxLines = 1
                             )
@@ -1144,45 +1182,27 @@ private fun HeaderCard(
                     }
                 }
 
-                // Grupo Direito: Vade Mecum + Alternador de Tema (Sol)
+                // Grupo Direito: No canto a patente (platina militar do Exército) + Sol (tema)
                 Row(
                     verticalAlignment = Alignment.CenterVertically,
-                    horizontalArrangement = Arrangement.spacedBy(6.dp)
+                    horizontalArrangement = Arrangement.spacedBy(8.dp)
                 ) {
-                    // Amarelo 3: Vade Mecum (Exatamente no mesmo padrão e tamanho dos outros amarelos)
+                    // No canto: A platina militar da patente (com divisas do Exército Brasileiro)
                     Surface(
-                        shape = RoundedCornerShape(8.dp),
-                        color = PoliceGold.copy(alpha = 0.18f),
-                        border = BorderStroke(1.dp, PoliceGold.copy(alpha = 0.45f)),
+                        shape = RoundedCornerShape(6.dp),
+                        color = Color.Transparent,
                         modifier = Modifier
-                            .height(34.dp)
-                            .clip(RoundedCornerShape(8.dp))
-                            .clickable { onOpenVadeMecum() }
-                            .testTag("header_vade_mecum_button")
+                            .size(width = 28.dp, height = 40.dp)
+                            .clip(RoundedCornerShape(6.dp))
+                            .clickable { onOpenQuadroMedalhas() }
+                            .testTag("header_canto_patente")
                     ) {
-                        Row(
-                            modifier = Modifier
-                                .fillMaxHeight()
-                                .padding(horizontal = 10.dp),
-                            verticalAlignment = Alignment.CenterVertically,
-                            horizontalArrangement = Arrangement.spacedBy(5.dp)
-                        ) {
-                            Icon(
-                                imageVector = Icons.AutoMirrored.Filled.MenuBook,
-                                contentDescription = "Abrir Vade Mecum",
-                                tint = PoliceGold,
-                                modifier = Modifier.size(15.dp)
-                            )
-                            Text(
-                                text = "Vade Mecum",
-                                style = MaterialTheme.typography.labelSmall.copy(
-                                    fontWeight = FontWeight.Bold,
-                                    color = if (isDarkMode) PoliceGoldLight else PoliceGold,
-                                    fontSize = 11.sp
-                                ),
-                                maxLines = 1
-                            )
-                        }
+                        InsigniaMilitarPlatina(
+                            patente = patenteAtual,
+                            isConquistada = true,
+                            isAtual = true,
+                            modifier = Modifier.fillMaxSize()
+                        )
                     }
 
                     // Botão do Sol para alternar tema
@@ -1198,7 +1218,7 @@ private fun HeaderCard(
                             color = if (isSelectorVisible) PoliceGold else MaterialTheme.colorScheme.outline.copy(alpha = 0.5f)
                         ),
                         modifier = Modifier
-                            .size(34.dp)
+                            .size(38.dp)
                             .clip(CircleShape)
                             .clickable { onToggleSelector() }
                             .testTag("header_theme_toggle")
@@ -1211,7 +1231,7 @@ private fun HeaderCard(
                                 imageVector = Icons.Default.WbSunny,
                                 contentDescription = if (isSelectorVisible) "Fechar seletor de tema" else "Abrir seletor de tema de estudo",
                                 tint = if (isSelectorVisible) PoliceGoldLight else (if (isDarkMode) PoliceGold else Color(0xFFD97706)),
-                                modifier = Modifier.size(18.dp)
+                                modifier = Modifier.size(19.dp)
                             )
                         }
                     }

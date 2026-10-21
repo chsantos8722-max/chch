@@ -15,6 +15,7 @@ import androidx.compose.material.icons.filled.Timer
 import androidx.compose.material3.Icon
 import androidx.compose.material3.LinearProgressIndicator
 import androidx.compose.material3.MaterialTheme
+import androidx.compose.material3.Surface
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.getValue
@@ -37,7 +38,10 @@ fun QuestionProgressBar(
     totalQuestions: Int,
     elapsedSeconds: Long,
     correctCount: Int,
-    modifier: Modifier = Modifier
+    modifier: Modifier = Modifier,
+    wrongCount: Int = 0,
+    scorePercentage: Int? = null,
+    cespeNetScore: Int? = null
 ) {
     val progress = if (totalQuestions > 0) {
         ((currentIndex + 1).toFloat() / totalQuestions.toFloat()).coerceIn(0f, 1f)
@@ -96,13 +100,51 @@ fun QuestionProgressBar(
                 )
             }
 
-            Text(
-                text = "Acertos: $correctCount",
-                style = MaterialTheme.typography.labelMedium.copy(
-                    color = TextMuted,
-                    fontSize = 12.sp
+            // Placar Reativo em Tempo Real
+            Row(
+                verticalAlignment = Alignment.CenterVertically,
+                horizontalArrangement = Arrangement.spacedBy(6.dp)
+            ) {
+                Text(
+                    text = "Acertos: $correctCount",
+                    style = MaterialTheme.typography.labelMedium.copy(
+                        color = if (correctCount > 0) Color(0xFF10B981) else TextMuted,
+                        fontSize = 12.sp,
+                        fontWeight = FontWeight.Bold
+                    )
                 )
-            )
+                if (wrongCount > 0) {
+                    Text(
+                        text = "• Erros: $wrongCount",
+                        style = MaterialTheme.typography.labelMedium.copy(
+                            color = Color(0xFFEF4444),
+                            fontSize = 12.sp,
+                            fontWeight = FontWeight.SemiBold
+                        )
+                    )
+                }
+                if (scorePercentage != null) {
+                    val badgeColor = when {
+                        scorePercentage >= 70 -> Color(0xFF10B981)
+                        scorePercentage >= 50 -> PoliceGold
+                        else -> Color(0xFFEF4444)
+                    }
+                    Surface(
+                        shape = RoundedCornerShape(4.dp),
+                        color = badgeColor.copy(alpha = 0.2f)
+                    ) {
+                        Text(
+                            text = "$scorePercentage%",
+                            style = MaterialTheme.typography.labelSmall.copy(
+                                color = badgeColor,
+                                fontWeight = FontWeight.Bold,
+                                fontSize = 11.sp
+                            ),
+                            modifier = Modifier.padding(horizontal = 5.dp, vertical = 2.dp)
+                        )
+                    }
+                }
+            }
         }
 
         LinearProgressIndicator(

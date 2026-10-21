@@ -16,6 +16,18 @@ interface QuestionDao {
     @Query("SELECT * FROM questions WHERE phaseId = :phaseId")
     suspend fun getQuestionsByPhaseSync(phaseId: String): List<QuestionEntity>
 
+    @Query("SELECT * FROM questions WHERE disciplineId = :disciplineId")
+    fun getQuestionsByDiscipline(disciplineId: String): Flow<List<QuestionEntity>>
+
+    @Query("SELECT * FROM questions WHERE disciplineId = :disciplineId")
+    suspend fun getQuestionsByDisciplineSync(disciplineId: String): List<QuestionEntity>
+
+    @Query("SELECT * FROM questions WHERE disciplineId = :disciplineId ORDER BY RANDOM() LIMIT :limit")
+    suspend fun getRandomQuestionsByDiscipline(disciplineId: String, limit: Int): List<QuestionEntity>
+
+    @Query("SELECT * FROM questions WHERE disciplineId = :disciplineId AND isInErrorNotebook = 1")
+    fun getWrongQuestionsByDiscipline(disciplineId: String): Flow<List<QuestionEntity>>
+
     @Query("SELECT * FROM questions WHERE isInErrorNotebook = 1")
     fun getWrongQuestions(): Flow<List<QuestionEntity>>
 
@@ -62,4 +74,7 @@ interface QuestionDao {
 
     @Query("SELECT COUNT(*) FROM questions WHERE disciplineId = :disciplineId")
     suspend fun getQuestionsByDisciplineCount(disciplineId: String): Int
+
+    @Query("DELETE FROM questions WHERE questionId = :questionId")
+    suspend fun deleteQuestionById(questionId: String)
 }

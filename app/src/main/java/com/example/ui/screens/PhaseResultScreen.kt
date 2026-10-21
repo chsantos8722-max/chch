@@ -23,7 +23,9 @@ import androidx.compose.material.icons.automirrored.filled.ArrowForward
 import androidx.compose.material.icons.filled.CheckCircle
 import androidx.compose.material.icons.filled.Close
 import androidx.compose.material.icons.filled.Home
+import androidx.compose.material.icons.filled.Lock
 import androidx.compose.material.icons.filled.LockOpen
+import androidx.compose.material.icons.filled.MilitaryTech
 import androidx.compose.material.icons.filled.Refresh
 import androidx.compose.material.icons.filled.Speed
 import androidx.compose.material.icons.filled.Timer
@@ -263,6 +265,144 @@ fun PhaseResultScreen(
                                 color = TextPrimary
                             )
                         )
+                    }
+                }
+            }
+        }
+
+        // Regra dos 70% & Fases Avançadas Status
+        item {
+            val minPassingQuestions = if (summary.totalQuestions > 0) {
+                ((summary.totalQuestions * 70) + 99) / 100
+            } else 0
+
+            Card(
+                modifier = Modifier
+                    .fillMaxWidth()
+                    .testTag("regra_70_result_card"),
+                shape = RoundedCornerShape(16.dp),
+                colors = CardDefaults.cardColors(
+                    containerColor = if (summary.unlockedAdvancedPhases) PoliceGold.copy(alpha = 0.12f)
+                    else if (isApproved) PoliceSuccess.copy(alpha = 0.08f)
+                    else PoliceError.copy(alpha = 0.08f)
+                ),
+                border = BorderStroke(
+                    width = 1.dp,
+                    color = if (summary.unlockedAdvancedPhases) PoliceGold.copy(alpha = 0.5f)
+                    else if (isApproved) PoliceSuccess.copy(alpha = 0.3f)
+                    else PoliceError.copy(alpha = 0.3f)
+                )
+            ) {
+                Row(
+                    modifier = Modifier
+                        .fillMaxWidth()
+                        .padding(16.dp),
+                    verticalAlignment = Alignment.CenterVertically,
+                    horizontalArrangement = Arrangement.spacedBy(14.dp)
+                ) {
+                    Surface(
+                        modifier = Modifier.size(44.dp),
+                        shape = CircleShape,
+                        color = if (summary.unlockedAdvancedPhases) PoliceGold.copy(alpha = 0.2f)
+                        else if (isApproved) PoliceSuccess.copy(alpha = 0.15f)
+                        else PoliceError.copy(alpha = 0.15f)
+                    ) {
+                        Box(contentAlignment = Alignment.Center) {
+                            Icon(
+                                imageVector = if (summary.unlockedAdvancedPhases) Icons.Default.LockOpen
+                                else if (isApproved) Icons.Default.CheckCircle
+                                else Icons.Default.Lock,
+                                contentDescription = "Status Regra 70%",
+                                tint = if (summary.unlockedAdvancedPhases) PoliceGold
+                                else if (isApproved) PoliceSuccess
+                                else PoliceError,
+                                modifier = Modifier.size(22.dp)
+                            )
+                        }
+                    }
+
+                    Column(modifier = Modifier.weight(1f)) {
+                        Text(
+                            text = if (summary.unlockedAdvancedPhases) "FASES AVANÇADAS LIBERADAS!"
+                            else if (isApproved) "REGRA DOS 70% SUPERADA"
+                            else "REGRA DOS 70% NÃO ATINGIDA",
+                            style = MaterialTheme.typography.labelLarge.copy(
+                                fontWeight = FontWeight.Bold,
+                                color = if (summary.unlockedAdvancedPhases) PoliceGold
+                                else if (isApproved) PoliceSuccess
+                                else PoliceError
+                            )
+                        )
+                        Spacer(modifier = Modifier.height(2.dp))
+                        Text(
+                            text = if (summary.unlockedAdvancedPhases) {
+                                "Excelente! Seu aproveitamento liberou o acesso a ${summary.advancedPhasesCount} fase(s) avançada(s) de aprofundamento e simulados de elite."
+                            } else if (isApproved) {
+                                "Aproveitamento de ${summary.scorePercent}%. Mantenha a média ≥ 70% para garantir o desbloqueio contínuo das etapas avançadas."
+                            } else {
+                                "Aproveitamento de ${summary.scorePercent}%. São necessários pelo menos $minPassingQuestions acertos de ${summary.totalQuestions} (70%) para destravar as fases avançadas."
+                            },
+                            style = MaterialTheme.typography.bodySmall.copy(
+                                color = TextSecondary,
+                                lineHeight = 16.sp
+                            )
+                        )
+                    }
+                }
+            }
+        }
+
+        // Card de Evolução no Quadro de Medalhas & Promoção de Divisas
+        if (isApproved) {
+            item {
+                Card(
+                    modifier = Modifier
+                        .fillMaxWidth()
+                        .testTag("quadro_medalha_promocao_card"),
+                    shape = RoundedCornerShape(16.dp),
+                    colors = CardDefaults.cardColors(containerColor = PoliceGold.copy(alpha = 0.12f)),
+                    border = BorderStroke(1.dp, PoliceGold.copy(alpha = 0.5f))
+                ) {
+                    Row(
+                        modifier = Modifier
+                            .fillMaxWidth()
+                            .padding(16.dp),
+                        verticalAlignment = Alignment.CenterVertically,
+                        horizontalArrangement = Arrangement.spacedBy(14.dp)
+                    ) {
+                        Surface(
+                            modifier = Modifier.size(44.dp),
+                            shape = CircleShape,
+                            color = PoliceGold.copy(alpha = 0.25f)
+                        ) {
+                            Box(contentAlignment = Alignment.Center) {
+                                Icon(
+                                    imageVector = Icons.Default.MilitaryTech,
+                                    contentDescription = null,
+                                    tint = PoliceGold,
+                                    modifier = Modifier.size(24.dp)
+                                )
+                            }
+                        }
+
+                        Column(modifier = Modifier.weight(1f)) {
+                            Text(
+                                text = "QUADRO DE MEDALHAS & DIVISAS",
+                                style = MaterialTheme.typography.labelSmall.copy(
+                                    fontWeight = FontWeight.ExtraBold,
+                                    color = PoliceGold,
+                                    letterSpacing = 0.5.sp
+                                )
+                            )
+                            Spacer(modifier = Modifier.height(2.dp))
+                            Text(
+                                text = "Com esta fase vencida, você acumula mais uma vitória para ser promovido e conquistar a próxima divisa militar do Exército Brasileiro!",
+                                style = MaterialTheme.typography.bodySmall.copy(
+                                    color = MaterialTheme.colorScheme.onSurface,
+                                    lineHeight = 16.sp
+                                )
+                            )
+                        }
                     }
                 }
             }

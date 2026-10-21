@@ -1,0 +1,2002 @@
+[
+  {
+    "id": 1,
+    "topico": "Improbidade Administrativa",
+    "enunciado": "A Constituição Federal de 1988 trata a moralidade administrativa como princípio expresso e relaciona a improbidade administrativa à violação desse dever. Sobre a previsão constitucional da improbidade, assinale a alternativa correta.",
+    "alternativas": {
+      "A": "A improbidade administrativa pode gerar suspensão dos direitos políticos, perda da função pública, indisponibilidade dos bens e ressarcimento ao erário, sem prejuízo da ação penal cabível.",
+      "B": "A improbidade administrativa gera apenas sanções de natureza penal, pois a Constituição a equipara a crime de responsabilidade.",
+      "C": "A improbidade administrativa somente pode ser apurada na esfera administrativa, sendo vedada a ação judicial.",
+      "D": "A Constituição prevê a cassação de direitos políticos como consequência automática da improbidade.",
+      "E": "A improbidade administrativa não pode alcançar agentes de entidades da administração indireta."
+    },
+    "resposta": "A",
+    "fundamentacao_correta": "O art. 37, § 4º, da CF/88 prevê expressamente que os atos de improbidade importarão suspensão dos direitos políticos, perda da função pública, indisponibilidade dos bens e ressarcimento ao erário, sem prejuízo da ação penal cabível.",
+    "fundamentacao_incorretas": {
+      "B": "A improbidade é ilícito civil e político, não penal.",
+      "C": "O processamento é judicial (Poder Judiciário), não apenas administrativo.",
+      "D": "A CF veda a cassação de direitos políticos, prevendo apenas a suspensão.",
+      "E": "Alcança também a administração indireta (autarquias, fundações, empresas públicas, etc.)."
+    }
+  },
+  {
+    "id": 2,
+    "topico": "Improbidade Administrativa",
+    "enunciado": "Após a Lei 14.230/2021, a configuração dos atos de improbidade administrativa passou a exigir elemento subjetivo específico. Assinale a alternativa correta.",
+    "alternativas": {
+      "A": "Admite-se improbidade culposa quando houver dano ao erário.",
+      "B": "Admite-se improbidade por culpa grave em qualquer das espécies.",
+      "C": "Exige-se dolo, entendido como vontade livre e consciente de alcançar o resultado ilícito tipificado, não bastando a mera voluntariedade.",
+      "D": "Exige-se dolo genérico, sendo dispensável a intenção de alcançar resultado ilícito específico.",
+      "E": "A culpa é suficiente nas hipóteses de enriquecimento ilícito."
+    },
+    "resposta": "C",
+    "fundamentacao_correta": "Com a Lei 14.230/2021, exige-se dolo específico em todas as modalidades (arts. 9º, 10 e 11). O art. 2º, § 2º, define dolo como a vontade livre e consciente de alcançar o resultado ilícito, não bastando a mera voluntariedade.",
+    "fundamentacao_incorretas": {
+      "A": "A LIA não admite mais a modalidade culposa.",
+      "B": "A LIA não admite mais a modalidade culposa, nem culpa grave.",
+      "D": "Não se admite mais o dolo genérico, sendo exigido o dolo específico.",
+      "E": "A culpa não é suficiente para nenhuma das espécies na LIA."
+    }
+  },
+  {
+    "id": 3,
+    "topico": "Improbidade Administrativa",
+    "enunciado": "Sobre os sujeitos passivos do ato de improbidade administrativa, assinale a alternativa correta.",
+    "alternativas": {
+      "A": "A Lei de Improbidade alcança apenas os órgãos da administração direta.",
+      "B": "A Lei de Improbidade alcança entidade privada que receba subvenção, benefício ou incentivo fiscal ou creditício de ente público.",
+      "C": "A Lei de Improbidade não se aplica a autarquias.",
+      "D": "A Lei de Improbidade exclui as empresas públicas e sociedades de economia mista.",
+      "E": "A Lei de Improbidade somente protege o patrimônio material, não alcançando princípios administrativos."
+    },
+    "resposta": "B",
+    "fundamentacao_correta": "O art. 1º, §§ 6º e 7º, da LIA, abrange entidades privadas que recebam subvenção, benefício, incentivo fiscal/creditício ou que tenham contribuição do erário para criação/custeio.",
+    "fundamentacao_incorretas": {
+      "A": "A LIA abrange a administração direta e indireta.",
+      "C": "A LIA abrange autarquias.",
+      "D": "A LIA abrange empresas públicas e SEM.",
+      "E": "A LIA protege também os princípios administrativos e a moralidade."
+    }
+  },
+  {
+    "id": 4,
+    "topico": "Improbidade Administrativa",
+    "enunciado": "Em relação aos agentes políticos e à Lei de Improbidade Administrativa, o STF entendeu que há uma exceção ao duplo regime sancionatório. Essa exceção se refere a:",
+    "alternativas": {
+      "A": "Governadores de Estado.",
+      "B": "Prefeitos municipais.",
+      "C": "Presidente da República.",
+      "D": "Ministros de Estado.",
+      "E": "Deputados federais."
+    },
+    "resposta": "C",
+    "fundamentacao_correta": "O STF (Pet 3240) entendeu que os agentes políticos se submetem ao duplo regime sancionatório (LIA e crime de responsabilidade), com exceção do Presidente da República, que responde apenas por crime de responsabilidade (art. 85, V, CF).",
+    "fundamentacao_incorretas": {
+      "A": "Governadores submetem-se à LIA.",
+      "B": "Prefeitos submetem-se à LIA.",
+      "D": "Ministros submetem-se à LIA.",
+      "E": "Deputados submetem-se à LIA."
+    }
+  },
+  {
+    "id": 5,
+    "topico": "Improbidade Administrativa",
+    "enunciado": "Sobre a responsabilização de terceiros na Lei de Improbidade Administrativa, assinale a alternativa correta.",
+    "alternativas": {
+      "A": "O terceiro pode responder isoladamente por ato de improbidade, sem qualquer relação com agente público.",
+      "B": "O terceiro responde apenas se induzir ou concorrer dolosamente para a prática do ato de improbidade.",
+      "C": "O terceiro responde por culpa leve.",
+      "D": "O terceiro que apenas se beneficia do ato sempre responde como agente público.",
+      "E": "A LIA não prevê responsabilização de terceiros."
+    },
+    "resposta": "B",
+    "fundamentacao_correta": "O art. 3º da LIA aplica suas disposições, no que couber, àquele que, mesmo não sendo agente público, induza ou concorra dolosamente para a prática do ato de improbidade.",
+    "fundamentacao_incorretas": {
+      "A": "O terceiro não responde isoladamente, precisa da figura do agente público.",
+      "C": "A participação do terceiro exige dolo, não culpa.",
+      "D": "A LIA não prevê mais a figura do beneficiário como sujeito autônomo.",
+      "E": "A LIA expressamente prevê a responsabilização de terceiros."
+    }
+  },
+  {
+    "id": 6,
+    "topico": "Improbidade Administrativa",
+    "enunciado": "Quanto às sanções cabíveis pelo ato de improbidade que importa enriquecimento ilícito, assinale a alternativa correta.",
+    "alternativas": {
+      "A": "Perda dos bens acrescidos ilicitamente, perda da função pública, suspensão dos direitos políticos até 14 anos, multa equivalente ao acréscimo patrimonial e proibição de contratar com o poder público por até 14 anos.",
+      "B": "Apenas multa civil equivalente ao dano.",
+      "C": "Apenas suspensão dos direitos políticos por até 4 anos.",
+      "D": "Perda da função pública e multa de até 24 vezes a remuneração.",
+      "E": "Advertência e multa, sem perda de bens."
+    },
+    "resposta": "A",
+    "fundamentacao_correta": "O art. 12, I, prevê as sanções para enriquecimento ilícito: perda de bens, perda da função, suspensão política até 14 anos, multa equivalente ao acréscimo e proibição de contratar por até 14 anos.",
+    "fundamentacao_incorretas": {
+      "B": "Corresponde a sanção de lesão ao erário.",
+      "C": "Corresponde a sanção de atos contra princípios.",
+      "D": "Corresponde a sanção de atos contra princípios.",
+      "E": "Não existe advertência como sanção judicial na LIA."
+    }
+  },
+  {
+    "id": 7,
+    "topico": "Improbidade Administrativa",
+    "enunciado": "Sobre as sanções dos atos de improbidade que causam lesão ao erário, assinale a alternativa correta.",
+    "alternativas": {
+      "A": "A multa civil é equivalente ao acréscimo patrimonial.",
+      "B": "A suspensão dos direitos políticos pode chegar a 14 anos.",
+      "C": "A perda dos bens acrescidos ilicitamente ocorre sempre, independentemente de concorrência.",
+      "D": "A multa civil é equivalente ao dano e a suspensão dos direitos políticos pode chegar a 12 anos.",
+      "E": "Não se admite proibição de contratar com o poder público."
+    },
+    "resposta": "D",
+    "fundamentacao_correta": "No art. 12, II (lesão ao erário), a multa equivale ao dano e os prazos de suspensão política e proibição de contratar são de até 12 anos.",
+    "fundamentacao_incorretas": {
+      "A": "A multa equivalente ao acréscimo é do enriquecimento ilícito.",
+      "B": "A suspensão de 14 anos é do enriquecimento ilícito.",
+      "C": "A perda de bens na lesão ao erário é condicional.",
+      "E": "A proibição de contratar é prevista, sim."
+    }
+  },
+  {
+    "id": 8,
+    "topico": "Improbidade Administrativa",
+    "enunciado": "Nos atos de improbidade que atentam contra os princípios da administração pública, as sanções previstas são:",
+    "alternativas": {
+      "A": "Perda da função pública e suspensão dos direitos políticos.",
+      "B": "Multa civil de até 24 vezes a remuneração e proibição de contratar ou receber benefícios por até 4 anos.",
+      "C": "Perda dos bens e ressarcimento integral.",
+      "D": "Suspensão dos direitos políticos por até 14 anos.",
+      "E": "Prisão e multa."
+    },
+    "resposta": "B",
+    "fundamentacao_correta": "Para os atos que atentam contra princípios (art. 11), o art. 12, III, prevê multa civil de até 24 vezes a remuneração e proibição de contratar ou receber benefícios por até 4 anos.",
+    "fundamentacao_incorretas": {
+      "A": "Não há perda da função nem suspensão política para atos contra princípios.",
+      "C": "A perda de bens e ressarcimento não são sanções típicas dos atos contra princípios.",
+      "D": "A suspensão de 14 anos é do enriquecimento ilícito.",
+      "E": "Prisão não é sanção da LIA."
+    }
+  },
+  {
+    "id": 9,
+    "topico": "Improbidade Administrativa",
+    "enunciado": "Sobre a perda da função pública na Lei de Improbidade, assinale a alternativa correta.",
+    "alternativas": {
+      "A": "A perda da função pública é aplicável também aos atos que atentam contra princípios.",
+      "B": "A perda da função pública atinge apenas o vínculo de mesma qualidade e natureza, sendo vedada qualquer extensão.",
+      "C": "A perda da função pública não se aplica ao enriquecimento ilícito.",
+      "D": "A perda da função pública pode ser aplicada no enriquecimento ilícito e na lesão ao erário, mas não nos atos contra princípios.",
+      "E": "A perda da função pública é sanção de natureza administrativa aplicada por processo disciplinar."
+    },
+    "resposta": "D",
+    "fundamentacao_correta": "A perda da função pública é sanção comum ao enriquecimento ilícito e à lesão ao erário, mas não está prevista para os atos contra princípios.",
+    "fundamentacao_incorretas": {
+      "A": "Não está prevista para atos contra princípios.",
+      "B": "O STF suspendeu a regra que limitava a perda ao mesmo vínculo.",
+      "C": "Aplica-se ao enriquecimento ilícito.",
+      "E": "Na LIA, é sanção judicial aplicada na ação de improbidade."
+    }
+  },
+  {
+    "id": 10,
+    "topico": "Improbidade Administrativa",
+    "enunciado": "A ação para aplicação das sanções por ato de improbidade administrativa prescreve, em regra, em:",
+    "alternativas": {
+      "A": "3 anos.",
+      "B": "5 anos.",
+      "C": "8 anos, contados da ocorrência do fato ou, nas infrações permanentes, do dia em que cessou a permanência.",
+      "D": "10 anos.",
+      "E": "20 anos."
+    },
+    "resposta": "C",
+    "fundamentacao_correta": "O art. 23, caput, da LIA, fixa o prazo prescricional de 8 anos, contados da ocorrência do fato ou, nas infrações permanentes, do dia em que cessou a permanência.",
+    "fundamentacao_incorretas": {
+      "A": "Prazo incorreto.",
+      "B": "Prazo incorreto.",
+      "D": "Prazo incorreto.",
+      "E": "Prazo incorreto."
+    }
+  },
+  {
+    "id": 11,
+    "topico": "Improbidade Administrativa",
+    "enunciado": "Sobre a suspensão do prazo prescricional na Lei de Improbidade, assinale a alternativa correta.",
+    "alternativas": {
+      "A": "A instauração de inquérito civil ou processo administrativo suspende a prescrição por até 180 dias.",
+      "B": "A suspensão é definitiva até a conclusão do inquérito.",
+      "C": "A suspensão não existe na LIA.",
+      "D": "A instauração do inquérito civil interrompe a prescrição.",
+      "E": "A suspensão pode durar até 5 anos."
+    },
+    "resposta": "A",
+    "fundamentacao_correta": "O art. 23, § 1º, prevê que a instauração de inquérito civil ou processo administrativo suspende a prescrição por até 180 dias corridos.",
+    "fundamentacao_incorretas": {
+      "B": "A suspensão tem prazo máximo legal de 180 dias.",
+      "C": "Existe previsão legal expressa.",
+      "D": "A instauração suspende, não interrompe.",
+      "E": "A suspensão é de até 180 dias."
+    }
+  },
+  {
+    "id": 12,
+    "topico": "Improbidade Administrativa",
+    "enunciado": "A respeito da legitimidade para propor ação de improbidade administrativa, após a Lei 14.230/2021 e o entendimento do STF, assinale a alternativa correta.",
+    "alternativas": {
+      "A": "Somente o Ministério Público pode propor a ação.",
+      "B": "Somente a pessoa jurídica lesada pode propor a ação.",
+      "C": "O Ministério Público e a pessoa jurídica interessada possuem legitimidade concorrente e disjuntiva.",
+      "D": "Qualquer cidadão pode propor a ação de improbidade.",
+      "E": "A legitimidade é exclusiva do Tribunal de Contas."
+    },
+    "resposta": "C",
+    "fundamentacao_correta": "O STF, nas ADIs 7042 e 7043, reconheceu legitimidade concorrente e disjuntiva do MP e da pessoa jurídica interessada.",
+    "fundamentacao_incorretas": {
+      "A": "O STF reconheceu a legitimidade da pessoa jurídica interessada.",
+      "B": "O MP também tem legitimidade.",
+      "D": "Qualquer cidadão pode propor ação popular, mas não ação de improbidade.",
+      "E": "O Tribunal de Contas não tem legitimidade para propor ação de improbidade."
+    }
+  },
+  {
+    "id": 13,
+    "topico": "Improbidade Administrativa",
+    "enunciado": "Sobre o acordo de não persecução civil na Lei de Improbidade, assinale a alternativa correta.",
+    "alternativas": {
+      "A": "É vedado pela LIA.",
+      "B": "Pode ser celebrado pelo Ministério Público e, conforme o STF, também pela pessoa jurídica interessada, desde que haja ressarcimento do dano e reversão da vantagem indevida, entre outros requisitos.",
+      "C": "Somente pode ser celebrado após sentença condenatória.",
+      "D": "Dispensa qualquer previsão de ressarcimento ao erário.",
+      "E": "Só pode ser celebrado com agentes políticos."
+    },
+    "resposta": "B",
+    "fundamentacao_correta": "O art. 17-B da LIA autoriza o acordo de não persecução civil, exigindo, entre outros requisitos, o ressarcimento do dano e a reversão da vantagem indevida. O STF estendeu essa prerrogativa à pessoa jurídica lesada.",
+    "fundamentacao_incorretas": {
+      "A": "A LIA expressamente admite o acordo.",
+      "C": "Pode ser celebrado antes da sentença.",
+      "D": "Exige o ressarcimento integral do dano.",
+      "E": "Pode ser celebrado com qualquer sujeito ativo (agente público ou terceiro)."
+    }
+  },
+  {
+    "id": 14,
+    "topico": "Improbidade Administrativa",
+    "enunciado": "Quanto à responsabilidade dos sucessores ou herdeiros na Lei de Improbidade, assinale a alternativa correta.",
+    "alternativas": {
+      "A": "Os herdeiros respondem por todas as sanções, inclusive suspensão dos direitos políticos.",
+      "B": "Os herdeiros respondem apenas até o limite do valor da herança ou do patrimônio transferido, quanto à reparação do dano ou à perda de bens.",
+      "C": "Não há qualquer responsabilidade dos sucessores.",
+      "D": "Os herdeiros respondem de forma ilimitada e solidária.",
+      "E": "A responsabilidade dos herdeiros alcança a perda da função pública."
+    },
+    "resposta": "B",
+    "fundamentacao_correta": "O art. 8º da LIA limita a responsabilidade dos herdeiros/sucessores à obrigação de reparar o dano até o limite do valor da herança ou do patrimônio transferido, não se estendendo sanções personalíssimas.",
+    "fundamentacao_incorretas": {
+      "A": "Sanções personalíssimas não se transmitem.",
+      "C": "Há responsabilidade limitada ao patrimônio.",
+      "D": "A responsabilidade é limitada ao valor da herança.",
+      "E": "A perda da função é sanção personalíssima."
+    }
+  },
+  {
+    "id": 15,
+    "topico": "Improbidade Administrativa",
+    "enunciado": "Sobre o nepotismo na Lei de Improbidade, assinale a alternativa correta.",
+    "alternativas": {
+      "A": "É ato de improbidade nomear cônjuge, companheiro ou parente até o terceiro grau, inclusive, da autoridade nomeante ou de servidor da mesma pessoa jurídica investido em cargo de direção, chefia ou assessoramento, para cargo em comissão ou função gratificada.",
+      "B": "A vedação alcança parentes até o quarto grau.",
+      "C": "A vedação alcança apenas parentes em linha reta.",
+      "D": "O nepotismo não é tratado na LIA.",
+      "E": "A vedação é restrita ao Poder Executivo federal."
+    },
+    "resposta": "A",
+    "fundamentacao_correta": "O art. 11, XI, da LIA, veda a nomeação de cônjuge, companheiro ou parente até o terceiro grau (linha reta, colateral ou por afinidade) para cargos em comissão ou funções gratificadas.",
+    "fundamentacao_incorretas": {
+      "B": "Alcança até o terceiro grau.",
+      "C": "Alcança linha reta, colateral e por afinidade.",
+      "D": "É previsto expressamente na LIA.",
+      "E": "Aplica-se a todos os Poderes e entes."
+    }
+  },
+  {
+    "id": 16,
+    "topico": "Improbidade Administrativa",
+    "enunciado": "A promoção pessoal de agente público em atos de publicidade custeados pelo erário, quando contrarie o art. 37, § 1º, da CF, pode configurar:",
+    "alternativas": {
+      "A": "Ato de improbidade que atenta contra os princípios da administração pública.",
+      "B": "Ato de improbidade que importa enriquecimento ilícito, sempre.",
+      "C": "Ato de improbidade que causa lesão ao erário, sempre.",
+      "D": "Crime de responsabilidade, exclusivamente.",
+      "E": "Mera irregularidade sem qualquer consequência administrativa."
+    },
+    "resposta": "A",
+    "fundamentacao_correta": "O art. 11, XII, tipifica como ato contra princípios a publicidade que promova enaltecimento do agente público ou personalização de atos, programas, obras, etc.",
+    "fundamentacao_incorretas": {
+      "B": "Não se exige enriquecimento ilícito.",
+      "C": "Não se exige lesão ao erário.",
+      "D": "Pode configurar também ato de improbidade.",
+      "E": "É tipificado expressamente na LIA."
+    }
+  },
+  {
+    "id": 17,
+    "topico": "Improbidade Administrativa",
+    "enunciado": "Sobre a diferença entre enriquecimento ilícito e lesão ao erário, assinale a alternativa correta.",
+    "alternativas": {
+      "A": "No enriquecimento ilícito, o agente ou terceiro recebe vantagem patrimonial indevida; na lesão ao erário, há prejuízo ao patrimônio público, ainda que o agente não receba vantagem.",
+      "B": "A lesão ao erário exige sempre enriquecimento do agente público.",
+      "C": "O enriquecimento ilícito exige sempre dano ao erário.",
+      "D": "Não há distinção legal entre as espécies.",
+      "E": "A lesão ao erário somente ocorre por ato culposo."
+    },
+    "resposta": "A",
+    "fundamentacao_correta": "No enriquecimento ilícito (art. 9º) há auferimento de vantagem indevida; na lesão ao erário (art. 10), o foco é o prejuízo ao patrimônio público.",
+    "fundamentacao_incorretas": {
+      "B": "A lesão ao erário não exige enriquecimento do agente.",
+      "C": "O enriquecimento ilícito pode ocorrer sem dano ao erário.",
+      "D": "Há distinção legal clara.",
+      "E": "A lesão ao erário agora exige dolo."
+    }
+  },
+  {
+    "id": 18,
+    "topico": "Improbidade Administrativa",
+    "enunciado": "A Lei de Improbidade, após a reforma, admite o chamado dolo genérico?",
+    "alternativas": {
+      "A": "Sim, em todas as espécies.",
+      "B": "Sim, apenas nos atos contra princípios.",
+      "C": "Não, exige-se dolo específico, com vontade livre e consciente de alcançar o resultado ilícito tipificado.",
+      "D": "Sim, desde que haja dano ao erário.",
+      "E": "Sim, apenas no enriquecimento ilícito."
+    },
+    "resposta": "C",
+    "fundamentacao_correta": "O art. 2º, § 2º, da LIA, exige dolo específico (vontade livre e consciente de alcançar o resultado ilícito), não bastando a mera voluntariedade.",
+    "fundamentacao_incorretas": {
+      "A": "Não se admite dolo genérico.",
+      "B": "Não se admite dolo genérico.",
+      "D": "Não se admite dolo genérico.",
+      "E": "Não se admite dolo genérico."
+    }
+  },
+  {
+    "id": 19,
+    "topico": "Improbidade Administrativa",
+    "enunciado": "Sobre a aplicação da Lei 14.230/2021 aos atos culposos já julgados com trânsito em julgado, o STF fixou entendimento de que:",
+    "alternativas": {
+      "A": "A lei nova retroage sempre para beneficiar o réu.",
+      "B": "A lei nova não retroage para atingir a coisa julgada, preservando condenações já transitadas em julgado.",
+      "C": "A lei nova extingue automaticamente todas as condenações anteriores.",
+      "D": "A lei nova retroage apenas para atos de enriquecimento ilícito.",
+      "E": "A lei nova retroage apenas para atos contra princípios."
+    },
+    "resposta": "B",
+    "fundamentacao_correta": "No Tema 1.199 (ARE 843.989), o STF fixou que a norma benéfica da Lei 14.230/2021 não retroage para atingir a coisa julgada.",
+    "fundamentacao_incorretas": {
+      "A": "A retroatividade não atinge a coisa julgada.",
+      "C": "As condenações transitadas em julgado são preservadas.",
+      "D": "A regra vale para todos os atos culposos.",
+      "E": "A regra vale para todos os atos culposos."
+    }
+  },
+  {
+    "id": 20,
+    "topico": "Improbidade Administrativa",
+    "enunciado": "Sobre a aplicação da Lei 14.230/2021 aos atos culposos praticados antes da reforma, mas ainda sem condenação transitada em julgado, assinale a alternativa correta.",
+    "alternativas": {
+      "A": "A lei nova retroage, cabendo ao juízo competente analisar eventual dolo.",
+      "B": "A lei nova nunca retroage.",
+      "C": "A lei nova retroage somente se houver enriquecimento ilícito.",
+      "D": "A lei nova retroage somente se houver lesão ao erário.",
+      "E": "A lei nova retroage apenas para atos contra princípios."
+    },
+    "resposta": "A",
+    "fundamentacao_correta": "O STF definiu que a lei nova se aplica aos atos culposos sem trânsito em julgado, cabendo ao juiz analisar se houve dolo.",
+    "fundamentacao_incorretas": {
+      "B": "A lei retroage para atos culposos sem trânsito em julgado.",
+      "C": "Aplica-se a todas as espécies culposas.",
+      "D": "Aplica-se a todas as espécies culposas.",
+      "E": "Aplica-se a todas as espécies culposas."
+    }
+  },
+  {
+    "id": 21,
+    "topico": "Processo Administrativo PE",
+    "enunciado": "A Lei Estadual 11.781/2000 estabelece normas básicas sobre o processo administrativo no âmbito da administração estadual. Sobre sua abrangência, assinale a alternativa correta.",
+    "alternativas": {
+      "A": "Aplica-se somente à administração direta do Estado de Pernambuco.",
+      "B": "Aplica-se à administração estadual direta, indireta e fundacional.",
+      "C": "Aplica-se apenas às autarquias estaduais.",
+      "D": "Aplica-se apenas aos processos disciplinares.",
+      "E": "Não se aplica às fundações públicas."
+    },
+    "resposta": "B",
+    "fundamentacao_correta": "O art. 1º da Lei 11.781/2000 estabelece que ela rege o processo administrativo no âmbito da administração estadual direta, indireta e fundacional.",
+    "fundamentacao_incorretas": {
+      "A": "Alcança também a indireta e fundacional.",
+      "C": "Alcança toda a administração estadual.",
+      "D": "Aplica-se a todos os processos administrativos.",
+      "E": "Aplica-se às fundações públicas."
+    }
+  },
+  {
+    "id": 22,
+    "topico": "Processo Administrativo PE",
+    "enunciado": "Sobre os princípios previstos na Lei 11.781/2000, assinale a alternativa correta.",
+    "alternativas": {
+      "A": "A Lei prevê apenas legalidade e publicidade.",
+      "B": "A Lei prevê, entre outros, legalidade, finalidade, motivação, razoabilidade, proporcionalidade, moralidade, ampla defesa, contraditório, segurança jurídica, impessoalidade e interesse público.",
+      "C": "A Lei afasta o contraditório nos processos administrativos estaduais.",
+      "D": "A Lei não prevê motivação.",
+      "E": "A Lei prevê apenas os princípios da eficiência e da economicidade."
+    },
+    "resposta": "B",
+    "fundamentacao_correta": "O art. 2º elenca expressamente princípios como legalidade, finalidade, motivação, razoabilidade, proporcionalidade, moralidade, ampla defesa, contraditório, segurança jurídica, impessoalidade e interesse público.",
+    "fundamentacao_incorretas": {
+      "A": "A lei prevê outros princípios além desses.",
+      "C": "O contraditório é previsto expressamente.",
+      "D": "A motivação é prevista expressamente.",
+      "E": "A lei prevê outros princípios além desses."
+    }
+  },
+  {
+    "id": 23,
+    "topico": "Processo Administrativo PE",
+    "enunciado": "O princípio da oficialidade no processo administrativo estadual significa que:",
+    "alternativas": {
+      "A": "O processo só pode ser iniciado pelo particular.",
+      "B": "A Administração pode instaurar o processo de ofício e dar-lhe impulso até a decisão final, sem prejuízo da atuação dos interessados.",
+      "C": "O processo depende sempre de autorização judicial.",
+      "D": "O processo deve ser sigiloso em todas as fases.",
+      "E": "O processo não admite revisão de ofício."
+    },
+    "resposta": "B",
+    "fundamentacao_correta": "O princípio da oficialidade (art. 2º, parágrafo único, II) permite que a Administração instaure o processo de ofício e dê impulso a ele.",
+    "fundamentacao_incorretas": {
+      "A": "Pode ser iniciado de ofício.",
+      "C": "Não depende de autorização judicial.",
+      "D": "A regra é a publicidade.",
+      "E": "Admite revisão de ofício."
+    }
+  },
+  {
+    "id": 24,
+    "topico": "Processo Administrativo PE",
+    "enunciado": "Sobre a cobrança de despesas processuais na Lei 11.781/2000, assinale a alternativa correta.",
+    "alternativas": {
+      "A": "É vedada a cobrança de despesas processuais, ressalvadas as previstas em lei.",
+      "B": "A cobrança é sempre permitida.",
+      "C": "A cobrança depende de autorização judicial.",
+      "D": "Somente pessoas jurídicas podem ser cobradas.",
+      "E": "A Lei não trata do tema."
+    },
+    "resposta": "A",
+    "fundamentacao_correta": "O art. 2º, parágrafo único, XI, veda a cobrança de despesas processuais, ressalvadas as previstas em lei.",
+    "fundamentacao_incorretas": {
+      "B": "A regra é a gratuidade.",
+      "C": "Não depende de autorização judicial.",
+      "D": "A regra vale para todos.",
+      "E": "É tratado expressamente."
+    }
+  },
+  {
+    "id": 25,
+    "topico": "Processo Administrativo PE",
+    "enunciado": "O princípio do informalismo no processo administrativo estadual indica que:",
+    "alternativas": {
+      "A": "Não há qualquer exigência de forma.",
+      "B": "Em regra, não se exige forma determinada, salvo quando a lei expressamente exigir, devendo ser observadas as formalidades essenciais à garantia dos direitos dos administrados.",
+      "C": "Todos os atos devem ser solenes.",
+      "D": "O processo deve ser sempre oral.",
+      "E": "É vedada a forma escrita."
+    },
+    "resposta": "B",
+    "fundamentacao_correta": "O informalismo (art. 2º, VIII e IX) significa que os atos não dependem de forma determinada, salvo quando a lei exigir, devendo ser observadas as formalidades essenciais.",
+    "fundamentacao_incorretas": {
+      "A": "Há exigência de formalidades essenciais.",
+      "C": "A regra é a simplicidade.",
+      "D": "A regra é a forma escrita.",
+      "E": "A forma escrita é a regra."
+    }
+  },
+  {
+    "id": 26,
+    "topico": "Processo Administrativo PE",
+    "enunciado": "Sobre a publicidade dos atos no processo administrativo estadual, assinale a alternativa correta.",
+    "alternativas": {
+      "A": "Todos os atos são sempre sigilosos.",
+      "B": "A regra é a divulgação oficial dos atos, ressalvadas as hipóteses de sigilo previstas na Constituição.",
+      "C": "A publicidade depende de autorização do interessado.",
+      "D": "A Lei veda qualquer divulgação.",
+      "E": "A publicidade só existe na fase recursal."
+    },
+    "resposta": "B",
+    "fundamentacao_correta": "O art. 2º, parágrafo único, V, prevê a divulgação oficial dos atos, ressalvadas as hipóteses de sigilo previstas na Constituição.",
+    "fundamentacao_incorretas": {
+      "A": "A regra é a publicidade.",
+      "C": "A publicidade é dever da Administração.",
+      "D": "A lei prevê a publicidade.",
+      "E": "A publicidade vale para todas as fases."
+    }
+  },
+  {
+    "id": 27,
+    "topico": "Processo Administrativo PE",
+    "enunciado": "Quanto ao direito do administrado de fazer-se assistir por advogado no processo administrativo estadual, assinale a alternativa correta.",
+    "alternativas": {
+      "A": "A presença de advogado é sempre obrigatória.",
+      "B": "O administrado pode fazer-se assistir, facultativamente, por advogado, salvo quando a representação for obrigatória por força de lei.",
+      "C": "É vedada a assistência por advogado.",
+      "D": "A assistência por advogado só é permitida em processo disciplinar.",
+      "E": "Somente pessoas jurídicas podem ser assistidas por advogado."
+    },
+    "resposta": "B",
+    "fundamentacao_correta": "O art. 3º, IV, assegura o direito de fazer-se assistir, facultativamente, por advogado, salvo quando a representação for obrigatória por lei.",
+    "fundamentacao_incorretas": {
+      "A": "A regra é a faculdade.",
+      "C": "É permitida a assistência.",
+      "D": "Vale para todos os processos.",
+      "E": "Vale para pessoas físicas e jurídicas."
+    }
+  },
+  {
+    "id": 28,
+    "topico": "Processo Administrativo PE",
+    "enunciado": "São deveres do administrado perante a Administração, nos termos da Lei 11.781/2000, entre outros:",
+    "alternativas": {
+      "A": "Expor os fatos conforme a verdade, proceder com lealdade e boa-fé e prestar as informações solicitadas.",
+      "B": "Agir de modo temerário.",
+      "C": "Ocultar informações relevantes.",
+      "D": "Recusar-se a colaborar com o esclarecimento dos fatos.",
+      "E": "Alterar documentos públicos."
+    },
+    "resposta": "A",
+    "fundamentacao_correta": "O art. 4º elenca os deveres do administrado: expor fatos conforme a verdade, proceder com lealdade, não agir temerariamente e prestar informações.",
+    "fundamentacao_incorretas": {
+      "B": "É vedado agir de modo temerário.",
+      "C": "É dever prestar informações.",
+      "D": "É dever colaborar.",
+      "E": "É vedado alterar documentos."
+    }
+  },
+  {
+    "id": 29,
+    "topico": "Processo Administrativo PE",
+    "enunciado": "O processo administrativo, na Lei 11.781/2000, pode ser iniciado:",
+    "alternativas": {
+      "A": "Somente de ofício.",
+      "B": "Somente a pedido do interessado.",
+      "C": "De ofício ou a pedido do interessado.",
+      "D": "Somente por determinação judicial.",
+      "E": "Somente por representação do Ministério Público."
+    },
+    "resposta": "C",
+    "fundamentacao_correta": "O art. 5º dispõe que o processo administrativo pode iniciar-se de ofício ou a pedido de interessado.",
+    "fundamentacao_incorretas": {
+      "A": "Também pode a pedido.",
+      "B": "Também pode de ofício.",
+      "D": "Não depende de autorização judicial.",
+      "E": "Pode ser iniciado por outros meios."
+    }
+  },
+  {
+    "id": 30,
+    "topico": "Processo Administrativo PE",
+    "enunciado": "Sobre o requerimento inicial no processo administrativo estadual, assinale a alternativa correta.",
+    "alternativas": {
+      "A": "Deve ser sempre oral.",
+      "B": "Deve ser escrito, salvo nos casos em que for admitida solicitação oral.",
+      "C": "Não precisa identificar o interessado.",
+      "D": "Não precisa conter a formulação do pedido.",
+      "E": "É vedada a apresentação por representante."
+    },
+    "resposta": "B",
+    "fundamentacao_correta": "O art. 6º exige requerimento escrito, salvo nos casos em que for admitida solicitação oral.",
+    "fundamentacao_incorretas": {
+      "A": "A regra é a forma escrita.",
+      "C": "Deve identificar o interessado.",
+      "D": "Deve conter a formulação do pedido.",
+      "E": "É permitida a apresentação por representante."
+    }
+  },
+  {
+    "id": 31,
+    "topico": "Processo Administrativo PE",
+    "enunciado": "Sobre a recusa de recebimento de documentos no processo administrativo estadual, assinale a alternativa correta.",
+    "alternativas": {
+      "A": "É permitida a recusa imotivada.",
+      "B": "É vedada a recusa imotivada, devendo o servidor orientar o interessado quanto ao suprimento de eventuais falhas.",
+      "C": "O servidor deve recusar qualquer documento incompleto.",
+      "D": "A recusa depende de autorização do interessado.",
+      "E": "A Lei não trata do tema."
+    },
+    "resposta": "B",
+    "fundamentacao_correta": "O art. 6º, § 1º, veda a recusa imotivada de documentos e impõe ao servidor orientar o interessado quanto a falhas.",
+    "fundamentacao_incorretas": {
+      "A": "É vedada a recusa imotivada.",
+      "C": "Deve orientar o suprimento.",
+      "D": "Não depende de autorização.",
+      "E": "É tratado expressamente."
+    }
+  },
+  {
+    "id": 32,
+    "topico": "Processo Administrativo PE",
+    "enunciado": "São legitimados como interessados no processo administrativo estadual, entre outros:",
+    "alternativas": {
+      "A": "Apenas pessoas físicas.",
+      "B": "As organizações e associações representativas, no tocante a direitos e interesses coletivos.",
+      "C": "Apenas servidores públicos.",
+      "D": "Apenas pessoas jurídicas de direito público.",
+      "E": "Apenas o Ministério Público."
+    },
+    "resposta": "B",
+    "fundamentacao_correta": "O art. 9º, III, considera legitimadas as organizações e associações representativas no tocante a direitos e interesses coletivos.",
+    "fundamentacao_incorretas": {
+      "A": "Também pessoas jurídicas e associações.",
+      "C": "Também particulares.",
+      "D": "Também pessoas privadas.",
+      "E": "Também outros legitimados."
+    }
+  },
+  {
+    "id": 33,
+    "topico": "Processo Administrativo PE",
+    "enunciado": "Sobre o impedimento no processo administrativo estadual, assinale a alternativa correta.",
+    "alternativas": {
+      "A": "É impedido de atuar o servidor que tenha interesse direto ou indireto na matéria.",
+      "B": "O impedimento depende apenas de amizade íntima.",
+      "C": "O impedimento não precisa ser comunicado.",
+      "D": "A omissão do dever de comunicar impedimento não gera consequência disciplinar.",
+      "E": "O impedimento só se aplica a autoridades judiciais."
+    },
+    "resposta": "A",
+    "fundamentacao_correta": "O art. 18, I, considera impedido o servidor que tenha interesse direto ou indireto na matéria.",
+    "fundamentacao_incorretas": {
+      "B": "Amizade íntima é suspeição.",
+      "C": "Deve haver comunicação.",
+      "D": "Omissão gera falta grave.",
+      "E": "Aplica-se a todo servidor/autoridade."
+    }
+  },
+  {
+    "id": 34,
+    "topico": "Processo Administrativo PE",
+    "enunciado": "A suspeição no processo administrativo estadual pode ser arguida quando a autoridade ou servidor tiver:",
+    "alternativas": {
+      "A": "Interesse direto na matéria.",
+      "B": "Participado como testemunha.",
+      "C": "Amizade íntima ou inimizade notória com algum dos interessados ou com seus cônjuges, companheiros, parentes e afins até o terceiro grau.",
+      "D": "Litigado judicialmente contra o interessado.",
+      "E": "Sido nomeado para o cargo há menos de um ano."
+    },
+    "resposta": "C",
+    "fundamentacao_correta": "O art. 20 prevê a suspeição em caso de amizade íntima ou inimizade notória com os interessados ou seus parentes até o terceiro grau.",
+    "fundamentacao_incorretas": {
+      "A": "É hipótese de impedimento.",
+      "B": "É hipótese de impedimento.",
+      "D": "É hipótese de impedimento.",
+      "E": "Não é hipótese legal."
+    }
+  },
+  {
+    "id": 35,
+    "topico": "Processo Administrativo PE",
+    "enunciado": "Sobre o recurso contra indeferimento de alegação de suspeição no processo administrativo estadual, assinale a alternativa correta.",
+    "alternativas": {
+      "A": "Cabe recurso com efeito suspensivo.",
+      "B": "Cabe recurso sem efeito suspensivo.",
+      "C": "Não cabe recurso.",
+      "D": "Cabe apenas pedido de reconsideração.",
+      "E": "Cabe recurso apenas se houver caução."
+    },
+    "resposta": "B",
+    "fundamentacao_correta": "O art. 21 dispõe que o indeferimento da suspeição poderá ser objeto de recurso, sem efeito suspensivo.",
+    "fundamentacao_incorretas": {
+      "A": "O efeito é apenas devolutivo.",
+      "C": "Cabe recurso.",
+      "D": "Cabe recurso.",
+      "E": "Independe de caução."
+    }
+  },
+  {
+    "id": 36,
+    "topico": "Processo Administrativo PE",
+    "enunciado": "Sobre a forma dos atos no processo administrativo estadual, assinale a alternativa correta.",
+    "alternativas": {
+      "A": "Os atos não dependem de forma determinada, salvo quando a lei expressamente exigir.",
+      "B": "Todos os atos devem ser praticados por instrumento público.",
+      "C": "É vedada a forma escrita.",
+      "D": "Os atos devem ser sempre sigilosos.",
+      "E": "A Lei exige reconhecimento de firma em todos os documentos."
+    },
+    "resposta": "A",
+    "fundamentacao_correta": "O art. 22 estabelece que os atos não dependem de forma determinada, senão quando a lei expressamente a exigir.",
+    "fundamentacao_incorretas": {
+      "B": "A regra é a simplicidade.",
+      "C": "A forma escrita é a regra.",
+      "D": "A regra é a publicidade.",
+      "E": "Só exige quando houver dúvida."
+    }
+  },
+  {
+    "id": 37,
+    "topico": "Processo Administrativo PE",
+    "enunciado": "Inexistindo disposição específica, os atos do processo administrativo estadual devem ser praticados no prazo de:",
+    "alternativas": {
+      "A": "3 dias, improrrogáveis.",
+      "B": "5 dias, salvo motivo de força maior, podendo ser dilatado por até 30 dias mediante comprovação de justificação.",
+      "C": "10 dias, prorrogáveis por 10 dias.",
+      "D": "15 dias, improrrogáveis.",
+      "E": "30 dias, improrrogáveis."
+    },
+    "resposta": "B",
+    "fundamentacao_correta": "O art. 24 fixa o prazo de 5 dias para a prática de atos, salvo força maior, podendo ser dilatado por até 30 dias com justificação.",
+    "fundamentacao_incorretas": {
+      "A": "O prazo é de 5 dias.",
+      "C": "O prazo é de 5 dias.",
+      "D": "O prazo é de 5 dias.",
+      "E": "O prazo é de 5 dias."
+    }
+  },
+  {
+    "id": 38,
+    "topico": "Processo Administrativo PE",
+    "enunciado": "Quando for exigido o comparecimento do interessado, a intimação deverá observar antecedência mínima de:",
+    "alternativas": {
+      "A": "24 horas.",
+      "B": "3 dias úteis.",
+      "C": "5 dias corridos.",
+      "D": "10 dias úteis.",
+      "E": "15 dias corridos."
+    },
+    "resposta": "B",
+    "fundamentacao_correta": "O art. 26, § 2º, exige antecedência mínima de 3 dias úteis para o comparecimento do interessado.",
+    "fundamentacao_incorretas": {
+      "A": "O prazo é de 3 dias úteis.",
+      "C": "O prazo é de 3 dias úteis.",
+      "D": "O prazo é de 3 dias úteis.",
+      "E": "O prazo é de 3 dias úteis."
+    }
+  },
+  {
+    "id": 39,
+    "topico": "Processo Administrativo PE",
+    "enunciado": "Sobre o desatendimento da intimação no processo administrativo estadual, assinale a alternativa correta.",
+    "alternativas": {
+      "A": "Importa reconhecimento da verdade dos fatos.",
+      "B": "Importa renúncia a direito pelo administrado.",
+      "C": "Não importa reconhecimento da verdade dos fatos nem renúncia a direito, sendo garantido o direito de ampla defesa no prosseguimento.",
+      "D": "Extingue automaticamente o processo.",
+      "E": "Impede qualquer manifestação futura do interessado."
+    },
+    "resposta": "C",
+    "fundamentacao_correta": "O art. 27 afasta a confissão ficta e a renúncia ao direito em caso de desatendimento da intimação, garantindo a ampla defesa.",
+    "fundamentacao_incorretas": {
+      "A": "Não há confissão ficta.",
+      "B": "Não há renúncia.",
+      "D": "O processo prossegue.",
+      "E": "A ampla defesa é garantida."
+    }
+  },
+  {
+    "id": 40,
+    "topico": "Processo Administrativo PE",
+    "enunciado": "Na fase de instrução do processo administrativo estadual, são inadmissíveis:",
+    "alternativas": {
+      "A": "Provas documentais.",
+      "B": "Provas testemunhais.",
+      "C": "Provas obtidas por meios ilícitos.",
+      "D": "Perícias.",
+      "E": "Diligências."
+    },
+    "resposta": "C",
+    "fundamentacao_correta": "O art. 30 veda expressamente as provas obtidas por meios ilícitos no processo administrativo.",
+    "fundamentacao_incorretas": {
+      "A": "São admissíveis.",
+      "B": "São admissíveis.",
+      "D": "São admissíveis.",
+      "E": "São admissíveis."
+    }
+  },
+  {
+    "id": 41,
+    "topico": "Processo Administrativo PE",
+    "enunciado": "Sobre a consulta pública no processo administrativo estadual, assinale a alternativa correta.",
+    "alternativas": {
+      "A": "O comparecimento à consulta pública, por si só, confere a condição de interessado no processo.",
+      "B": "O comparecimento à consulta pública não confere, por si só, a condição de interessado, mas confere o direito de obter resposta fundamentada, que poderá ser comum a alegações substancialmente iguais.",
+      "C": "A consulta pública é vedada.",
+      "D": "A consulta pública substitui a decisão administrativa.",
+      "E": "A consulta pública só pode ocorrer após a decisão final."
+    },
+    "resposta": "B",
+    "fundamentacao_correta": "O art. 31, parágrafo único, dispõe que o comparecimento à consulta não confere a condição de interessado, mas garante resposta fundamentada.",
+    "fundamentacao_incorretas": {
+      "A": "Não confere a condição de interessado.",
+      "C": "É admitida.",
+      "D": "Não substitui a decisão.",
+      "E": "Ocorre antes da decisão."
+    }
+  },
+  {
+    "id": 42,
+    "topico": "Processo Administrativo PE",
+    "enunciado": "Se um parecer obrigatório e vinculante deixar de ser emitido no prazo fixado, o processo administrativo estadual:",
+    "alternativas": {
+      "A": "Terá seguimento normal.",
+      "B": "Não terá seguimento até a apresentação do parecer, responsabilizando-se quem der causa ao atraso.",
+      "C": "Será arquivado automaticamente.",
+      "D": "Será convertido em consulta pública.",
+      "E": "Dispensará a decisão final."
+    },
+    "resposta": "B",
+    "fundamentacao_correta": "O art. 42, § 1º, determina que o processo não terá seguimento até a apresentação do parecer obrigatório e vinculante.",
+    "fundamentacao_incorretas": {
+      "A": "O processo fica paralisado.",
+      "C": "Não há arquivamento automático.",
+      "D": "Não há conversão.",
+      "E": "A decisão é necessária."
+    }
+  },
+  {
+    "id": 43,
+    "topico": "Processo Administrativo PE",
+    "enunciado": "Se um parecer obrigatório, mas não vinculante, deixar de ser emitido no prazo fixado, o processo administrativo estadual:",
+    "alternativas": {
+      "A": "Não poderá prosseguir em nenhuma hipótese.",
+      "B": "Poderá ter prosseguimento e ser decidido com dispensa do parecer, sem prejuízo da responsabilidade de quem se omitiu.",
+      "C": "Será extinto sem decisão de mérito.",
+      "D": "Deverá ser remetido ao Judiciário.",
+      "E": "Deverá aguardar indefinidamente o parecer."
+    },
+    "resposta": "B",
+    "fundamentacao_correta": "O art. 42, § 2º, permite o prosseguimento e a decisão com dispensa do parecer obrigatório não vinculante.",
+    "fundamentacao_incorretas": {
+      "A": "Pode prosseguir.",
+      "C": "Há decisão de mérito.",
+      "D": "Não há remessa automática.",
+      "E": "Não há espera indefinida."
+    }
+  },
+  {
+    "id": 44,
+    "topico": "Processo Administrativo PE",
+    "enunciado": "Após a conclusão da instrução do processo administrativo estadual, a Administração tem o prazo de até:",
+    "alternativas": {
+      "A": "10 dias para decidir, sem prorrogação.",
+      "B": "30 dias para decidir, salvo prorrogação por igual período expressamente motivada.",
+      "C": "60 dias improrrogáveis.",
+      "D": "90 dias para decidir, sem necessidade de motivação.",
+      "E": "5 dias úteis improrrogáveis."
+    },
+    "resposta": "B",
+    "fundamentacao_correta": "O art. 49 fixa o prazo de até 30 dias para decidir, prorrogável por igual período expressamente motivado.",
+    "fundamentacao_incorretas": {
+      "A": "O prazo é de 30 dias.",
+      "C": "O prazo é de 30 dias.",
+      "D": "O prazo é de 30 dias.",
+      "E": "O prazo é de 30 dias."
+    }
+  },
+  {
+    "id": 45,
+    "topico": "Processo Administrativo PE",
+    "enunciado": "De acordo com a Lei 11.781/2000, os atos administrativos deverão ser motivados, com indicação dos fatos e dos fundamentos jurídicos, quando, entre outras hipóteses:",
+    "alternativas": {
+      "A": "Negarem, limitarem ou afetarem direitos ou interesses.",
+      "B": "Concederem férias a servidor.",
+      "C": "Forem praticados por servidor efetivo.",
+      "D": "Dispensarem motivação por serem discricionários.",
+      "E": "ForeM praticados em qualquer processo, sem exceção."
+    },
+    "resposta": "A",
+    "fundamentacao_correta": "O art. 50, I, exige motivação para atos que neguem, limitem ou afetem direitos ou interesses.",
+    "fundamentacao_incorretas": {
+      "B": "Não é hipótese legal de motivação.",
+      "C": "Não é hipótese legal de motivação.",
+      "D": "Atos discricionários também devem ser motivados.",
+      "E": "Não são todos os atos que exigem motivação."
+    }
+  },
+  {
+    "id": 46,
+    "topico": "Processo Administrativo PE",
+    "enunciado": "Sobre a motivação aliunde no processo administrativo estadual, assinale a alternativa correta.",
+    "alternativas": {
+      "A": "É vedada em qualquer hipótese.",
+      "B": "Pode consistir em declaração de concordância com fundamentos de anteriores pareceres, informações, decisões ou propostas, que, nesse caso, serão parte integrante do ato.",
+      "C": "Substitui a decisão final.",
+      "D": "Dispensa a indicação dos fatos.",
+      "E": "Só é admitida em decisões orais."
+    },
+    "resposta": "B",
+    "fundamentacao_correta": "O art. 50, § 1º, admite a motivação aliunde (declaração de concordância com pareceres anteriores).",
+    "fundamentacao_incorretas": {
+      "A": "É admitida.",
+      "C": "Não substitui a decisão.",
+      "D": "Exige indicação dos fatos.",
+      "E": "Vale para decisões escritas."
+    }
+  },
+  {
+    "id": 47,
+    "topico": "Processo Administrativo PE",
+    "enunciado": "Sobre a desistência no processo administrativo estadual, assinale a alternativa correta.",
+    "alternativas": {
+      "A": "Havendo vários interessados, a desistência atinge todos, indistintamente.",
+      "B": "A desistência atinge somente quem a formulou, mas não prejudica o prosseguimento do processo se a Administração considerar que o interesse público assim exige.",
+      "C": "A desistência sempre extingue o processo.",
+      "D": "A desistência é vedada.",
+      "E": "A desistência depende de autorização judicial."
+    },
+    "resposta": "B",
+    "fundamentacao_correta": "O art. 51, §§ 1º e 2º, dispõe que a desistência atinge apenas quem a formulou, salvo se o interesse público exigir o prosseguimento.",
+    "fundamentacao_incorretas": {
+      "A": "Atinge apenas quem a formulou.",
+      "C": "Pode haver prosseguimento.",
+      "D": "É admitida.",
+      "E": "Não depende de autorização judicial."
+    }
+  },
+  {
+    "id": 48,
+    "topico": "Processo Administrativo PE",
+    "enunciado": "Salvo disposição legal específica, o prazo para interposição de recurso administrativo no processo administrativo estadual é de:",
+    "alternativas": {
+      "A": "5 dias.",
+      "B": "10 dias, contados da ciência ou divulgação oficial da decisão recorrida.",
+      "C": "15 dias úteis.",
+      "D": "30 dias corridos.",
+      "E": "45 dias."
+    },
+    "resposta": "B",
+    "fundamentacao_correta": "O art. 59 fixa o prazo de 10 dias para interposição de recurso administrativo.",
+    "fundamentacao_incorretas": {
+      "A": "O prazo é de 10 dias.",
+      "C": "O prazo é de 10 dias.",
+      "D": "O prazo é de 10 dias.",
+      "E": "O prazo é de 10 dias."
+    }
+  },
+  {
+    "id": 49,
+    "topico": "Processo Administrativo PE",
+    "enunciado": "Sobre a exigência de caução para interposição de recurso administrativo estadual, assinale a alternativa correta.",
+    "alternativas": {
+      "A": "A Lei exige caução em todos os casos.",
+      "B": "A interposição de recurso administrativo independe de caução, salvo exigência legal, sendo que a Súmula Vinculante 21 considera inconstitucional a exigência de depósito ou arrolamento prévios.",
+      "C": "A caução é sempre obrigatória.",
+      "D": "A caução só é dispensada para pessoas jurídicas.",
+      "E": "A caução é exigida apenas em processos disciplinares."
+    },
+    "resposta": "B",
+    "fundamentacao_correta": "O art. 56, § 2º, dispõe que o recurso independe de caução, salvo exigência legal, e a Súmula Vinculante 21 veda o depósito prévio.",
+    "fundamentacao_incorretas": {
+      "A": "A regra é a independência de caução.",
+      "C": "A regra é a independência de caução.",
+      "D": "Vale para todos.",
+      "E": "Vale para todos os processos."
+    }
+  },
+  {
+    "id": 50,
+    "topico": "Processo Administrativo PE",
+    "enunciado": "Sobre a revisão de processo administrativo de que resultou sanção, assinale a alternativa correta.",
+    "alternativas": {
+      "A": "Pode ocorrer a qualquer tempo, a pedido ou de ofício, quando surgirem fatos novos ou circunstâncias relevantes, sendo vedado o agravamento da sanção.",
+      "B": "Somente pode ocorrer após decisão judicial.",
+      "C": "Admite reformatio in pejus.",
+      "D": "É vedada em qualquer hipótese.",
+      "E": "Só pode ocorrer dentro de 5 anos."
+    },
+    "resposta": "A",
+    "fundamentacao_correta": "O art. 65 permite a revisão a qualquer tempo, por fatos novos, sendo vedado o agravamento da sanção.",
+    "fundamentacao_incorretas": {
+      "B": "Pode ocorrer administrativamente.",
+      "C": "É vedado o agravamento.",
+      "D": "É admitida.",
+      "E": "Pode ocorrer a qualquer tempo."
+    }
+  },
+  {
+    "id": 51,
+    "topico": "Agentes Públicos",
+    "enunciado": "Sobre o conceito de agente público, assinale a alternativa correta.",
+    "alternativas": {
+      "A": "É apenas o servidor efetivo.",
+      "B": "É toda pessoa física que exerce, ainda que transitoriamente ou sem remuneração, por eleição, nomeação, designação, contratação ou qualquer outra forma de investidura ou vínculo, mandato, cargo, emprego ou função nas entidades abrangidas pela LIA.",
+      "C": "É apenas o ocupante de cargo em comissão.",
+      "D": "É somente o empregado público.",
+      "E": "É apenas o agente político."
+    },
+    "resposta": "B",
+    "fundamentacao_correta": "O art. 2º da LIA conceitua agente público de forma ampla, abrangendo quem exerce função pública, com ou sem remuneração, por qualquer vínculo.",
+    "fundamentacao_incorretas": {
+      "A": "O conceito é amplo.",
+      "C": "O conceito é amplo.",
+      "D": "O conceito é amplo.",
+      "E": "O conceito é amplo."
+    }
+  },
+  {
+    "id": 52,
+    "topico": "Agentes Públicos",
+    "enunciado": "Segundo a classificação de Hely Lopes Meirelles, são espécies de agentes públicos, entre outras:",
+    "alternativas": {
+      "A": "Agentes políticos, agentes administrativos, agentes honoríficos, agentes delegados e agentes credenciados.",
+      "B": "Agentes políticos, agentes judiciais e agentes legislativos apenas.",
+      "C": "Servidores efetivos e empregados públicos apenas.",
+      "D": "Agentes de fato e agentes putativos apenas.",
+      "E": "Agentes públicos e agentes privados apenas."
+    },
+    "resposta": "A",
+    "fundamentacao_correta": "Hely Lopes Meirelles classifica os agentes públicos em políticos, administrativos, honoríficos, delegados e credenciados.",
+    "fundamentacao_incorretas": {
+      "B": "Classificação incompleta.",
+      "C": "Classificação incompleta.",
+      "D": "Classificação incompleta.",
+      "E": "Classificação incorreta."
+    }
+  },
+  {
+    "id": 53,
+    "topico": "Agentes Públicos",
+    "enunciado": "Sobre os agentes políticos, assinale a alternativa correta.",
+    "alternativas": {
+      "A": "São apenas os servidores efetivos.",
+      "B": "São componentes do governo em seus primeiros escalões, com atribuições constitucionais, como chefes do Executivo, auxiliares imediatos e parlamentares.",
+      "C": "São apenas os empregados públicos.",
+      "D": "São apenas os mesários eleitorais.",
+      "E": "São apenas os estagiários."
+    },
+    "resposta": "B",
+    "fundamentacao_correta": "Agentes políticos exercem funções de governo e atribuições constitucionais (chefes do Executivo, ministros, parlamentares).",
+    "fundamentacao_incorretas": {
+      "A": "Conceito incorreto.",
+      "C": "Conceito incorreto.",
+      "D": "Mesários são honoríficos.",
+      "E": "Estagiários são administrativos."
+    }
+  },
+  {
+    "id": 54,
+    "topico": "Agentes Públicos",
+    "enunciado": "O mesário eleitoral é classificado como:",
+    "alternativas": {
+      "A": "Agente político.",
+      "B": "Agente administrativo efetivo.",
+      "C": "Agente honorífico.",
+      "D": "Agente delegado.",
+      "E": "Empregado público."
+    },
+    "resposta": "C",
+    "fundamentacao_correta": "O mesário eleitoral é agente honorífico, pois presta serviço relevante, em regra sem remuneração e sem vínculo empregatício.",
+    "fundamentacao_incorretas": {
+      "A": "Não é agente político.",
+      "B": "Não é efetivo.",
+      "D": "Não é delegado.",
+      "E": "Não é empregado."
+    }
+  },
+  {
+    "id": 55,
+    "topico": "Agentes Públicos",
+    "enunciado": "Sobre os agentes delegados, assinale a alternativa correta.",
+    "alternativas": {
+      "A": "São servidores estatutários.",
+      "B": "São particulares que recebem a incumbência de executar determinada atividade, obra ou serviço público, em nome próprio, por sua conta e risco, sob fiscalização estatal.",
+      "C": "São apenas agentes políticos.",
+      "D": "São apenas mesários.",
+      "E": "São apenas estagiários."
+    },
+    "resposta": "B",
+    "fundamentacao_correta": "Agentes delegados são particulares que executam atividade pública por delegação (ex.: concessionárias).",
+    "fundamentacao_incorretas": {
+      "A": "Não são estatutários.",
+      "C": "Não são políticos.",
+      "D": "Não são mesários.",
+      "E": "Não são estagiários."
+    }
+  },
+  {
+    "id": 56,
+    "topico": "Agentes Públicos",
+    "enunciado": "Sobre os agentes de fato, assinale a alternativa correta.",
+    "alternativas": {
+      "A": "São sempre agentes políticos.",
+      "B": "São pessoas que, mesmo sem investidura normal e regular, executam função pública em nome do Estado, subdividindo-se em agentes necessários e putativos.",
+      "C": "Não existem no direito brasileiro.",
+      "D": "São apenas servidores efetivos.",
+      "E": "São apenas empregados públicos."
+    },
+    "resposta": "B",
+    "fundamentacao_correta": "Agentes de fato atuam sem investidura regular e se subdividem em necessários e putativos.",
+    "fundamentacao_incorretas": {
+      "A": "Não são políticos.",
+      "C": "Existem.",
+      "D": "Não são efetivos.",
+      "E": "Não são empregados."
+    }
+  },
+  {
+    "id": 57,
+    "topico": "Agentes Públicos",
+    "enunciado": "Sobre cargo, emprego e função pública, assinale a alternativa correta.",
+    "alternativas": {
+      "A": "Cargo público é ocupado por empregado celetista.",
+      "B": "Emprego público é ocupado por servidor estatutário.",
+      "C": "Todo cargo ou emprego público possui função, mas pode existir função sem cargo ou emprego público.",
+      "D": "Função pública não existe sem cargo.",
+      "E": "Cargo em comissão é ocupado apenas por empregado público."
+    },
+    "resposta": "C",
+    "fundamentacao_correta": "Todo cargo ou emprego tem função, mas há funções autônomas (temporária e de confiança) sem cargo/emprego.",
+    "fundamentacao_incorretas": {
+      "A": "Cargo é estatutário.",
+      "B": "Emprego é celetista.",
+      "D": "Existe função sem cargo.",
+      "E": "Cargo em comissão é estatutário."
+    }
+  },
+  {
+    "id": 58,
+    "topico": "Agentes Públicos",
+    "enunciado": "As funções de confiança, correspondentes a encargos de direção, chefia ou assessoramento, só podem ser exercidas por:",
+    "alternativas": {
+      "A": "Qualquer pessoa, independentemente de vínculo.",
+      "B": "Titulares de cargos efetivos.",
+      "C": "Empregados públicos celetistas.",
+      "D": "Agentes políticos.",
+      "E": "Estagiários."
+    },
+    "resposta": "B",
+    "fundamentacao_correta": "O art. 37, V, da CF/88 exige que as funções de confiança sejam exercidas exclusivamente por servidores efetivos.",
+    "fundamentacao_incorretas": {
+      "A": "Só efetivos.",
+      "C": "Só efetivos.",
+      "D": "Só efetivos.",
+      "E": "Só efetivos."
+    }
+  },
+  {
+    "id": 59,
+    "topico": "Agentes Públicos",
+    "enunciado": "São requisitos para aquisição da estabilidade do servidor público, entre outros:",
+    "alternativas": {
+      "A": "Aprovação em concurso público, cargo de provimento efetivo, três anos de efetivo exercício e avaliação especial de desempenho por comissão instituída para essa finalidade.",
+      "B": "Apenas dois anos de exercício.",
+      "C": "Apenas nomeação para cargo em comissão.",
+      "D": "Apenas avaliação de desempenho, sem tempo mínimo.",
+      "E": "Apenas indicação política."
+    },
+    "resposta": "A",
+    "fundamentacao_correta": "O art. 41 da CF/88 exige concurso, cargo efetivo, 3 anos de efetivo exercício e avaliação especial de desempenho.",
+    "fundamentacao_incorretas": {
+      "B": "O tempo é de 3 anos.",
+      "C": "Não é cargo em comissão.",
+      "D": "Exige 3 anos.",
+      "E": "Não é indicação política."
+    }
+  },
+  {
+    "id": 60,
+    "topico": "Agentes Públicos",
+    "enunciado": "Sobre a vitaliciedade, assinale a alternativa correta.",
+    "alternativas": {
+      "A": "É adquirida por todos os servidores efetivos após três anos.",
+      "B": "Admite perda do cargo apenas por sentença judicial transitada em julgado, além das hipóteses constitucionais específicas.",
+      "C": "É igual à estabilidade.",
+      "D": "Aplica-se aos empregados públicos celetistas.",
+      "E": "Não existe no direito brasileiro."
+    },
+    "resposta": "B",
+    "fundamentacao_correta": "A vitaliciedade garante a permanência no cargo, sendo a perda, em regra, apenas por sentença judicial transitada em julgado.",
+    "fundamentacao_incorretas": {
+      "A": "É mais forte que a estabilidade.",
+      "C": "Não se confundem.",
+      "D": "Não se aplica a celetistas.",
+      "E": "Existe no Brasil."
+    }
+  },
+  {
+    "id": 61,
+    "topico": "Agentes Públicos",
+    "enunciado": "Sobre a acumulação remunerada de cargos públicos, assinale a alternativa correta.",
+    "alternativas": {
+      "A": "É sempre permitida.",
+      "B": "É vedada, salvo, entre outras hipóteses, dois cargos de professor; um de professor com outro técnico ou científico; ou dois cargos ou empregos privativos de profissionais de saúde, com profissões regulamentadas, desde que haja compatibilidade de horários.",
+      "C": "É permitida para três cargos de qualquer natureza.",
+      "D": "Não se aplica a autarquias.",
+      "E": "Só é vedada para cargos em comissão."
+    },
+    "resposta": "B",
+    "fundamentacao_correta": "A CF/88 (art. 37, XVI) veda a acumulação, mas admite as exceções: dois de professor; um de professor e outro técnico/científico; dois de saúde, com compatibilidade de horários.",
+    "fundamentacao_incorretas": {
+      "A": "A regra é a vedação.",
+      "C": "Só permite dois cargos.",
+      "D": "Aplica-se a autarquias.",
+      "E": "Vale para todos os cargos."
+    }
+  },
+  {
+    "id": 62,
+    "topico": "Agentes Públicos",
+    "enunciado": "Nos casos constitucionalmente autorizados de acumulação de cargos, o teto remuneratório deve ser observado:",
+    "alternativas": {
+      "A": "Pela soma dos ganhos dos dois cargos.",
+      "B": "Individualmente, considerando cada vínculo formalizado, afastada a observância do teto quanto ao somatório.",
+      "C": "Somente se um dos cargos for em comissão.",
+      "D": "Somente se um dos cargos for federal.",
+      "E": "Não há observância do teto na acumulação."
+    },
+    "resposta": "B",
+    "fundamentacao_correta": "O STF entende que, na acumulação autorizada, o teto é analisado em cada vínculo individualmente, sem somatório.",
+    "fundamentacao_incorretas": {
+      "A": "Não há somatório.",
+      "C": "Vale para todas as acumulações.",
+      "D": "Vale para todas as acumulações.",
+      "E": "Há observância do teto."
+    }
+  },
+  {
+    "id": 63,
+    "topico": "Agentes Públicos",
+    "enunciado": "O prazo de validade do concurso público, conforme a Constituição, é de:",
+    "alternativas": {
+      "A": "Até 1 ano, prorrogável por mais 1 ano.",
+      "B": "Até 2 anos, prorrogável uma vez por igual período.",
+      "C": "Até 3 anos, improrrogável.",
+      "D": "Até 4 anos, prorrogável uma vez.",
+      "E": "Indeterminado."
+    },
+    "resposta": "B",
+    "fundamentacao_correta": "O art. 37, III, da CF/88 fixa prazo de até 2 anos, prorrogável uma vez por igual período.",
+    "fundamentacao_incorretas": {
+      "A": "Prazo de 2 anos.",
+      "C": "Prazo de 2 anos.",
+      "D": "Prazo de 2 anos.",
+      "E": "Prazo determinado."
+    }
+  },
+  {
+    "id": 64,
+    "topico": "Agentes Públicos",
+    "enunciado": "Sobre o direito à nomeação do candidato aprovado em concurso público, assinale a alternativa correta.",
+    "alternativas": {
+      "A": "Todo aprovado, dentro ou fora das vagas, tem direito subjetivo à nomeação.",
+      "B": "O aprovado dentro do número de vagas previsto no edital tem, em regra, direito subjetivo à nomeação, salvo situações excepcionalíssimas devidamente motivadas.",
+      "C": "O aprovado fora das vagas nunca tem direito à nomeação.",
+      "D": "A nomeação é sempre ato discricionário, mesmo para aprovados dentro das vagas.",
+      "E": "O direito à nomeação depende de nova aprovação em concurso."
+    },
+    "resposta": "B",
+    "fundamentacao_correta": "O STF reconhece direito subjetivo à nomeação para os aprovados dentro das vagas, salvo situações excepcionalíssimas.",
+    "fundamentacao_incorretas": {
+      "A": "Fora das vagas não há direito subjetivo.",
+      "C": "Fora das vagas pode haver direito em caso de preterição.",
+      "D": "Dentro das vagas há direito.",
+      "E": "Não depende de novo concurso."
+    }
+  },
+  {
+    "id": 65,
+    "topico": "Agentes Públicos",
+    "enunciado": "Sobre a nomeação tardia de candidato aprovado em concurso, por decisão judicial, assinale a alternativa correta.",
+    "alternativas": {
+      "A": "Gera sempre indenização por todo o período de atraso.",
+      "B": "Em regra, não gera direito à indenização pelos pagamentos que deixou de receber, salvo situação de arbitrariedade flagrante.",
+      "C": "Impede a posse no cargo.",
+      "D": "Gera direito automático a promoções e progressões como se tivesse sido nomeado na data correta.",
+      "E": "Só é possível após novo concurso."
+    },
+    "resposta": "B",
+    "fundamentacao_correta": "O STF firmou que a nomeação tardia, em regra, não gera indenização, salvo arbitrariedade flagrante.",
+    "fundamentacao_incorretas": {
+      "A": "Não gera indenização.",
+      "C": "Permite a posse.",
+      "D": "Não gera progressões automáticas.",
+      "E": "É possível sem novo concurso."
+    }
+  },
+  {
+    "id": 66,
+    "topico": "Agentes Públicos",
+    "enunciado": "Sobre os servidores temporários, assinale a alternativa correta.",
+    "alternativas": {
+      "A": "Ocupam cargo público efetivo.",
+      "B": "São regidos pela CLT.",
+      "C": "Exercem função pública em regime especial, sem cargo ou emprego público, e a lide com a Administração é, em regra, da Justiça Comum.",
+      "D": "Têm estabilidade após três anos.",
+      "E": "Só podem ser contratados por concurso público de provas e títulos."
+    },
+    "resposta": "C",
+    "fundamentacao_correta": "Os temporários exercem função pública em regime especial, não ocupam cargo/emprego e a Justiça Comum é competente.",
+    "fundamentacao_incorretas": {
+      "A": "Não ocupam cargo efetivo.",
+      "B": "Não são celetistas.",
+      "D": "Não têm estabilidade.",
+      "E": "Não exigem concurso público (processo seletivo)."
+    }
+  },
+  {
+    "id": 67,
+    "topico": "Responsabilidade Civil do Estado",
+    "enunciado": "A teoria que fundamenta a responsabilidade objetiva do Estado, admitindo excludentes como culpa exclusiva da vítima, caso fortuito e força maior, é a:",
+    "alternativas": {
+      "A": "Teoria da irresponsabilidade.",
+      "B": "Teoria do risco administrativo.",
+      "C": "Teoria do risco integral.",
+      "D": "Teoria da culpa civil.",
+      "E": "Teoria da culpa administrativa."
+    },
+    "resposta": "B",
+    "fundamentacao_correta": "A teoria do risco administrativo embasa a responsabilidade objetiva e admite excludentes.",
+    "fundamentacao_incorretas": {
+      "A": "Não é a adotada.",
+      "C": "Não admite excludentes.",
+      "D": "É subjetiva.",
+      "E": "É subjetiva."
+    }
+  },
+  {
+    "id": 68,
+    "topico": "Responsabilidade Civil do Estado",
+    "enunciado": "Sobre a teoria do risco integral, assinale a alternativa correta.",
+    "alternativas": {
+      "A": "Admite culpa exclusiva da vítima como excludente.",
+      "B": "Não admite, em regra, causas excludentes de responsabilidade, sendo aplicada em casos excepcionais, como danos ambientais e acidentes nucleares.",
+      "C": "É a regra geral no Brasil.",
+      "D": "Depende sempre de dolo do agente.",
+      "E": "Não existe no ordenamento brasileiro."
+    },
+    "resposta": "B",
+    "fundamentacao_correta": "O risco integral não admite excludentes e é aplicado em situações excepcionais.",
+    "fundamentacao_incorretas": {
+      "A": "Não admite excludentes.",
+      "C": "A regra é o risco administrativo.",
+      "D": "Independe de dolo.",
+      "E": "Existe no Brasil."
+    }
+  },
+  {
+    "id": 69,
+    "topico": "Responsabilidade Civil do Estado",
+    "enunciado": "A responsabilidade civil objetiva prevista no art. 37, § 6º, da CF alcança:",
+    "alternativas": {
+      "A": "Apenas pessoas jurídicas de direito público.",
+      "B": "Pessoas jurídicas de direito público e pessoas jurídicas de direito privado prestadoras de serviços públicos.",
+      "C": "Apenas empresas públicas exploradoras de atividade econômica.",
+      "D": "Apenas concessionárias de rodovias.",
+      "E": "Apenas autarquias federais."
+    },
+    "resposta": "B",
+    "fundamentacao_correta": "O art. 37, § 6º, da CF/88 alcança pessoas jurídicas de direito público e de direito privado prestadoras de serviços públicos.",
+    "fundamentacao_incorretas": {
+      "A": "Alcança também as privadas prestadoras de serviço.",
+      "C": "Exploradoras de atividade econômica não se enquadram.",
+      "D": "Alcança todas as prestadoras de serviço.",
+      "E": "Alcança todas as entidades públicas."
+    }
+  },
+  {
+    "id": 70,
+    "topico": "Responsabilidade Civil do Estado",
+    "enunciado": "Sobre a responsabilidade civil de empresa pública exploradora de atividade econômica, assinale a alternativa correta.",
+    "alternativas": {
+      "A": "É sempre objetiva, com base no art. 37, § 6º, da CF.",
+      "B": "Em regra, submete-se ao regime de responsabilidade civil privada, não se aplicando automaticamente a responsabilidade objetiva do art. 37, § 6º.",
+      "C": "É sempre subjetiva, em qualquer caso.",
+      "D": "Nunca responde por danos a terceiros.",
+      "E": "É regida pelo risco integral."
+    },
+    "resposta": "B",
+    "fundamentacao_correta": "Empresas públicas exploradoras de atividade econômica, em regra, respondem pelo regime privado.",
+    "fundamentacao_incorretas": {
+      "A": "Não se aplica o art. 37, § 6º.",
+      "C": "Não é sempre subjetiva.",
+      "D": "Responde pelos danos.",
+      "E": "Não é risco integral."
+    }
+  },
+  {
+    "id": 71,
+    "topico": "Responsabilidade Civil do Estado",
+    "enunciado": "Sobre a responsabilidade civil do Estado por omissão, assinale a alternativa correta.",
+    "alternativas": {
+      "A": "É sempre objetiva.",
+      "B": "Em regra, é subjetiva, exigindo comprovação de culpa do serviço, salvo hipóteses de dever específico de proteção, em que pode ser objetiva.",
+      "C": "Nunca existe.",
+      "D": "É sempre baseada no risco integral.",
+      "E": "Depende apenas do nexo causal, sem culpa, em qualquer caso."
+    },
+    "resposta": "B",
+    "fundamentacao_correta": "A omissão estatal, em regra, gera responsabilidade subjetiva; se houver dever específico de proteção, pode ser objetiva.",
+    "fundamentacao_incorretas": {
+      "A": "A regra é a subjetiva.",
+      "C": "Existe.",
+      "D": "Não é risco integral.",
+      "E": "Exige culpa, em regra."
+    }
+  },
+  {
+    "id": 72,
+    "topico": "Responsabilidade Civil do Estado",
+    "enunciado": "Sobre a responsabilidade do Estado pela morte de detento sob sua custódia, o STF firmou que:",
+    "alternativas": {
+      "A": "É subjetiva em todos os casos.",
+      "B": "É objetiva, com base no risco administrativo, em caso de inobservância do dever específico de proteção.",
+      "C": "Não há responsabilidade estatal.",
+      "D": "Aplica-se o risco integral, sem qualquer excludente.",
+      "E": "Depende de dolo do agente penitenciário."
+    },
+    "resposta": "B",
+    "fundamentacao_correta": "O STF (RE 841.526) reconheceu a responsabilidade objetiva do Estado pela morte de detento, por dever específico de proteção.",
+    "fundamentacao_incorretas": {
+      "A": "É objetiva.",
+      "C": "Há responsabilidade.",
+      "D": "Admite excludentes.",
+      "E": "Independe de dolo."
+    }
+  },
+  {
+    "id": 73,
+    "topico": "Responsabilidade Civil do Estado",
+    "enunciado": "A ação de regresso do Estado contra o agente público causador do dano exige:",
+    "alternativas": {
+      "A": "Apenas a comprovação do dano.",
+      "B": "Comprovação de dolo ou culpa do agente, além de o Estado ter sido condenado a indenizar a vítima.",
+      "C": "Apenas a existência de nexo causal.",
+      "D": "Comprovação de culpa exclusiva da vítima.",
+      "E": "Autorização do Poder Legislativo."
+    },
+    "resposta": "B",
+    "fundamentacao_correta": "O direito de regresso exige comprovação de dolo ou culpa do agente e prévia condenação do Estado.",
+    "fundamentacao_incorretas": {
+      "A": "Exige dolo/culpa.",
+      "C": "Exige dolo/culpa.",
+      "D": "Não se confunde.",
+      "E": "Não exige autorização."
+    }
+  },
+  {
+    "id": 74,
+    "topico": "Responsabilidade Civil do Estado",
+    "enunciado": "O prazo prescricional da ação de indenização movida pelo terceiro lesado contra o Estado é, em regra, de:",
+    "alternativas": {
+      "A": "3 anos.",
+      "B": "5 anos.",
+      "C": "10 anos.",
+      "D": "20 anos.",
+      "E": "Imprescritível."
+    },
+    "resposta": "B",
+    "fundamentacao_correta": "O prazo prescricional é de 5 anos (Decreto 20.910/32).",
+    "fundamentacao_incorretas": {
+      "A": "Prazo de 5 anos.",
+      "C": "Prazo de 5 anos.",
+      "D": "Prazo de 5 anos.",
+      "E": "É prescritível."
+    }
+  },
+  {
+    "id": 75,
+    "topico": "Responsabilidade Civil do Estado",
+    "enunciado": "Sobre a prescrição da ação de ressarcimento ao erário fundada em ato doloso de improbidade administrativa, o STF entende que:",
+    "alternativas": {
+      "A": "É sempre prescritível em 5 anos.",
+      "B": "É imprescritível.",
+      "C": "Prescreve em 10 anos.",
+      "D": "Prescreve em 20 anos.",
+      "E": "Depende de decisão do Tribunal de Contas."
+    },
+    "resposta": "B",
+    "fundamentacao_correta": "O STF (RE 852.475) firmou que são imprescritíveis as ações de ressarcimento fundadas em ato doloso de improbidade.",
+    "fundamentacao_incorretas": {
+      "A": "É imprescritível.",
+      "C": "É imprescritível.",
+      "D": "É imprescritível.",
+      "E": "Independe do TC."
+    }
+  },
+  {
+    "id": 76,
+    "topico": "Responsabilidade Civil do Estado",
+    "enunciado": "Sobre a responsabilidade civil do Estado por atos legislativos, assinale a alternativa correta.",
+    "alternativas": {
+      "A": "O Estado nunca responde por atos legislativos.",
+      "B": "Em regra, não há responsabilidade, mas ela pode ocorrer em hipóteses como lei inconstitucional, lei de efeitos concretos e omissão legislativa em casos excepcionais.",
+      "C": "O Estado responde sempre que uma lei causar prejuízo econômico.",
+      "D": "A responsabilidade é sempre objetiva e ilimitada.",
+      "E": "A responsabilidade depende de dolo do parlamentar."
+    },
+    "resposta": "B",
+    "fundamentacao_correta": "A regra é a irresponsabilidade, com exceções (lei inconstitucional, de efeitos concretos e omissão qualificada).",
+    "fundamentacao_incorretas": {
+      "A": "Há exceções.",
+      "C": "Não é qualquer prejuízo.",
+      "D": "Não é ilimitada.",
+      "E": "Não depende de dolo."
+    }
+  },
+  {
+    "id": 77,
+    "topico": "Responsabilidade Civil do Estado",
+    "enunciado": "Sobre a responsabilidade civil do Estado por atos jurisdicionais, assinale a alternativa correta.",
+    "alternativas": {
+      "A": "O Estado responde sempre por qualquer decisão judicial.",
+      "B": "Em regra, não há responsabilidade, salvo erro judiciário, prisão além do tempo fixado na sentença e condutas dolosas do juiz que causem prejuízo.",
+      "C": "A responsabilidade é sempre objetiva, mesmo em decisões regulares.",
+      "D": "Não há qualquer hipótese de responsabilidade.",
+      "E": "A responsabilidade depende de aprovação do Congresso Nacional."
+    },
+    "resposta": "B",
+    "fundamentacao_correta": "A responsabilidade por atos jurisdicionais é excepcional (erro judiciário, prisão além do tempo e dolo do juiz).",
+    "fundamentacao_incorretas": {
+      "A": "Não é qualquer decisão.",
+      "C": "Não é sempre objetiva.",
+      "D": "Há hipóteses.",
+      "E": "Não depende do CN."
+    }
+  },
+  {
+    "id": 78,
+    "topico": "Responsabilidade Civil do Estado",
+    "enunciado": "Sobre a responsabilidade civil do Estado por atos de notários e registradores, o STF entende que:",
+    "alternativas": {
+      "A": "O Estado não responde em nenhuma hipótese.",
+      "B": "O Estado responde objetivamente pelos danos causados por tabeliães e oficiais de registro no exercício de suas funções, assegurado o direito de regresso em caso de dolo ou culpa.",
+      "C": "A responsabilidade é sempre subjetiva do Estado.",
+      "D": "A responsabilidade é exclusiva do notário, sem qualquer responsabilidade estatal.",
+      "E": "A responsabilidade depende de autorização do CNJ."
+    },
+    "resposta": "B",
+    "fundamentacao_correta": "O STF (RE 842.846) fixou a responsabilidade objetiva e primária do Estado, com regresso em caso de dolo ou culpa.",
+    "fundamentacao_incorretas": {
+      "A": "Responde objetivamente.",
+      "C": "É objetiva.",
+      "D": "O Estado responde primariamente.",
+      "E": "Não depende do CNJ."
+    }
+  },
+  {
+    "id": 79,
+    "topico": "Controle da Administração Pública",
+    "enunciado": "Sobre o controle interno e externo, assinale a alternativa correta.",
+    "alternativas": {
+      "A": "O controle interno é realizado por órgão de outro Poder.",
+      "B": "O controle externo é realizado por órgão alheio à estrutura do órgão controlado, como o controle do Legislativo sobre o Executivo.",
+      "C": "O controle interno é sempre judicial.",
+      "D": "O controle externo é sempre exercido pelo Ministério Público.",
+      "E": "Não existe controle popular."
+    },
+    "resposta": "B",
+    "fundamentacao_correta": "Controle externo é o realizado por órgão independente ou de outro Poder.",
+    "fundamentacao_incorretas": {
+      "A": "O interno é da própria estrutura.",
+      "C": "O interno é administrativo.",
+      "D": "Não é exclusivo do MP.",
+      "E": "Existe controle popular."
+    }
+  },
+  {
+    "id": 80,
+    "topico": "Controle da Administração Pública",
+    "enunciado": "Sobre o controle hierárquico e o controle finalístico, assinale a alternativa correta.",
+    "alternativas": {
+      "A": "O controle hierárquico é sempre limitado e depende de previsão legal.",
+      "B": "O controle finalístico é amplo e independe de previsão legal.",
+      "C": "O controle hierárquico decorre da subordinação e é amplo, enquanto o finalístico decorre da vinculação e depende de previsão legal.",
+      "D": "Ambos são idênticos.",
+      "E": "O controle finalístico é exercido apenas pelo Judiciário."
+    },
+    "resposta": "C",
+    "fundamentacao_correta": "O hierárquico é pleno e independe de previsão legal; o finalístico é limitado e depende de previsão legal.",
+    "fundamentacao_incorretas": {
+      "A": "O hierárquico é amplo.",
+      "B": "O finalístico é limitado.",
+      "D": "São diferentes.",
+      "E": "É exercido pela Administração Direta."
+    }
+  },
+  {
+    "id": 81,
+    "topico": "Controle da Administração Pública",
+    "enunciado": "Quanto ao momento, o controle pode ser classificado em:",
+    "alternativas": {
+      "A": "Prévio, concomitante e posterior.",
+      "B": "Interno e externo apenas.",
+      "C": "Legalidade e mérito apenas.",
+      "D": "Hierárquico e finalístico apenas.",
+      "E": "Popular e judicial apenas."
+    },
+    "resposta": "A",
+    "fundamentacao_correta": "Quanto ao momento, o controle pode ser prévio, concomitante ou posterior.",
+    "fundamentacao_incorretas": {
+      "B": "Essa é a classificação quanto à origem.",
+      "C": "Essa é quanto ao aspecto.",
+      "D": "Essa é quanto ao fundamento.",
+      "E": "Essa é quanto ao órgão."
+    }
+  },
+  {
+    "id": 82,
+    "topico": "Controle da Administração Pública",
+    "enunciado": "Sobre o controle judicial da Administração Pública, assinale a alternativa correta.",
+    "alternativas": {
+      "A": "O Judiciário pode revogar atos administrativos por conveniência e oportunidade.",
+      "B": "O Judiciário exerce controle de legalidade e legitimidade, podendo anular atos ilegais, mas não pode substituir o administrador na análise de mérito.",
+      "C": "O Judiciário só pode controlar atos do Executivo federal.",
+      "D": "O controle judicial é sempre de ofício.",
+      "E": "O Judiciário não pode anular atos administrativos."
+    },
+    "resposta": "B",
+    "fundamentacao_correta": "O controle judicial é de legalidade/legitimidade, mediante provocação, e não invade o mérito.",
+    "fundamentacao_incorretas": {
+      "A": "Não pode revogar por mérito.",
+      "C": "Controla todos os Poderes.",
+      "D": "É sempre provocado.",
+      "E": "Pode anular atos ilegais."
+    }
+  },
+  {
+    "id": 83,
+    "topico": "Controle da Administração Pública",
+    "enunciado": "Sobre o julgamento das contas do Presidente da República e dos administradores públicos, assinale a alternativa correta.",
+    "alternativas": {
+      "A": "O TCU julga as contas do Presidente da República.",
+      "B": "O Congresso Nacional julga as contas do Presidente da República, após parecer prévio do TCU, e o TCU julga as contas dos administradores e demais responsáveis.",
+      "C": "O Judiciário julga todas as contas públicas.",
+      "D": "O Ministério Público julga as contas dos administradores.",
+      "E": "O TCU apenas emite parecer e nunca julga contas."
+    },
+    "resposta": "B",
+    "fundamentacao_correta": "As contas do PR são julgadas pelo CN (com parecer do TCU); as dos administradores, pelo TCU.",
+    "fundamentacao_incorretas": {
+      "A": "O TCU emite parecer.",
+      "C": "Não é o Judiciário.",
+      "D": "Não é o MP.",
+      "E": "O TCU julga as contas dos administradores."
+    }
+  },
+  {
+    "id": 84,
+    "topico": "Controle da Administração Pública",
+    "enunciado": "Sobre a sustação de contrato administrativo ilegal pelo Tribunal de Contas, assinale a alternativa correta.",
+    "alternativas": {
+      "A": "O TCU pode sustar diretamente o contrato em qualquer caso.",
+      "B": "O TCU não pode sustar diretamente o contrato; a sustação cabe ao Congresso Nacional, que solicitará medidas ao Executivo, podendo o TCU decidir se, em 90 dias, não houver providência.",
+      "C": "A sustação é competência exclusiva do Judiciário.",
+      "D": "O TCU não pode examinar contratos.",
+      "E": "A sustação depende de autorização do contratado."
+    },
+    "resposta": "B",
+    "fundamentacao_correta": "No caso de contrato, a sustação é do CN; se este ou o Executivo não agirem em 90 dias, o TCU decide.",
+    "fundamentacao_incorretas": {
+      "A": "O TCU não susta diretamente.",
+      "C": "Não é exclusiva do Judiciário.",
+      "D": "O TCU examina contratos.",
+      "E": "Não depende do contratado."
+    }
+  },
+  {
+    "id": 85,
+    "topico": "Controle da Administração Pública",
+    "enunciado": "Sobre o mandado de segurança, assinale a alternativa correta.",
+    "alternativas": {
+      "A": "Cabe mandado de segurança contra lei em tese.",
+      "B": "Não cabe mandado de segurança contra lei em tese, sendo cabível para proteger direito líquido e certo não amparado por habeas corpus ou habeas data.",
+      "C": "O mandado de segurança substitui a ação popular.",
+      "D": "Cabe mandado de segurança para cobrança de valores atrasados como substituto de ação de cobrança.",
+      "E": "O mandado de segurança é sempre coletivo."
+    },
+    "resposta": "B",
+    "fundamentacao_correta": "O MS protege direito líquido e certo e não cabe contra lei em tese, nem como substituto de ação de cobrança ou popular.",
+    "fundamentacao_incorretas": {
+      "A": "Não cabe contra lei em tese.",
+      "C": "Não substitui a ação popular.",
+      "D": "Não é substituto de cobrança.",
+      "E": "Pode ser individual ou coletivo."
+    }
+  },
+  {
+    "id": 86,
+    "topico": "Controle da Administração Pública",
+    "enunciado": "São legitimados para impetrar mandado de segurança coletivo:",
+    "alternativas": {
+      "A": "Apenas o Ministério Público.",
+      "B": "Partido político com representação no Congresso Nacional e organização sindical, entidade de classe ou associação legalmente constituída e em funcionamento há pelo menos um ano, em defesa dos interesses de seus membros ou associados.",
+      "C": "Qualquer cidadão isoladamente.",
+      "D": "Apenas a Defensoria Pública.",
+      "E": "Apenas a Ordem dos Advogados do Brasil."
+    },
+    "resposta": "B",
+    "fundamentacao_correta": "O art. 5º, LXX, da CF/88 legitima partido político com representação no CN e entidades sindicais, de classe ou associações com pelo menos 1 ano.",
+    "fundamentacao_incorretas": {
+      "A": "Não é exclusivo do MP.",
+      "C": "Cidadão isolado não tem legitimidade coletiva.",
+      "D": "Não é exclusivo da DP.",
+      "E": "A OAB não é a única."
+    }
+  },
+  {
+    "id": 87,
+    "topico": "Controle da Administração Pública",
+    "enunciado": "Sobre a ação popular, assinale a alternativa correta.",
+    "alternativas": {
+      "A": "Qualquer pessoa jurídica pode propô-la.",
+      "B": "Qualquer cidadão é parte legítima para propor ação popular que vise anular ato lesivo ao patrimônio público, à moralidade administrativa, ao meio ambiente e ao patrimônio histórico e cultural.",
+      "C": "Somente o Ministério Público pode propô-la.",
+      "D": "Ela substitui o mandado de segurança.",
+      "E": "Ela é sempre gratuita para pessoas jurídicas."
+    },
+    "resposta": "B",
+    "fundamentacao_correta": "A CF/88 legitima qualquer cidadão para propor ação popular contra atos lesivos ao patrimônio público, moralidade, etc.",
+    "fundamentacao_incorretas": {
+      "A": "Só cidadão (pessoa física).",
+      "C": "Não é exclusiva do MP.",
+      "D": "Não substitui o MS.",
+      "E": "A gratuidade é para o autor cidadão."
+    }
+  },
+  {
+    "id": 88,
+    "topico": "Serviços Públicos",
+    "enunciado": "Sobre o conceito de serviço público adotado no Brasil, assinale a alternativa correta.",
+    "alternativas": {
+      "A": "Prevalece a escola essencialista, que define serviço público apenas pela importância material da atividade.",
+      "B": "Prevalece a escola formalista ou legalista, segundo a qual serviço público é a atividade definida pelo ordenamento jurídico como prestada sob regime jurídico de direito público.",
+      "C": "Prevalece a escola subjetivista, que considera serviço público toda atividade prestada pelo Estado.",
+      "D": "Não há conceito doutrinário.",
+      "E": "Todo serviço privado é serviço público."
+    },
+    "resposta": "B",
+    "fundamentacao_correta": "No Brasil, predomina a escola formalista: serviço público é o definido pelo ordenamento sob regime de direito público.",
+    "fundamentacao_incorretas": {
+      "A": "Não é a adotada.",
+      "C": "Não é a adotada.",
+      "D": "Há conceito.",
+      "E": "Serviço privado não é serviço público."
+    }
+  },
+  {
+    "id": 89,
+    "topico": "Serviços Públicos",
+    "enunciado": "Sobre a classificação dos serviços públicos em gerais e singulares, assinale a alternativa correta.",
+    "alternativas": {
+      "A": "Serviços gerais são mensuráveis individualmente.",
+      "B": "Serviços singulares são prestados a usuários indeterminados e não podem ser mensurados.",
+      "C": "Serviços gerais são prestados à coletividade indistinta e não são mensuráveis individualmente; serviços singulares são mensuráveis por usuário.",
+      "D": "Não há distinção.",
+      "E": "Somente serviços singulares podem ser gratuitos."
+    },
+    "resposta": "C",
+    "fundamentacao_correta": "Serviços uti universi são gerais e indivisíveis; uti singuli são individuais e mensuráveis.",
+    "fundamentacao_incorretas": {
+      "A": "São indivisíveis.",
+      "B": "São mensuráveis.",
+      "D": "Há distinção.",
+      "E": "Podem ser gratuitos."
+    }
+  },
+  {
+    "id": 90,
+    "topico": "Serviços Públicos",
+    "enunciado": "Sobre a concessão, permissão e autorização de serviços públicos, assinale a alternativa correta.",
+    "alternativas": {
+      "A": "A concessão é ato unilateral e precário.",
+      "B": "A permissão é contrato de adesão, de caráter precário, precedida de licitação, podendo ser outorgada a pessoa física ou jurídica.",
+      "C": "A autorização exige sempre licitação.",
+      "D": "A concessão pode ser outorgada a pessoa física.",
+      "E": "A permissão não admite revogação unilateral."
+    },
+    "resposta": "B",
+    "fundamentacao_correta": "A permissão é contrato de adesão, precário, precedido de licitação, podendo ser outorgada a pessoa física ou jurídica.",
+    "fundamentacao_incorretas": {
+      "A": "A concessão é contrato.",
+      "C": "A autorização em regra não exige licitação.",
+      "D": "A concessão exige pessoa jurídica.",
+      "E": "Admite revogação unilateral."
+    }
+  },
+  {
+    "id": 91,
+    "topico": "Serviços Públicos",
+    "enunciado": "Sobre a concessão de serviço público, assinale a alternativa correta.",
+    "alternativas": {
+      "A": "Pode ser outorgada a pessoa física.",
+      "B": "É formalizada por contrato, por prazo determinado, precedida de licitação, a pessoa jurídica ou consórcio de empresas, por conta e risco do concessionário.",
+      "C": "Dispensa licitação.",
+      "D": "É sempre por prazo indeterminado.",
+      "E": "Não admite fiscalização do poder concedente."
+    },
+    "resposta": "B",
+    "fundamentacao_correta": "A concessão é contrato, por prazo determinado, precedido de licitação, outorgado a pessoa jurídica ou consórcio.",
+    "fundamentacao_incorretas": {
+      "A": "Exige pessoa jurídica.",
+      "C": "Exige licitação.",
+      "D": "Prazo determinado.",
+      "E": "Admite fiscalização."
+    }
+  },
+  {
+    "id": 92,
+    "topico": "Serviços Públicos",
+    "enunciado": "Sobre a autorização de serviço público, assinale a alternativa correta.",
+    "alternativas": {
+      "A": "É contrato administrativo de longo prazo.",
+      "B": "É ato administrativo unilateral, discricionário e precário, em regra sem necessidade de licitação.",
+      "C": "Exige sempre concorrência.",
+      "D": "É modalidade de concessão.",
+      "E": "Confere estabilidade ao autorizatário."
+    },
+    "resposta": "B",
+    "fundamentacao_correta": "A autorização é ato unilateral, discricionário e precário, revogável sem direito a indenização em regra.",
+    "fundamentacao_incorretas": {
+      "A": "É ato, não contrato.",
+      "C": "Em regra, não exige licitação.",
+      "D": "É diferente da concessão.",
+      "E": "Não confere estabilidade."
+    }
+  },
+  {
+    "id": 93,
+    "topico": "Serviços Públicos",
+    "enunciado": "Sobre a encampação na concessão de serviço público, assinale a alternativa correta.",
+    "alternativas": {
+      "A": "É a extinção por inadimplência do concessionário.",
+      "B": "É a retomada do serviço pelo poder concedente durante o prazo da concessão, por motivo de interesse público, mediante lei autorizativa específica e após prévio pagamento de indenização.",
+      "C": "É a extinção por falência da concessionária.",
+      "D": "É a rescisão judicial por inadimplência da Administração.",
+      "E": "É a anulação por ilegalidade na licitação."
+    },
+    "resposta": "B",
+    "fundamentacao_correta": "A encampação exige interesse público, lei autorizativa específica e pagamento prévio de indenização.",
+    "fundamentacao_incorretas": {
+      "A": "Inadimplência gera caducidade.",
+      "C": "Falência é outra hipótese.",
+      "D": "Inadimplência da Administração gera rescisão.",
+      "E": "Ilegalidade gera anulação."
+    }
+  },
+  {
+    "id": 94,
+    "topico": "Serviços Públicos",
+    "enunciado": "Sobre a interrupção do serviço público por inadimplemento do usuário, assinale a alternativa correta.",
+    "alternativas": {
+      "A": "É sempre descontinuidade ilegal.",
+      "B": "Não se caracteriza como descontinuidade a interrupção após prévio aviso, por inadimplemento do usuário, considerado o interesse da coletividade.",
+      "C": "Depende sempre de autorização judicial.",
+      "D": "É vedada em qualquer hipótese.",
+      "E": "Só pode ocorrer em serviço não essencial."
+    },
+    "resposta": "B",
+    "fundamentacao_correta": "A Lei 8.987/1995 admite a interrupção após aviso, por inadimplemento do usuário, sem caracterizar descontinuidade.",
+    "fundamentacao_incorretas": {
+      "A": "Não é descontinuidade.",
+      "C": "Não depende de autorização judicial.",
+      "D": "É admitida.",
+      "E": "Pode ocorrer em serviços essenciais."
+    }
+  },
+  {
+    "id": 95,
+    "topico": "Licitações e Contratos",
+    "enunciado": "São modalidades de licitação previstas na Lei 8.666/1993:",
+    "alternativas": {
+      "A": "Concorrência, tomada de preços, convite, concurso e leilão.",
+      "B": "Concorrência, pregão, leilão e consulta.",
+      "C": "Convite, pregão, concurso e autorização.",
+      "D": "Tomada de preços, leilão, dispensa e inexigibilidade.",
+      "E": "Concorrência, pregão, convite e credenciamento."
+    },
+    "resposta": "A",
+    "fundamentacao_correta": "A Lei 8.666/1993 enumera concorrência, tomada de preços, convite, concurso e leilão.",
+    "fundamentacao_incorretas": {
+      "B": "Pregão é de outra lei.",
+      "C": "Pregão é de outra lei.",
+      "D": "Dispensa e inexigibilidade não são modalidades.",
+      "E": "Pregão é de outra lei."
+    }
+  },
+  {
+    "id": 96,
+    "topico": "Licitações e Contratos",
+    "enunciado": "Sobre a dispensa e a inexigibilidade de licitação, assinale a alternativa correta.",
+    "alternativas": {
+      "A": "A dispensa decorre sempre de inviabilidade de competição.",
+      "B": "A inexigibilidade ocorre quando há inviabilidade de competição, em rol exemplificativo, enquanto a dispensa está em rol taxativo na lei.",
+      "C": "Ambas são taxativas.",
+      "D": "A inexigibilidade é taxativa e a dispensa é exemplificativa.",
+      "E": "Não há diferença entre os institutos."
+    },
+    "resposta": "B",
+    "fundamentacao_correta": "A inexigibilidade tem rol exemplificativo (inviabilidade de competição); a dispensa tem rol taxativo.",
+    "fundamentacao_incorretas": {
+      "A": "A dispensa não decorre de inviabilidade.",
+      "C": "A inexigibilidade é exemplificativa.",
+      "D": "Inversão dos conceitos.",
+      "E": "Há diferença."
+    }
+  },
+  {
+    "id": 97,
+    "topico": "Contratos Administrativos",
+    "enunciado": "Sobre as cláusulas exorbitantes nos contratos administrativos, assinale a alternativa correta.",
+    "alternativas": {
+      "A": "São cláusulas comuns a todos os contratos privados.",
+      "B": "São prerrogativas de direito público, como alteração e extinção unilateral, fiscalização, aplicação de sanções e ocupação provisória.",
+      "C": "São vedadas pela Lei 14.133/2021.",
+      "D": "Só existem em contratos de concessão.",
+      "E": "Não podem ser aplicadas em contratos de serviços."
+    },
+    "resposta": "B",
+    "fundamentacao_correta": "As cláusulas exorbitantes decorrem da supremacia do interesse público e incluem alteração/extinção unilateral, fiscalização, sanções e ocupação.",
+    "fundamentacao_incorretas": {
+      "A": "Não são comuns em contratos privados.",
+      "C": "São previstas na Lei.",
+      "D": "Existem em todos os contratos administrativos.",
+      "E": "Aplicam-se a serviços."
+    }
+  },
+  {
+    "id": 98,
+    "topico": "Contratos Administrativos - Lei 14.133/2021",
+    "enunciado": "Sobre a duração dos contratos de serviços e fornecimentos contínuos na Lei 14.133/2021, assinale a alternativa correta.",
+    "alternativas": {
+      "A": "Prazo inicial de até 5 anos, prorrogável até o limite de 10 anos, observadas as condições legais.",
+      "B": "Prazo único de 12 meses, improrrogável.",
+      "C": "Prazo inicial de até 10 anos, prorrogável até 20 anos.",
+      "D": "Prazo indeterminado em qualquer caso.",
+      "E": "Prazo de até 2 anos, prorrogável uma vez."
+    },
+    "resposta": "A",
+    "fundamentacao_correta": "A NLLC admite contratos de serviços contínuos com prazo inicial de até 5 anos, prorrogáveis até 10 anos.",
+    "fundamentacao_incorretas": {
+      "B": "Prazo incorreto.",
+      "C": "Prazo incorreto.",
+      "D": "Prazo determinado.",
+      "E": "Prazo incorreto."
+    }
+  },
+  {
+    "id": 99,
+    "topico": "Contratos Administrativos - Lei 14.133/2021",
+    "enunciado": "Sobre a garantia contratual na Lei 14.133/2021, assinale a alternativa correta.",
+    "alternativas": {
+      "A": "A exigência de garantia é obrigatória em todos os contratos.",
+      "B": "A garantia é, em regra, de até 5% do valor inicial do contrato, podendo chegar a 10% em razão de complexidade técnica e riscos, e a até 30% em obras e serviços de engenharia de grande vulto na modalidade seguro-garantia.",
+      "C": "A garantia é sempre de 50% do contrato.",
+      "D": "A modalidade de garantia é sempre escolhida pela Administração.",
+      "E": "Não existe garantia contratual na NLLC."
+    },
+    "resposta": "B",
+    "fundamentacao_correta": "A NLLC fixa garantia em regra de até 5%, até 10% em casos de complexidade e riscos, e até 30% em obras de grande vulto com seguro-garantia.",
+    "fundamentacao_incorretas": {
+      "A": "É facultativa.",
+      "C": "Limite incorreto.",
+      "D": "O contratado escolhe.",
+      "E": "Existe."
+    }
+  },
+  {
+    "id": 100,
+    "topico": "Contratos Administrativos - Lei 14.133/2021",
+    "enunciado": "Sobre o pagamento antecipado na Lei 14.133/2021, assinale a alternativa correta.",
+    "alternativas": {
+      "A": "É sempre permitido, independentemente de justificativa.",
+      "B": "Em regra, não é permitido, salvo se propiciar sensível economia de recursos ou representar condição indispensável para a obtenção do bem ou prestação do serviço, com justificativa e previsão no edital ou instrumento de contratação direta.",
+      "C": "É vedado em qualquer hipótese.",
+      "D": "Depende apenas de autorização verbal do gestor.",
+      "E": "Só é admitido para obras de grande vulto."
+    },
+    "resposta": "B",
+    "fundamentacao_correta": "O pagamento antecipado é excepcional e depende de justificativa, previsão no edital/contrato e das hipóteses legais (economia ou indispensabilidade).",
+    "fundamentacao_incorretas": {
+      "A": "Exige justificativa.",
+      "C": "É admitido em hipóteses legais.",
+      "D": "Exige previsão formal.",
+      "E": "Aplica-se a outras hipóteses."
+    }
+  }
+]

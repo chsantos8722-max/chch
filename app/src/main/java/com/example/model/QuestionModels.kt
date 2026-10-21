@@ -19,7 +19,9 @@ data class PhaseSummary(
     val scorePercent: Int,
     val isApproved: Boolean,
     val durationSeconds: Long,
-    val nextPhaseId: String?
+    val nextPhaseId: String?,
+    val unlockedAdvancedPhases: Boolean = false,
+    val advancedPhasesCount: Int = 0
 )
 
 data class EditalProgressStats(

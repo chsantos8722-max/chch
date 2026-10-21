@@ -53,6 +53,7 @@ import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 import com.example.data.db.entity.DisciplineEntity
 import com.example.data.db.entity.PhaseEntity
+import com.example.model.MateriaAproveitamento
 import com.example.ui.theme.PoliceBlue
 import com.example.ui.theme.PoliceError
 import com.example.ui.theme.PoliceGold
@@ -70,6 +71,7 @@ import com.example.ui.theme.TextSecondary
 fun PhaseSelectionScreen(
     discipline: DisciplineEntity?,
     phases: List<PhaseEntity>,
+    materiaAproveitamento: MateriaAproveitamento? = null,
     onSelectPhase: (String) -> Unit,
     onBackClick: () -> Unit,
     modifier: Modifier = Modifier
@@ -131,7 +133,8 @@ fun PhaseSelectionScreen(
             item {
                 Rule70Banner(
                     disciplineTitle = discipline?.title,
-                    phases = phases
+                    phases = phases,
+                    materiaAproveitamento = materiaAproveitamento
                 )
             }
 
@@ -166,6 +169,7 @@ fun PhaseSelectionScreen(
             ) { phase ->
                 PhaseLevelCard(
                     phase = phase,
+                    isAdvancedPhase = phase.phaseNumber >= 4,
                     onStartClick = { onSelectPhase(phase.id) }
                 )
             }
@@ -180,15 +184,19 @@ fun PhaseSelectionScreen(
 @Composable
 private fun Rule70Banner(
     disciplineTitle: String? = null,
-    phases: List<PhaseEntity> = emptyList()
+    phases: List<PhaseEntity> = emptyList(),
+    materiaAproveitamento: MateriaAproveitamento? = null
 ) {
     val totalPhases = phases.size
     val masteredPhases = phases.count { it.completed || it.bestScorePercent >= 70 }
-    val masteryPercent = if (totalPhases > 0) {
+    val phaseMasteryPercent = if (totalPhases > 0) {
         ((masteredPhases.toDouble() / totalPhases.toDouble()) * 100).toInt()
     } else 0
-    val isApprovedMastery = masteryPercent >= 70
-    val progressFraction = (masteryPercent / 100f).coerceIn(0f, 1f)
+
+    // Porcentagem de acertos real e consolidada da matéria
+    val subjectScorePercent = materiaAproveitamento?.aproveitamentoGeral ?: phaseMasteryPercent
+    val isApprovedMastery = subjectScorePercent >= 70 || materiaAproveitamento?.atingeRegra70 == true
+    val progressFraction = (subjectScorePercent / 100f).coerceIn(0f, 1f)
 
     Card(
         modifier = Modifier
@@ -236,14 +244,18 @@ private fun Rule70Banner(
 
                     Column {
                         Text(
-                            text = "Regra dos 70% • Domínio",
+                            text = "Regra dos 70% • Aproveitamento",
                             style = MaterialTheme.typography.titleMedium.copy(
                                 fontWeight = FontWeight.Bold,
                                 color = if (isApprovedMastery) PoliceSuccess else PoliceGold
                             )
                         )
                         Text(
-                            text = if (isApprovedMastery) "Meta de domínio atingida nesta matéria!" else "Acerte 70%+ em cada fase para avançar",
+                            text = if (isApprovedMastery) {
+                                "Meta de 70% superada! Fases Avançadas liberadas."
+                            } else {
+                                "Necessário ≥ 70% de acertos para liberar Fases Avançadas."
+                            },
                             style = MaterialTheme.typography.bodySmall.copy(
                                 color = TextSecondary,
                                 fontSize = 11.sp
@@ -260,14 +272,27 @@ private fun Rule70Banner(
                         if (isApprovedMastery) PoliceSuccess.copy(alpha = 0.4f) else PoliceGold.copy(alpha = 0.4f)
                     )
                 ) {
-                    Text(
-                        text = "$masteryPercent% Domínio",
-                        style = MaterialTheme.typography.labelMedium.copy(
-                            fontWeight = FontWeight.ExtraBold,
-                            color = if (isApprovedMastery) PoliceSuccess else PoliceGold
-                        ),
+                    Column(
+                        horizontalAlignment = Alignment.CenterHorizontally,
                         modifier = Modifier.padding(horizontal = 8.dp, vertical = 4.dp)
-                    )
+                    ) {
+                        Text(
+                            text = "$subjectScorePercent% Acertos",
+                            style = MaterialTheme.typography.labelMedium.copy(
+                                fontWeight = FontWeight.ExtraBold,
+                                color = if (isApprovedMastery) PoliceSuccess else PoliceGold
+                            )
+                        )
+                        if (materiaAproveitamento != null && materiaAproveitamento.totalAnsweredQuestions > 0) {
+                            Text(
+                                text = "${materiaAproveitamento.totalCorrectAnswers}/${materiaAproveitamento.totalAnsweredQuestions} questões",
+                                style = MaterialTheme.typography.labelSmall.copy(
+                                    fontSize = 9.sp,
+                                    color = TextMuted
+                                )
+                            )
+                        }
+                    }
                 }
             }
 
@@ -340,6 +365,7 @@ private fun Rule70Banner(
 @Composable
 fun PhaseLevelCard(
     phase: PhaseEntity,
+    isAdvancedPhase: Boolean = false,
     onStartClick: () -> Unit,
     modifier: Modifier = Modifier
 ) {
@@ -358,6 +384,7 @@ fun PhaseLevelCard(
             width = 1.dp,
             color = when {
                 isPassed -> PoliceSuccess.copy(alpha = 0.7f)
+                isUnlocked && isAdvancedPhase -> PoliceGold
                 isUnlocked -> PoliceGold.copy(alpha = 0.7f)
                 else -> TacticalBorder
             }
@@ -376,19 +403,43 @@ fun PhaseLevelCard(
                 horizontalArrangement = Arrangement.SpaceBetween,
                 verticalAlignment = Alignment.CenterVertically
             ) {
-                // Phase Badge
-                Surface(
-                    shape = RoundedCornerShape(8.dp),
-                    color = if (isUnlocked) PoliceBlue.copy(alpha = 0.2f) else Color(0xFF334155)
+                Row(
+                    verticalAlignment = Alignment.CenterVertically,
+                    horizontalArrangement = Arrangement.spacedBy(6.dp)
                 ) {
-                    Text(
-                        text = "FASE ${String.format("%02d", phase.phaseNumber)}",
-                        style = MaterialTheme.typography.labelSmall.copy(
-                            fontWeight = FontWeight.Bold,
-                            color = if (isUnlocked) PoliceBlue else TextMuted
-                        ),
-                        modifier = Modifier.padding(horizontal = 8.dp, vertical = 4.dp)
-                    )
+                    // Phase Badge
+                    Surface(
+                        shape = RoundedCornerShape(8.dp),
+                        color = if (isUnlocked) PoliceBlue.copy(alpha = 0.2f) else Color(0xFF334155)
+                    ) {
+                        Text(
+                            text = "FASE ${String.format("%02d", phase.phaseNumber)}",
+                            style = MaterialTheme.typography.labelSmall.copy(
+                                fontWeight = FontWeight.Bold,
+                                color = if (isUnlocked) PoliceBlue else TextMuted
+                            ),
+                            modifier = Modifier.padding(horizontal = 8.dp, vertical = 4.dp)
+                        )
+                    }
+
+                    // Advanced Phase Badge
+                    if (isAdvancedPhase) {
+                        Surface(
+                            shape = RoundedCornerShape(8.dp),
+                            color = if (isUnlocked) PoliceGold.copy(alpha = 0.25f) else Color(0xFF3B2515),
+                            border = BorderStroke(0.5.dp, if (isUnlocked) PoliceGold else Color(0xFF784518))
+                        ) {
+                            Text(
+                                text = "AVANÇADA",
+                                style = MaterialTheme.typography.labelSmall.copy(
+                                    fontWeight = FontWeight.ExtraBold,
+                                    fontSize = 9.sp,
+                                    color = if (isUnlocked) PoliceGold else Color(0xFFFFA726)
+                                ),
+                                modifier = Modifier.padding(horizontal = 6.dp, vertical = 4.dp)
+                            )
+                        }
+                    }
                 }
 
                 // Unlock/Lock Indicator Badge
@@ -489,7 +540,11 @@ fun PhaseLevelCard(
                 }
             } else {
                 Text(
-                    text = "🔒 Requer 70% ou mais de acerto na fase anterior para desbloqueio.",
+                    text = if (isAdvancedPhase) {
+                        "🔒 Fase Avançada Bloqueada: A Regra dos 70% exige no mínimo 70% de acertos para liberar o acesso ao estudo avançado."
+                    } else {
+                        "🔒 Requer 70% ou mais de acerto na fase anterior para desbloqueio."
+                    },
                     style = MaterialTheme.typography.labelSmall.copy(
                         color = PoliceError,
                         fontWeight = FontWeight.Medium

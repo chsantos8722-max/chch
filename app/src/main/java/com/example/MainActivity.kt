@@ -31,6 +31,8 @@ import com.example.ui.theme.FasePolicialTheme
 import com.example.ui.theme.TacticalDarkBg
 import com.example.viewmodel.QuizViewModel
 import com.example.viewmodel.QuizViewModelFactory
+import com.example.viewmodel.SimuladoViewModel
+import com.example.viewmodel.SimuladoViewModelFactory
 
 class MainActivity : ComponentActivity() {
 
@@ -45,6 +47,9 @@ class MainActivity : ComponentActivity() {
         setContent {
             val viewModel: QuizViewModel = androidx.lifecycle.viewmodel.compose.viewModel(
                 factory = QuizViewModelFactory(repository, checkInManager)
+            )
+            val simuladoViewModel: SimuladoViewModel = androidx.lifecycle.viewmodel.compose.viewModel(
+                factory = SimuladoViewModelFactory(repository, checkInManager)
             )
             val uiState by viewModel.uiState.collectAsStateWithLifecycle()
 
@@ -104,6 +109,7 @@ class MainActivity : ComponentActivity() {
                                 PhaseSelectionScreen(
                                     discipline = uiState.selectedDiscipline,
                                     phases = uiState.phases,
+                                    materiaAproveitamento = uiState.selectedMateriaAproveitamento,
                                     onSelectPhase = { phaseId ->
                                         viewModel.startPhase(phaseId)
                                     },
@@ -114,27 +120,17 @@ class MainActivity : ComponentActivity() {
                             }
 
                             is Screen.Playing -> {
+                                androidx.compose.runtime.LaunchedEffect(targetScreen.disciplineId, targetScreen.phaseId) {
+                                    simuladoViewModel.startSimulado(targetScreen.disciplineId, targetScreen.phaseId)
+                                }
+
                                 QuizPlayScreen(
-                                    discipline = uiState.selectedDiscipline,
-                                    phase = uiState.selectedPhase,
-                                    question = uiState.currentQuestion,
-                                    currentIndex = uiState.currentQuestionIndex,
-                                    totalQuestions = uiState.currentQuestions.size,
-                                    selectedAlternative = uiState.selectedAlternative,
-                                    hasAnswered = uiState.hasAnswered,
-                                    correctCount = uiState.correctAnswersCount,
-                                    elapsedSeconds = uiState.elapsedSeconds,
-                                    onSelectAlternative = { letter ->
-                                        viewModel.selectAlternative(letter)
-                                    },
-                                    onNextQuestion = {
-                                        viewModel.nextQuestion()
-                                    },
+                                    viewModel = simuladoViewModel,
                                     onBackClick = {
                                         viewModel.backToPhaseSelection()
                                     },
-                                    onForceSubmit = {
-                                        viewModel.forceSubmitSimulado()
+                                    onPhaseFinished = { summary ->
+                                        viewModel.showPhaseResult(summary)
                                     }
                                 )
                             }

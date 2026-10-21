@@ -13,6 +13,7 @@ import com.example.data.seed.PenalQuestionsSeed
 import com.example.data.seed.PortugueseQuestionsSeed
 import com.example.data.seed.penal.QuestoesPenalFase1
 import com.example.data.seed.portugues.QuestoesPortugues
+import com.example.data.repository.SimuladoQuestionRepository
 import com.example.model.Alternative
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.flow.Flow
@@ -21,7 +22,7 @@ import kotlinx.coroutines.withContext
 class QuestionRepository(
     private val database: AppDatabase,
     private val context: android.content.Context? = null
-) {
+) : SimuladoQuestionRepository {
     private val categoryDao = database.categoryDao()
     private val disciplineDao = database.disciplineDao()
     private val phaseDao = database.phaseDao()
@@ -30,18 +31,18 @@ class QuestionRepository(
     private val userMistakeDao = database.userMistakeDao()
     private val cadernoDeErrosDao = database.cadernoDeErrosDao()
 
-    fun getAllDisciplines(): Flow<List<DisciplineEntity>> =
+    override fun getAllDisciplines(): Flow<List<DisciplineEntity>> =
         disciplineDao.getAllDisciplines()
 
-    fun getDiscipline(disciplineId: String): Flow<DisciplineEntity?> =
+    override fun getDiscipline(disciplineId: String): Flow<DisciplineEntity?> =
         disciplineDao.getDiscipline(disciplineId)
 
-    suspend fun getDisciplineSync(disciplineId: String): DisciplineEntity? =
+    override suspend fun getDisciplineSync(disciplineId: String): DisciplineEntity? =
         withContext(Dispatchers.IO) {
             disciplineDao.getDisciplineSync(disciplineId)
         }
 
-    fun getPhasesByDiscipline(disciplineId: String): Flow<List<PhaseEntity>> =
+    override fun getPhasesByDiscipline(disciplineId: String): Flow<List<PhaseEntity>> =
         phaseDao.getPhasesByDiscipline(disciplineId)
 
     fun getAllPhases(): Flow<List<PhaseEntity>> =
@@ -54,23 +55,39 @@ class QuestionRepository(
         phaseDao.resetAllPhasesAdmin()
     }
 
-    fun getPhase(phaseId: String): Flow<PhaseEntity?> =
+    override fun getPhase(phaseId: String): Flow<PhaseEntity?> =
         phaseDao.getPhase(phaseId)
 
-    suspend fun getPhaseSync(phaseId: String): PhaseEntity? =
+    override suspend fun getPhaseSync(phaseId: String): PhaseEntity? =
         withContext(Dispatchers.IO) {
             phaseDao.getPhaseSync(phaseId)
         }
 
-    fun getQuestionsByPhase(phaseId: String): Flow<List<QuestionEntity>> =
+    override fun getQuestionsByPhase(phaseId: String): Flow<List<QuestionEntity>> =
         questionDao.getQuestionsByPhase(phaseId)
 
-    suspend fun getQuestionsByPhaseSync(phaseId: String): List<QuestionEntity> =
+    override suspend fun getQuestionsByPhaseSync(phaseId: String): List<QuestionEntity> =
         withContext(Dispatchers.IO) {
             questionDao.getQuestionsByPhaseSync(phaseId)
         }
 
-    fun getWrongQuestions(): Flow<List<QuestionEntity>> =
+    override fun getQuestionsByDiscipline(disciplineId: String): Flow<List<QuestionEntity>> =
+        questionDao.getQuestionsByDiscipline(disciplineId)
+
+    override suspend fun getQuestionsByDisciplineSync(disciplineId: String): List<QuestionEntity> =
+        withContext(Dispatchers.IO) {
+            questionDao.getQuestionsByDisciplineSync(disciplineId)
+        }
+
+    override suspend fun getRandomQuestionsForDiscipline(disciplineId: String, limit: Int): List<QuestionEntity> =
+        withContext(Dispatchers.IO) {
+            questionDao.getRandomQuestionsByDiscipline(disciplineId, limit)
+        }
+
+    override fun getWrongQuestionsByDiscipline(disciplineId: String): Flow<List<QuestionEntity>> =
+        questionDao.getWrongQuestionsByDiscipline(disciplineId)
+
+    override fun getWrongQuestions(): Flow<List<QuestionEntity>> =
         questionDao.getWrongQuestions()
 
     fun getWrongQuestionsCount(): Flow<Int> =
@@ -82,7 +99,7 @@ class QuestionRepository(
     fun getUnresolvedMistakes(): Flow<List<UserMistakeEntity>> =
         userMistakeDao.getUnresolvedMistakes()
 
-    fun getCadernoDeErros(): Flow<List<CadernoDeErros>> =
+    override fun getCadernoDeErros(): Flow<List<CadernoDeErros>> =
         cadernoDeErrosDao.getUnresolvedMistakes()
 
     fun getAllCadernoDeErros(): Flow<List<CadernoDeErros>> =
@@ -91,13 +108,43 @@ class QuestionRepository(
     fun getCadernoDeErrosCount(): Flow<Int> =
         cadernoDeErrosDao.getUnresolvedCount()
 
-    suspend fun recordWrongAnswer(
+    override suspend fun getQuestionById(questionId: String): QuestionEntity? =
+        withContext(Dispatchers.IO) {
+            questionDao.getQuestionById(questionId)
+        }
+
+    override suspend fun insertQuestions(questions: List<QuestionEntity>): Unit =
+        withContext(Dispatchers.IO) {
+            questionDao.insertQuestions(questions)
+        }
+
+    override suspend fun recordAnswer(
         questionId: String,
-        chosenLetter: String = "",
-        correctLetter: String = "",
-        disciplineId: String = "",
-        phaseId: String = ""
-    ) = withContext(Dispatchers.IO) {
+        chosenLetter: String,
+        isCorrect: Boolean,
+        disciplineId: String,
+        phaseId: String
+    ): Unit = withContext(Dispatchers.IO) {
+        if (isCorrect) {
+            recordCorrectAnswer(questionId)
+        } else {
+            recordWrongAnswer(
+                questionId = questionId,
+                chosenLetter = chosenLetter,
+                correctLetter = "",
+                disciplineId = disciplineId,
+                phaseId = phaseId
+            )
+        }
+    }
+
+    override suspend fun recordWrongAnswer(
+        questionId: String,
+        chosenLetter: String,
+        correctLetter: String,
+        disciplineId: String,
+        phaseId: String
+    ): Unit = withContext(Dispatchers.IO) {
         questionDao.recordWrongAnswer(questionId)
         val question = questionDao.getQuestionById(questionId)
 
@@ -151,17 +198,17 @@ class QuestionRepository(
         )
     }
 
-    suspend fun removeWrongAnswer(questionId: String) = withContext(Dispatchers.IO) {
+    override suspend fun removeWrongAnswer(questionId: String): Unit = withContext(Dispatchers.IO) {
         questionDao.removeWrongAnswer(questionId)
         cadernoDeErrosDao.markMistakeResolved(questionId)
         userMistakeDao.markMistakeResolved(questionId)
     }
 
-    suspend fun recordCorrectAnswer(questionId: String) = withContext(Dispatchers.IO) {
+    override suspend fun recordCorrectAnswer(questionId: String): Unit = withContext(Dispatchers.IO) {
         questionDao.recordCorrectAnswer(questionId)
     }
 
-    suspend fun savePhaseResult(
+    override suspend fun savePhaseResult(
         disciplineId: String,
         phaseId: String,
         scorePercent: Int,
@@ -191,7 +238,7 @@ class QuestionRepository(
             completed = isApproved
         )
 
-        // 3. 70% Rule progression: unlock the next phase in this discipline if approved
+        // 3. 70% Rule progression: unlock the next phase and advanced phases in this discipline if approved
         var nextPhaseId: String? = null
         if (isApproved) {
             val phases = phaseDao.getPhasesByDisciplineSync(disciplineId)
@@ -202,19 +249,49 @@ class QuestionRepository(
                     phaseDao.updatePhaseUnlock(nextPhase.id, true)
                     nextPhaseId = nextPhase.id
                 }
+
+                // Regra dos 70% para liberação de Fases Avançadas do Estudo (Fase 4 e Fase 5):
+                // Ao aprovar na fase de consolidação (Fase 3) com >= 70% ou qualquer fase superior,
+                // desbloqueia o acesso às Fases Avançadas desta matéria no edital
+                if (currentPhase.phaseNumber >= 3) {
+                    val advancedPhases = phases.filter { it.phaseNumber >= 4 && !it.isUnlocked }
+                    if (advancedPhases.isNotEmpty()) {
+                        phaseDao.updatePhasesUnlock(advancedPhases.map { it.id }, true)
+                    }
+                }
             }
         }
 
         Pair(isApproved, nextPhaseId)
     }
 
-    suspend fun deleteCadernoErro(item: CadernoDeErros) = withContext(Dispatchers.IO) {
+    override suspend fun updatePhaseUnlock(phaseId: String, isUnlocked: Boolean): Unit =
+        withContext(Dispatchers.IO) {
+            phaseDao.updatePhaseUnlock(phaseId, isUnlocked)
+        }
+
+    override suspend fun updatePhasesUnlock(phaseIds: List<String>, isUnlocked: Boolean): Unit =
+        withContext(Dispatchers.IO) {
+            if (phaseIds.isNotEmpty()) {
+                phaseDao.updatePhasesUnlock(phaseIds, isUnlocked)
+            }
+        }
+
+    override fun getProgressRecordsByDiscipline(disciplineId: String): Flow<List<ProgressRecordEntity>> =
+        progressRecordDao.getRecordsByDiscipline(disciplineId)
+
+    override suspend fun getProgressRecordsByDisciplineSync(disciplineId: String): List<ProgressRecordEntity> =
+        withContext(Dispatchers.IO) {
+            progressRecordDao.getRecordsByDisciplineSync(disciplineId)
+        }
+
+    override suspend fun deleteCadernoErro(item: CadernoDeErros): Unit = withContext(Dispatchers.IO) {
         cadernoDeErrosDao.deleteCadernoErro(item)
         questionDao.clearErrorNotebookFlag(item.questionId)
         userMistakeDao.markMistakeResolved(item.questionId)
     }
 
-    suspend fun clearAllCadernoDeErros() = withContext(Dispatchers.IO) {
+    override suspend fun clearAllCadernoDeErros(): Unit = withContext(Dispatchers.IO) {
         cadernoDeErrosDao.clearAll()
         questionDao.clearAllErrorNotebookFlags()
         userMistakeDao.markAllResolved()
@@ -564,56 +641,8 @@ class QuestionRepository(
             )
         )
 
-        // 4. Direito Administrativo Phases
-        phases.add(
-            PhaseEntity(
-                id = "adm_fase_1",
-                disciplineId = "direito_administrativo",
-                phaseNumber = 1,
-                title = "Fase 01: Poderes e Responsabilidade do Estado",
-                subtitle = "3 Questões Essenciais",
-                focusDescription = "Poder de Polícia, Responsabilidade Objetiva e Improbidade (Lei 14.230)",
-                requiredScorePercent = 70,
-                isUnlocked = true
-            )
-        )
-        phases.add(
-            PhaseEntity(
-                id = "adm_fase_2",
-                disciplineId = "direito_administrativo",
-                phaseNumber = 2,
-                title = "Fase 02: Atos Administrativos e Licitações",
-                subtitle = "Desbloqueio com 70% de acerto",
-                focusDescription = "Atributos dos Atos, Anulação vs Revogação e Lei 14.133",
-                requiredScorePercent = 70,
-                isUnlocked = false
-            )
-        )
-
-        questions.add(
-            QuestionEntity(
-                questionId = "adm_q1",
-                phaseId = "adm_fase_1",
-                disciplineId = "direito_administrativo",
-                statement = "Viaduto público mantido pelo Estado colapsa em virtude de falha estrutural e atinge três veículos particulares. De acordo com a teoria da responsabilidade civil objetiva adotada no Art. 37, § 6º da Constituição Federal:",
-                alternatives = listOf(
-                    Alternative("A", "As vítimas devem comprovar dolo ou culpa do engenheiro para obter indenização do Estado."),
-                    Alternative("B", "O Estado responde objetivamente pelos danos, bastando a demonstração da conduta/omissão estatal, do dano e do nexo causal."),
-                    Alternative("C", "A responsabilidade civil do Estado é sempre subjetiva nos danos patrimoniais decorrentes de obras públicas."),
-                    Alternative("D", "O Estado goza de imunidade tributária e indenizatória total em caso de acidentes rodoviários."),
-                    Alternative("E", "A indenização somente é devida se houver prévia autorização em lei orçamentária especial.")
-                ),
-                correctLetter = "B",
-                legalBasis = "Art. 37, § 6º da CF: 'As pessoas jurídicas de direito público e as de direito privado prestadoras de serviços públicos responderão pelos danos que seus agentes, nessa qualidade, causarem a terceiros, assegurado o direito de regresso contra o responsável nos casos de dolo ou culpa'. A responsabilidade é regida pela teoria do risco administrativo (objetiva).",
-                legalArticleOrPrecedent = "Art. 37, § 6º da CF/88 e doutrina administrativa consolidada.",
-                wrongAlternativesReasons = mapOf(
-                    "A" to "A demonstração de culpa individual é exigida somente na ação regressiva do Estado contra o agente público, não na relação do particular com o Estado.",
-                    "C" to "A teoria adotada pela Carta Magna de 1988 é a responsabilidade civil objetiva.",
-                    "D" to "Não existe imunidade contra dever de reparação de danos causados a terceiros.",
-                    "E" to "O direito de indenização decorre de preceito constitucional autoaplicável."
-                )
-            )
-        )
+        // 4. Direito Administrativo (Carregado dinamicamente via assets/direito_administrativo)
+        // 650 questões divididas em 33 fases progressivas com fundamentação jurídica oficial
 
         // 5. Legislação Extravagante Phases
         phases.add(
@@ -780,6 +809,11 @@ class QuestionRepository(
             questionDao.removeWrongAnswer("direito_processual_penal_q1")
             userMistakeDao.markMistakeResolved("direito_constitucional_q1")
             userMistakeDao.markMistakeResolved("direito_processual_penal_q1")
+
+            // Clean up old adm placeholder IDs to let the 650 real questions load
+            questionDao.deleteQuestionById("adm_q1")
+            phaseDao.deletePhaseById("adm_fase_1")
+            phaseDao.deletePhaseById("adm_fase_2")
 
         } catch (e: Exception) {
             android.util.Log.e("QuestionRepository", "Error in ensureCadernoDeErrosInitialData", e)

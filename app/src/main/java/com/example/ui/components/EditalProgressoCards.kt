@@ -82,7 +82,8 @@ fun PatenteCard(
     patenteInfo: PatenteProgressoInfo,
     isDarkMode: Boolean,
     modifier: Modifier = Modifier,
-    onClose: (() -> Unit)? = null
+    onClose: (() -> Unit)? = null,
+    onOpenQuadroMedalhas: (() -> Unit)? = null
 ) {
     var showHierarchyModal by remember { mutableStateOf(false) }
 
@@ -109,7 +110,7 @@ fun PatenteCard(
                 .padding(18.dp),
             verticalArrangement = Arrangement.spacedBy(14.dp)
         ) {
-            // Header: Título + Badge / Insígnia Textual
+            // Header: Título + Badge / Insígnia Textual + Platina Militar Oficial
             Row(
                 modifier = Modifier.fillMaxWidth(),
                 verticalAlignment = Alignment.CenterVertically,
@@ -117,23 +118,16 @@ fun PatenteCard(
             ) {
                 Row(
                     verticalAlignment = Alignment.CenterVertically,
-                    horizontalArrangement = Arrangement.spacedBy(10.dp)
+                    horizontalArrangement = Arrangement.spacedBy(12.dp)
                 ) {
-                    Surface(
-                        modifier = Modifier.size(42.dp),
-                        shape = RoundedCornerShape(12.dp),
-                        color = PoliceGold.copy(alpha = 0.18f),
-                        border = BorderStroke(1.dp, PoliceGold.copy(alpha = 0.4f))
-                    ) {
-                        Box(contentAlignment = Alignment.Center) {
-                            Icon(
-                                imageVector = Icons.Default.MilitaryTech,
-                                contentDescription = "Insígnia Militar",
-                                tint = PoliceGold,
-                                modifier = Modifier.size(24.dp)
-                            )
-                        }
-                    }
+                    InsigniaMilitarPlatina(
+                        patente = patenteInfo.patenteAtual,
+                        isConquistada = true,
+                        isAtual = true,
+                        modifier = Modifier
+                            .width(36.dp)
+                            .height(52.dp)
+                    )
 
                     Column {
                         Text(
@@ -144,10 +138,12 @@ fun PatenteCard(
                             )
                         )
                         Text(
-                            text = "Nível Atual de Estudos",
+                            text = patenteInfo.patenteAtual.descricaoDivisa,
                             style = MaterialTheme.typography.bodySmall.copy(
-                                color = MaterialTheme.colorScheme.onSurfaceVariant
-                            )
+                                color = MaterialTheme.colorScheme.onSurfaceVariant,
+                                fontSize = 11.sp
+                            ),
+                            maxLines = 2
                         )
                     }
                 }
@@ -414,6 +410,40 @@ fun PatenteCard(
                                 fontWeight = FontWeight.Medium
                             ),
                             modifier = Modifier.testTag("patente_criterio_text")
+                        )
+                    }
+                }
+            }
+
+            // Botão Direto para o Quadro de Medalhas do Exército
+            if (onOpenQuadroMedalhas != null) {
+                OutlinedButton(
+                    onClick = onOpenQuadroMedalhas,
+                    modifier = Modifier
+                        .fillMaxWidth()
+                        .testTag("patente_abrir_quadro_button"),
+                    shape = RoundedCornerShape(12.dp),
+                    colors = ButtonDefaults.outlinedButtonColors(
+                        contentColor = PoliceGold
+                    ),
+                    border = BorderStroke(1.dp, PoliceGold.copy(alpha = 0.6f))
+                ) {
+                    Row(
+                        verticalAlignment = Alignment.CenterVertically,
+                        horizontalArrangement = Arrangement.spacedBy(8.dp)
+                    ) {
+                        Icon(
+                            imageVector = Icons.Default.MilitaryTech,
+                            contentDescription = null,
+                            tint = PoliceGold,
+                            modifier = Modifier.size(20.dp)
+                        )
+                        Text(
+                            text = "Abrir Quadro de Medalhas & Divisas",
+                            style = MaterialTheme.typography.titleSmall.copy(
+                                fontWeight = FontWeight.Bold,
+                                color = if (isDarkMode) PoliceGoldLight else PoliceGold
+                            )
                         )
                     }
                 }
