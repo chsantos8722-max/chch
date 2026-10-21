@@ -29,6 +29,9 @@ import androidx.compose.foundation.shape.CircleShape
 import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.automirrored.filled.ArrowForward
+import androidx.compose.material.icons.automirrored.filled.MenuBook
+import androidx.compose.material.icons.automirrored.filled.ReceiptLong
+import androidx.compose.material.icons.automirrored.filled.TrendingUp
 import androidx.compose.material.icons.filled.AccountBalance
 import androidx.compose.material.icons.filled.Analytics
 import androidx.compose.material.icons.filled.AutoStories
@@ -41,20 +44,14 @@ import androidx.compose.material.icons.filled.DarkMode
 import androidx.compose.material.icons.filled.Gavel
 import androidx.compose.material.icons.filled.LightMode
 import androidx.compose.material.icons.filled.LockOpen
-import androidx.compose.material.icons.filled.MenuBook
 import androidx.compose.material.icons.filled.MilitaryTech
 import androidx.compose.material.icons.filled.Psychology
 import androidx.compose.material.icons.filled.Public
-import androidx.compose.material.icons.filled.ReceiptLong
 import androidx.compose.material.icons.filled.Security
 import androidx.compose.material.icons.filled.Shield
 import androidx.compose.material.icons.filled.Home
 import androidx.compose.material.icons.filled.Menu
-import androidx.compose.material.icons.filled.MenuBook
-import androidx.compose.material.icons.filled.TrendingUp
 import androidx.compose.foundation.layout.fillMaxHeight
-import androidx.compose.material.icons.automirrored.filled.MenuBook
-import androidx.compose.material.icons.automirrored.filled.TrendingUp
 import androidx.compose.material.icons.filled.RestartAlt
 import androidx.compose.material.icons.filled.Warning
 import androidx.compose.material.icons.filled.WbSunny
@@ -96,12 +93,14 @@ import androidx.compose.ui.platform.testTag
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
+import androidx.compose.material.icons.filled.LocalFireDepartment
 import com.example.data.db.entity.DisciplineEntity
 import com.example.data.db.entity.PhaseEntity
 import com.example.model.EditalProgressStats
 import com.example.model.EditalProgressoCompleto
 import com.example.model.PatenteProgressoCalculator
 import com.example.model.Regra70Calculator
+import com.example.model.Regra70DominioStats
 import com.example.ui.components.DailyCheckInCard
 import com.example.ui.components.DominioRegra70Card
 import com.example.ui.components.FasesAbertasCard
@@ -136,13 +135,15 @@ fun HomeScreen(
     onToggleStudyTimer: () -> Unit = {},
     onComplete15MinutesStudy: () -> Unit = {},
     onPerformCheckIn: () -> Unit = {},
-    onDismissCheckInMessage: () -> Unit = {}
+    onDismissCheckInMessage: () -> Unit = {},
+    onDismissTodayCheckIn: () -> Unit = {}
 ) {
     var showThemeSelector by rememberSaveable { mutableStateOf(false) }
     var showPatenteCard by rememberSaveable { mutableStateOf(false) }
     var showFasesVencidasDialog by rememberSaveable { mutableStateOf(false) }
     var showFasesAbertasDialog by rememberSaveable { mutableStateOf(false) }
     var showRegra70Dialog by rememberSaveable { mutableStateOf(false) }
+    var showCheckInDialog by rememberSaveable { mutableStateOf(false) }
     var showAdminResetDialog by rememberSaveable { mutableStateOf(false) }
     val drawerState = rememberDrawerState(initialValue = DrawerValue.Closed)
     val scope = rememberCoroutineScope()
@@ -345,14 +346,16 @@ fun HomeScreen(
                     icon = { Icon(Icons.Default.LocalFireDepartment, contentDescription = null, tint = Color(0xFFF97316)) },
                     label = { Text("Check-in Diário", fontWeight = FontWeight.Bold) },
                     badge = {
+                        val badgeColor = if (checkInState.isCheckedInToday) PoliceSuccess else Color(0xFFF97316)
+                        val badgeText = if (checkInState.isCheckedInToday) "🔥 Feito (+XP)" else "🔥 ${checkInState.consecutiveDays}d"
                         Surface(
                             shape = RoundedCornerShape(4.dp),
-                            color = Color(0xFFF97316).copy(alpha = 0.2f)
+                            color = badgeColor.copy(alpha = 0.2f)
                         ) {
                             Text(
-                                text = "🔥 ${checkInState.consecutiveDays}d • +${checkInState.totalPatenteXp} XP",
+                                text = badgeText,
                                 style = MaterialTheme.typography.labelSmall.copy(
-                                    color = Color(0xFFF97316),
+                                    color = badgeColor,
                                     fontWeight = FontWeight.Bold,
                                     fontSize = 10.sp
                                 ),
@@ -363,6 +366,7 @@ fun HomeScreen(
                     selected = false,
                     onClick = {
                         scope.launch { drawerState.close() }
+                        showCheckInDialog = true
                     },
                     modifier = Modifier
                         .padding(horizontal = 12.dp, vertical = 4.dp)
@@ -595,16 +599,21 @@ fun HomeScreen(
                         )
                     }
                 }
-            // Sistema de Check-in Diário na Tela Principal (Recompensa de XP para a Patente)
-            item {
-                DailyCheckInCard(
-                    state = checkInState,
-                    isDarkMode = isDarkMode,
-                    onToggleTimer = onToggleStudyTimer,
-                    onComplete15Minutes = onComplete15MinutesStudy,
-                    onPerformCheckIn = onPerformCheckIn,
-                    modifier = Modifier.padding(bottom = 6.dp)
-                )
+            }
+
+            // Sistema de Check-in Diário na Tela Principal (Aparece na primeira vez do dia e depois some)
+            if (checkInState.isFirstOpenOfTheDay) {
+                item {
+                    DailyCheckInCard(
+                        state = checkInState,
+                        isDarkMode = isDarkMode,
+                        onToggleTimer = onToggleStudyTimer,
+                        onComplete15Minutes = onComplete15MinutesStudy,
+                        onPerformCheckIn = onPerformCheckIn,
+                        onClose = { onDismissTodayCheckIn() },
+                        modifier = Modifier.padding(bottom = 6.dp)
+                    )
+                }
             }
 
         // Section Title
@@ -910,6 +919,102 @@ fun HomeScreen(
             }
         )
     }
+
+    // Diálogo: Check-in Diário aberto via Menu Lateral
+    if (showCheckInDialog) {
+        Dialog(
+            onDismissRequest = { showCheckInDialog = false },
+            properties = DialogProperties(usePlatformDefaultWidth = false)
+        ) {
+            Surface(
+                modifier = Modifier
+                    .fillMaxWidth(0.95f)
+                    .fillMaxHeight(0.88f),
+                shape = RoundedCornerShape(20.dp),
+                color = MaterialTheme.colorScheme.surface,
+                border = BorderStroke(1.dp, Color(0xFFF97316).copy(alpha = 0.5f))
+            ) {
+                Column(modifier = Modifier.fillMaxSize()) {
+                    Row(
+                        modifier = Modifier
+                            .fillMaxWidth()
+                            .padding(horizontal = 18.dp, vertical = 12.dp),
+                        horizontalArrangement = Arrangement.SpaceBetween,
+                        verticalAlignment = Alignment.CenterVertically
+                    ) {
+                        Row(
+                            verticalAlignment = Alignment.CenterVertically,
+                            horizontalArrangement = Arrangement.spacedBy(8.dp)
+                        ) {
+                            Icon(
+                                imageVector = Icons.Default.LocalFireDepartment,
+                                contentDescription = null,
+                                tint = Color(0xFFF97316),
+                                modifier = Modifier.size(24.dp)
+                            )
+                            Text(
+                                text = "Check-in Diário Tático",
+                                style = MaterialTheme.typography.titleMedium.copy(fontWeight = FontWeight.Bold)
+                            )
+                        }
+                        IconButton(onClick = { showCheckInDialog = false }) {
+                            Icon(Icons.Default.Close, contentDescription = "Fechar")
+                        }
+                    }
+                    HorizontalDivider(color = MaterialTheme.colorScheme.outline.copy(alpha = 0.2f))
+                    LazyColumn(
+                        modifier = Modifier
+                            .weight(1f)
+                            .padding(16.dp),
+                        verticalArrangement = Arrangement.spacedBy(12.dp)
+                    ) {
+                        item {
+                            DailyCheckInCard(
+                                state = checkInState,
+                                isDarkMode = isDarkMode,
+                                onToggleTimer = onToggleStudyTimer,
+                                onComplete15Minutes = onComplete15MinutesStudy,
+                                onPerformCheckIn = onPerformCheckIn,
+                                onClose = { showCheckInDialog = false }
+                            )
+                        }
+                    }
+                }
+            }
+        }
+    }
+
+    // Feedback de Check-in (Mensagem de sucesso ou instrução)
+    if (checkInMessage != null) {
+        AlertDialog(
+            onDismissRequest = onDismissCheckInMessage,
+            icon = {
+                Icon(
+                    imageVector = Icons.Default.CheckCircle,
+                    contentDescription = null,
+                    tint = PoliceSuccess,
+                    modifier = Modifier.size(32.dp)
+                )
+            },
+            title = {
+                Text(
+                    text = "Status do Check-in",
+                    style = MaterialTheme.typography.titleMedium.copy(fontWeight = FontWeight.Bold)
+                )
+            },
+            text = {
+                Text(checkInMessage)
+            },
+            confirmButton = {
+                Button(
+                    onClick = onDismissCheckInMessage,
+                    colors = ButtonDefaults.buttonColors(containerColor = PoliceGold)
+                ) {
+                    Text("OK", color = Color.Black, fontWeight = FontWeight.Bold)
+                }
+            }
+        )
+    }
 }
 
 @Composable
@@ -1063,7 +1168,7 @@ private fun HeaderCard(
                             horizontalArrangement = Arrangement.spacedBy(5.dp)
                         ) {
                             Icon(
-                                imageVector = Icons.Default.MenuBook,
+                                imageVector = Icons.AutoMirrored.Filled.MenuBook,
                                 contentDescription = "Abrir Vade Mecum",
                                 tint = PoliceGold,
                                 modifier = Modifier.size(15.dp)
@@ -1368,7 +1473,7 @@ fun EditalProgressBarCard(
                     ) {
                         Box(contentAlignment = Alignment.Center) {
                             Icon(
-                                imageVector = Icons.Default.TrendingUp,
+                                imageVector = Icons.AutoMirrored.Filled.TrendingUp,
                                 contentDescription = "Progresso Geral",
                                 tint = PoliceGold,
                                 modifier = Modifier.size(20.dp)
@@ -1703,7 +1808,7 @@ fun VadeMecumHomeCard(
                 ) {
                     Box(contentAlignment = Alignment.Center) {
                         Icon(
-                            imageVector = Icons.Default.MenuBook,
+                            imageVector = Icons.AutoMirrored.Filled.MenuBook,
                             contentDescription = "Vade Mecum Oficial",
                             tint = PoliceGold,
                             modifier = Modifier.size(24.dp)
@@ -1978,12 +2083,12 @@ private fun getDisciplineIcon(iconName: String): ImageVector {
         "shield" -> Icons.Default.Shield
         "account_balance" -> Icons.Default.AccountBalance
         "business_center" -> Icons.Default.BusinessCenter
-        "menu_book" -> Icons.Default.MenuBook
+        "menu_book" -> Icons.AutoMirrored.Filled.MenuBook
         "auto_stories" -> Icons.Default.AutoStories
         "computer" -> Icons.Default.Computer
         "psychology" -> Icons.Default.Psychology
         "analytics" -> Icons.Default.Analytics
-        "receipt_long" -> Icons.Default.ReceiptLong
+        "receipt_long" -> Icons.AutoMirrored.Filled.ReceiptLong
         "public" -> Icons.Default.Public
         else -> Icons.Default.Security
     }

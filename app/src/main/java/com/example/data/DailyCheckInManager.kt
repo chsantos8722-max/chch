@@ -28,6 +28,7 @@ class DailyCheckInManager(context: Context) {
 
         val lastCheckIn = prefs.getString(KEY_LAST_CHECK_IN_DATE, null)
         val lastStudyDate = prefs.getString(KEY_LAST_STUDY_DATE, null)
+        val lastDismissedDate = prefs.getString(KEY_LAST_DISMISSED_DATE, null)
         var streak = prefs.getInt(KEY_CONSECUTIVE_DAYS, 0)
         var todaySeconds = if (lastStudyDate == today) prefs.getInt(KEY_TODAY_STUDY_SECONDS, 0) else 0
         val totalXp = prefs.getInt(KEY_TOTAL_PATENTE_XP, 0)
@@ -48,6 +49,7 @@ class DailyCheckInManager(context: Context) {
             isCheckedInToday = isCheckedInToday,
             totalPatenteXp = totalXp,
             lastCheckInDate = lastCheckIn,
+            lastDismissedDate = lastDismissedDate,
             isTimerRunning = false,
             weekDays = weekDays
         )
@@ -56,7 +58,9 @@ class DailyCheckInManager(context: Context) {
     fun addStudySeconds(seconds: Int) {
         val current = _checkInState.value
         val today = DailyCheckInHelper.getTodayDateString()
-        val newSeconds = (current.todayStudySeconds + seconds).coerceAtLeast(0)
+        val lastStudyDate = prefs.getString(KEY_LAST_STUDY_DATE, null)
+        val baseSeconds = if (lastStudyDate == today) current.todayStudySeconds else 0
+        val newSeconds = (baseSeconds + seconds).coerceAtLeast(0)
 
         prefs.edit()
             .putString(KEY_LAST_STUDY_DATE, today)
@@ -102,6 +106,7 @@ class DailyCheckInManager(context: Context) {
 
         prefs.edit()
             .putString(KEY_LAST_CHECK_IN_DATE, today)
+            .putString(KEY_LAST_DISMISSED_DATE, today)
             .putInt(KEY_CONSECUTIVE_DAYS, newStreak)
             .putInt(KEY_TOTAL_PATENTE_XP, newTotalXp)
             .putStringSet(KEY_HISTORY_DATES, historySet)
@@ -114,10 +119,23 @@ class DailyCheckInManager(context: Context) {
             isCheckedInToday = true,
             totalPatenteXp = newTotalXp,
             lastCheckInDate = today,
+            lastDismissedDate = today,
             weekDays = updatedWeekDays
         )
 
         return "🎖️ Check-in confirmado! Você ganhou +$xpEarned XP para sua Patente! Sequência atual: $newStreak dia(s) consecutivo(s)."
+    }
+
+    fun dismissToday() {
+        val today = DailyCheckInHelper.getTodayDateString()
+        prefs.edit().putString(KEY_LAST_DISMISSED_DATE, today).apply()
+        _checkInState.value = _checkInState.value.copy(
+            lastDismissedDate = today
+        )
+    }
+
+    fun checkDateRollover() {
+        _checkInState.value = loadInitialState()
     }
 
     fun setTimerRunning(isRunning: Boolean) {
@@ -128,6 +146,7 @@ class DailyCheckInManager(context: Context) {
         private const val PREFS_NAME = "daily_checkin_prefs"
         private const val KEY_LAST_CHECK_IN_DATE = "key_last_check_in_date"
         private const val KEY_LAST_STUDY_DATE = "key_last_study_date"
+        private const val KEY_LAST_DISMISSED_DATE = "key_last_dismissed_date"
         private const val KEY_TODAY_STUDY_SECONDS = "key_today_study_seconds"
         private const val KEY_CONSECUTIVE_DAYS = "key_consecutive_days"
         private const val KEY_TOTAL_PATENTE_XP = "key_total_patente_xp"

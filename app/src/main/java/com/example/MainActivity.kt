@@ -15,6 +15,7 @@ import androidx.compose.runtime.Composable
 import androidx.compose.runtime.getValue
 import androidx.compose.ui.Modifier
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
+import com.example.data.DailyCheckInManager
 import com.example.data.QuestionRepository
 import com.example.data.db.AppDatabase
 import com.example.model.Screen
@@ -39,10 +40,11 @@ class MainActivity : ComponentActivity() {
 
         val repository = (application as? FasePolicialApplication)?.repository
             ?: QuestionRepository(AppDatabase.buildDatabase(applicationContext))
+        val checkInManager = DailyCheckInManager(applicationContext)
 
         setContent {
             val viewModel: QuizViewModel = androidx.lifecycle.viewmodel.compose.viewModel(
-                factory = QuizViewModelFactory(repository)
+                factory = QuizViewModelFactory(repository, checkInManager)
             )
             val uiState by viewModel.uiState.collectAsStateWithLifecycle()
 
@@ -68,6 +70,13 @@ class MainActivity : ComponentActivity() {
                                     editalProgresso = uiState.editalProgresso,
                                     wrongQuestionsCount = uiState.wrongQuestionsCount,
                                     isDarkMode = isDarkMode,
+                                    checkInState = uiState.checkInState,
+                                    checkInMessage = uiState.checkInMessage,
+                                    onToggleStudyTimer = { viewModel.toggleStudyTimer() },
+                                    onComplete15MinutesStudy = { viewModel.complete15MinutesStudy() },
+                                    onPerformCheckIn = { viewModel.performCheckIn() },
+                                    onDismissCheckInMessage = { viewModel.dismissCheckInMessage() },
+                                    onDismissTodayCheckIn = { viewModel.dismissTodayCheckIn() },
                                     onToggleTheme = { viewModel.toggleTheme() },
                                     onSetDarkMode = { isDark -> viewModel.setDarkMode(isDark) },
                                     onSelectDiscipline = { disciplineId ->

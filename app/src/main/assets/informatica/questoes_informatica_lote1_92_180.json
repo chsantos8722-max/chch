@@ -1,0 +1,1960 @@
+[
+  {
+    "id": 92,
+    "original_id": 92,
+    "tema": "Microsoft Excel",
+    "enunciado": "Ao digitar um número muito grande em uma célula do Excel e ela exibir o erro '####', isso significa que:",
+    "alternativas": {
+      "A": "A fórmula contém um erro de digitação.",
+      "B": "O número foi dividido por zero.",
+      "C": "A coluna é muito estreita para exibir o valor completo.",
+      "D": "O formato da célula não aceita números.",
+      "E": "O valor foi excluído da planilha."
+    },
+    "resposta": "C",
+    "resposta_correta": "C",
+    "fundamentacao_correta": "O erro '####' ocorre quando o conteúdo de uma célula (geralmente um número ou data) é mais largo do que a largura da coluna. Para corrigir, basta alargar a coluna.",
+    "fundamentacao_erradas": {
+      "A": "Erros de digitação geram outros tipos de mensagens (ex: #NOME?).",
+      "B": "Divisão por zero gera o erro #DIV/0!.",
+      "D": "O Excel aceita números em qualquer formato padrão.",
+      "E": "A exclusão não gera esse erro."
+    }
+  },
+  {
+    "id": 93,
+    "original_id": 93,
+    "tema": "Microsoft Excel",
+    "enunciado": "A função SOMASES no Excel é utilizada para:",
+    "alternativas": {
+      "A": "Somar valores com base em um único critério.",
+      "B": "Somar valores com base em múltiplos critérios.",
+      "C": "Contar o número de células que atendem a vários critérios.",
+      "D": "Retornar a média de valores com base em critérios.",
+      "E": "Somar todos os valores de uma coluna, independentemente de critérios."
+    },
+    "resposta": "B",
+    "resposta_correta": "B",
+    "fundamentacao_correta": "A função SOMASES permite somar valores em um intervalo que atendam a múltiplos critérios em diferentes intervalos de critérios.",
+    "fundamentacao_erradas": {
+      "A": "Somar com um único critério é a função SOMASE.",
+      "C": "Contar com múltiplos critérios é a função CONT.SES.",
+      "D": "Para média com critérios, utiliza-se MÉDIASES (ou MÉDIASE).",
+      "E": "Para somar todos os valores, independentemente de critérios, usa-se SOMA."
+    }
+  },
+  {
+    "id": 94,
+    "original_id": 94,
+    "tema": "Microsoft Excel",
+    "enunciado": "No Excel, a referência $A1 é classificada como:",
+    "alternativas": {
+      "A": "Relativa",
+      "B": "Absoluta",
+      "C": "Mista (coluna absoluta e linha relativa)",
+      "D": "Mista (coluna relativa e linha absoluta)",
+      "E": "Externa"
+    },
+    "resposta": "C",
+    "resposta_correta": "C",
+    "fundamentacao_correta": "Na referência $A1, o cifrão ($) fixa a coluna A (absoluta), enquanto a linha 1 não tem cifrão, portanto é relativa e pode ser alterada ao copiar a fórmula.",
+    "fundamentacao_erradas": {
+      "A": "A referência relativa seria A1.",
+      "B": "A absoluta seria $A$1.",
+      "D": "A mista com linha absoluta seria A$1.",
+      "E": "Referência externa envolve outra pasta de trabalho."
+    }
+  },
+  {
+    "id": 95,
+    "original_id": 95,
+    "tema": "Microsoft Excel",
+    "enunciado": "Qual é o atalho de teclado utilizado no Excel para editar o conteúdo de uma célula selecionada?",
+    "alternativas": {
+      "A": "F1",
+      "B": "F2",
+      "C": "F5",
+      "D": "F7",
+      "E": "F12"
+    },
+    "resposta": "B",
+    "resposta_correta": "B",
+    "fundamentacao_correta": "A tecla F2 coloca a célula em modo de edição, permitindo alterar o conteúdo diretamente na célula ou na barra de fórmulas.",
+    "fundamentacao_erradas": {
+      "A": "F1 abre a Ajuda.",
+      "C": "F5 abre a caixa 'Ir Para'.",
+      "D": "F7 inicia a verificação ortográfica.",
+      "E": "F12 abre a caixa 'Salvar Como'."
+    }
+  },
+  {
+    "id": 96,
+    "original_id": 96,
+    "tema": "Microsoft Excel",
+    "enunciado": "A função =SE(A1>10; \"Aprovado\"; \"Reprovado\") retornará:",
+    "alternativas": {
+      "A": "Aprovado, se A1 for maior que 10; Reprovado, se A1 for menor ou igual a 10.",
+      "B": "Reprovado, se A1 for maior que 10; Aprovado, se A1 for menor ou igual a 10.",
+      "C": "Sempre Aprovado.",
+      "D": "Sempre Reprovado.",
+      "E": "Um erro de sintaxe."
+    },
+    "resposta": "A",
+    "resposta_correta": "A",
+    "fundamentacao_correta": "A função SE avalia o teste lógico (A1>10). Se verdadeiro, retorna o segundo argumento ('Aprovado'); se falso, retorna o terceiro ('Reprovado').",
+    "fundamentacao_erradas": {
+      "B": "A definição está invertida.",
+      "C": "O resultado depende do valor de A1.",
+      "D": "O resultado depende do valor de A1.",
+      "E": "A sintaxe está correta."
+    }
+  },
+  {
+    "id": 97,
+    "original_id": 97,
+    "tema": "Microsoft Excel",
+    "enunciado": "No Excel, o operador '&' (E comercial) é utilizado para:",
+    "alternativas": {
+      "A": "Realizar multiplicação.",
+      "B": "Concatenar textos.",
+      "C": "Calcular porcentagem.",
+      "D": "Elevar um número a uma potência.",
+      "E": "Somar valores."
+    },
+    "resposta": "B",
+    "resposta_correta": "B",
+    "fundamentacao_correta": "O operador & é o operador de concatenação de texto, usado para unir o conteúdo de duas ou mais células em uma única string (ex: =A1&B1).",
+    "fundamentacao_erradas": {
+      "A": "Multiplicação usa o asterisco (*).",
+      "C": "Porcentagem usa o símbolo %.",
+      "D": "Exponenciação usa o acento circunflexo (^).",
+      "E": "Soma usa o sinal de mais (+)."
+    }
+  },
+  {
+    "id": 98,
+    "original_id": 98,
+    "tema": "Microsoft Excel",
+    "enunciado": "A 'Alça de Preenchimento' no Excel serve para:",
+    "alternativas": {
+      "A": "Alterar a cor da célula.",
+      "B": "Copiar ou preencher uma sequência lógica de dados (números, datas, fórmulas) para células adjacentes.",
+      "C": "Inserir comentários na célula.",
+      "D": "Classificar os dados da coluna.",
+      "E": "Proteger a célula contra edição."
+    },
+    "resposta": "B",
+    "resposta_correta": "B",
+    "fundamentacao_correta": "A Alça de Preenchimento (pequeno quadrado no canto inferior direito da seleção) permite arrastar o conteúdo para preencher sequências ou copiar fórmulas com ajuste de referências.",
+    "fundamentacao_erradas": {
+      "A": "A cor é alterada pela guia Página Inicial.",
+      "C": "Comentários são inseridos via guia Revisão.",
+      "D": "A classificação é feita na guia Dados.",
+      "E": "A proteção de célula é feita nas opções de formatação."
+    }
+  },
+  {
+    "id": 99,
+    "original_id": 99,
+    "tema": "Microsoft Excel",
+    "enunciado": "A função CONT.NÚM (Count Numbers) conta:",
+    "alternativas": {
+      "A": "Apenas células com texto.",
+      "B": "Apenas células não vazias, independentemente do conteúdo.",
+      "C": "Apenas células com valores numéricos.",
+      "D": "Apenas células vazias.",
+      "E": "Apenas células com erros."
+    },
+    "resposta": "C",
+    "resposta_correta": "C",
+    "fundamentacao_correta": "A função CONT.NÚM conta o número de células que contêm números (ou datas, que são tratadas como números) em um intervalo, ignorando textos, valores lógicos e células vazias.",
+    "fundamentacao_erradas": {
+      "A": "Contar texto é feito com CONT.VALORES ou CONT.SE.",
+      "B": "Contar células não vazias é CONT.VALORES.",
+      "D": "Contar células vazias é CONT.VAZIO.",
+      "E": "Não há função nativa específica para contar apenas erros sem uso de fórmulas complexas."
+    }
+  },
+  {
+    "id": 100,
+    "original_id": 100,
+    "tema": "Microsoft Excel",
+    "enunciado": "As Tabelas Dinâmicas são uma ferramenta poderosa do Excel. Sua principal finalidade é:",
+    "alternativas": {
+      "A": "Formatar automaticamente as células com cores e bordas.",
+      "B": "Resumir, analisar e apresentar grandes volumes de dados de forma interativa.",
+      "C": "Criar gráficos de pizza automaticamente.",
+      "D": "Executar macros VBA.",
+      "E": "Validar dados de entrada."
+    },
+    "resposta": "B",
+    "resposta_correta": "B",
+    "fundamentacao_correta": "A Tabela Dinâmica permite resumir e reorganizar dados complexos de forma rápida e interativa, arrastando campos para linhas, colunas, valores e filtros.",
+    "fundamentacao_erradas": {
+      "A": "A formatação é feita na guia Página Inicial.",
+      "C": "Gráficos são criados na guia Inserir, embora possam ser baseados em Tabelas Dinâmicas (Gráficos Dinâmicos).",
+      "D": "Macros são executadas pelo Editor VBA.",
+      "E": "Validação de dados é uma ferramenta separada."
+    }
+  },
+  {
+    "id": 101,
+    "original_id": 101,
+    "tema": "Microsoft Excel",
+    "enunciado": "No Excel, o comando 'Congelar Painéis' é utilizado para:",
+    "alternativas": {
+      "A": "Bloquear a edição da planilha.",
+      "B": "Manter linhas ou colunas visíveis enquanto se rola a planilha para outras áreas.",
+      "C": "Criar uma cópia de segurança da planilha.",
+      "D": "Ocultar linhas e colunas.",
+      "E": "Formatar os painéis com cores."
+    },
+    "resposta": "B",
+    "resposta_correta": "B",
+    "fundamentacao_correta": "Congelar Painéis fixa linhas na parte superior ou colunas à esquerda, permitindo que essas informações permaneçam visíveis enquanto o usuário rola para outras partes da planilha.",
+    "fundamentacao_erradas": {
+      "A": "Bloquear edição é feito pela proteção de planilha.",
+      "C": "Backup é feito pela guia Arquivo.",
+      "D": "Ocultar linhas/colunas é um comando separado.",
+      "E": "Não é uma função de formatação visual."
+    }
+  },
+  {
+    "id": 102,
+    "original_id": 102,
+    "tema": "Microsoft Excel",
+    "enunciado": "A extensão de arquivo padrão para uma pasta de trabalho do Excel que contém macros é:",
+    "alternativas": {
+      "A": ".xlsx",
+      "B": ".xlsm",
+      "C": ".xltx",
+      "D": ".csv",
+      "E": ".txt"
+    },
+    "resposta": "B",
+    "resposta_correta": "B",
+    "fundamentacao_correta": "O formato .xlsm (Excel Macro-Enabled Workbook) é usado quando a pasta de trabalho contém macros VBA, garantindo que os códigos sejam preservados.",
+    "fundamentacao_erradas": {
+      "A": ".xlsx é para planilhas sem macros.",
+      "C": ".xltx é para modelos sem macros.",
+      "D": ".csv é para valores separados por vírgula.",
+      "E": ".txt é para texto simples."
+    }
+  },
+  {
+    "id": 103,
+    "original_id": 103,
+    "tema": "Microsoft Excel",
+    "enunciado": "A função ARRED(5,678; 2) retornará:",
+    "alternativas": {
+      "A": "5,6",
+      "B": "5,67",
+      "C": "5,68",
+      "D": "5,7",
+      "E": "6"
+    },
+    "resposta": "C",
+    "resposta_correta": "C",
+    "fundamentacao_correta": "A função ARRED arredonda o número para a quantidade de casas decimais especificada. Como o terceiro dígito decimal é 8 (maior ou igual a 5), o segundo dígito (7) é incrementado para 8, resultando em 5,68.",
+    "fundamentacao_erradas": {
+      "A": "Arredondaria para uma casa decimal.",
+      "B": "O valor original já é 5,678, sem arredondamento correto.",
+      "D": "Arredondaria para uma casa decimal.",
+      "E": "Arredondaria para zero casas decimais."
+    }
+  },
+  {
+    "id": 104,
+    "original_id": 104,
+    "tema": "Microsoft Excel",
+    "enunciado": "A função =HOJE() no Excel é utilizada para:",
+    "alternativas": {
+      "A": "Retornar a data atual do sistema.",
+      "B": "Retornar a hora atual.",
+      "C": "Calcular a diferença entre duas datas.",
+      "D": "Formatar uma data.",
+      "E": "Somar dias a uma data."
+    },
+    "resposta": "A",
+    "resposta_correta": "A",
+    "fundamentacao_correta": "A função HOJE() retorna a data atual do sistema, sendo atualizada automaticamente sempre que a planilha é recalculada.",
+    "fundamentacao_erradas": {
+      "B": "A hora atual é retornada pela função AGORA().",
+      "C": "A diferença é calculada por subtração simples ou funções como DATADIF.",
+      "D": "A formatação de data é feita nas propriedades da célula.",
+      "E": "A soma de dias é feita por adição direta (ex: =HOJE()+5)."
+    }
+  },
+  {
+    "id": 105,
+    "original_id": 105,
+    "tema": "Microsoft Excel",
+    "enunciado": "Para selecionar células não adjacentes (intercaladas) no Excel, o usuário deve manter pressionada a tecla:",
+    "alternativas": {
+      "A": "Shift",
+      "B": "Ctrl",
+      "C": "Alt",
+      "D": "Tab",
+      "E": "Esc"
+    },
+    "resposta": "B",
+    "resposta_correta": "B",
+    "fundamentacao_correta": "A tecla Ctrl permite selecionar múltiplas células ou intervalos que não estão lado a lado. A tecla Shift é usada para selecionar intervalos contínuos.",
+    "fundamentacao_erradas": {
+      "A": "Shift seleciona um intervalo contínuo.",
+      "C": "Alt aciona atalhos de menu.",
+      "D": "Tab move a seleção para a direita.",
+      "E": "Esc cancela a seleção ou edição."
+    }
+  },
+  {
+    "id": 106,
+    "original_id": 106,
+    "tema": "Microsoft Excel",
+    "enunciado": "O erro #DIV/0! no Excel ocorre quando:",
+    "alternativas": {
+      "A": "Uma referência de célula é inválida.",
+      "B": "Ocorre uma divisão por zero ou por uma célula vazia.",
+      "C": "O nome da função está incorreto.",
+      "D": "Um valor numérico é inválido.",
+      "E": "A coluna é muito estreita."
+    },
+    "resposta": "B",
+    "resposta_correta": "B",
+    "fundamentacao_correta": "O erro #DIV/0! é exibido quando uma fórmula tenta dividir um número por zero (0) ou por uma célula que está vazia.",
+    "fundamentacao_erradas": {
+      "A": "Referência inválida gera #REF!.",
+      "C": "Nome incorreto gera #NOME?.",
+      "D": "Valor numérico inválido gera #NÚM!.",
+      "E": "Coluna estreita gera ####."
+    }
+  },
+  {
+    "id": 107,
+    "original_id": 107,
+    "tema": "Microsoft Excel",
+    "enunciado": "Qual é o atalho de teclado para inserir uma nova planilha no Excel?",
+    "alternativas": {
+      "A": "Ctrl + P",
+      "B": "Shift + F11",
+      "C": "Ctrl + N",
+      "D": "Alt + F4",
+      "E": "Ctrl + S"
+    },
+    "resposta": "B",
+    "resposta_correta": "B",
+    "fundamentacao_correta": "O atalho Shift+F11 insere uma nova planilha na pasta de trabalho atual.",
+    "fundamentacao_erradas": {
+      "A": "Ctrl+P abre a janela de impressão.",
+      "C": "Ctrl+N cria uma nova pasta de trabalho (arquivo).",
+      "D": "Alt+F4 fecha a janela ativa.",
+      "E": "Ctrl+S salva o arquivo (no Excel, Ctrl+B também salva)."
+    }
+  },
+  {
+    "id": 108,
+    "original_id": 108,
+    "tema": "Microsoft Excel",
+    "enunciado": "A função MAIOR(intervalo; k) é utilizada para:",
+    "alternativas": {
+      "A": "Retornar o maior valor de um intervalo.",
+      "B": "Retornar o k-ésimo maior valor de um conjunto de dados.",
+      "C": "Retornar o menor valor de um intervalo.",
+      "D": "Somar os k maiores valores.",
+      "E": "Contar os valores maiores que k."
+    },
+    "resposta": "B",
+    "resposta_correta": "B",
+    "fundamentacao_correta": "A função MAIOR retorna o k-ésimo maior valor. Por exemplo, =MAIOR(A1:A10; 2) retorna o segundo maior valor do intervalo.",
+    "fundamentacao_erradas": {
+      "A": "Para o maior valor absoluto, usa-se MÁXIMO.",
+      "C": "Para o menor valor, usa-se MÍNIMO.",
+      "D": "Não é uma função de soma.",
+      "E": "Para contar, usa-se CONT.SE ou similar."
+    }
+  },
+  {
+    "id": 109,
+    "original_id": 109,
+    "tema": "Microsoft Excel",
+    "enunciado": "A ferramenta 'Validação de Dados' no Excel permite:",
+    "alternativas": {
+      "A": "Criar backups automáticos.",
+      "B": "Restringir o tipo de dado ou os valores que podem ser inseridos em uma célula (ex: criar listas suspensas).",
+      "C": "Comparar duas planilhas.",
+      "D": "Gerar gráficos dinâmicos.",
+      "E": "Alterar a cor da fonte."
+    },
+    "resposta": "B",
+    "resposta_correta": "B",
+    "fundamentacao_correta": "A Validação de Dados permite definir regras para a entrada de dados, como limitar a números inteiros, datas ou criar uma lista suspensa com opções predefinidas.",
+    "fundamentacao_erradas": {
+      "A": "Backup é feito por outros meios.",
+      "C": "Comparação de planilhas é feita por ferramentas específicas.",
+      "D": "Gráficos são criados na guia Inserir.",
+      "E": "A cor da fonte é alterada na guia Página Inicial."
+    }
+  },
+  {
+    "id": 110,
+    "original_id": 110,
+    "tema": "Microsoft Excel",
+    "enunciado": "A função SEERRO(valor; valor_se_erro) é utilizada para:",
+    "alternativas": {
+      "A": "Somar valores com erro.",
+      "B": "Retornar um valor personalizado caso a fórmula principal retorne um erro.",
+      "C": "Contar os erros de uma planilha.",
+      "D": "Corrigir automaticamente os erros de digitação.",
+      "E": "Exibir a mensagem de erro padrão do Excel."
+    },
+    "resposta": "B",
+    "resposta_correta": "B",
+    "fundamentacao_correta": "A função SEERRO verifica se o resultado de uma fórmula é um erro. Se for, retorna o valor especificado em 'valor_se_erro'; caso contrário, retorna o resultado normal da fórmula.",
+    "fundamentacao_erradas": {
+      "A": "Não é uma função de soma.",
+      "C": "Não conta erros.",
+      "D": "Não corrige digitação, apenas trata o erro.",
+      "E": "Ela substitui o erro por um valor definido."
+    }
+  },
+  {
+    "id": 111,
+    "original_id": 111,
+    "tema": "Microsoft Word",
+    "enunciado": "No Word, o atalho Ctrl+Enter é utilizado para:",
+    "alternativas": {
+      "A": "Inserir uma quebra de página.",
+      "B": "Inserir uma quebra de linha.",
+      "C": "Salvar o documento.",
+      "D": "Imprimir o documento.",
+      "E": "Abrir a janela de localizar."
+    },
+    "resposta": "A",
+    "resposta_correta": "A",
+    "fundamentacao_correta": "O atalho Ctrl+Enter insere uma quebra de página manual, movendo o cursor para o início da próxima página.",
+    "fundamentacao_erradas": {
+      "B": "Quebra de linha é Shift+Enter.",
+      "C": "Salvar é Ctrl+B.",
+      "D": "Imprimir é Ctrl+P.",
+      "E": "Localizar é Ctrl+L."
+    }
+  },
+  {
+    "id": 112,
+    "original_id": 112,
+    "tema": "Microsoft Word",
+    "enunciado": "A 'Referência Cruzada' no Word é uma ferramenta que permite:",
+    "alternativas": {
+      "A": "Inserir hiperlinks para sites da internet.",
+      "B": "Criar links dinâmicos para outras partes do mesmo documento, como titles, figuras ou tabelas.",
+      "C": "Comparar dois documentos diferentes.",
+      "D": "Inserir notas de rodapé.",
+      "E": "Mesclar um documento com uma lista de destinatários."
+    },
+    "resposta": "B",
+    "resposta_correta": "B",
+    "fundamentacao_correta": "A Referência Cruzada cria um link para elementos do próprio documento (títulos, figuras, tabelas, notas de rodapé), atualizando-se automaticamente se a posição desses elementos mudar.",
+    "fundamentacao_erradas": {
+      "A": "Hiperlinks para a internet são inseridos como links normais.",
+      "C": "A comparação é feita pela ferramenta 'Comparar' na guia Revisão.",
+      "D": "Notas de rodapé são inseridas pela guia Referências.",
+      "E": "Mesclar com lista é a função da Mala Direta."
+    }
+  },
+  {
+    "id": 113,
+    "original_id": 113,
+    "tema": "Microsoft Word",
+    "enunciado": "A ferramenta 'Pincel de Formatação' no Word tem a função de:",
+    "alternativas": {
+      "A": "Inserir cores no texto.",
+      "B": "Copiar a formatação de um texto ou objeto e aplicá-la a outro.",
+      "C": "Desenhar formas geométricas.",
+      "D": "Alterar o layout da página.",
+      "E": "Executar macros."
+    },
+    "resposta": "B",
+    "resposta_correta": "B",
+    "fundamentacao_correta": "O Pincel de Formatação copia a formatação (fonte, cor, tamanho, estilo) de um elemento e permite aplicá-la a outro, economizando tempo na edição.",
+    "fundamentacao_erradas": {
+      "A": "Para mudar a cor, usa-se a guia Página Inicial.",
+      "C": "Formas são inseridas na guia Inserir.",
+      "D": "O layout é alterado na guia Layout.",
+      "E": "Macros são executadas na guia Desenvolvedor."
+    }
+  },
+  {
+    "id": 114,
+    "original_id": 114,
+    "tema": "Microsoft Word",
+    "enunciado": "Para inserir uma nota de rodapé no Word, o usuário deve acessar a guia:",
+    "alternativas": {
+      "A": "Inserir",
+      "B": "Referências",
+      "C": "Revisão",
+      "D": "Layout",
+      "E": "Correspondências"
+    },
+    "resposta": "B",
+    "resposta_correta": "B",
+    "fundamentacao_correta": "A ferramenta 'Inserir Nota de Rodapé' está localizada na guia Referências, no grupo Notas de Rodapé.",
+    "fundamentacao_erradas": {
+      "A": "A guia Inserir contém tabelas, imagens e links.",
+      "C": "A guia Revisão contém ortografia e controle de alterações.",
+      "D": "A guia Layout contém margens e orientação.",
+      "E": "A guia Correspondências contém mala direta."
+    }
+  },
+  {
+    "id": 115,
+    "original_id": 115,
+    "tema": "Microsoft Word",
+    "enunciado": "No Word, o atalho Shift+F3 é utilizado para:",
+    "alternativas": {
+      "A": "Inserir uma quebra de página.",
+      "B": "Alternar entre maiúsculas e minúsculas no texto selecionado.",
+      "C": "Abrir a janela de localizar.",
+      "D": "Salvar o documento.",
+      "E": "Inserir uma nota de rodapé."
+    },
+    "resposta": "B",
+    "resposta_correta": "B",
+    "fundamentacao_correta": "O atalho Shift+F3 alterna o texto selecionado entre minúsculas, MAIÚSCULAS e Primeira Letra Maiúscula.",
+    "fundamentacao_erradas": {
+      "A": "Quebra de página é Ctrl+Enter.",
+      "C": "Localizar é Ctrl+L.",
+      "D": "Salvar é Ctrl+B.",
+      "E": "Nota de rodapé é Alt+Ctrl+F."
+    }
+  },
+  {
+    "id": 116,
+    "original_id": 116,
+    "tema": "Microsoft Word",
+    "enunciado": "A 'Guia Layout' no Word permite configurar:",
+    "alternativas": {
+      "A": "A ortografia do documento.",
+      "B": "Margens, orientação da página e tamanho do papel.",
+      "C": "A mala direta.",
+      "D": "O controle de alterações.",
+      "E": "A cor do plano de fundo."
+    },
+    "resposta": "B",
+    "resposta_correta": "B",
+    "fundamentacao_correta": "A guia Layout contém grupos para configurar página (margens, orientação, tamanho), recuo e espaçamento de parágrafos.",
+    "fundamentacao_erradas": {
+      "A": "Ortografia está na guia Revisão.",
+      "C": "Mala direta está na guia Correspondências.",
+      "D": "Controle de alterações está na guia Revisão.",
+      "E": "A cor de fundo da página está na guia Design."
+    }
+  },
+  {
+    "id": 117,
+    "original_id": 117,
+    "tema": "Microsoft Word",
+    "enunciado": "No Word, a ferramenta 'Sumário' é utilizada para:",
+    "alternativas": {
+      "A": "Criar uma lista de destinatários.",
+      "B": "Gerar uma lista de títulos e seus respectivos números de página com base nos estilos aplicados no documento.",
+      "C": "Inserir imagens no documento.",
+      "D": "Alterar a fonte do texto.",
+      "E": "Verificar a gramática."
+    },
+    "resposta": "B",
+    "resposta_correta": "B",
+    "fundamentacao_correta": "O Sumário automático é gerado a partir dos estilos de título (Título 1, Título 2) aplicados no texto, listando os tópicos e suas localizações (páginas).",
+    "fundamentacao_erradas": {
+      "A": "Lista de destinatários é da Mala Direta.",
+      "C": "Imagens são inseridas na guia Inserir.",
+      "D": "A fonte é alterada na guia Página Inicial.",
+      "E": "A gramática é verificada na guia Revisão."
+    }
+  },
+  {
+    "id": 118,
+    "original_id": 118,
+    "tema": "Microsoft Word",
+    "enunciado": "O recurso 'Controlar Alterações' no Word é usado para:",
+    "alternativas": {
+      "A": "Bloquear o documento com senha.",
+      "B": "Registrar e revisar as edições (inserções, exclusões) feitas no documento por um ou mais revisores.",
+      "C": "Compactar o arquivo.",
+      "D": "Alterar o layout da página.",
+      "E": "Executar macros."
+    },
+    "resposta": "B",
+    "resposta_correta": "B",
+    "fundamentacao_correta": "Ao ativar o Controle de Alterações, todas as modificações são marcadas. O autor pode revisar e decidir aceitar ou rejeitar cada alteração.",
+    "fundamentacao_erradas": {
+      "A": "Senha é configurada na opção Proteger Documento.",
+      "C": "Compactação não é uma função do Word.",
+      "D": "Layout está na guia Layout.",
+      "E": "Macros estão na guia Desenvolvedor."
+    }
+  },
+  {
+    "id": 119,
+    "original_id": 119,
+    "tema": "Microsoft Word",
+    "enunciado": "No Word, o comando 'Limpar Toda a Formatação' serve para:",
+    "alternativas": {
+      "A": "Apagar todo o texto do documento.",
+      "B": "Remover a formatação (negrito, itálico, cores, fontes) do texto selecionado, deixando-o com o estilo padrão.",
+      "C": "Limpar o histórico de edições.",
+      "D": "Excluir imagens.",
+      "E": "Remover quebras de página."
+    },
+    "resposta": "B",
+    "resposta_correta": "B",
+    "fundamentacao_correta": "O botão 'Limpar Toda a Formatação' remove todas as formatações aplicadas ao texto selecionado, retornando ao estilo padrão do documento.",
+    "fundamentacao_erradas": {
+      "A": "Para apagar o texto, usa-se Delete.",
+      "C": "O histórico não é afetado.",
+      "D": "Imagens devem ser selecionadas e excluídas separadamente.",
+      "E": "Quebras de página são removidas manualmente."
+    }
+  },
+  {
+    "id": 120,
+    "original_id": 120,
+    "tema": "Microsoft Word",
+    "enunciado": "A 'Mala Direta' no Word é uma ferramenta utilizada para:",
+    "alternativas": {
+      "A": "Criar documentos personalizados em massa, combinando um documento modelo com uma fonte de dados.",
+      "B": "Comparar dois documentos.",
+      "C": "Criar sumários automáticos.",
+      "D": "Inserir notas de rodapé.",
+      "E": "Configurar a impressão."
+    },
+    "resposta": "A",
+    "resposta_correta": "A",
+    "fundamentacao_correta": "A Mala Direta mescla um documento principal (com texto e campos de mesclagem) com uma lista de dados (planilha, banco de dados), gerando documentos personalizados para cada destinatário.",
+    "fundamentacao_erradas": {
+      "B": "Comparação é feita pela ferramenta 'Comparar'.",
+      "C": "Sumário é gerado na guia Referências.",
+      "D": "Notas de rodapé estão na guia Referências.",
+      "E": "Configuração de impressão está no menu Arquivo."
+    }
+  },
+  {
+    "id": 121,
+    "original_id": 121,
+    "tema": "Microsoft Word",
+    "enunciado": "No Word, para inserir um símbolo (como ©, ®, €), o usuário deve acessar a guia:",
+    "alternativas": {
+      "A": "Inserir",
+      "B": "Design",
+      "C": "Revisão",
+      "D": "Exibir",
+      "E": "Layout"
+    },
+    "resposta": "A",
+    "resposta_correta": "A",
+    "fundamentacao_correta": "O comando 'Símbolo' está localizado na guia Inserir, no grupo Símbolos, permitindo inserir caracteres especiais.",
+    "fundamentacao_erradas": {
+      "B": "Design é para temas e formatação de página.",
+      "C": "Revisão é para ortografia e alterações.",
+      "D": "Exibir é para modos de visualização.",
+      "E": "Layout é para margens e orientation."
+    }
+  },
+  {
+    "id": 122,
+    "original_id": 122,
+    "tema": "Windows 11",
+    "enunciado": "No Windows 11, o atalho Ctrl+Shift+Esc é utilizado para:",
+    "alternativas": {
+      "A": "Abrir o Gerenciador de Tarefas.",
+      "B": "Bloquear o computador.",
+      "C": "Abrir o Menu Iniciar.",
+      "D": "Abrir o Explorador de Arquivos.",
+      "E": "Abrir as Configurações."
+    },
+    "resposta": "A",
+    "resposta_correta": "A",
+    "fundamentacao_correta": "O atalho Ctrl+Shift+Esc abre diretamente o Gerenciador de Tarefas do Windows, permitindo visualizar processos, desempenho e encerrar programas.",
+    "fundamentacao_erradas": {
+      "B": "Bloquear é Win+L.",
+      "C": "Menu Iniciar é a tecla Windows ou Ctrl+Esc.",
+      "D": "Explorador de Arquivos é Win+E.",
+      "E": "Configurações é Win+I."
+    }
+  },
+  {
+    "id": 123,
+    "original_id": 123,
+    "tema": "Windows 11",
+    "enunciado": "A ferramenta BitLocker, disponível em versões específicas do Windows 11, é usada para:",
+    "alternativas": {
+      "A": "Criar backups automáticos na nuvem.",
+      "B": "Criptografar unidades de disco, protegendo os dados contra acesso não autorizado em caso de perda ou roubo.",
+      "C": "Gerenciar a inicialização de programas.",
+      "D": "Bloquear sites maliciosos.",
+      "E": "Otimizar o desempenho do sistema."
+    },
+    "resposta": "B",
+    "resposta_correta": "B",
+    "fundamentacao_correta": "O BitLocker é uma tecnologia de criptografia de disco que protege os dados armazenados no computador, tornando-os ilegíveis sem a chave de recuperação.",
+    "fundamentacao_erradas": {
+      "A": "Backup é feito por outras ferramentas.",
+      "C": "A inicialização é gerenciada pelo Gerenciador de Tarefas.",
+      "D": "Bloqueio de sites é feito pelo Windows Defender SmartScreen.",
+      "E": "O BitLocker não afeta o desempenho do sistema."
+    }
+  },
+  {
+    "id": 124,
+    "original_id": 124,
+    "tema": "Windows 11",
+    "enunciado": "Ao excluir um arquivo de um pendrive no Windows 11, por padrão, o arquivo:",
+    "alternativas": {
+      "A": "É movido para a Lixeira do Windows.",
+      "B": "É excluído permanentemente, pois dispositivos removíveis não possuem Lixeira.",
+      "C": "É criptografado automaticamente.",
+      "D": "É movido para uma pasta oculta.",
+      "E": "É enviado para a nuvem."
+    },
+    "resposta": "B",
+    "resposta_correta": "B",
+    "fundamentacao_correta": "O Windows não cria uma Lixeira em unidades removíveis (pen drives, cartões SD). Portanto, a exclusão é permanente.",
+    "fundamentacao_erradas": {
+      "A": "A Lixeira é apenas para discos rígidos locais.",
+      "C": "A exclusão não criptografa.",
+      "D": "Não há movimentação para pasta oculta.",
+      "E": "Não há envio automático para a nuvem."
+    }
+  },
+  {
+    "id": 125,
+    "original_id": 125,
+    "tema": "Windows 11",
+    "enunciado": "O atalho Win+L no Windows 11 tem a função de:",
+    "alternativas": {
+      "A": "Desligar o computador.",
+      "B": "Bloquear o computador.",
+      "C": "Abrir o Explorador de Arquivos.",
+      "D": "Abrir as Configurações.",
+      "E": "Abrir o Gerenciador de Tarefas."
+    },
+    "resposta": "B",
+    "resposta_correta": "B",
+    "fundamentacao_correta": "O atalho Win+L bloqueia a estação de trabalho, exigindo a senha do usuário para retomar a sessão.",
+    "fundamentacao_erradas": {
+      "A": "Desligar requer outros comandos.",
+      "C": "Explorador é Win+E.",
+      "D": "Configurações é Win+I.",
+      "E": "Gerenciador de Tarefas é Ctrl+Shift+Esc."
+    }
+  },
+  {
+    "id": 126,
+    "original_id": 126,
+    "tema": "Windows 11",
+    "enunciado": "O recurso 'Snap' (Encaixe) do Windows 11 permite ao usuário:",
+    "alternativas": {
+      "A": "Criar capturas de tela.",
+      "B": "Organizar as janelas abertas na tela em layouts predefinidos (lado a lado, quadrantes).",
+      "C": "Gravar a tela.",
+      "D": "Alterar o papel de parede.",
+      "E": "Configurar a rede."
+    },
+    "resposta": "B",
+    "resposta_correta": "B",
+    "fundamentacao_correta": "O Snap permite encaixar janelas em diferentes partes da tela para facilitar a multitarefa, bastando arrastar a janela para as bordas ou usar o botão maximizar.",
+    "fundamentacao_erradas": {
+      "A": "Captura de tela é feita pela Ferramenta de Captura.",
+      "C": "Gravação de tela é feita pela Ferramenta de Captura ou Xbox Game Bar.",
+      "D": "Papel de parede é alterado nas Configurações.",
+      "E": "Rede é configurada nas Configurações."
+    }
+  },
+  {
+    "id": 127,
+    "original_id": 127,
+    "tema": "Windows 11",
+    "enunciado": "No Explorador de Arquivos do Windows 11, a guia 'Exibir' permite:",
+    "alternativas": {
+      "A": "Alterar a cor das pastas.",
+      "B": "Mostrar ou ocultar extensões de arquivos, itens ocultos e o painel de visualização.",
+      "C": "Criar novos arquivos.",
+      "D": "Excluir arquivos permanentemente.",
+      "E": "Compactar arquivos em ZIP."
+    },
+    "resposta": "B",
+    "resposta_correta": "B",
+    "fundamentacao_correta": "A guia Exibir contém opções para personalizar a visualização das pastas e arquivos, incluindo mostrar extensões, itens ocultos, painel de navegação, entre outros.",
+    "fundamentacao_erradas": {
+      "A": "A cor das pastas não é alterada nessa guia.",
+      "C": "Criar arquivos é feito na guia Início.",
+      "D": "Excluir é feito na guia Início.",
+      "E": "Compactar é feito na guia Compartilhar."
+    }
+  },
+  {
+    "id": 128,
+    "original_id": 128,
+    "tema": "Windows 11",
+    "enunciado": "A 'Visão de Tarefas' (Task View) no Windows 11, acessível pelo atalho Win+Tab, tem a função de:",
+    "alternativas": {
+      "A": "Mostrar todas as janelas abertas e permitir a criação de áreas de trabalho virtuais.",
+      "B": "Abrir o Gerenciador de Tarefas.",
+      "C": "Bloquear o computador.",
+      "D": "Abrir o Menu Iniciar.",
+      "E": "Alternar entre janelas abertas (igual ao Alt+Tab)."
+    },
+    "resposta": "A",
+    "resposta_correta": "A",
+    "fundamentacao_correta": "A Visão de Tarefas exibe uma visão panorâmica das janelas abertas e permite criar e alternar entre áreas de trabalho virtuais.",
+    "fundamentacao_erradas": {
+      "B": "Gerenciador de Tarefas é Ctrl+Shift+Esc.",
+      "C": "Bloquear é Win+L.",
+      "D": "Menu Iniciar é a tecla Windows.",
+      "E": "Alt+Tab alterna diretamente entre janelas, sem a visão panorâmica."
+    }
+  },
+  {
+    "id": 129,
+    "original_id": 129,
+    "tema": "Windows 11",
+    "enunciado": "O Windows Defender, integrado ao Windows 11, oferece:",
+    "alternativas": {
+      "A": "Apenas firewall.",
+      "B": "Apenas antivírus.",
+      "C": "Proteção antivírus, antispyware e firewall.",
+      "D": "Apenas backup em nuvem.",
+      "E": "Apenas controle parental."
+    },
+    "resposta": "C",
+    "resposta_correta": "C",
+    "fundamentacao_correta": "O Windows Defender (Segurança do Windows) é uma suíte completa que inclui proteção em tempo real contra malwares (antivírus/antispyware) e firewall.",
+    "fundamentacao_erradas": {
+      "A": "Ele também é antivírus.",
+      "B": "Ele também é firewall.",
+      "D": "Backup é feito por outras ferramentas.",
+      "E": "Controle parental é uma das funcionalidades, mas não a única."
+    }
+  },
+  {
+    "id": 130,
+    "original_id": 130,
+    "tema": "Windows 11",
+    "enunciado": "O 'Gerenciador de Tarefas' do Windows 11 pode ser utilizado para:",
+    "alternativas": {
+      "A": "Navegar na Internet.",
+      "B": "Editar textos e planilhas.",
+      "C": "Monitorar o uso de CPU, memória e encerrar processos travados.",
+      "D": "Criar apresentações.",
+      "E": "Configurar a rede Wi-Fi."
+    },
+    "resposta": "C",
+    "resposta_correta": "C",
+    "fundamentacao_correta": "O Gerenciador de Tarefas permite visualizar os processos em execução, o consumo de recursos (CPU, RAM, disco) e encerrar programas que não respondem.",
+    "fundamentacao_erradas": {
+      "A": "Navegação é feita por navegadores.",
+      "B": "Edição é feita por softwares específicos.",
+      "D": "Apresentações são criadas no PowerPoint.",
+      "E": "Rede é configurada nas Configurações."
+    }
+  },
+  {
+    "id": 131,
+    "original_id": 131,
+    "tema": "Windows 11",
+    "enunciado": "O 'Modo de Segurança' do Windows 11 é utilizado para:",
+    "alternativas": {
+      "A": "Aumentar a resolução da tela.",
+      "B": "Iniciar o sistema com apenas arquivos e drivers básicos para solução de problemas.",
+      "C": "Conectar-se automaticamente a redes abertas.",
+      "D": "Desativar o antivírus.",
+      "E": "Executar jogos."
+    },
+    "resposta": "B",
+    "resposta_correta": "B",
+    "fundamentacao_correta": "O Modo de Segurança inicia o Windows em um estado básico, carregando apenas o essencial. Se o problema não ocorrer nesse modo, é provável que seja causado por um driver ou software instalado.",
+    "fundamentacao_erradas": {
+      "A": "A resolução é baixa nesse modo.",
+      "C": "Redes não são conectadas automaticamente, exceto no Modo de Segurança com Rede.",
+      "D": "O antivírus não é desativado permanentemente.",
+      "E": "Jogos não são executados sem drivers de vídeo."
+    }
+  },
+  {
+    "id": 132,
+    "original_id": 132,
+    "tema": "Windows 11",
+    "enunciado": "O atalho de teclado Win+E no Windows 11 é utilizado para:",
+    "alternativas": {
+      "A": "Abrir o Menu Iniciar.",
+      "B": "Abrir o Explorador de Arquivos.",
+      "C": "Abrir as Configurações.",
+      "D": "Bloquear o computador.",
+      "E": "Abrir o Gerenciador de Tarefas."
+    },
+    "resposta": "B",
+    "resposta_correta": "B",
+    "fundamentacao_correta": "O atalho Win+E abre o Explorador de Arquivos (Windows Explorer) diretamente.",
+    "fundamentacao_erradas": {
+      "A": "Menu Iniciar é a tecla Windows.",
+      "C": "Configurações é Win+I.",
+      "D": "Bloquear é Win+L.",
+      "E": "Gerenciador de Tarefas é Ctrl+Shift+Esc."
+    }
+  },
+  {
+    "id": 133,
+    "original_id": 133,
+    "tema": "Malwares",
+    "enunciado": "Um vírus de computador é um programa que:",
+    "alternativas": {
+      "A": "Se propaga automaticamente pela rede, sem precisar de hospedeiro.",
+      "B": "Se disfarça de software legítimo.",
+      "C": "Infecta arquivos ou programas, inserindo cópias de si mesmo, geralmente com finalidade maliciosa.",
+      "D": "Criptografa arquivos e exige resgate.",
+      "E": "Exibe anúncios indesejados."
+    },
+    "resposta": "C",
+    "resposta_correta": "C",
+    "fundamentacao_correta": "O vírus é um programa ou parte de programa que se propaga infectando outros arquivos/programas, necessitando de um hospedeiro para se replicar.",
+    "fundamentacao_erradas": {
+      "A": "A propagação automática é do worm.",
+      "B": "Disfarçar-se é característica do Trojan.",
+      "D": "Criptografar é do Ransomware.",
+      "E": "Exibir anúncios é do Adware."
+    }
+  },
+  {
+    "id": 134,
+    "original_id": 134,
+    "tema": "Malwares",
+    "enunciado": "O Worm é um malware que se diferencia do vírus por:",
+    "alternativas": {
+      "A": "Precisar de um arquivo hospedeiro para se propagar.",
+      "B": "Ser inofensivo.",
+      "C": "Se propagar automaticamente pela rede, sem depender de hospedeiro ou ação do usuário.",
+      "D": "Só afetar sistemas Linux.",
+      "E": "Não consumir recursos de rede."
+    },
+    "resposta": "C",
+    "resposta_correta": "C",
+    "fundamentacao_correta": "O worm é um malware autorreplicante que se espalha pela rede explorando vulnerabilidades, sem a necessidade de infectar um arquivo hospedeiro.",
+    "fundamentacao_erradas": {
+      "A": "Vírus precisam de hospedeiro.",
+      "B": "Worms podem causar danos graves.",
+      "D": "Pode afetar qualquer sistema.",
+      "E": "Worms consomem muita largura de banda."
+    }
+  },
+  {
+    "id": 135,
+    "original_id": 135,
+    "tema": "Malwares",
+    "enunciado": "O Trojan (Cavalo de Troia) é um tipo de malware que:",
+    "alternativas": {
+      "A": "Se disfarça de programa legítimo para induzir o usuário a executá-lo, realizando ações maliciosas.",
+      "B": "Se autorreplica automaticamente.",
+      "C": "Criptografa os dados do usuário.",
+      "D": "Apenas exibe anúncios.",
+      "E": "É um boato falso."
+    },
+    "resposta": "A",
+    "resposta_correta": "A",
+    "fundamentacao_correta": "O Trojan se apresenta como um software útil (jogo, utilitário) para enganar o usuário e, quando executado, realiza ações maliciosas, como abrir backdoors.",
+    "fundamentacao_erradas": {
+      "B": "A autorreplicação é do worm.",
+      "C": "A criptografia é do ransomware.",
+      "D": "Anúncios são do adware.",
+      "E": "Boatos são hoaxes."
+    }
+  },
+  {
+    "id": 136,
+    "original_id": 136,
+    "tema": "Malwares",
+    "enunciado": "O Ransomware é uma ameaça que:",
+    "alternativas": {
+      "A": "Espiona as atividades do usuário.",
+      "B": "Criptografa os arquivos e exige o pagamento de resgate para liberar a chave.",
+      "C": "Exibe anúncios.",
+      "D": "Se propaga automaticamente pela rede.",
+      "E": "É um tipo de firewall."
+    },
+    "resposta": "B",
+    "resposta_correta": "B",
+    "fundamentacao_correta": "Ransomware é o malware que sequestra os dados da vítima por meio de criptografia e exige resgate financeiro para a descriptografia.",
+    "fundamentacao_erradas": {
+      "A": "Espionar é do spyware.",
+      "C": "Anúncios são do adware.",
+      "D": "Propagação automática é do worm.",
+      "E": "Firewall é um mecanismo de defesa."
+    }
+  },
+  {
+    "id": 137,
+    "original_id": 137,
+    "tema": "Segurança da Informação",
+    "enunciado": "O termo 'Phishing' refere-se a:",
+    "alternativas": {
+      "A": "Hackear sistemas telefônicos.",
+      "B": "Técnica de engenharia social que usa mensagens/sites falsos para obter dados confidenciais.",
+      "C": "Distribuir softwares piratas.",
+      "D": "Criar boatos na internet.",
+      "E": "Infectar o computador com vírus."
+    },
+    "resposta": "B",
+    "resposta_correta": "B",
+    "fundamentacao_correta": "Phishing é a técnica de fraude em que o atacante se passa por instituição confiável para 'pescar' dados sensíveis da vítima.",
+    "fundamentacao_erradas": {
+      "A": "Hackear telefonia é phreaking.",
+      "C": "Softwares piratas são warez.",
+      "D": "Boatos são hoaxes.",
+      "E": "Infecção por vírus é outro tipo de ataque."
+    }
+  },
+  {
+    "id": 138,
+    "original_id": 138,
+    "tema": "Malwares",
+    "enunciado": "Um Hoax é:",
+    "alternativas": {
+      "A": "Um vírus que criptografa arquivos.",
+      "B": "Um software espião.",
+      "C": "Uma mensagem falsa (boato) disseminada na internet, geralmente um alarme falso.",
+      "D": "Um tipo de firewall.",
+      "E": "Um ataque de negação de serviço."
+    },
+    "resposta": "C",
+    "resposta_correta": "C",
+    "fundamentacao_correta": "Hoax é um boato ou falso alarme, muitas vezes enviado por e-mail, que visa enganar e fazer o usuário repassar a mensagem.",
+    "fundamentacao_erradas": {
+      "A": "Ransomware criptografa.",
+      "B": "Spyware espiona.",
+      "D": "Firewall é defesa.",
+      "E": "DDoS é negação de serviço."
+    }
+  },
+  {
+    "id": 139,
+    "original_id": 139,
+    "tema": "Segurança da Informação",
+    "enunciado": "A diferença entre Hacker e Cracker é que:",
+    "alternativas": {
+      "A": "O hacker causa danos e o cracker busca conhecimento.",
+      "B": "O hacker busca conhecimento e vulnerabilidades para melhorar a segurança, enquanto o cracker usa o conhecimento para fins maliciosos.",
+      "C": "O hacker é especialista em telefonia.",
+      "D": "São sinônimos.",
+      "E": "O cracker é um software."
+    },
+    "resposta": "B",
+    "resposta_correta": "B",
+    "fundamentacao_correta": "Hacker é o entusiasta que explora sistemas para aprender e melhorar a segurança. Cracker usa o conhecimento para causar danos, invadir sistemas ou piratear softwares.",
+    "fundamentacao_erradas": {
+      "A": "A definição está invertida.",
+      "C": "Especialista em telefonia é o phreaker.",
+      "D": "São conceitos distintos.",
+      "E": "Ambos são pessoas, embora 'cracker' também possa ser um programa."
+    }
+  },
+  {
+    "id": 140,
+    "original_id": 140,
+    "tema": "Segurança da Informação",
+    "enunciado": "O termo 'Phreaking' refere-se a:",
+    "alternativas": {
+      "A": "Hackear sistemas bancários.",
+      "B": "Hackear sistemas telefônicos para fazer ligações gratuitas ou espionar.",
+      "C": "Distribuir softwares piratas.",
+      "D": "Enviar spam.",
+      "E": "Criar redes sociais falsas."
+    },
+    "resposta": "B",
+    "resposta_correta": "B",
+    "fundamentacao_correta": "Phreaking é a prática de explorar falhas em sistemas de telecomunicações para obter vantagens ilícitas ou espionar.",
+    "fundamentacao_erradas": {
+      "A": "Invasão bancária é cracking.",
+      "C": "Softwares piratas são warez.",
+      "D": "Spam é envio de mensagens não solicitadas.",
+      "E": "Redes sociais falsas não definem phreaking."
+    }
+  },
+  {
+    "id": 141,
+    "original_id": 141,
+    "tema": "Segurança da Informação",
+    "enunciado": "O termo 'Warez' designa:",
+    "alternativas": {
+      "A": "Softwares comerciais distribuídos ilegalmente (pirataria).",
+      "B": "Um tipo de firewall.",
+      "C": "Um vírus de rede.",
+      "D": "Uma ferramenta de backup.",
+      "E": "Um boato na internet."
+    },
+    "resposta": "A",
+    "resposta_correta": "A",
+    "fundamentacao_correta": "Warez é a distribuição ilegal de softwares protegidos por direitos autorais, geralmente com proteções removidas (cracks).",
+    "fundamentacao_erradas": {
+      "B": "Firewall é um dispositivo de segurança.",
+      "C": "Vírus é um malware.",
+      "D": "Backup é cópia de segurança.",
+      "E": "Boato é hoax."
+    }
+  },
+  {
+    "id": 142,
+    "original_id": 142,
+    "tema": "Malwares",
+    "enunciado": "Uma Botnet é:",
+    "alternativas": {
+      "A": "Um tipo de firewall.",
+      "B": "Uma rede de computadores infectados (zumbis) controlados por um atacante para ações maliciosas.",
+      "C": "Um software de backup.",
+      "D": "Uma rede social corporativa.",
+      "E": "Um antivírus."
+    },
+    "resposta": "B",
+    "resposta_correta": "B",
+    "fundamentacao_correta": "Botnet é uma rede de computadores infectados com bots, controlados remotamente por um Botmaster, usados para ataques DDoS, spam, etc.",
+    "fundamentacao_erradas": {
+      "A": "Firewall é defesa.",
+      "C": "Backup é segurança.",
+      "D": "Rede social corporativa é Yammer.",
+      "E": "Antivírus é defesa."
+    }
+  },
+  {
+    "id": 143,
+    "original_id": 143,
+    "tema": "Malwares",
+    "enunciado": "O Adware é um tipo de software que:",
+    "alternativas": {
+      "A": "Criptografa arquivos.",
+      "B": "Exibe anúncios indesejados e redireciona o navegador para publicidade.",
+      "C": "Espiona o usuário.",
+      "D": "Se disfarça de antivírus.",
+      "E": "Destrói o disco rígido."
+    },
+    "resposta": "B",
+    "resposta_correta": "B",
+    "fundamentacao_correta": "Adware é projetado para exibir propagandas de forma intrusiva, muitas vezes instalado junto com softwares gratuitos.",
+    "fundamentacao_erradas": {
+      "A": "Ransomware criptografa.",
+      "C": "Spyware espiona.",
+      "D": "Trojan se disfarça.",
+      "E": "Adware não destrói o disco."
+    }
+  },
+  {
+    "id": 144,
+    "original_id": 144,
+    "tema": "Malwares",
+    "enunciado": "Um Keylogger é um tipo de:",
+    "alternativas": {
+      "A": "Ransomware.",
+      "B": "Spyware que registra as teclas digitadas.",
+      "C": "Adware.",
+      "D": "Worm.",
+      "E": "Hoax."
+    },
+    "resposta": "B",
+    "resposta_correta": "B",
+    "fundamentacao_correta": "Keylogger é um spyware que registra secretamente as teclas digitadas pelo usuário, permitindo capturar senhas e outras informações.",
+    "fundamentacao_erradas": {
+      "A": "Ransomware criptografa.",
+      "C": "Adware exibe anúncios.",
+      "D": "Worm se propaga.",
+      "E": "Hoax é boato."
+    }
+  },
+  {
+    "id": 145,
+    "original_id": 145,
+    "tema": "Malwares",
+    "enunciado": "Um Rootkit é um malware que:",
+    "alternativas": {
+      "A": "Criptografa os arquivos.",
+      "B": "Se disfarça de software legítimo.",
+      "C": "Oculta a presença de outros malwares no sistema, garantindo acesso privilegiado.",
+      "D": "Exibe anúncios.",
+      "E": "É um boato."
+    },
+    "resposta": "C",
+    "resposta_correta": "C",
+    "fundamentacao_correta": "O Rootkit esconde a presença de malwares (como backdoors) em níveis profundos do sistema operacional, dificultando a detecção.",
+    "fundamentacao_erradas": {
+      "A": "Ransomware criptografa.",
+      "B": "Trojan se disfarça.",
+      "D": "Adware exibe anúncios.",
+      "E": "Hoax é boato."
+    }
+  },
+  {
+    "id": 146,
+    "original_id": 146,
+    "tema": "Malwares",
+    "enunciado": "Uma Backdoor é um tipo de malware que:",
+    "alternativas": {
+      "A": "Permite acesso remoto não autorizado ao computador, contornando a autenticação normal.",
+      "B": "Criptografa dados.",
+      "C": "Exibe propagandas.",
+      "D": "É um boato.",
+      "E": "Apenas registra teclas."
+    },
+    "resposta": "A",
+    "resposta_correta": "A",
+    "fundamentacao_correta": "Backdoor abre uma 'porta dos fundos' no sistema, permitindo que o atacante acesse e controle o computador remotamente.",
+    "fundamentacao_erradas": {
+      "B": "Ransomware criptografa.",
+      "C": "Adware exibe anúncios.",
+      "D": "Hoax é boato.",
+      "E": "Keylogger registra teclas."
+    }
+  },
+  {
+    "id": 147,
+    "original_id": 147,
+    "tema": "Backup",
+    "enunciado": "O Backup Completo (Full) é caracterizado por:",
+    "alternativas": {
+      "A": "Copiar apenas os arquivos alterados.",
+      "B": "Copiar todos os dados selecionados, independentemente de alterações.",
+      "C": "Copiar os dados desde o último backup completo.",
+      "D": "Não desmarcar o atributo de arquivamento.",
+      "E": "Ser o método mais rápido."
+    },
+    "resposta": "B",
+    "resposta_correta": "B",
+    "fundamentacao_correta": "O backup completo copia todos os arquivos, mesmo os que não foram alterados. Ele é a base para os outros tipos e é o mais demorado e o que mais ocupa espaço.",
+    "fundamentacao_erradas": {
+      "A": "Copiar apenas alterados é do incremental/diferencial.",
+      "C": "Isso descreve o diferencial.",
+      "D": "O backup completo desmarca o atributo.",
+      "E": "É o mais lento."
+    }
+  },
+  {
+    "id": 148,
+    "original_id": 148,
+    "tema": "Backup",
+    "enunciado": "O Backup Incremental copia:",
+    "alternativas": {
+      "A": "Todos os arquivos.",
+      "B": "Arquivos criados ou alterados desde o último backup completo ou incremental.",
+      "C": "Arquivos criados ou alterados desde o último backup completo, sem desmarcar o atributo.",
+      "D": "Arquivos de um dia específico.",
+      "E": "Apenas os arquivos do sistema."
+    },
+    "resposta": "B",
+    "resposta_correta": "B",
+    "fundamentacao_correta": "O backup incremental copia os dados novos ou modificados desde o último backup (completo ou incremental) e desmarca o atributo de arquivamento.",
+    "fundamentacao_erradas": {
+      "A": "Copiar todos é o completo.",
+      "C": "Descreve o diferencial.",
+      "D": "Descreve o backup diário.",
+      "E": "Backup não é apenas do sistema."
+    }
+  },
+  {
+    "id": 149,
+    "original_id": 149,
+    "tema": "Backup",
+    "enunciado": "O Backup Diferencial é caracterizado por:",
+    "alternativas": {
+      "A": "Desmarcar o atributo de arquivamento.",
+      "B": "Copiar todos os dados desde o último backup completo ou incremental, mas não desmarcar o atributo.",
+      "C": "Ser mais rápido que o incremental.",
+      "D": "Exigir todos os backups diferenciais para restauração.",
+      "E": "Copiar apenas arquivos do dia."
+    },
+    "resposta": "B",
+    "resposta_correta": "B",
+    "fundamentacao_correta": "O backup diferencial copia os dados desde o último backup completo ou incremental, mas mantém o atributo de arquivamento marcado.",
+    "fundamentacao_erradas": {
+      "A": "Quem desmarca é o incremental.",
+      "C": "É mais lento que o incremental.",
+      "D": "A restauração usa o último completo e o último diferencial.",
+      "E": "Backup diário é o que usa o critério de dia."
+    }
+  },
+  {
+    "id": 150,
+    "original_id": 150,
+    "tema": "Backup",
+    "enunciado": "A regra 3-2-1 de backup recomenda:",
+    "alternativas": {
+      "A": "3 backups por dia, 2 mídias, 1 senha.",
+      "B": "3 cópias (1 original + 2 backups), 2 mídias diferentes, 1 cópia off-site.",
+      "C": "3 administradores, 2 servidores, 1 firewall.",
+      "D": "3 testes de restauração, 2 mídias, 1 local.",
+      "E": "3 tipos de backup, 2 softwares, 1 nuvem."
+    },
+    "resposta": "B",
+    "resposta_correta": "B",
+    "fundamentacao_correta": "A regra 3-2-1 dita que deve haver 3 cópias dos dados, em 2 tipos de mídia diferentes, com 1 cópia fora do local (off-site).",
+    "fundamentacao_erradas": {
+      "A": "Não se refere a senhas.",
+      "C": "Não se refere a infraestrutura de pessoal.",
+      "D": "Não se refere a testes.",
+      "E": "Não se refere a softwares."
+    }
+  },
+  {
+    "id": 151,
+    "original_id": 151,
+    "tema": "Backup",
+    "enunciado": "O Hot Backup (backup a quente) é realizado:",
+    "alternativas": {
+      "A": "Com o sistema desligado.",
+      "B": "Com o sistema em operação, permitindo o uso contínuo.",
+      "C": "Apenas em fitas magnéticas.",
+      "D": "Apenas em horários noturnos.",
+      "E": "Exclusivamente na nuvem."
+    },
+    "resposta": "B",
+    "resposta_correta": "B",
+    "fundamentacao_correta": "O Hot Backup é feito com o sistema em funcionamento (online), garantindo a continuidade das operações.",
+    "fundamentacao_erradas": {
+      "A": "Com o sistema desligado é o Cold Backup.",
+      "C": "Pode ser feito em qualquer mídia.",
+      "D": "Pode ser feito a qualquer momento.",
+      "E": "Não é exclusivo da nuvem."
+    }
+  },
+  {
+    "id": 152,
+    "original_id": 152,
+    "tema": "Backup",
+    "enunciado": "O atributo de arquivamento (Bit Archive) de um arquivo:",
+    "alternativas": {
+      "A": "Indica se o arquivo está oculto.",
+      "B": "Indica se o arquivo foi modificado/criado desde o último backup (Bit 1) ou se já foi copiado (Bit 0).",
+      "C": "Define a permissão de leitura.",
+      "D": "Informa o tamanho do arquivo.",
+      "E": "Controla a data de criação."
+    },
+    "resposta": "B",
+    "resposta_correta": "B",
+    "fundamentacao_correta": "O Bit Archive é usado pelo sistema para indicar se o arquivo precisa ser copiado em um backup. Quando modificado, é marcado (1); quando copiado por backup completo/incremental, é desmarcado (0).",
+    "fundamentacao_erradas": {
+      "A": "Arquivo oculto tem o atributo H.",
+      "C": "Permissões são controladas por ACLs.",
+      "D": "O tamanho é um metadado.",
+      "E": "A data é outro metadado."
+    }
+  },
+  {
+    "id": 153,
+    "original_id": 153,
+    "tema": "Backup",
+    "enunciado": "O Backup de Cópia difere dos outros tipos porque:",
+    "alternativas": {
+      "A": "Copia todos os arquivos e desmarca o atributo.",
+      "B": "Copia todos os arquivos selecionados, mas não altera o atributo de arquivamento.",
+      "C": "Só copia arquivos do dia.",
+      "D": "É igual ao incremental.",
+      "E": "Só funciona em nuvem."
+    },
+    "resposta": "B",
+    "resposta_correta": "B",
+    "fundamentacao_correta": "O backup de cópia copia todos os arquivos selecionados, mas não desmarca o bit de arquivamento, não interferindo na rotina normal de backups.",
+    "fundamentacao_erradas": {
+      "A": "Desmarcar é do completo/incremental.",
+      "C": "Critério de dia é do backup diário.",
+      "D": "Diferente do incremental.",
+      "E": "Pode ser em qualquer mídia."
+    }
+  },
+  {
+    "id": 154,
+    "original_id": 154,
+    "tema": "Backup",
+    "enunciado": "Para restaurar um sistema que utiliza backup incremental, é necessário:",
+    "alternativas": {
+      "A": "Apenas o último backup completo.",
+      "B": "O último backup completo e o último incremental.",
+      "C": "O último backup completo e todos os incrementais subsequentes.",
+      "D": "Apenas o último incremental.",
+      "E": "Todos os backups completos."
+    },
+    "resposta": "C",
+    "resposta_correta": "C",
+    "fundamentacao_correta": "O backup incremental copia apenas as alterações desde o último backup (completo ou incremental). Para restaurar, é necessário o último completo + todos os incrementais na ordem.",
+    "fundamentacao_erradas": {
+      "A": "Perde as alterações.",
+      "B": "Perde as alterações intermediárias.",
+      "D": "Não contém todos os dados.",
+      "E": "Backups antigos podem ser descartados."
+    }
+  },
+  {
+    "id": 155,
+    "original_id": 155,
+    "tema": "Backup",
+    "enunciado": "O backup em nuvem é vantajoso porque:",
+    "alternativas": {
+      "A": "É imune a qualquer falha.",
+      "B": "Oferece redundância em locais geograficamente distintos e segurança física.",
+      "C": "Não precisa de criptografia.",
+      "D": "É sempre mais rápido que o local.",
+      "E": "Substitui a necessidade de outros backups."
+    },
+    "resposta": "B",
+    "resposta_correta": "B",
+    "fundamentacao_correta": "A nuvem oferece redundância geográfica e infraestrutura de segurança física, reduzindo riscos de perda por desastres locais.",
+    "fundamentacao_erradas": {
+      "A": "Nenhum sistema é 100% imune.",
+      "C": "A criptografia é recomendada.",
+      "D": "A velocidade depende da conexão.",
+      "E": "A regra 3-2-1 recomenda múltiplas cópias."
+    }
+  },
+  {
+    "id": 156,
+    "original_id": 156,
+    "tema": "Backup",
+    "enunciado": "O Backup Diário é caracterizado por:",
+    "alternativas": {
+      "A": "Copiar todos os arquivos do sistema.",
+      "B": "Copiar apenas arquivos modificados no dia da execução, sem alterar o atributo de arquivamento.",
+      "C": "Copiar desde o último backup completo.",
+      "D": "Ser executado apenas uma vez por semana.",
+      "E": "Criptografar os dados."
+    },
+    "resposta": "B",
+    "resposta_correta": "B",
+    "fundamentacao_correta": "O backup diário usa a data de modificação como critério, copiando os arquivos alterados no dia. Ele não altera o atributo de arquivamento.",
+    "fundamentacao_erradas": {
+      "A": "Copiar todos é o completo.",
+      "C": "Isso é o diferencial/incremental.",
+      "D": "É feito diariamente.",
+      "E": "Criptografia é opcional."
+    }
+  },
+  {
+    "id": 157,
+    "original_id": 157,
+    "tema": "Redes de Computadores",
+    "enunciado": "A Internet é classificada como uma rede do tipo:",
+    "alternativas": {
+      "A": "LAN (Local Area Network).",
+      "B": "MAN (Metropolitan Area Network).",
+      "C": "WAN (Wide Area Network).",
+      "D": "PAN (Personal Area Network).",
+      "E": "SAN (Storage Area Network)."
+    },
+    "resposta": "C",
+    "resposta_correta": "C",
+    "fundamentacao_correta": "A Internet é uma WAN (Rede de Área Ampla) por interligar redes em escala global.",
+    "fundamentacao_erradas": {
+      "A": "LAN é local.",
+      "B": "MAN é metropolitana.",
+      "D": "PAN é pessoal.",
+      "E": "SAN é de armazenamento."
+    }
+  },
+  {
+    "id": 158,
+    "original_id": 158,
+    "tema": "Intranet",
+    "enunciado": "A Intranet é uma rede corporativa que:",
+    "alternativas": {
+      "A": "É pública e acessível a qualquer pessoa.",
+      "B": "Utiliza tecnologias da Internet, mas tem acesso restrito a usuários autorizados.",
+      "C": "Não utiliza protocolos TCP/IP.",
+      "D": "É exclusiva para transmissões de vídeo.",
+      "E": "Não permite compartilhamento de arquivos."
+    },
+    "resposta": "B",
+    "resposta_correta": "B",
+    "fundamentacao_correta": "A Intranet usa as mesmas tecnologias da Internet, mas é privada e restrita aos membros da organização.",
+    "fundamentacao_erradas": {
+      "A": "É privada.",
+      "C": "Usa TCP/IP.",
+      "D": "Permite todos os tipos de serviços.",
+      "E": "Permite compartilhamento."
+    }
+  },
+  {
+    "id": 159,
+    "original_id": 159,
+    "tema": "Extranet",
+    "enunciado": "A Extranet é uma extensão da Intranet que permite:",
+    "alternativas": {
+      "A": "Acesso público irrestrito.",
+      "B": "Acesso controlado a usuários externos autorizados, como parceiros e fornecedores.",
+      "C": "A substituição total da Intranet.",
+      "D": "Apenas acesso interno.",
+      "E": "Acesso apenas por cabos dedicados."
+    },
+    "resposta": "B",
+    "resposta_correta": "B",
+    "fundamentacao_correta": "A Extranet permite que usuários externos (parceiros, fornecedores, clientes) acessem recursos específicos da Intranet de forma controlada, geralmente via Internet.",
+    "fundamentacao_erradas": {
+      "A": "É controlado.",
+      "C": "É uma extensão.",
+      "D": "Permite acesso externo.",
+      "E": "Usa a Internet."
+    }
+  },
+  {
+    "id": 160,
+    "original_id": 160,
+    "tema": "Segurança em Redes",
+    "enunciado": "A VPN (Virtual Private Network) é utilizada para:",
+    "alternativas": {
+      "A": "Aumentar a velocidade da internet.",
+      "B": "Criar um túnel criptografado sobre uma rede pública, garantindo segurança na transmissão.",
+      "C": "Substituir o antivírus.",
+      "D": "Bloquear anúncios.",
+      "E": "Compartilhar impressoras."
+    },
+    "resposta": "B",
+    "resposta_correta": "B",
+    "fundamentacao_correta": "A VPN cria um túnel seguro e criptografado sobre uma rede pública (como a Internet), garantindo confidencialidade e integridade.",
+    "fundamentacao_erradas": {
+      "A": "Pode diminuir a velocidade.",
+      "C": "São ferramentas complementares.",
+      "D": "Bloqueio de anúncios é outro software.",
+      "E": "O compartilhamento local não requer VPN."
+    }
+  },
+  {
+    "id": 161,
+    "original_id": 161,
+    "tema": "Intranet e Extranet",
+    "enunciado": "A principal diferença entre Intranet e Extranet é:",
+    "alternativas": {
+      "A": "Os protocolos utilizados.",
+      "B": "O público-alvo: Intranet é interna; Extranet permite acesso externo autorizado.",
+      "C": "O custo de implementação.",
+      "D": "O sistema operacional.",
+      "E": "O tipo de hardware."
+    },
+    "resposta": "B",
+    "resposta_correta": "B",
+    "fundamentacao_correta": "Ambas usam as mesmas tecnologias, mas a Intranet é restrita ao público interno, enquanto a Extranet permite acesso externo controlado.",
+    "fundamentacao_erradas": {
+      "A": "Usam os mesmos protocolos.",
+      "C": "Custo varia.",
+      "D": "Independente do SO.",
+      "E": "Independente do hardware."
+    }
+  },
+  {
+    "id": 162,
+    "original_id": 162,
+    "tema": "Redes de Computadores",
+    "enunciado": "O protocolo base para a comunicação na Internet é o:",
+    "alternativas": {
+      "A": "HTTP.",
+      "B": "FTP.",
+      "C": "TCP/IP.",
+      "D": "SMTP.",
+      "E": "POP3."
+    },
+    "resposta": "C",
+    "resposta_correta": "C",
+    "fundamentacao_correta": "O TCP/IP é a suíte de protocolos fundamental para a comunicação na Internet e em Intranets.",
+    "fundamentacao_erradas": {
+      "A": "HTTP é para páginas web.",
+      "B": "FTP é para arquivos.",
+      "D": "SMTP é para e-mail.",
+      "E": "POP3 é para recebimento de e-mail."
+    }
+  },
+  {
+    "id": 163,
+    "original_id": 163,
+    "tema": "Segurança em Redes",
+    "enunciado": "A VPN do tipo Site-to-Site é utilizada para:",
+    "alternativas": {
+      "A": "Conectar um único usuário remoto.",
+      "B": "Interligar duas redes distintas (ex: matriz e filial) de forma segura.",
+      "C": "Apenas para acessar e-mails.",
+      "D": "Substituir o firewall.",
+      "E": "Aumentar a largura de banda."
+    },
+    "resposta": "B",
+    "resposta_correta": "B",
+    "fundamentacao_correta": "A VPN Site-to-Site interliga redes inteiras (como filiais) por meio de um túnel seguro entre seus gateways.",
+    "fundamentacao_erradas": {
+      "A": "Usuário único é Client-to-Site.",
+      "C": "É para redes.",
+      "D": "Complementa o firewall.",
+      "E": "Não aumenta a banda."
+    }
+  },
+  {
+    "id": 164,
+    "original_id": 164,
+    "tema": "Segurança em Redes",
+    "enunciado": "A VPN do tipo Client-to-Site é utilizada para:",
+    "alternativas": {
+      "A": "Interligar duas redes.",
+      "B": "Conectar um dispositivo individual (usuário remoto) a uma rede corporativa.",
+      "C": "Aumentar a velocidade.",
+      "D": "Substituir o antivírus.",
+      "E": "Criar uma LAN."
+    },
+    "resposta": "B",
+    "resposta_correta": "B",
+    "fundamentacao_correta": "A VPN Client-to-Site (acesso remoto) permite que um único dispositivo se conecte à rede da empresa de qualquer lugar.",
+    "fundamentacao_erradas": {
+      "A": "Interligar redes é Site-to-Site.",
+      "C": "Pode diminuir a velocidade.",
+      "D": "São complementares.",
+      "E": "Não cria LAN física."
+    }
+  },
+  {
+    "id": 165,
+    "original_id": 165,
+    "tema": "Redes Sociais",
+    "enunciado": "O LinkedIn é uma rede social voltada para:",
+    "alternativas": {
+      "A": "Compartilhamento de fotos.",
+      "B": "Relacionamentos amorosos.",
+      "C": "Networking profissional, busca de empregos e currículos.",
+      "D": "Vídeos curtos.",
+      "E": "Mensagens anônimas."
+    },
+    "resposta": "C",
+    "resposta_correta": "C",
+    "fundamentacao_correta": "O LinkedIn é focado no ambiente profissional, permitindo conexões de trabalho e divulgação de currículos.",
+    "fundamentacao_erradas": {
+      "A": "Fotos são do Instagram/Flickr.",
+      "B": "Relacionamentos amorosos são do Tinder.",
+      "D": "Vídeos curtos são do TikTok.",
+      "E": "Anônimas são do Ask.fm."
+    }
+  },
+  {
+    "id": 166,
+    "original_id": 166,
+    "tema": "Redes Sociais",
+    "enunciado": "O Instagram é uma rede social focada em:",
+    "alternativas": {
+      "A": "Textos longos.",
+      "B": "Compartilhamento de fotos e vídeos com filtros digitais.",
+      "C": "Networking profissional.",
+      "D": "Notícias em tempo real.",
+      "E": "E-mails."
+    },
+    "resposta": "B",
+    "resposta_correta": "B",
+    "fundamentacao_correta": "O Instagram é voltado ao compartilhamento de fotos e vídeos, com recursos de filtros e edição.",
+    "fundamentacao_erradas": {
+      "A": "Textos longos não são o foco.",
+      "C": "Networking é o LinkedIn.",
+      "D": "Notícias em tempo real são o Twitter.",
+      "E": "E-mails são serviços de correio."
+    }
+  },
+  {
+    "id": 167,
+    "original_id": 167,
+    "tema": "Redes Sociais",
+    "enunciado": "O TikTok é uma rede social conhecida por:",
+    "alternativas": {
+      "A": "Compartilhamento de vídeos curtos com músicas e efeitos.",
+      "B": "Publicação de artigos.",
+      "C": "Mensagens instantâneas.",
+      "D": "Fóruns de discussão.",
+      "E": "Backup em nuvem."
+    },
+    "resposta": "A",
+    "resposta_correta": "A",
+    "fundamentacao_correta": "O TikTok é focado em vídeos curtos, geralmente com músicas e edições.",
+    "fundamentacao_erradas": {
+      "B": "Artigos são do LinkedIn.",
+      "C": "Mensagens são do WhatsApp.",
+      "D": "Fóruns são grupos de discussão.",
+      "E": "Backup é outra função."
+    }
+  },
+  {
+    "id": 168,
+    "original_id": 168,
+    "tema": "Redes Sociais",
+    "enunciado": "O Twitter (X) é caracterizado como um:",
+    "alternativas": {
+      "A": "Microblog para mensagens curtas (tweets).",
+      "B": "Álbum de fotos.",
+      "C": "Serviço de e-mail.",
+      "D": "Software de backup.",
+      "E": "Rede de empregos."
+    },
+    "resposta": "A",
+    "resposta_correta": "A",
+    "fundamentacao_correta": "O Twitter é um microblog focado em mensagens curtas e em tempo real.",
+    "fundamentacao_erradas": {
+      "B": "Fotos são do Instagram.",
+      "C": "E-mail é outro serviço.",
+      "D": "Backup é segurança.",
+      "E": "Empregos são do LinkedIn."
+    }
+  },
+  {
+    "id": 169,
+    "original_id": 169,
+    "tema": "Redes Sociais Corporativas",
+    "enunciado": "Uma rede social corporativa (ex: Yammer) tem como objetivo:",
+    "alternativas": {
+      "A": "Ser pública.",
+      "B": "Melhorar a comunicação e colaboração entre colaboradores de uma empresa.",
+      "C": "Ser usada para entretenimento.",
+      "D": "Substituir a Internet.",
+      "E": "Ser um antivírus."
+    },
+    "resposta": "B",
+    "resposta_correta": "B",
+    "fundamentacao_correta": "Redes sociais corporativas são privadas e visam a produtividade e comunicação interna.",
+    "fundamentacao_erradas": {
+      "A": "São privadas.",
+      "C": "Foco profissional.",
+      "D": "Não substituem a Internet.",
+      "E": "Não são antivírus."
+    }
+  },
+  {
+    "id": 170,
+    "original_id": 170,
+    "tema": "Redes Sociais",
+    "enunciado": "O Snapchat é conhecido por suas mensagens:",
+    "alternativas": {
+      "A": "Permanentes.",
+      "B": "Efêmeras (que desaparecem após um tempo).",
+      "C": "Apenas de texto.",
+      "D": "Apenas de áudio.",
+      "E": "Públicas para sempre."
+    },
+    "resposta": "B",
+    "resposta_correta": "B",
+    "fundamentacao_correta": "O Snapchat popularizou mensagens que se autodestroem após a visualização.",
+    "fundamentacao_erradas": {
+      "A": "São temporárias.",
+      "C": "Aceita fotos e vídeos.",
+      "D": "Aceita mídia.",
+      "E": "São restritas."
+    }
+  },
+  {
+    "id": 171,
+    "original_id": 171,
+    "tema": "Redes Sociais",
+    "enunciado": "O Ask.fm é uma rede social baseada em:",
+    "alternativas": {
+      "A": "Perguntas e respostas.",
+      "B": "Fotos.",
+      "C": "Vídeos.",
+      "D": "Músicas.",
+      "E": "Backup."
+    },
+    "resposta": "A",
+    "resposta_correta": "A",
+    "fundamentacao_correta": "O Ask.fm permite que usuários recebam perguntas e as respondam publicamente no perfil.",
+    "fundamentacao_erradas": {
+      "B": "Fotos não são o foco.",
+      "C": "Vídeos não são o foco.",
+      "D": "Músicas não são o foco.",
+      "E": "Não é backup."
+    }
+  },
+  {
+    "id": 172,
+    "original_id": 172,
+    "tema": "Redes Sociais",
+    "enunciado": "O WhatsApp Web é um recurso que permite:",
+    "alternativas": {
+      "A": "Usar o WhatsApp no computador, sincronizado com o celular via QR Code.",
+      "B": "Criar sites.",
+      "C": "Armazenar arquivos.",
+      "D": "Editar fotos.",
+      "E": "Fazer backup."
+    },
+    "resposta": "A",
+    "resposta_correta": "A",
+    "fundamentacao_correta": "O WhatsApp Web permite acessar as conversas no navegador do computador por meio do pareamento com o celular via QR Code.",
+    "fundamentacao_erradas": {
+      "B": "Não é para criar sites.",
+      "C": "Não é um serviço de armazenamento.",
+      "D": "Não é para editar fotos.",
+      "E": "Não é uma ferramenta de backup principal."
+    }
+  },
+  {
+    "id": 173,
+    "original_id": 173,
+    "tema": "Redes Sociais",
+    "enunciado": "O Flickr é uma rede social dedicada a:",
+    "alternativas": {
+      "A": "Vídeos.",
+      "B": "Hospedagem e compartilhamento de imagens.",
+      "C": "Mensagens.",
+      "D": "Jogos.",
+      "E": "E-mails."
+    },
+    "resposta": "B",
+    "resposta_correta": "B",
+    "fundamentacao_correta": "O Flickr é focado em fotos e ilustrações, permitindo criar álbuns.",
+    "fundamentacao_erradas": {
+      "A": "Vídeos são no YouTube.",
+      "C": "Mensagens são no WhatsApp.",
+      "D": "Jogos são em plataformas próprias.",
+      "E": "E-mails são em serviços de correio."
+    }
+  },
+  {
+    "id": 174,
+    "original_id": 174,
+    "tema": "Redes Sociais",
+    "enunciado": "No Facebook, o 'Feed de Notícias' é:",
+    "alternativas": {
+      "A": "A página de perfil.",
+      "B": "A área central que exibe atualizações de amigos e páginas seguidas.",
+      "C": "A lista de contatos.",
+      "D": "O local de configurações.",
+      "E": "A área de anúncios."
+    },
+    "resposta": "B",
+    "resposta_correta": "B",
+    "fundamentacao_correta": "O Feed de Notícias é a página inicial onde aparecem as postagens dos amigos e páginas.",
+    "fundamentacao_erradas": {
+      "A": "O perfil é a linha do tempo.",
+      "C": "A lista fica na lateral.",
+      "D": "Configurações são no menu.",
+      "E": "Anúncios são geridos à parte."
+    }
+  },
+  {
+    "id": 175,
+    "original_id": 175,
+    "tema": "Redes Sociais",
+    "enunciado": "O Flickr é uma rede social que se destaca principalmente por:",
+    "alternativas": {
+      "A": "Permitir a postagem de textos longos e artigos.",
+      "B": "Ser uma plataforma de hospedagem e compartilhamento de imagens (fotografias, desenhos, ilustrações), permitindo a criação de álbuns.",
+      "C": "Ser um aplicativo de mensagens instantâneas.",
+      "D": "Focar exclusivamente na busca de empregos.",
+      "E": "Transmitir vídeos ao vivo."
+    },
+    "resposta": "B",
+    "resposta_correta": "B",
+    "fundamentacao_correta": "O Flickr é uma rede social voltada para a hospedagem e compartilhamento de imagens, sendo amplamente utilizado por fotógrafos para organizar, armazenar e compartilhar seus trabalhos em álbuns.",
+    "fundamentacao_erradas": {
+      "A": "Textos longos não são o foco do Flickr.",
+      "C": "Não é um mensageiro como WhatsApp ou Telegram.",
+      "D": "A busca de empregos é a função do LinkedIn.",
+      "E": "Transmissão de vídeo ao vivo é uma característica de plataformas como Twitch ou YouTube Live."
+    }
+  },
+  {
+    "id": 176,
+    "original_id": 176,
+    "tema": "Redes Sociais",
+    "enunciado": "O Snapchat é uma rede social conhecida por:",
+    "alternativas": {
+      "A": "Permitir que as mensagens (fotos e vídeos) sejam visualizadas apenas por um tempo determinado (1 a 10 segundos) e depois sejam deletadas.",
+      "B": "Exibir anúncios de emprego.",
+      "C": "Ser uma rede de relacionamentos profissionais.",
+      "D": "Hospedar textos acadêmicos.",
+      "E": "Servir como um serviço de e-mail corporativo."
+    },
+    "resposta": "A",
+    "resposta_correta": "A",
+    "fundamentacao_correta": "O Snapchat popularizou o conceito de mensagens efêmeras. As fotos e vídeos enviados (snaps) são programados para desaparecer após a visualização, sendo excluídos do dispositivo e dos servidores.",
+    "fundamentacao_erradas": {
+      "B": "Anúncios de emprego não são a finalidade principal.",
+      "C": "O LinkedIn é a rede profissional.",
+      "D": "Textos acadêmicos são encontrados em repositórios ou plataformas como ResearchGate.",
+      "E": "Não é um serviço de e-mail."
+    }
+  },
+  {
+    "id": 177,
+    "original_id": 177,
+    "tema": "Redes Sociais",
+    "enunciado": "A rede social Ask.fm tem como principal característica:",
+    "alternativas": {
+      "A": "A criação de álbuns de fotos.",
+      "B": "O envio de mensagens de voz para grupos.",
+      "C": "Permitir que os usuários façam e recebam perguntas, que podem ser anônimas ou não, e as respostas ficam armazenadas no perfil.",
+      "D": "A busca de profissionais no mercado de trabalho.",
+      "E": "A exibição de vídeos de longa duração."
+    },
+    "resposta": "C",
+    "resposta_correta": "C",
+    "fundamentacao_correta": "O Ask.fm é uma rede social de perguntas e respostas. Outros usuários (ou pessoas não cadastradas, no anonimato) podem enviar perguntas ao dono do perfil, que decide se quer responder ou não. As respostas ficam públicas no perfil.",
+    "fundamentacao_erradas": {
+      "A": "Álbuns de fotos são mais associados ao Flickr ou Instagram.",
+      "B": "Mensagens de voz são o foco do WhatsApp e Telegram.",
+      "D": "Busca de profissionais é o LinkedIn.",
+      "E": "Vídeos longos são o foco do YouTube."
+    }
+  },
+  {
+    "id": 178,
+    "original_id": 178,
+    "tema": "Listas de Discussão",
+    "enunciado": "Em uma 'Lista de Distribuição' (Mala Direta), o envio de mensagens ocorre de forma:",
+    "alternativas": {
+      "A": "Bidirecional, onde todos os participantes podem interagir e responder a todos.",
+      "B": "Unidirecional, onde o remetente envia uma mensagem para vários destinatários, mas eles não podem responder para a lista.",
+      "C": "Exclusiva para envio de arquivos de vídeo.",
+      "D": "Síncrona, como em um chat em tempo real.",
+      "E": "Utilizando apenas a rede de telefonia."
+    },
+    "resposta": "B",
+    "resposta_correta": "B",
+    "fundamentacao_correta": "A Lista de Distribuição é unidirecional. O Estratégia, por exemplo, envia um e-mail promocional para vários alunos, mas os alunos não podem responder para a lista (o e-mail geralmente é 'no-reply' ou vai para o suporte).",
+    "fundamentacao_erradas": {
+      "A": "A bidirecionalidade é a marca da Lista de Discussão.",
+      "C": "Pode enviar qualquer tipo de arquivo, dependendo da configuração do servidor.",
+      "D": "Listas de distribuição não são síncronas (tempo real).",
+      "E": "Utilizam a Internet e protocolos de e-mail."
+    }
+  },
+  {
+    "id": 179,
+    "original_id": 179,
+    "tema": "Windows 11",
+    "enunciado": "No sistema de arquivos NTFS do Windows 11, um recurso importante é a capacidade de definir permissões de acesso a arquivos e pastas. Qual sistema de arquivos anterior foi substituído pelo NTFS por não oferecer esses recursos de segurança avançados?",
+    "alternativas": {
+      "A": "EXT3",
+      "B": "HPFS",
+      "C": "FAT32",
+      "D": "ReiserFS",
+      "E": "HFS+"
+    },
+    "resposta": "C",
+    "resposta_correta": "C",
+    "fundamentacao_correta": "O FAT32 é um sistema de arquivos mais antigo, que não possui recursos avançados de segurança (como permissões e criptografia) e tem limitações de tamanho de arquivo (4GB). O NTFS o substituiu no ambiente Windows.",
+    "fundamentacao_erradas": {
+      "A": "EXT3 é um sistema de arquivos nativo do Linux.",
+      "B": "HPFS era um sistema de arquivos do OS/2, não foi o predecessor direto do NTFS na linha de consumo.",
+      "D": "ReiserFS é um sistema de arquivos do Linux.",
+      "E": "HFS+ é um sistema de arquivos da Apple (macOS)."
+    }
+  },
+  {
+    "id": 180,
+    "original_id": 180,
+    "tema": "Windows 11",
+    "enunciado": "No Explorador de Arquivos do Windows 11, o comando que permite exibir a extensão de arquivos conhecidos (ex: .docx, .txt) está localizado na guia:",
+    "alternativas": {
+      "A": "Compartilhar",
+      "B": "Exibir",
+      "C": "Início",
+      "D": "Ferramentas de Aplicativo",
+      "E": "Ajuda"
+    },
+    "resposta": "B",
+    "resposta_correta": "B",
+    "fundamentacao_correta": "Para mostrar as extensões de arquivo, o usuário deve acessar a guia 'Exibir' no Explorador de Arquivos e marcar a caixa 'Extensões de nomes de arquivos'. Na versão mais recente do Windows 11, isso fica em Exibir > Mostrar.",
+    "fundamentacao_erradas": {
+      "A": "A guia Compartilhar serve para enviar arquivos.",
+      "C": "A guia Início serve para operações básicas de arquivos (copiar, mover, excluir).",
+      "D": "Ferramentas de Aplicativo é uma guia de contexto (para unidades externas).",
+      "E": "Ajuda fornece suporte do sistema."
+    }
+  }
+]

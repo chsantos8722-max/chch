@@ -30,6 +30,9 @@ import androidx.compose.foundation.shape.CircleShape
 import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.automirrored.filled.ArrowForward
+import androidx.compose.material.icons.automirrored.filled.MenuBook
+import androidx.compose.material.icons.automirrored.filled.ReceiptLong
+import androidx.compose.material.icons.automirrored.filled.TrendingUp
 import androidx.compose.material.icons.filled.AccountBalance
 import androidx.compose.material.icons.filled.Analytics
 import androidx.compose.material.icons.filled.AutoStories
@@ -42,15 +45,12 @@ import androidx.compose.material.icons.filled.Info
 import androidx.compose.material.icons.filled.KeyboardArrowDown
 import androidx.compose.material.icons.filled.KeyboardArrowUp
 import androidx.compose.material.icons.filled.LockOpen
-import androidx.compose.material.icons.filled.MenuBook
 import androidx.compose.material.icons.filled.MilitaryTech
 import androidx.compose.material.icons.filled.Psychology
 import androidx.compose.material.icons.filled.Public
-import androidx.compose.material.icons.filled.ReceiptLong
 import androidx.compose.material.icons.filled.Security
 import androidx.compose.material.icons.filled.Shield
 import androidx.compose.material.icons.filled.Stars
-import androidx.compose.material.icons.filled.TrendingUp
 import androidx.compose.material3.Button
 import androidx.compose.material3.ButtonDefaults
 import androidx.compose.material3.Card
@@ -148,7 +148,7 @@ fun DominioRegra70Card(
                     ) {
                         Box(contentAlignment = Alignment.Center) {
                             Icon(
-                                imageVector = if (isTargetMet) Icons.Default.Stars else Icons.Default.TrendingUp,
+                                imageVector = if (isTargetMet) Icons.Default.Stars else Icons.AutoMirrored.Filled.TrendingUp,
                                 contentDescription = "Ícone Regra dos 70%",
                                 tint = accentStatusColor,
                                 modifier = Modifier.size(22.dp)
@@ -479,7 +479,7 @@ fun DominioRegra70Card(
                     horizontalArrangement = Arrangement.spacedBy(10.dp)
                 ) {
                     Icon(
-                        imageVector = if (stats.isTargetReached) Icons.Default.CheckCircle else Icons.Default.TrendingUp,
+                        imageVector = if (stats.isTargetReached) Icons.Default.CheckCircle else Icons.AutoMirrored.Filled.TrendingUp,
                         contentDescription = null,
                         tint = accentStatusColor,
                         modifier = Modifier.size(20.dp)
@@ -558,7 +558,7 @@ fun DominioRegra70Card(
                             horizontalArrangement = Arrangement.spacedBy(8.dp)
                         ) {
                             Icon(
-                                imageVector = Icons.Default.MenuBook,
+                                imageVector = Icons.AutoMirrored.Filled.MenuBook,
                                 contentDescription = null,
                                 tint = PoliceGold,
                                 modifier = Modifier.size(18.dp)
@@ -888,12 +888,12 @@ fun getDisciplineIconShared(iconName: String): ImageVector {
         "shield" -> Icons.Default.Shield
         "account_balance" -> Icons.Default.AccountBalance
         "business_center" -> Icons.Default.BusinessCenter
-        "menu_book" -> Icons.Default.MenuBook
+        "menu_book" -> Icons.AutoMirrored.Filled.MenuBook
         "auto_stories" -> Icons.Default.AutoStories
         "computer" -> Icons.Default.Computer
         "psychology" -> Icons.Default.Psychology
         "analytics" -> Icons.Default.Analytics
-        "receipt_long" -> Icons.Default.ReceiptLong
+        "receipt_long" -> Icons.AutoMirrored.Filled.ReceiptLong
         "public" -> Icons.Default.Public
         else -> Icons.Default.Security
     }

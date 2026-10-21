@@ -28,6 +28,9 @@ import androidx.compose.foundation.text.KeyboardActions
 import androidx.compose.foundation.text.KeyboardOptions
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.automirrored.filled.ArrowBack
+import androidx.compose.material.icons.automirrored.filled.MenuBook
+import androidx.compose.material.icons.automirrored.filled.NavigateBefore
+import androidx.compose.material.icons.automirrored.filled.NavigateNext
 import androidx.compose.material.icons.filled.Bookmark
 import androidx.compose.material.icons.filled.Close
 import androidx.compose.material.icons.filled.DarkMode
@@ -35,9 +38,6 @@ import androidx.compose.material.icons.filled.FilterList
 import androidx.compose.material.icons.filled.FindInPage
 import androidx.compose.material.icons.filled.Gavel
 import androidx.compose.material.icons.filled.LightMode
-import androidx.compose.material.icons.filled.MenuBook
-import androidx.compose.material.icons.filled.NavigateBefore
-import androidx.compose.material.icons.filled.NavigateNext
 import androidx.compose.material.icons.filled.RestartAlt
 import androidx.compose.material.icons.filled.Search
 import androidx.compose.material.icons.filled.ZoomIn
@@ -238,7 +238,7 @@ fun VadeMecumScreen(
                             .testTag("open_vade_mecum_index_button")
                     ) {
                         Icon(
-                            imageVector = Icons.Default.MenuBook,
+                            imageVector = Icons.AutoMirrored.Filled.MenuBook,
                             contentDescription = "Índice e Legislação do Vade Mecum",
                             tint = PoliceGold
                         )
@@ -508,7 +508,7 @@ private fun VadeMecumBottomControlBar(
                             .testTag("vade_mecum_prev_page_button")
                     ) {
                         Icon(
-                            imageVector = Icons.Default.NavigateBefore,
+                            imageVector = Icons.AutoMirrored.Filled.NavigateBefore,
                             contentDescription = "Página anterior",
                             tint = if (readerState.hasPrevPage) MaterialTheme.colorScheme.onSurface else MaterialTheme.colorScheme.onSurface.copy(alpha = 0.3f),
                             modifier = Modifier.size(28.dp)
@@ -555,7 +555,7 @@ private fun VadeMecumBottomControlBar(
                             .testTag("vade_mecum_next_page_button")
                     ) {
                         Icon(
-                            imageVector = Icons.Default.NavigateNext,
+                            imageVector = Icons.AutoMirrored.Filled.NavigateNext,
                             contentDescription = "Próxima página",
                             tint = if (readerState.hasNextPage) MaterialTheme.colorScheme.onSurface else MaterialTheme.colorScheme.onSurface.copy(alpha = 0.3f),
                             modifier = Modifier.size(28.dp)

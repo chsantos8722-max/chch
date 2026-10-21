@@ -511,6 +511,10 @@ class QuizViewModel(
         _uiState.update { it.copy(checkInMessage = null) }
     }
 
+    fun dismissTodayCheckIn() {
+        checkInManager?.dismissToday()
+    }
+
     private fun startTimer() {
         timerJob?.cancel()
         timerJob = viewModelScope.launch {

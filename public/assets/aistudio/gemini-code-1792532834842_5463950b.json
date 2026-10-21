@@ -1,0 +1,53 @@
+import json
+import os
+
+# Lista exata dos arquivos fornecidos
+arquivos = [
+    "deepseek_json_20261020_7258bf.json",
+    "deepseek_json_20261020_1996a7.json",
+    "deepseek_json_20261020_f0634b.json",
+    "deepseek_json_20261020_91f58d.json",
+    "deepseek_json_20261020_d16b63.json",
+    "deepseek_json_20261020_cec096.json",
+    "deepseek_json_20261020_97fa37.json",
+    "deepseek_json_20261020_a3d6bc.json",
+    "deepseek_json_20261020_d6422b.json"
+]
+
+questoes_unificadas = []
+contador_id = 1
+
+for nome_arquivo in arquivos:
+    if not os.path.exists(nome_arquivo):
+        print(f"Arquivo não encontrado: {nome_arquivo}")
+        continue
+
+    with open(nome_arquivo, 'r', encoding='utf-8') as f:
+        conteudo = json.load(f)
+
+    # Nivelamento de estrutura: extrai a lista caso esteja dentro da chave "questoes"
+    lista_questoes = conteudo.get("questoes", conteudo) if isinstance(conteudo, dict) else conteudo
+
+    for q in lista_questoes:
+        # Padroniza as chaves que vieram com nomenclaturas diferentes
+        enunciado = q.get("enunciado") or q.get("pergunta")
+        resposta = q.get("resposta") or q.get("gabarito") or q.get("resposta_correta")
+
+        questao_padronizada = {
+            "id": contador_id,
+            "tema": q.get("tema"),
+            "enunciado": enunciado,
+            "alternativas": q.get("alternativas"),
+            "resposta": resposta,
+            "fundamentacao_correta": q.get("fundamentacao_correta"),
+            "fundamentacao_erradas": q.get("fundamentacao_erradas")
+        }
+
+        questoes_unificadas.append(questao_padronizada)
+        contador_id += 1
+
+# Exporta o JSON final unificado
+with open("questoes_unificadas.json", 'w', encoding='utf-8') as f:
+    json.dump(questoes_unificadas, f, ensure_ascii=False, indent=2)
+
+print(f"Sucesso! {len(questoes_unificadas)} questões foram unificadas no arquivo 'questoes_unificadas.json'.")
