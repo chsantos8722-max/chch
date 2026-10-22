@@ -1,0 +1,1902 @@
+[
+  {
+    "numero": 691,
+    "enunciado": "Sobre as características do Inquérito Policial, assinale a alternativa correta.",
+    "alternativas": {
+      "A": "Trata-se de procedimento escrito, sigiloso e indisponível, não podendo ser arquivado pela autoridade policial.",
+      "B": "É um procedimento público, oral e disponível, podendo o delegado arquivá-lo por falta de provas.",
+      "C": "Possui natureza jurisdicional, sendo presidido pelo juiz de garantias.",
+      "D": "É um procedimento facultativo, podendo o MP dispensá-lo se já possuir elementos suficientes.",
+      "E": "A incomunicabilidade do indiciado é permitida por até 5 dias, por determinação do delegado."
+    },
+    "gabarito": "A",
+    "fundamentacao_correta": "O IP é escrito (art. 9º), sigiloso (art. 20) e indisponível, pois a autoridade policial não pode arquivá-lo (art. 17). Além disso, é dispensável para o oferecimento da denúncia. (PDF - Aula 01, págs. 5-6).",
+    "fundamentacao_incorretas": {
+      "B": "O IP não é público, não é oral e não pode ser arquivado pelo delegado.",
+      "C": "O IP é um procedimento administrativo, não jurisdicional, e não é presidido pelo juiz.",
+      "D": "A dispensabilidade do IP é uma característica, mas a alternativa 'A' está mais completa e correta. A 'D' também está correta em parte, mas a 'A' abrange mais características.",
+      "E": "A incomunicabilidade não foi recepcionada pela CF/88 e não pode ser determinada pelo delegado."
+    }
+  },
+  {
+    "numero": 692,
+    "enunciado": "A instauração do inquérito policial nos crimes de ação penal privada depende de:",
+    "alternativas": {
+      "A": "Requisição do Ministério Público.",
+      "B": "Requisição da autoridade judiciária.",
+      "C": "Requerimento de quem tenha qualidade para intentar a ação penal.",
+      "D": "Portaria de ofício da autoridade policial.",
+      "E": "Representação do ofendido."
+    },
+    "gabarito": "C",
+    "fundamentacao_correta": "O art. 5º, §5º, do CPP estabelece que, nos crimes de ação privada, a autoridade policial somente poderá proceder a inquérito a requerimento de quem tenha qualidade para intentá-la. (PDF - Aula 01, pág. 14).",
+    "fundamentacao_incorretas": {
+      "A": "A requisição do MP é cabível na ação penal pública.",
+      "B": "A requisição do juiz não é cabível na ação penal privada.",
+      "D": "A autoridade policial não pode instaurar IP de ofício na ação penal privada.",
+      "E": "A representação é exigida na ação penal pública condicionada."
+    }
+  },
+  {
+    "numero": 693,
+    "enunciado": "O arquivamento do inquérito policial por atipicidade da conduta:",
+    "alternativas": {
+      "A": "Faz coisa julgada formal, permitindo a reabertura das investigações a qualquer tempo.",
+      "B": "Faz coisa julgada material, impedindo a reabertura das investigações ainda que surjam novas provas.",
+      "C": "Não faz coisa julgada, podendo ser reaberto se surgirem novas provas.",
+      "D": "Depende de homologação do Ministério Público.",
+      "E": "Só pode ser determinado pelo juiz de ofício."
+    },
+    "gabarito": "B",
+    "fundamentacao_correta": "O arquivamento por atipicidade faz coisa julgada material, impedindo a reabertura das investigações, conforme entendimento do STF e do STJ. (PDF - Aula 01, pág. 36).",
+    "fundamentacao_incorretas": {
+      "A": "Faz coisa julgada material, não formal.",
+      "C": "O arquivamento por atipicidade impede a reabertura, diferentemente do arquivamento por falta de provas (art. 18).",
+      "D": "A homologação é do juiz, não do MP.",
+      "E": "O arquivamento é promovido pelo MP, não pelo juiz de ofício."
+    }
+  },
+  {
+    "numero": 694,
+    "enunciado": "A denúncia deve conter, sob pena de rejeição:",
+    "alternativas": {
+      "A": "A exposição do fato criminoso, com todas as suas circunstâncias, a qualificação do acusado, a classificação do crime e, quando necessário, o rol de testemunhas.",
+      "B": "Apenas a exposição do fato criminoso.",
+      "C": "Apenas a qualificação do acusado e a classificação do crime.",
+      "D": "Apenas o rol de testemunhas e a classificação do crime.",
+      "E": "Apenas a exposição do fato e a qualificação do acusado."
+    },
+    "gabarito": "A",
+    "fundamentacao_correta": "O art. 41 do CPP estabelece os requisitos da denúncia ou queixa. (PDF - Aula 02, pág. 46).",
+    "fundamentacao_incorretas": {
+      "B": "A denúncia deve conter todos os requisitos do art. 41.",
+      "C": "A denúncia deve conter todos os requisitos do art. 41.",
+      "D": "A denúncia deve conter todos os requisitos do art. 41.",
+      "E": "A denúncia deve conter todos os requisitos do art. 41."
+    }
+  },
+  {
+    "numero": 695,
+    "enunciado": "Sobre o acordo de não persecução penal (ANPP), é correto afirmar que:",
+    "alternativas": {
+      "A": "É cabível para crimes com pena mínima inferior a 4 anos, desde que cometidos sem violência ou grave ameaça.",
+      "B": "É cabível para crimes com pena máxima inferior a 4 anos.",
+      "C": "É cabível para crimes cometidos com violência, desde que a pena mínima seja inferior a 4 anos.",
+      "D": "É cabível apenas para crimes de ação penal privada.",
+      "E": "É cabível para qualquer crime, independentemente da pena."
+    },
+    "gabarito": "A",
+    "fundamentacao_correta": "O art. 28-A do CPP estabelece que o ANPP é cabível para infrações penais sem violência ou grave ameaça e com pena mínima inferior a 4 anos. (PDF - Aula 02, pág. 49).",
+    "fundamentacao_incorretas": {
+      "B": "O critério é a pena mínima, não a máxima.",
+      "C": "O ANPP é vedado para crimes com violência ou grave ameaça.",
+      "D": "É cabível em crimes de ação penal pública.",
+      "E": "Há requisitos legais específicos."
+    }
+  },
+  {
+    "numero": 696,
+    "enunciado": "O prazo para oferecimento da representação, nos crimes de ação penal pública condicionada, é de:",
+    "alternativas": {
+      "A": "6 meses, contados da data do fato.",
+      "B": "6 meses, contados da data em que o ofendido veio a saber quem é o autor do crime.",
+      "C": "3 meses, contados da data do fato.",
+      "D": "1 ano, contados da data em que o ofendido veio a saber quem é o autor do crime.",
+      "E": "Não há prazo decadencial para a representação."
+    },
+    "gabarito": "B",
+    "fundamentacao_correta": "O art. 38 do CPP estabelece o prazo decadencial de 6 meses, contado do dia em que o ofendido vier a saber quem é o autor do crime. (PDF - Aula 02, pág. 31).",
+    "fundamentacao_incorretas": {
+      "A": "O prazo começa a contar da ciência da autoria, não da data do fato.",
+      "C": "O prazo é de 6 meses, não 3.",
+      "D": "O prazo é de 6 meses, não 1 ano.",
+      "E": "Há prazo decadencial."
+    }
+  },
+  {
+    "numero": 697,
+    "enunciado": "A ação penal privada subsidiária da pública:",
+    "alternativas": {
+      "A": "É cabível quando o MP requer o arquivamento do inquérito.",
+      "B": "É cabível quando o MP não oferece denúncia no prazo legal.",
+      "C": "É cabível quando o MP oferece denúncia, mas o juiz a rejeita.",
+      "D": "É cabível quando o MP deixa de oferecer denúncia por falta de provas.",
+      "E": "Não é admitida no ordenamento jurídico brasileiro."
+    },
+    "gabarito": "B",
+    "fundamentacao_correta": "O art. 29 do CPP admite a ação privada nos crimes de ação pública, se esta não for intentada no prazo legal. (PDF - Aula 02, pág. 43).",
+    "fundamentacao_incorretas": {
+      "A": "O arquivamento não autoriza a ação privada subsidiária.",
+      "C": "A rejeição da denúncia não autoriza a ação privada subsidiária.",
+      "D": "A falta de provas leva ao arquivamento, não à ação privada subsidiária.",
+      "E": "É admitida no ordenamento."
+    }
+  },
+  {
+    "numero": 698,
+    "enunciado": "Sobre o exame de corpo de delito, é correto afirmar que:",
+    "alternativas": {
+      "A": "É indispensável quando a infração deixar vestígios, não podendo ser suprido pela confissão do acusado.",
+      "B": "Pode ser suprido pela confissão do acusado.",
+      "C": "É facultativo em todos os crimes.",
+      "D": "Só é realizado em crimes hediondos.",
+      "E": "Só pode ser realizado por perito oficial."
+    },
+    "gabarito": "A",
+    "fundamentacao_correta": "O art. 158 do CPP estabelece que, quando a infração deixar vestígios, será indispensável o exame de corpo de delito, direto ou indireto, não podendo supri-lo a confissão do acusado. (PDF - Aula 03, pág. 3).",
+    "fundamentacao_incorretas": {
+      "B": "A confissão não supre o exame.",
+      "C": "O exame é obrigatório nos crimes que deixam vestígios.",
+      "D": "O exame é cabível em qualquer crime que deixe vestígios.",
+      "E": "Na falta de perito oficial, pode ser realizado por dois peritos não oficiais."
+    }
+  },
+  {
+    "numero": 699,
+    "enunciado": "A cadeia de custódia compreende as seguintes etapas, EXCETO:",
+    "alternativas": {
+      "A": "Reconhecimento, isolamento, fixação.",
+      "B": "Coleta, acondicionamento, transporte.",
+      "C": "Recebimento, processamento, armazenamento.",
+      "D": "Descarte, destruição, leilão.",
+      "E": "Descarte."
+    },
+    "gabarito": "D",
+    "fundamentacao_correta": "O art. 158-B do CPP elenca as etapas: reconhecimento, isolamento, fixação, coleta, acondicionamento, transporte, recebimento, processamento, armazenamento e descarte. Não há previsão de 'destruição' ou 'leilão'. (PDF - Aula 03, pág. 10).",
+    "fundamentacao_incorretas": {
+      "A": "São etapas previstas.",
+      "B": "São etapas previstas.",
+      "C": "São etapas previstas.",
+      "E": "O descarte é a última etapa prevista."
+    }
+  },
+  {
+    "numero": 700,
+    "enunciado": "Sobre o interrogatório do réu, é correto afirmar que:",
+    "alternativas": {
+      "A": "É o primeiro ato da instrução processual, em regra.",
+      "B": "É o último ato da instrução processual, em regra.",
+      "C": "É ato exclusivo do juiz, não podendo as partes formular perguntas.",
+      "D": "A presença do advogado é facultativa.",
+      "E": "O réu não tem direito ao silêncio."
+    },
+    "gabarito": "B",
+    "fundamentacao_correta": "Com a reforma de 2008, o interrogatório passou a ser o último ato da instrução processual, conforme art. 400 do CPP. (PDF - Aula 03, pág. 22).",
+    "fundamentacao_incorretas": {
+      "A": "O interrogatório é o último ato.",
+      "C": "As partes podem formular perguntas (art. 188).",
+      "D": "A presença do advogado é indispensável (art. 185, §5º).",
+      "E": "O réu tem direito ao silêncio (art. 186)."
+    }
+  },
+  {
+    "numero": 701,
+    "enunciado": "A confissão do réu:",
+    "alternativas": {
+      "A": "É divisível e retratável.",
+      "B": "É indivisível e irretratável.",
+      "C": "Tem valor absoluto, vinculando o juiz.",
+      "D": "Não pode ser utilizada como prova.",
+      "E": "Só é válida se feita em juízo."
+    },
+    "gabarito": "A",
+    "fundamentacao_correta": "O art. 200 do CPP estabelece que a confissão será divisível e retratável. (PDF - Aula 03, pág. 35).",
+    "fundamentacao_incorretas": {
+      "B": "A confissão é divisível e retratável.",
+      "C": "A confissão não tem valor absoluto (art. 197).",
+      "D": "A confissão é meio de prova.",
+      "E": "A confissão extrajudicial também pode ser valorada."
+    }
+  },
+  {
+    "numero": 702,
+    "enunciado": "No reconhecimento de pessoas, é correto afirmar que:",
+    "alternativas": {
+      "A": "A pessoa que tiver de fazer o reconhecimento será convidada a descrever a pessoa que deva ser reconhecida.",
+      "B": "A pessoa a ser reconhecida será colocada sozinha.",
+      "C": "Não é necessário lavrar auto de reconhecimento.",
+      "D": "O reconhecimento só pode ser feito na fase judicial.",
+      "E": "O reconhecimento fotográfico é vedado."
+    },
+    "gabarito": "A",
+    "fundamentacao_correta": "O art. 226, I, do CPP estabelece que a pessoa que tiver de fazer o reconhecimento será convidada a descrever a pessoa que deva ser reconhecida. (PDF - Aula 03, pág. 37).",
+    "fundamentacao_incorretas": {
+      "B": "A pessoa será colocada ao lado de outras (art. 226, II).",
+      "C": "Deve ser lavrado auto (art. 226, IV).",
+      "D": "Pode ser feito na fase policial.",
+      "E": "O reconhecimento fotográfico é admitido."
+    }
+  },
+  {
+    "numero": 703,
+    "enunciado": "A acareação é admitida entre:",
+    "alternativas": {
+      "A": "Apenas entre acusados.",
+      "B": "Apenas entre testemunhas.",
+      "C": "Acusados, testemunhas, ofendidos, entre si ou uns com os outros.",
+      "D": "Apenas entre acusado e testemunha.",
+      "E": "Apenas entre peritos."
+    },
+    "gabarito": "C",
+    "fundamentacao_correta": "O art. 229 do CPP admite a acareação entre acusados, entre acusado e testemunha, entre testemunhas, entre acusado ou testemunha e a pessoa ofendida, e entre as pessoas ofendidas. (PDF - Aula 03, pág. 40).",
+    "fundamentacao_incorretas": {
+      "A": "A acareação é admitida entre outras pessoas também.",
+      "B": "A acareação é admitida entre outras pessoas também.",
+      "D": "A acareação é admitida entre outras pessoas também.",
+      "E": "Os peritos, em regra, não estão sujeitos à acareação."
+    }
+  },
+  {
+    "numero": 704,
+    "enunciado": "Sobre a prova documental, é correto afirmar que:",
+    "alternativas": {
+      "A": "As cartas particulares interceptadas por meios criminosos não serão admitidas em juízo.",
+      "B": "Qualquer documento pode ser admitido, independentemente de sua origem.",
+      "C": "A fotografia do documento não tem valor probatório.",
+      "D": "Os documentos em língua estrangeira não precisam de tradução.",
+      "E": "O juiz não pode determinar a juntada de documentos de ofício."
+    },
+    "gabarito": "A",
+    "fundamentacao_correta": "O art. 233 do CPP estabelece que as cartas particulares, interceptadas ou obtidas por meios criminosos, não serão admitidas em juízo. (PDF - Aula 03, pág. 42).",
+    "fundamentacao_incorretas": {
+      "B": "Documentos obtidos por meios ilícitos não são admitidos.",
+      "C": "A fotografia autenticada tem o mesmo valor do original (art. 232, parágrafo único).",
+      "D": "Documentos em língua estrangeira serão traduzidos (art. 236).",
+      "E": "O juiz pode determinar a juntada de documentos de ofício (art. 234)."
+    }
+  },
+  {
+    "numero": 705,
+    "enunciado": "Os indícios, no processo penal:",
+    "alternativas": {
+      "A": "Não podem fundamentar uma condenação.",
+      "B": "São circunstâncias conhecidas e provadas que, tendo relação com o fato, autorizam, por indução, concluir-se a existência de outras circunstâncias.",
+      "C": "São sinônimos de presunções legais.",
+      "D": "Só podem ser utilizados na fase de inquérito.",
+      "E": "Têm valor absoluto."
+    },
+    "gabarito": "B",
+    "fundamentacao_correta": "O art. 239 do CPP define indício como a circunstância conhecida e provada que, tendo relação com o fato, autorize, por indução, concluir-se a existência de outra ou outras circunstâncias. (PDF - Aula 03, pág. 46).",
+    "fundamentacao_incorretas": {
+      "A": "Os indícios podem fundamentar uma condenação, desde que graves e convergentes.",
+      "C": "Indícios não se confundem com presunções legais.",
+      "D": "Podem ser utilizados em qualquer fase.",
+      "E": "Os indícios têm valor relativo."
+    }
+  },
+  {
+    "numero": 706,
+    "enunciado": "A busca domiciliar:",
+    "alternativas": {
+      "A": "Pode ser realizada a qualquer hora, independentemente de consentimento do morador.",
+      "B": "Será executada de dia, salvo se o morador consentir que se realize à noite.",
+      "C": "Só pode ser realizada com mandado judicial, mesmo com consentimento do morador.",
+      "D": "É vedada em casos de flagrante delito.",
+      "E": "Só pode ser realizada por oficial de justiça."
+    },
+    "gabarito": "B",
+    "fundamentacao_correta": "O art. 245 do CPP estabelece que as buscas domiciliares serão executadas de dia, salvo se o morador consentir que se realizem à noite. (PDF - Aula 03, pág. 49).",
+    "fundamentacao_incorretas": {
+      "A": "A busca domiciliar só pode ser realizada à noite com consentimento do morador.",
+      "C": "Com consentimento do morador, não é necessário mandado.",
+      "D": "A busca domiciliar é permitida em caso de flagrante delito.",
+      "E": "A busca pode ser realizada por agentes policiais."
+    }
+  },
+  {
+    "numero": 707,
+    "enunciado": "A busca pessoal:",
+    "alternativas": {
+      "A": "Independerá de mandado, no caso de prisão ou quando houver fundada suspeita de que a pessoa esteja na posse de arma proibida ou de objetos que constituam corpo de delito.",
+      "B": "Sempre dependerá de mandado judicial.",
+      "C": "Só pode ser realizada em mulheres por homens.",
+      "D": "Não pode ser realizada em veículos.",
+      "E": "Só pode ser realizada com autorização do MP."
+    },
+    "gabarito": "A",
+    "fundamentacao_correta": "O art. 244 do CPP estabelece que a busca pessoal independerá de mandado, no caso de prisão ou quando houver fundada suspeita. (PDF - Aula 03, pág. 52).",
+    "fundamentacao_incorretas": {
+      "B": "A busca pessoal não depende de mandado nas hipóteses do art. 244.",
+      "C": "A busca em mulher será feita por outra mulher (art. 249).",
+      "D": "A busca pessoal pode ser realizada em veículos.",
+      "E": "Não é necessária autorização do MP."
+    }
+  },
+  {
+    "numero": 708,
+    "enunciado": "Sobre as testemunhas, é correto afirmar que:",
+    "alternativas": {
+      "A": "Toda pessoa poderá ser testemunha.",
+      "B": "Os menores de 14 anos não podem ser ouvidos como testemunhas.",
+      "C": "Os parentes do acusado são proibidos de depor.",
+      "D": "As testemunhas são obrigadas a prestar compromisso, em qualquer caso.",
+      "E": "As testemunhas podem trazer seu depoimento por escrito."
+    },
+    "gabarito": "A",
+    "fundamentacao_correta": "O art. 202 do CPP estabelece que toda pessoa poderá ser testemunha. (PDF - Aula 03, pág. 60).",
+    "fundamentacao_incorretas": {
+      "B": "Os menores de 14 anos podem ser ouvidos como testemunhas, mas não prestam compromisso.",
+      "C": "Os parentes do acusado podem se recusar a depor, mas não são proibidos (art. 206).",
+      "D": "Algumas pessoas não prestam compromisso (art. 208).",
+      "E": "O depoimento será prestado oralmente (art. 204)."
+    }
+  },
+  {
+    "numero": 709,
+    "enunciado": "A contradita é:",
+    "alternativas": {
+      "A": "A impugnação à testemunha, que pode ser arguida antes de iniciado o depoimento.",
+      "B": "A oitiva de testemunha referida.",
+      "C": "A acareação entre testemunhas.",
+      "D": "A oitiva de testemunha judicial.",
+      "E": "A desistência da testemunha."
+    },
+    "gabarito": "A",
+    "fundamentacao_correta": "O art. 214 do CPP estabelece que, antes de iniciado o depoimento, as partes poderão contraditar a testemunha. (PDF - Aula 03, pág. 60).",
+    "fundamentacao_incorretas": {
+      "B": "A testemunha referida é outra figura.",
+      "C": "A acareação é ato diverso.",
+      "D": "A testemunha judicial é outra figura.",
+      "E": "A contradita não é desistência."
+    }
+  },
+  {
+    "numero": 710,
+    "enunciado": "A testemunha referida:",
+    "alternativas": {
+      "A": "É aquela arrolada pelas partes.",
+      "B": "É aquela citada por outra testemunha e posteriormente inquirida pelo juiz, não sendo computada no número máximo de testemunhas.",
+      "C": "É aquela que presta depoimento por escrito.",
+      "D": "É aquela que não presta compromisso.",
+      "E": "É aquela que é ouvida por carta precatória."
+    },
+    "gabarito": "B",
+    "fundamentacao_correta": "A testemunha referida é citada por outra testemunha e não é computada no número máximo de testemunhas. (PDF - Aula 03, pág. 59).",
+    "fundamentacao_incorretas": {
+      "A": "A testemunha arrolada é a testemunha própria.",
+      "C": "O depoimento é oral.",
+      "D": "Pode prestar compromisso.",
+      "E": "A oitiva por carta precatória é forma de realização."
+    }
+  },
+  {
+    "numero": 711,
+    "enunciado": "Sobre a oitiva do ofendido, é correto afirmar que:",
+    "alternativas": {
+      "A": "O ofendido é obrigado a comparecer e responder às perguntas, podendo ser conduzido coercitivamente.",
+      "B": "O ofendido não tem o dever de comparecer.",
+      "C": "O ofendido presta compromisso de dizer a verdade.",
+      "D": "O ofendido que mente em depoimento responde por falso testemunho.",
+      "E": "O ofendido não pode ser ouvido na fase policial."
+    },
+    "gabarito": "A",
+    "fundamentacao_correta": "O art. 201 do CPP estabelece que o ofendido será qualificado e perguntado, podendo ser conduzido coercitivamente se não comparecer. (PDF - Aula 03, pág. 57).",
+    "fundamentacao_incorretas": {
+      "B": "O ofendido tem o dever de comparecer.",
+      "C": "O ofendido não presta compromisso.",
+      "D": "O ofendido não responde por falso testemunho.",
+      "E": "O ofendido pode ser ouvido na fase policial."
+    }
+  },
+  {
+    "numero": 712,
+    "enunciado": "Sobre a prova pericial, é correto afirmar que:",
+    "alternativas": {
+      "A": "O juiz ficará adstrito ao laudo pericial.",
+      "B": "O juiz não ficará adstrito ao laudo, podendo aceitá-lo ou rejeitá-lo, no todo ou em parte.",
+      "C": "O laudo pericial só pode ser elaborado por dois peritos oficiais.",
+      "D": "As partes não podem formular quesitos.",
+      "E": "O assistente técnico atua antes da conclusão dos exames."
+    },
+    "gabarito": "B",
+    "fundamentacao_correta": "O art. 182 do CPP estabelece que o juiz não ficará adstrito ao laudo. (PDF - Aula 03, pág. 6).",
+    "fundamentacao_incorretas": {
+      "A": "O juiz não está adstrito.",
+      "C": "O exame será realizado por um perito oficial.",
+      "D": "As partes podem formular quesitos.",
+      "E": "O assistente técnico atua após a conclusão dos exames."
+    }
+  },
+  {
+    "numero": 713,
+    "enunciado": "O laudo pericial será elaborado no prazo máximo de:",
+    "alternativas": {
+      "A": "5 dias, prorrogável por mais 5.",
+      "B": "10 dias, podendo ser prorrogado em casos excepcionais, a requerimento dos peritos.",
+      "C": "15 dias, improrrogáveis.",
+      "D": "20 dias, prorrogável por mais 20.",
+      "E": "30 dias, improrrogáveis."
+    },
+    "gabarito": "B",
+    "fundamentacao_correta": "O art. 160, parágrafo único, do CPP estabelece o prazo de 10 dias, prorrogável. (PDF - Aula 03, pág. 16).",
+    "fundamentacao_incorretas": {
+      "A": "O prazo é de 10 dias.",
+      "C": "O prazo é prorrogável.",
+      "D": "O prazo é de 10 dias.",
+      "E": "O prazo é de 10 dias."
+    }
+  },
+  {
+    "numero": 714,
+    "enunciado": "Na falta de perito oficial, o exame de corpo de delito será realizado por:",
+    "alternativas": {
+      "A": "Uma pessoa idônea, portadora de diploma de curso superior.",
+      "B": "Duas pessoas idôneas, portadoras de diploma de curso superior, preferencialmente na área específica.",
+      "C": "Três pessoas idôneas, com habilitação técnica.",
+      "D": "Um médico de confiança da autoridade.",
+      "E": "Dois peritos oficiais de outra comarca."
+    },
+    "gabarito": "B",
+    "fundamentacao_correta": "O art. 159, §1º, do CPP estabelece duas pessoas idôneas com curso superior. (PDF - Aula 03, pág. 5).",
+    "fundamentacao_incorretas": {
+      "A": "Devem ser duas pessoas.",
+      "C": "São duas pessoas.",
+      "D": "Não basta um médico de confiança.",
+      "E": "Na falta de perito oficial, são dois peritos não oficiais."
+    }
+  },
+  {
+    "numero": 715,
+    "enunciado": "O exame de corpo de delito indireto:",
+    "alternativas": {
+      "A": "É realizado pelo perito diretamente sobre o vestígio.",
+      "B": "É realizado com base em informações verossímeis fornecidas ao perito, como fotos, documentos, etc.",
+      "C": "Não tem valor probatório.",
+      "D": "Só pode ser realizado na fase judicial.",
+      "E": "Dispensa laudo pericial."
+    },
+    "gabarito": "B",
+    "fundamentacao_correta": "O exame indireto é realizado com base em informações verossímeis fornecidas ao perito. (PDF - Aula 03, pág. 3).",
+    "fundamentacao_incorretas": {
+      "A": "O exame direto é realizado diretamente sobre o vestígio.",
+      "C": "Tem valor probatório.",
+      "D": "Pode ser realizado na fase policial.",
+      "E": "Há laudo pericial."
+    }
+  },
+  {
+    "numero": 716,
+    "enunciado": "Sobre as provas ilícitas, é correto afirmar que:",
+    "alternativas": {
+      "A": "São inadmissíveis no processo, conforme art. 5º, LVI, da CF.",
+      "B": "São admitidas se forem a única forma de provar a culpa do réu.",
+      "C": "São admitidas se forem a única forma de provar a inocência do réu.",
+      "D": "Não há previsão constitucional sobre o tema.",
+      "E": "Só são inadmissíveis se forem produzidas na fase judicial."
+    },
+    "gabarito": "A",
+    "fundamentacao_correta": "O art. 5º, LVI, da CF estabelece que são inadmissíveis as provas obtidas por meios ilícitos. (PDF - Aula 00, pág. 16).",
+    "fundamentacao_incorretas": {
+      "B": "A prova ilícita não é admitida para provar a culpa.",
+      "C": "A doutrina admite a prova ilícita para absolvição, mas a regra é a inadmissibilidade.",
+      "D": "Há previsão constitucional.",
+      "E": "A inadmissibilidade independe da fase."
+    }
+  },
+  {
+    "numero": 717,
+    "enunciado": "A prova emprestada:",
+    "alternativas": {
+      "A": "Pode ser utilizada independentemente de contraditório.",
+      "B": "Exige que a prova tenha sido produzida sob o contraditório judicial e com a participação das mesmas partes.",
+      "C": "Só é admitida na fase de inquérito.",
+      "D": "É vedada no processo penal.",
+      "E": "Só é admitida se houver concordância do MP."
+    },
+    "gabarito": "B",
+    "fundamentacao_correta": "A prova emprestada exige contraditório e participação das mesmas partes. (PDF - Aula 02, pág. 92).",
+    "fundamentacao_incorretas": {
+      "A": "Exige contraditório.",
+      "C": "Pode ser utilizada em qualquer fase.",
+      "D": "É admitida no processo penal.",
+      "E": "Não exige concordância do MP."
+    }
+  },
+  {
+    "numero": 718,
+    "enunciado": "A ação penal pública incondicionada:",
+    "alternativas": {
+      "A": "Depende de representação do ofendido.",
+      "B": "É promovida pelo Ministério Público, independentemente de provocação.",
+      "C": "É promovida pelo ofendido mediante queixa.",
+      "D": "Depende de requisição do Ministro da Justiça.",
+      "E": "Só é cabível em crimes hediondos."
+    },
+    "gabarito": "B",
+    "fundamentacao_correta": "A ação penal pública incondicionada é promovida pelo MP independentemente de manifestação do ofendido. (PDF - Aula 02, pág. 25).",
+    "fundamentacao_incorretas": {
+      "A": "A representação é exigida na ação penal pública condicionada.",
+      "C": "A queixa é o instrumento da ação penal privada.",
+      "D": "A requisição do Ministro da Justiça é para casos específicos.",
+      "E": "É cabível em qualquer crime, salvo disposição legal."
+    }
+  },
+  {
+    "numero": 719,
+    "enunciado": "A ação penal pública condicionada à representação:",
+    "alternativas": {
+      "A": "Exige representação do ofendido como condição de procedibilidade.",
+      "B": "Dispensa a representação se o crime for de lesão corporal leve.",
+      "C": "Permite a retratação da representação após o oferecimento da denúncia.",
+      "D": "É promovida pelo ofendido mediante queixa.",
+      "E": "Só é cabível em crimes contra a honra."
+    },
+    "gabarito": "A",
+    "fundamentacao_correta": "A representação é condição de procedibilidade na ação penal pública condicionada (art. 24 do CPP). (PDF - Aula 02, pág. 30).",
+    "fundamentacao_incorretas": {
+      "B": "A lesão corporal leve, em regra, é de ação penal pública condicionada.",
+      "C": "A representação é irretratável após o oferecimento da denúncia (art. 25).",
+      "D": "É promovida pelo MP, não pelo ofendido.",
+      "E": "É cabível em diversos crimes."
+    }
+  },
+  {
+    "numero": 720,
+    "enunciado": "Sobre a ação penal privada, é correto afirmar que:",
+    "alternativas": {
+      "A": "É promovida pelo Ministério Público.",
+      "B": "É promovida pelo ofendido mediante queixa-crime.",
+      "C": "É regida pelo princípio da obrigatoriedade.",
+      "D": "Não admite perdão do ofendido.",
+      "E": "É cabível em todos os crimes."
+    },
+    "gabarito": "B",
+    "fundamentacao_correta": "A ação penal privada é promovida pelo ofendido mediante queixa-crime. (PDF - Aula 02, pág. 35).",
+    "fundamentacao_incorretas": {
+      "A": "A ação penal privada é promovida pelo ofendido.",
+      "C": "É regida pelo princípio da oportunidade.",
+      "D": "Admite perdão do ofendido (art. 51).",
+      "E": "Só é cabível nos crimes em que a lei prevê."
+    }
+  },
+  {
+    "numero": 721,
+    "enunciado": "São princípios da ação penal pública, EXCETO:",
+    "alternativas": {
+      "A": "Obrigatoriedade.",
+      "B": "Indisponibilidade.",
+      "C": "Oficialidade.",
+      "D": "Divisibilidade.",
+      "E": "Oportunidade."
+    },
+    "gabarito": "E",
+    "fundamentacao_correta": "O princípio da oportunidade rege a ação penal privada. (PDF - Aula 02, pág. 26).",
+    "fundamentacao_incorretas": {
+      "A": "A obrigatoriedade é princípio da ação penal pública.",
+      "B": "A indisponibilidade é princípio da ação penal pública.",
+      "C": "A oficialidade é princípio da ação penal pública.",
+      "D": "A divisibilidade é princípio da ação penal pública."
+    }
+  },
+  {
+    "numero": 722,
+    "enunciado": "São condições da ação penal:",
+    "alternativas": {
+      "A": "Possibilidade jurídica do pedido, interesse de agir e legitimidade.",
+      "B": "Apenas legitimidade.",
+      "C": "Apenas interesse de agir.",
+      "D": "Apenas possibilidade jurídica do pedido.",
+      "E": "Justa causa, exclusivamente."
+    },
+    "gabarito": "A",
+    "fundamentacao_correta": "As condições da ação penal são a possibilidade jurídica do pedido, o interesse de agir e a legitimidade. (PDF - Aula 02, pág. 11).",
+    "fundamentacao_incorretas": {
+      "B": "A legitimidade é apenas uma das condições.",
+      "C": "O interesse de agir é apenas uma das condições.",
+      "D": "A possibilidade jurídica é apenas uma das condições.",
+      "E": "A justa causa é discutida como condição ou requisito."
+    }
+  },
+  {
+    "numero": 723,
+    "enunciado": "A denúncia deve conter:",
+    "alternativas": {
+      "A": "A exposição do fato criminoso, com todas as suas circunstâncias, a qualificação do acusado, a classificação do crime e, quando necessário, o rol de testemunhas.",
+      "B": "Apenas a qualificação do acusado.",
+      "C": "Apenas a classificação do crime.",
+      "D": "Apenas o rol de testemunhas.",
+      "E": "Apenas a exposição do fato criminoso."
+    },
+    "gabarito": "A",
+    "fundamentacao_correta": "O art. 41 do CPP estabelece os requisitos da denúncia. (PDF - Aula 02, pág. 46).",
+    "fundamentacao_incorretas": {
+      "B": "A denúncia deve conter todos os requisitos do art. 41.",
+      "C": "A denúncia deve conter todos os requisitos do art. 41.",
+      "D": "A denúncia deve conter todos os requisitos do art. 41.",
+      "E": "A denúncia deve conter todos os requisitos do art. 41."
+    }
+  },
+  {
+    "numero": 724,
+    "enunciado": "A queixa-crime:",
+    "alternativas": {
+      "A": "Pode ser oferecida por procurador com poderes especiais, devendo constar do mandato o nome do querelante e a menção do fato criminoso.",
+      "B": "Não admite procurador.",
+      "C": "Pode ser oferecida por qualquer pessoa.",
+      "D": "Só pode ser oferecida pessoalmente pelo ofendido.",
+      "E": "Não exige procuração."
+    },
+    "gabarito": "A",
+    "fundamentacao_correta": "O art. 44 do CPP permite que a queixa seja oferecida por procurador com poderes especiais. (PDF - Aula 02, pág. 48).",
+    "fundamentacao_incorretas": {
+      "B": "Admite procurador.",
+      "C": "Só pode ser oferecida pelo ofendido ou procurador.",
+      "D": "Pode ser oferecida por procurador.",
+      "E": "Exige procuração com poderes especiais."
+    }
+  },
+  {
+    "numero": 725,
+    "enunciado": "A renúncia ao direito de queixa:",
+    "alternativas": {
+      "A": "Só pode ser expressa.",
+      "B": "Pode ser expressa ou tácita, e se estende a todos os autores do crime.",
+      "C": "Só se aplica ao autor do crime que a recebeu.",
+      "D": "Pode ocorrer após o oferecimento da queixa.",
+      "E": "Não admite a forma tácita."
+    },
+    "gabarito": "B",
+    "fundamentacao_correta": "A renúncia pode ser expressa ou tácita (art. 49 do CPP) e se estende a todos os autores. (PDF - Aula 02, pág. 38).",
+    "fundamentacao_incorretas": {
+      "A": "Pode ser tácita.",
+      "C": "Estende-se a todos.",
+      "D": "Ocorre antes do oferecimento da queixa.",
+      "E": "Admite a forma tácita."
+    }
+  },
+  {
+    "numero": 726,
+    "enunciado": "O perdão do ofendido:",
+    "alternativas": {
+      "A": "É ato unilateral, não dependendo de aceitação.",
+      "B": "É ato bilateral, dependendo de aceitação do querelado.",
+      "C": "Só pode ser concedido após a sentença.",
+      "D": "Não se aplica à ação penal privada.",
+      "E": "Só pode ser concedido pelo MP."
+    },
+    "gabarito": "B",
+    "fundamentacao_correta": "O perdão é ato bilateral, dependendo de aceitação (art. 51 e 58 do CPP). (PDF - Aula 02, pág. 39).",
+    "fundamentacao_incorretas": {
+      "A": "É ato bilateral.",
+      "C": "Pode ser concedido durante o processo.",
+      "D": "Aplica-se à ação penal privada.",
+      "E": "É concedido pelo querelante."
+    }
+  },
+  {
+    "numero": 727,
+    "enunciado": "A perempção, na ação penal privada, ocorre quando:",
+    "alternativas": {
+      "A": "O querelante deixa de promover o andamento do processo por 30 dias seguidos.",
+      "B": "O querelante deixa de comparecer a qualquer ato do processo, ainda que justificado.",
+      "C": "O querelado é absolvido.",
+      "D": "O MP requer o arquivamento.",
+      "E": "O querelante concede perdão ao querelado."
+    },
+    "gabarito": "A",
+    "fundamentacao_correta": "A perempção ocorre quando o querelante deixa de promover o andamento do processo por 30 dias seguidos (art. 60, I, do CPP). (PDF - Aula 02, pág. 40).",
+    "fundamentacao_incorretas": {
+      "B": "A ausência deve ser injustificada.",
+      "C": "A absolvição não gera perempção.",
+      "D": "O arquivamento não gera perempção.",
+      "E": "O perdão gera extinção da punibilidade, não perempção."
+    }
+  },
+  {
+    "numero": 728,
+    "enunciado": "Sobre a ação penal privada personalíssima, é correto afirmar que:",
+    "alternativas": {
+      "A": "Pode ser proposta por procurador.",
+      "B": "Só pode ser proposta pelo próprio ofendido, não se estendendo aos sucessores.",
+      "C": "É cabível em todos os crimes contra a honra.",
+      "D": "Admite sucessão processual em caso de morte do ofendido.",
+      "E": "É a mesma coisa que ação penal privada exclusiva."
+    },
+    "gabarito": "B",
+    "fundamentacao_correta": "Na ação penal privada personalíssima, só o ofendido pode propor a ação, não se estendendo aos sucessores (art. 236 do CP). (PDF - Aula 02, pág. 41).",
+    "fundamentacao_incorretas": {
+      "A": "Não pode ser proposta por procurador.",
+      "C": "É cabível apenas no crime do art. 236 do CP.",
+      "D": "Não admite sucessão.",
+      "E": "É diferente da exclusiva."
+    }
+  },
+  {
+    "numero": 729,
+    "enunciado": "A ação penal privada subsidiária da pública:",
+    "alternativas": {
+      "A": "É cabível quando o MP requer o arquivamento do inquérito.",
+      "B": "É cabível quando o MP não oferece denúncia no prazo legal.",
+      "C": "É cabível quando o MP oferece denúncia, mas o juiz a rejeita.",
+      "D": "É cabível quando o MP deixa de oferecer denúncia por falta de provas.",
+      "E": "Não é admitida no ordenamento jurídico brasileiro."
+    },
+    "gabarito": "B",
+    "fundamentacao_correta": "O art. 29 do CPP admite a ação privada nos crimes de ação pública, se esta não for intentada no prazo legal. (PDF - Aula 02, pág. 43).",
+    "fundamentacao_incorretas": {
+      "A": "O arquivamento não autoriza.",
+      "C": "A rejeição da denúncia não autoriza.",
+      "D": "A falta de provas leva ao arquivamento.",
+      "E": "É admitida."
+    }
+  },
+  {
+    "numero": 730,
+    "enunciado": "O prazo para oferecimento da queixa-crime, na ação penal privada, é de:",
+    "alternativas": {
+      "A": "6 meses, contados da data do fato.",
+      "B": "6 meses, contados da data em que o ofendido veio a saber quem é o autor do crime.",
+      "C": "3 meses, contados da data do fato.",
+      "D": "1 ano, contados da data em que o ofendido veio a saber quem é o autor do crime.",
+      "E": "Não há prazo decadencial."
+    },
+    "gabarito": "B",
+    "fundamentacao_correta": "O art. 38 do CPP estabelece o prazo decadencial de 6 meses, contado do dia em que o ofendido vier a saber quem é o autor do crime. (PDF - Aula 02, pág. 31).",
+    "fundamentacao_incorretas": {
+      "A": "O prazo começa da ciência da autoria.",
+      "C": "O prazo é de 6 meses.",
+      "D": "O prazo é de 6 meses.",
+      "E": "Há prazo decadencial."
+    }
+  },
+  {
+    "numero": 731,
+    "enunciado": "A prisão em flagrante:",
+    "alternativas": {
+      "A": "É uma modalidade de prisão cautelar de natureza administrativa.",
+      "B": "Exige ordem judicial escrita e fundamentada.",
+      "C": "Só pode ser efetuada por autoridade policial.",
+      "D": "Não admite o flagrante presumido.",
+      "E": "Só é cabível em crimes dolosos."
+    },
+    "gabarito": "A",
+    "fundamentacao_correta": "A prisão em flagrante é uma modalidade de prisão cautelar de natureza administrativa. (PDF - Aula 04, pág. 10).",
+    "fundamentacao_incorretas": {
+      "B": "Não exige ordem judicial.",
+      "C": "Qualquer do povo pode efetuar a prisão.",
+      "D": "O flagrante presumido é admitido.",
+      "E": "É cabível em crimes e contravenções."
+    }
+  },
+  {
+    "numero": 732,
+    "enunciado": "O flagrante preparado:",
+    "alternativas": {
+      "A": "É válido.",
+      "B": "É ilegal, conforme Súmula 145 do STF.",
+      "C": "É válido apenas nos crimes de tráfico.",
+      "D": "É válido se houver autorização judicial.",
+      "E": "É válido se o agente tiver antecedentes."
+    },
+    "gabarito": "B",
+    "fundamentacao_correta": "Súmula 145 do STF: não há crime quando a preparação do flagrante pela polícia torna impossível a sua consumação. (PDF - Aula 04, pág. 15).",
+    "fundamentacao_incorretas": {
+      "A": "É ilegal.",
+      "C": "A regra é a ilegalidade.",
+      "D": "A autorização judicial não valida.",
+      "E": "Os antecedentes não tornam válido."
+    }
+  },
+  {
+    "numero": 733,
+    "enunciado": "O flagrante esperado:",
+    "alternativas": {
+      "A": "É ilegal.",
+      "B": "É válido, pois a polícia apenas aguarda a prática do crime, sem induzir o agente.",
+      "C": "É ilegal, conforme Súmula 145 do STF.",
+      "D": "Só é válido se houver mandado judicial.",
+      "E": "É vedado em todos os casos."
+    },
+    "gabarito": "B",
+    "fundamentacao_correta": "O flagrante esperado é válido, pois a polícia não provoca o agente. (PDF - Aula 04, pág. 15).",
+    "fundamentacao_incorretas": {
+      "A": "É válido.",
+      "C": "A Súmula 145 é para o preparado.",
+      "D": "Não exige mandado.",
+      "E": "É válido."
+    }
+  },
+  {
+    "numero": 734,
+    "enunciado": "O flagrante diferido:",
+    "alternativas": {
+      "A": "É a postergação da prisão para obter mais informações, previsto na Lei de Drogas e de Organizações Criminosas.",
+      "B": "É sinônimo de preparado.",
+      "C": "É ilegal em todas as hipóteses.",
+      "D": "Só é admitido com autorização do MP.",
+      "E": "É vedado pela Constituição."
+    },
+    "gabarito": "A",
+    "fundamentacao_correta": "O flagrante diferido é previsto no art. 53, §2º, da Lei 11.343/06 e no art. 8º da Lei 12.850/13. (PDF - Aula 04, pág. 17).",
+    "fundamentacao_incorretas": {
+      "B": "São diferentes.",
+      "C": "É admitido por lei.",
+      "D": "A lei prevê autorização judicial.",
+      "E": "Não é vedado pela CF."
+    }
+  },
+  {
+    "numero": 735,
+    "enunciado": "Sobre a lavratura do auto de prisão em flagrante, é correto afirmar que:",
+    "alternativas": {
+      "A": "A primeira providência é ouvir as testemunhas.",
+      "B": "A primeira providência é ouvir o condutor.",
+      "C": "O preso é ouvido antes das testemunhas.",
+      "D": "A falta de testemunhas impede o auto.",
+      "E": "O auto é assinado apenas pelo escrivão."
+    },
+    "gabarito": "B",
+    "fundamentacao_correta": "O art. 304 do CPP manda ouvir o condutor primeiramente. (PDF - Aula 04, pág. 18).",
+    "fundamentacao_incorretas": {
+      "A": "A ordem é condutor, testemunhas, vítima, preso.",
+      "C": "O preso é ouvido após.",
+      "D": "A falta não impede.",
+      "E": "Assinado por autoridade, preso e testemunhas."
+    }
+  },
+  {
+    "numero": 736,
+    "enunciado": "A prisão de qualquer pessoa e o local onde se encontre serão comunicados:",
+    "alternativas": {
+      "A": "Em 24 horas ao juiz, MP e família.",
+      "B": "Imediatamente ao juiz, MP e família ou pessoa indicada.",
+      "C": "Em 48 horas.",
+      "D": "Apenas à família.",
+      "E": "Apenas ao juiz."
+    },
+    "gabarito": "B",
+    "fundamentacao_correta": "O art. 306 do CPP exige comunicação imediata. (PDF - Aula 04, pág. 18).",
+    "fundamentacao_incorretas": {
+      "A": "É imediata.",
+      "C": "É imediata.",
+      "D": "Também ao juiz e MP.",
+      "E": "Também ao MP e família."
+    }
+  },
+  {
+    "numero": 737,
+    "enunciado": "A audiência de custódia:",
+    "alternativas": {
+      "A": "Deve ser realizada em até 24 horas, com juiz, MP e defesa.",
+      "B": "É facultativa.",
+      "C": "Só é realizada em hediondos.",
+      "D": "Dispensa o MP.",
+      "E": "Só pode ser por videoconferência."
+    },
+    "gabarito": "A",
+    "fundamentacao_correta": "O art. 310 do CPP exige a audiência em 24 horas com a presença do juiz, MP e defesa. (PDF - Aula 04, pág. 21).",
+    "fundamentacao_incorretas": {
+      "B": "É obrigatória.",
+      "C": "Em qualquer flagrante.",
+      "D": "O MP é obrigatório.",
+      "E": "A videoconferência é excepcional."
+    }
+  },
+  {
+    "numero": 738,
+    "enunciado": "Ao receber o auto de prisão em flagrante, o juiz poderá:",
+    "alternativas": {
+      "A": "Relaxar, converter ou conceder liberdade.",
+      "B": "Apenas relaxar.",
+      "C": "Apenas converter.",
+      "D": "Apenas liberdade.",
+      "E": "Manter indefinidamente."
+    },
+    "gabarito": "A",
+    "fundamentacao_correta": "O art. 310 do CPP prevê as três hipóteses. (PDF - Aula 04, pág. 21).",
+    "fundamentacao_incorretas": {
+      "B": "Pode adotar outras.",
+      "C": "Pode relaxar ou liberdade.",
+      "D": "Pode relaxar ou converter.",
+      "E": "Não pode manter indefinidamente."
+    }
+  },
+  {
+    "numero": 739,
+    "enunciado": "A conversão da prisão em flagrante em preventiva:",
+    "alternativas": {
+      "A": "Pode ser de ofício.",
+      "B": "Exige requerimento do MP, querelante, assistente ou representação da autoridade policial.",
+      "C": "Só em hediondos.",
+      "D": "Dispensa fundamentação.",
+      "E": "Só após recebimento da denúncia."
+    },
+    "gabarito": "B",
+    "fundamentacao_correta": "O art. 311 do CPP exige provocação. (PDF - Aula 04, pág. 34).",
+    "fundamentacao_incorretas": {
+      "A": "De ofício é vedado.",
+      "C": "Em qualquer crime.",
+      "D": "Exige fundamentação.",
+      "E": "Pode ser na custódia."
+    }
+  },
+  {
+    "numero": 740,
+    "enunciado": "Sobre o uso de algemas, é correto afirmar que:",
+    "alternativas": {
+      "A": "É permitido em qualquer situação.",
+      "B": "Só é lícito em resistência, fundado receio de fuga ou perigo, com justificativa escrita.",
+      "C": "É vedado.",
+      "D": "Só em hediondos.",
+      "E": "Permitido em grávidas no parto."
+    },
+    "gabarito": "B",
+    "fundamentacao_correta": "Súmula Vinculante 11 do STF. (PDF - Aula 04, pág. 8).",
+    "fundamentacao_incorretas": {
+      "A": "É excepcional.",
+      "C": "É permitido em situações excepcionais.",
+      "D": "Não se restringe.",
+      "E": "É vedado em grávidas no parto."
+    }
+  },
+  {
+    "numero": 741,
+    "enunciado": "A prisão preventiva poderá ser decretada:",
+    "alternativas": {
+      "A": "Como garantia da ordem pública, da ordem econômica, por conveniência da instrução criminal ou para assegurar a aplicação da lei penal.",
+      "B": "Apenas como garantia da ordem pública.",
+      "C": "Apenas para assegurar a aplicação da lei penal.",
+      "D": "Apenas por conveniência da instrução criminal.",
+      "E": "Apenas em crimes hediondos."
+    },
+    "gabarito": "A",
+    "fundamentacao_correta": "O art. 312 do CPP estabelece os fundamentos da preventiva. (PDF - Aula 04, pág. 36).",
+    "fundamentacao_incorretas": {
+      "B": "O rol é mais amplo.",
+      "C": "O rol é mais amplo.",
+      "D": "O rol é mais amplo.",
+      "E": "A preventiva é cabível em qualquer crime."
+    }
+  },
+  {
+    "numero": 742,
+    "enunciado": "São requisitos da prisão preventiva:",
+    "alternativas": {
+      "A": "Prova da materialidade e indícios suficientes de autoria.",
+      "B": "Prova da materialidade, indícios de autoria e perigo gerado pelo estado de liberdade do imputado.",
+      "C": "Apenas indícios de autoria.",
+      "D": "Apenas prova da materialidade.",
+      "E": "Confissão do acusado."
+    },
+    "gabarito": "B",
+    "fundamentacao_correta": "O art. 312 do CPP exige prova da materialidade, indícios de autoria e perigo gerado pela liberdade. (PDF - Aula 04, pág. 36).",
+    "fundamentacao_incorretas": {
+      "A": "Falta o perigo.",
+      "C": "Falta a materialidade e o perigo.",
+      "D": "Faltam os indícios e o perigo.",
+      "E": "A confissão não é requisito."
+    }
+  },
+  {
+    "numero": 743,
+    "enunciado": "A prisão preventiva NÃO será decretada se o juiz verificar que o agente praticou o fato:",
+    "alternativas": {
+      "A": "Em legítima defesa, estado de necessidade ou exercício regular de direito.",
+      "B": "Com dolo eventual.",
+      "C": "Com culpa consciente.",
+      "D": "Em concurso de pessoas.",
+      "E": "Com arrependimento posterior."
+    },
+    "gabarito": "A",
+    "fundamentacao_correta": "O art. 314 do CPP veda a preventiva se houver excludente de ilicitude. (PDF - Aula 04, pág. 41).",
+    "fundamentacao_incorretas": {
+      "B": "O dolo eventual não impede.",
+      "C": "A culpa consciente não impede.",
+      "D": "O concurso de pessoas não impede.",
+      "E": "O arrependimento posterior não impede."
+    }
+  },
+  {
+    "numero": 744,
+    "enunciado": "A prisão preventiva deverá ter sua necessidade reavaliada:",
+    "alternativas": {
+      "A": "A cada 30 dias.",
+      "B": "A cada 60 dias.",
+      "C": "A cada 90 dias.",
+      "D": "A cada 6 meses.",
+      "E": "A cada ano."
+    },
+    "gabarito": "C",
+    "fundamentacao_correta": "O art. 316, parágrafo único, do CPP exige reavaliação a cada 90 dias. (PDF - Aula 04, pág. 42).",
+    "fundamentacao_incorretas": {
+      "A": "O prazo é de 90 dias.",
+      "B": "O prazo é de 90 dias.",
+      "D": "O prazo é de 90 dias.",
+      "E": "O prazo é de 90 dias."
+    }
+  },
+  {
+    "numero": 745,
+    "enunciado": "Sobre a decretação da prisão preventiva de ofício, é correto afirmar que:",
+    "alternativas": {
+      "A": "É permitida no curso do processo, mas não na fase de inquérito.",
+      "B": "É vedada em qualquer fase, conforme art. 311 do CPP.",
+      "C": "É permitida na fase de inquérito, mas não no processo.",
+      "D": "É permitida em crimes hediondos.",
+      "E": "É permitida se houver representação da autoridade policial."
+    },
+    "gabarito": "B",
+    "fundamentacao_correta": "O art. 311 do CPP veda a decretação de ofício. (PDF - Aula 04, pág. 34).",
+    "fundamentacao_incorretas": {
+      "A": "A vedação é total.",
+      "C": "A vedação é total.",
+      "D": "A vedação é total.",
+      "E": "A representação é uma forma de provocação."
+    }
+  },
+  {
+    "numero": 746,
+    "enunciado": "A prisão preventiva poderá ser decretada para garantir a execução das medidas protetivas de urgência quando o crime envolver:",
+    "alternativas": {
+      "A": "Violência doméstica e familiar contra a mulher, criança, adolescente, idoso, enfermo ou pessoa com deficiência.",
+      "B": "Apenas violência doméstica contra a mulher.",
+      "C": "Apenas crimes contra a criança e o adolescente.",
+      "D": "Apenas crimes contra o idoso.",
+      "E": "Apenas crimes contra a pessoa com deficiência."
+    },
+    "gabarito": "A",
+    "fundamentacao_correta": "O art. 313, III, do CPP admite a preventiva para garantir medidas protetivas em casos de violência doméstica e familiar contra os grupos vulneráveis. (PDF - Aula 04, pág. 38).",
+    "fundamentacao_incorretas": {
+      "B": "O rol é mais amplo.",
+      "C": "O rol é mais amplo.",
+      "D": "O rol é mais amplo.",
+      "E": "O rol é mais amplo."
+    }
+  },
+  {
+    "numero": 747,
+    "enunciado": "A prisão preventiva poderá ser decretada se o agente:",
+    "alternativas": {
+      "A": "For reincidente em crime doloso, em sentença transitada em julgado.",
+      "B": "For reincidente em crime culposo.",
+      "C": "Tiver maus antecedentes.",
+      "D": "Estiver respondendo a outro processo.",
+      "E": "Tiver praticado crime com pena máxima inferior a 4 anos."
+    },
+    "gabarito": "A",
+    "fundamentacao_correta": "O art. 313, II, do CPP admite a preventiva para reincidente em crime doloso. (PDF - Aula 04, pág. 38).",
+    "fundamentacao_incorretas": {
+      "B": "Reincidência culposa não autoriza.",
+      "C": "Maus antecedentes não autorizam por si sós.",
+      "D": "Responder a processo não autoriza.",
+      "E": "Pena máxima inferior a 4 anos não autoriza, salvo outra hipótese."
+    }
+  },
+  {
+    "numero": 748,
+    "enunciado": "A prisão preventiva para garantia da ordem pública:",
+    "alternativas": {
+      "A": "Pode ser decretada com base apenas na gravidade abstrata do delito.",
+      "B": "Exige fundamentação concreta, com base em fatos novos ou contemporâneos.",
+      "C": "Pode ser decretada com base no clamor público.",
+      "D": "Dispensa fundamentação.",
+      "E": "Só pode ser decretada em crimes hediondos."
+    },
+    "gabarito": "B",
+    "fundamentacao_correta": "O art. 312, §2º, do CPP exige fatos novos ou contemporâneos. (PDF - Aula 04, pág. 37).",
+    "fundamentacao_incorretas": {
+      "A": "A gravidade abstrata não é fundamento idôneo.",
+      "C": "O clamor público não é fundamento idôneo.",
+      "D": "A decisão deve ser fundamentada.",
+      "E": "A preventiva é cabível em qualquer crime."
+    }
+  },
+  {
+    "numero": 749,
+    "enunciado": "O princípio da contemporaneidade, aplicado à prisão preventiva, exige que:",
+    "alternativas": {
+      "A": "Os fatos que justificam a prisão sejam recentes em relação à decisão que a decreta.",
+      "B": "A prisão seja decretada no mesmo dia do crime.",
+      "C": "A prisão seja decretada apenas em crimes recentes.",
+      "D": "A prisão seja decretada em até 24 horas após o crime.",
+      "E": "A prisão seja decretada antes do recebimento da denúncia."
+    },
+    "gabarito": "A",
+    "fundamentacao_correta": "O princípio da contemporaneidade exige que os fatos sejam contemporâneos à decisão. (PDF - Aula 04, pág. 37-38).",
+    "fundamentacao_incorretas": {
+      "B": "Não se exige o mesmo dia.",
+      "C": "Não se exige que o crime seja recente.",
+      "D": "Não há prazo de 24 horas.",
+      "E": "Pode ser antes ou depois."
+    }
+  },
+  {
+    "numero": 750,
+    "enunciado": "A prisão temporária terá prazo de:",
+    "alternativas": {
+      "A": "5 dias, prorrogável por mais 5 dias.",
+      "B": "10 dias, prorrogável por mais 10 dias.",
+      "C": "30 dias, prorrogável por mais 30 dias.",
+      "D": "15 dias, improrrogáveis.",
+      "E": "20 dias, prorrogável por mais 20 dias."
+    },
+    "gabarito": "A",
+    "fundamentacao_correta": "Art. 2º da Lei 7.960/89. (PDF - Aula 04, pág. 54).",
+    "fundamentacao_incorretas": {
+      "B": "O prazo é de 5+5.",
+      "C": "O prazo de 30+30 é para hediondos.",
+      "D": "O prazo é prorrogável.",
+      "E": "O prazo é de 5+5."
+    }
+  },
+  {
+    "numero": 751,
+    "enunciado": "A prisão temporária poderá ser decretada:",
+    "alternativas": {
+      "A": "De ofício pelo juiz.",
+      "B": "Mediante representação da autoridade policial ou requerimento do Ministério Público.",
+      "C": "Apenas mediante requerimento do Ministério Público.",
+      "D": "Apenas mediante representação da autoridade policial.",
+      "E": "Apenas em crimes hediondos."
+    },
+    "gabarito": "B",
+    "fundamentacao_correta": "Art. 2º da Lei 7.960/89. (PDF - Aula 04, pág. 54).",
+    "fundamentacao_incorretas": {
+      "A": "Não pode ser de ofício.",
+      "C": "Também cabe por representação.",
+      "D": "Também cabe por requerimento do MP.",
+      "E": "É cabível em outros crimes."
+    }
+  },
+  {
+    "numero": 752,
+    "enunciado": "São requisitos para a decretação da prisão temporária, conforme o STF:",
+    "alternativas": {
+      "A": "Apenas a imprescindibilidade para as investigações.",
+      "B": "A imprescindibilidade para as investigações e fundadas razões de autoria em crimes do art. 1º, III, da Lei 7.960/89.",
+      "C": "Apenas a ausência de residência fixa.",
+      "D": "Apenas a não identificação civil.",
+      "E": "Apenas a confissão do investigado."
+    },
+    "gabarito": "B",
+    "fundamentacao_correta": "O STF exige a imprescindibilidade e as fundadas razões. (PDF - Aula 04, pág. 53).",
+    "fundamentacao_incorretas": {
+      "A": "A imprescindibilidade sozinha não basta.",
+      "C": "A ausência de residência fixa não basta.",
+      "D": "A não identificação não basta.",
+      "E": "A confissão não é requisito."
+    }
+  },
+  {
+    "numero": 753,
+    "enunciado": "A prisão temporária, segundo o STF, NÃO pode ser decretada com fundamento apenas em:",
+    "alternativas": {
+      "A": "Imprescindibilidade para as investigações.",
+      "B": "Fundadas razões de autoria.",
+      "C": "Ausência de residência fixa do indiciado.",
+      "D": "Necessidade de garantir a ordem pública.",
+      "E": "Existência de prova da materialidade."
+    },
+    "gabarito": "C",
+    "fundamentacao_correta": "O STF entende que a ausência de residência fixa não pode fundamentar a temporária. (PDF - Aula 04, pág. 53).",
+    "fundamentacao_incorretas": {
+      "A": "A imprescindibilidade é requisito.",
+      "B": "As fundadas razões são requisito.",
+      "D": "A ordem pública não é fundamento da temporária.",
+      "E": "A materialidade é necessária."
+    }
+  },
+  {
+    "numero": 754,
+    "enunciado": "Nos crimes hediondos, a prisão temporária terá prazo de:",
+    "alternativas": {
+      "A": "5 dias, prorrogável por mais 5.",
+      "B": "10 dias, prorrogável por mais 10.",
+      "C": "30 dias, prorrogável por mais 30.",
+      "D": "15 dias, improrrogáveis.",
+      "E": "20 dias, prorrogável por mais 20."
+    },
+    "gabarito": "C",
+    "fundamentacao_correta": "Art. 2º, §4º, da Lei 8.072/90. (PDF - Aula 04, pág. 54).",
+    "fundamentacao_incorretas": {
+      "A": "O prazo é de 30+30.",
+      "B": "O prazo é de 30+30.",
+      "D": "O prazo é prorrogável.",
+      "E": "O prazo é de 30+30."
+    }
+  },
+  {
+    "numero": 755,
+    "enunciado": "A prisão temporária poderá ser decretada:",
+    "alternativas": {
+      "A": "Apenas durante a investigação policial.",
+      "B": "Apenas durante o processo penal.",
+      "C": "Em qualquer fase.",
+      "D": "Apenas após o recebimento da denúncia.",
+      "E": "Apenas na execução penal."
+    },
+    "gabarito": "A",
+    "fundamentacao_correta": "A temporária só cabe na investigação. (PDF - Aula 04, pág. 51).",
+    "fundamentacao_incorretas": {
+      "B": "Não cabe no processo.",
+      "C": "Só na investigação.",
+      "D": "Após a denúncia, não cabe.",
+      "E": "Não cabe na execução."
+    }
+  },
+  {
+    "numero": 756,
+    "enunciado": "Sobre a audiência de custódia e a prisão temporária, é correto afirmar que:",
+    "alternativas": {
+      "A": "A audiência de custódia não se aplica à prisão temporária.",
+      "B": "A audiência de custódia deve ser realizada em qualquer modalidade de prisão, inclusive a temporária.",
+      "C": "A audiência de custódia só é realizada na prisão em flagrante.",
+      "D": "A audiência de custódia é facultativa na temporária.",
+      "E": "A audiência de custódia só é realizada na preventiva."
+    },
+    "gabarito": "B",
+    "fundamentacao_correta": "O STF decidiu que a custódia se aplica a qualquer prisão. (PDF - Aula 04, pág. 57).",
+    "fundamentacao_incorretas": {
+      "A": "Aplica-se à temporária.",
+      "C": "Aplica-se a todas.",
+      "D": "É obrigatória.",
+      "E": "Aplica-se a todas."
+    }
+  },
+  {
+    "numero": 757,
+    "enunciado": "A prisão temporária, nos termos da Lei 7.960/89, NÃO é cabível:",
+    "alternativas": {
+      "A": "No crime de homicídio doloso.",
+      "B": "No crime de sequestro.",
+      "C": "No crime de furto simples.",
+      "D": "No crime de roubo.",
+      "E": "No crime de extorsão mediante sequestro."
+    },
+    "gabarito": "C",
+    "fundamentacao_correta": "O furto simples não está no rol do art. 1º, III, da Lei 7.960/89. (PDF - Aula 04, pág. 51).",
+    "fundamentacao_incorretas": {
+      "A": "Homicídio doloso está no rol.",
+      "B": "Sequestro está no rol.",
+      "D": "Roubo está no rol.",
+      "E": "Extorsão mediante sequestro está no rol."
+    }
+  },
+  {
+    "numero": 758,
+    "enunciado": "A prisão temporária poderá ser prorrogada:",
+    "alternativas": {
+      "A": "De ofício pelo juiz.",
+      "B": "Mediante requerimento do MP ou representação da autoridade policial.",
+      "C": "Apenas mediante requerimento do MP.",
+      "D": "Apenas mediante representação da autoridade policial.",
+      "E": "Apenas se houver autorização do Ministro da Justiça."
+    },
+    "gabarito": "B",
+    "fundamentacao_correta": "A prorrogação exige provocação. (PDF - Aula 04, pág. 55).",
+    "fundamentacao_incorretas": {
+      "A": "Não pode ser de ofício.",
+      "C": "Também cabe por representação.",
+      "D": "Também cabe por requerimento do MP.",
+      "E": "Não há previsão."
+    }
+  },
+  {
+    "numero": 759,
+    "enunciado": "Sobre a prisão temporária e o inquérito policial, é correto afirmar que:",
+    "alternativas": {
+      "A": "O prazo da temporária é computado no prazo do inquérito.",
+      "B": "O prazo da temporária é somado ao prazo do inquérito.",
+      "C": "A temporária não interfere no prazo do inquérito.",
+      "D": "O inquérito deve ser concluído em 30 dias.",
+      "E": "A temporária impede a conclusão do inquérito."
+    },
+    "gabarito": "B",
+    "fundamentacao_correta": "O CESPE adota a segunda corrente, somando os prazos. (PDF - Aula 04, pág. 57-58).",
+    "fundamentacao_incorretas": {
+      "A": "A primeira corrente computa, mas o CESPE adota a segunda.",
+      "C": "Interfere.",
+      "D": "Varia.",
+      "E": "Não impede."
+    }
+  },
+  {
+    "numero": 760,
+    "enunciado": "Sobre a fiança, é correto afirmar que a autoridade policial poderá concedê-la:",
+    "alternativas": {
+      "A": "Nos crimes cuja pena máxima não seja superior a 4 anos.",
+      "B": "Nos crimes hediondos.",
+      "C": "Nos crimes de tortura.",
+      "D": "Nos crimes de racismo.",
+      "E": "Nos crimes de grupos armados."
+    },
+    "gabarito": "A",
+    "fundamentacao_correta": "Art. 322 do CPP. (PDF - Aula 05, pág. 3).",
+    "fundamentacao_incorretas": {
+      "B": "Inafiançável.",
+      "C": "Inafiançável.",
+      "D": "Inafiançável.",
+      "E": "Inafiançável."
+    }
+  },
+  {
+    "numero": 761,
+    "enunciado": "NÃO será concedida fiança:",
+    "alternativas": {
+      "A": "Nos crimes de lesão corporal leve.",
+      "B": "Nos crimes de furto simples.",
+      "C": "Nos crimes de tortura, tráfico, terrorismo e hediondos.",
+      "D": "Nos crimes de estelionato.",
+      "E": "Nos crimes de ameaça."
+    },
+    "gabarito": "C",
+    "fundamentacao_correta": "Art. 323, II do CPP. (PDF - Aula 05, pág. 3).",
+    "fundamentacao_incorretas": {
+      "A": "Afiançável.",
+      "B": "Afiançável.",
+      "D": "Afiançável.",
+      "E": "Afiançável."
+    }
+  },
+  {
+    "numero": 762,
+    "enunciado": "O quebramento injustificado da fiança importará na:",
+    "alternativas": {
+      "A": "Perda total.",
+      "B": "Perda de metade.",
+      "C": "Devolução integral.",
+      "D": "Cassação.",
+      "E": "Perda de um terço."
+    },
+    "gabarito": "B",
+    "fundamentacao_correta": "Art. 343 do CPP. (PDF - Aula 05, pág. 7).",
+    "fundamentacao_incorretas": {
+      "A": "Perda total é por não apresentação.",
+      "C": "Devolução é por absolvição.",
+      "D": "Cassação é por inafiançabilidade.",
+      "E": "Perda é de metade."
+    }
+  },
+  {
+    "numero": 763,
+    "enunciado": "A fiança será cassada quando:",
+    "alternativas": {
+      "A": "O réu descumprir medida cautelar.",
+      "B": "Houver inovação na classificação do delito, tornando-o inafiançável.",
+      "C": "O réu mudar de residência.",
+      "D": "O réu não comparecer a ato do processo.",
+      "E": "O réu praticar nova infração dolosa."
+    },
+    "gabarito": "B",
+    "fundamentacao_correta": "Art. 339 do CPP. (PDF - Aula 05, pág. 8).",
+    "fundamentacao_incorretas": {
+      "A": "Gera quebramento.",
+      "C": "Gera quebramento.",
+      "D": "Gera quebramento.",
+      "E": "Gera quebramento."
+    }
+  },
+  {
+    "numero": 764,
+    "enunciado": "O reforço da fiança será exigido quando:",
+    "alternativas": {
+      "A": "O réu praticar nova infração dolosa.",
+      "B": "Houver depreciação dos bens dados em fiança.",
+      "C": "O réu descumprir medida cautelar.",
+      "D": "O réu não comparecer a ato do processo.",
+      "E": "O réu mudar de residência."
+    },
+    "gabarito": "B",
+    "fundamentacao_correta": "Art. 340, II, do CPP. (PDF - Aula 05, pág. 9).",
+    "fundamentacao_incorretas": {
+      "A": "Gera quebramento.",
+      "C": "Gera quebramento.",
+      "D": "Gera quebramento.",
+      "E": "Gera quebramento."
+    }
+  },
+  {
+    "numero": 765,
+    "enunciado": "O valor da fiança será fixado pela autoridade que a conceder nos seguintes limites:",
+    "alternativas": {
+      "A": "De 1 a 100 salários mínimos, quando a pena máxima não for superior a 4 anos.",
+      "B": "De 10 a 200 salários mínimos, quando a pena máxima não for superior a 4 anos.",
+      "C": "De 1 a 200 salários mínimos, quando a pena máxima for superior a 4 anos.",
+      "D": "De 10 a 100 salários mínimos, quando a pena máxima for superior a 4 anos.",
+      "E": "De 1 a 50 salários mínimos."
+    },
+    "gabarito": "A",
+    "fundamentacao_correta": "Art. 325, I, do CPP. (PDF - Aula 05, pág. 5).",
+    "fundamentacao_incorretas": {
+      "B": "O limite é de 1 a 100.",
+      "C": "Para pena superior a 4 anos, o limite é de 10 a 200.",
+      "D": "Para pena superior a 4 anos, o limite é de 10 a 200.",
+      "E": "Os limites são outros."
+    }
+  },
+  {
+    "numero": 766,
+    "enunciado": "Sobre a destinação da fiança, é correto afirmar que:",
+    "alternativas": {
+      "A": "Se o réu for absolvido, o valor será perdido.",
+      "B": "Se o réu for condenado e não se apresentar, o valor será devolvido.",
+      "C": "O valor será restituído se a fiança for declarada sem efeito ou se o réu for absolvido.",
+      "D": "O valor será sempre destinado ao Fundo Penitenciário.",
+      "E": "O valor será utilizado para pagar as custas, mesmo que absolvido."
+    },
+    "gabarito": "C",
+    "fundamentacao_correta": "Art. 337 do CPP. (PDF - Aula 05, pág. 6).",
+    "fundamentacao_incorretas": {
+      "A": "A fiança é restituída.",
+      "B": "A fiança é perdida.",
+      "D": "Só é destinada ao Fundo em caso de perda.",
+      "E": "A fiança é restituída."
+    }
+  },
+  {
+    "numero": 767,
+    "enunciado": "A liberdade provisória sem fiança:",
+    "alternativas": {
+      "A": "É vedada nos crimes inafiançáveis.",
+      "B": "Pode ser concedida mesmo nos crimes inafiançáveis, se ausentes os requisitos da preventiva.",
+      "C": "Só pode ser concedida pelo juiz.",
+      "D": "Impede a aplicação de medidas cautelares.",
+      "E": "Só é cabível na ação penal privada."
+    },
+    "gabarito": "B",
+    "fundamentacao_correta": "O STF entende que a inafiançabilidade não impede a liberdade provisória sem fiança. (PDF - Aula 05, pág. 5).",
+    "fundamentacao_incorretas": {
+      "A": "É cabível nos crimes inafiançáveis.",
+      "C": "A autoridade policial pode conceder fiança, mas não liberdade sem fiança.",
+      "D": "Pode ser concedida com medidas cautelares.",
+      "E": "É cabível em qualquer ação penal."
+    }
+  },
+  {
+    "numero": 768,
+    "enunciado": "Sobre a prisão especial, é correto afirmar que:",
+    "alternativas": {
+      "A": "Consiste no recolhimento em local distinto, com os mesmos direitos e deveres do preso comum.",
+      "B": "É concedida a todos os presos provisórios.",
+      "C": "Não se aplica aos magistrados.",
+      "D": "O preso especial não pode ser transportado juntamente com o preso comum.",
+      "E": "Aplica-se apenas aos militares."
+    },
+    "gabarito": "D",
+    "fundamentacao_correta": "Art. 295, §4º, do CPP. (PDF - Aula 05, pág. 25).",
+    "fundamentacao_incorretas": {
+      "A": "Os direitos e deveres são os mesmos.",
+      "B": "É concedida apenas às pessoas do art. 295.",
+      "C": "Aplica-se aos magistrados.",
+      "E": "Aplica-se a diversas autoridades."
+    }
+  },
+  {
+    "numero": 769,
+    "enunciado": "São medidas cautelares diversas da prisão, EXCETO:",
+    "alternativas": {
+      "A": "Comparecimento periódico em juízo.",
+      "B": "Proibição de acesso a determinados lugares.",
+      "C": "Recolhimento domiciliar noturno.",
+      "D": "Prisão domiciliar.",
+      "E": "Monitoração eletrônica."
+    },
+    "gabarito": "D",
+    "fundamentacao_correta": "A prisão domiciliar é forma de cumprimento da preventiva. (PDF - Aula 05, pág. 19).",
+    "fundamentacao_incorretas": {
+      "A": "É medida cautelar.",
+      "B": "É medida cautelar.",
+      "C": "É medida cautelar.",
+      "E": "É medida cautelar."
+    }
+  },
+  {
+    "numero": 770,
+    "enunciado": "A prisão preventiva poderá ser substituída pela domiciliar quando o agente for:",
+    "alternativas": {
+      "A": "Maior de 70 anos.",
+      "B": "Gestante, independentemente do estágio.",
+      "C": "Homem, responsável por filho de até 18 anos.",
+      "D": "Portador de doença grave.",
+      "E": "Mulher com filho de até 18 anos."
+    },
+    "gabarito": "B",
+    "fundamentacao_correta": "Art. 318, IV, do CPP. (PDF - Aula 05, pág. 19).",
+    "fundamentacao_incorretas": {
+      "A": "O limite é 80 anos.",
+      "C": "O filho deve ser de até 12 anos.",
+      "D": "Deve estar extremamente debilitado.",
+      "E": "O filho deve ser de até 12 anos."
+    }
+  },
+  {
+    "numero": 771,
+    "enunciado": "Sobre o descumprimento de medidas cautelares, o juiz poderá:",
+    "alternativas": {
+      "A": "Substituir a medida, impor outra em cumulação ou decretar a preventiva.",
+      "B": "Apenas aplicar multa.",
+      "C": "Revogar a medida.",
+      "D": "Decretar a prisão em flagrante.",
+      "E": "Extinguir o processo."
+    },
+    "gabarito": "A",
+    "fundamentacao_correta": "Art. 282, §4º, do CPP. (PDF - Aula 05, pág. 9).",
+    "fundamentacao_incorretas": {
+      "B": "Não há previsão de multa.",
+      "C": "A revogação não é a única consequência.",
+      "D": "Não gera flagrante.",
+      "E": "O processo não é extinto."
+    }
+  },
+  {
+    "numero": 772,
+    "enunciado": "A respeito da fiança nos crimes hediondos, é correto afirmar que:",
+    "alternativas": {
+      "A": "É admitida se o réu for primário.",
+      "B": "É vedada, mas não impede a liberdade provisória sem fiança.",
+      "C": "É admitida se não houver violência.",
+      "D": "É vedada, impedindo a liberdade provisória.",
+      "E": "É admitida com autorização judicial."
+    },
+    "gabarito": "B",
+    "fundamentacao_correta": "A inafiançabilidade não impede a liberdade provisória sem fiança. (PDF - Aula 05, pág. 5).",
+    "fundamentacao_incorretas": {
+      "A": "A primariedade não afasta.",
+      "C": "Independe de violência.",
+      "D": "Não impede a liberdade provisória.",
+      "E": "A fiança não é admitida."
+    }
+  },
+  {
+    "numero": 773,
+    "enunciado": "Sobre a liberdade provisória nos crimes de tráfico, é correto afirmar que:",
+    "alternativas": {
+      "A": "É vedada pela Lei 11.343/06.",
+      "B": "É admitida, pois a inafiançabilidade não impede a liberdade provisória sem fiança.",
+      "C": "Só é admitida com fiança.",
+      "D": "É vedada, mas cabe HC de ofício.",
+      "E": "Só é admitida se o réu for primário."
+    },
+    "gabarito": "B",
+    "fundamentacao_correta": "O STF declarou inconstitucional a vedação. (PDF - Aula 05, pág. 5).",
+    "fundamentacao_incorretas": {
+      "A": "O STF declarou inconstitucional.",
+      "C": "O crime é inafiançável.",
+      "D": "A liberdade é admitida.",
+      "E": "A primariedade não é requisito."
+    }
+  },
+  {
+    "numero": 774,
+    "enunciado": "A fiança poderá ser prestada:",
+    "alternativas": {
+      "A": "Até o trânsito em julgado da sentença condenatória.",
+      "B": "Até o recebimento da denúncia.",
+      "C": "Até a sentença de primeira instância.",
+      "D": "Até o julgamento da apelação.",
+      "E": "Até a execução da pena."
+    },
+    "gabarito": "A",
+    "fundamentacao_correta": "Art. 334 do CPP. (PDF - Aula 05, pág. 3).",
+    "fundamentacao_incorretas": {
+      "B": "Pode ser prestada até o trânsito em julgado.",
+      "C": "Pode ser prestada até o trânsito em julgado.",
+      "D": "Pode ser prestada até o trânsito em julgado.",
+      "E": "Após o trânsito, não cabe."
+    }
+  },
+  {
+    "numero": 775,
+    "enunciado": "Sobre a prisão em flagrante, é correto afirmar que:",
+    "alternativas": {
+      "A": "Qualquer do povo poderá e as autoridades deverão prender quem seja encontrado em flagrante.",
+      "B": "Só pode ser efetuada por autoridade policial.",
+      "C": "O flagrante preparado é válido.",
+      "D": "A falta de testemunhas impede o auto.",
+      "E": "O auto deve ser encaminhado em 48 horas."
+    },
+    "gabarito": "A",
+    "fundamentacao_correta": "Art. 301 do CPP. (PDF - Aula 04, pág. 10).",
+    "fundamentacao_incorretas": {
+      "B": "Qualquer do povo pode prender.",
+      "C": "O flagrante preparado é ilegal.",
+      "D": "A falta de testemunhas não impede.",
+      "E": "O prazo é de 24 horas."
+    }
+  },
+  {
+    "numero": 776,
+    "enunciado": "O flagrante preparado:",
+    "alternativas": {
+      "A": "É válido.",
+      "B": "É ilegal, conforme Súmula 145 do STF.",
+      "C": "É válido no tráfico.",
+      "D": "É válido com autorização judicial.",
+      "E": "É válido se o agente tiver antecedentes."
+    },
+    "gabarito": "B",
+    "fundamentacao_correta": "Súmula 145 do STF. (PDF - Aula 04, pág. 15).",
+    "fundamentacao_incorretas": {
+      "A": "É ilegal.",
+      "C": "A regra é a ilegalidade.",
+      "D": "Não valida.",
+      "E": "Não valida."
+    }
+  },
+  {
+    "numero": 777,
+    "enunciado": "O flagrante esperado:",
+    "alternativas": {
+      "A": "É ilegal.",
+      "B": "É válido, pois a polícia apenas aguarda o crime.",
+      "C": "É ilegal, conforme Súmula 145.",
+      "D": "Só é válido com mandado.",
+      "E": "É vedado."
+    },
+    "gabarito": "B",
+    "fundamentacao_correta": "O flagrante esperado é válido. (PDF - Aula 04, pág. 15).",
+    "fundamentacao_incorretas": {
+      "A": "É válido.",
+      "C": "A Súmula 145 é para o preparado.",
+      "D": "Não exige mandado.",
+      "E": "É válido."
+    }
+  },
+  {
+    "numero": 778,
+    "enunciado": "O flagrante diferido:",
+    "alternativas": {
+      "A": "É a postergação da prisão para obter mais informações, previsto na Lei de Drogas e de Organizações Criminosas.",
+      "B": "É sinônimo de preparado.",
+      "C": "É ilegal.",
+      "D": "Só é admitido pelo MP.",
+      "E": "É vedado pela CF."
+    },
+    "gabarito": "A",
+    "fundamentacao_correta": "Previsto na Lei 11.343/06 e Lei 12.850/13. (PDF - Aula 04, pág. 17).",
+    "fundamentacao_incorretas": {
+      "B": "São diferentes.",
+      "C": "É admitido por lei.",
+      "D": "A lei prevê autorização judicial.",
+      "E": "Não é vedado."
+    }
+  },
+  {
+    "numero": 779,
+    "enunciado": "Sobre a lavratura do auto de prisão em flagrante, é correto afirmar que:",
+    "alternativas": {
+      "A": "A primeira providência é ouvir as testemunhas.",
+      "B": "A primeira providência é ouvir o condutor.",
+      "C": "O preso é ouvido antes das testemunhas.",
+      "D": "A falta de testemunhas impede o auto.",
+      "E": "O auto é assinado apenas pelo escrivão."
+    },
+    "gabarito": "B",
+    "fundamentacao_correta": "Art. 304 do CPP. (PDF - Aula 04, pág. 18).",
+    "fundamentacao_incorretas": {
+      "A": "A ordem é condutor, testemunhas, vítima, preso.",
+      "C": "O preso é ouvido após.",
+      "D": "A falta não impede.",
+      "E": "Assinado por autoridade, preso e testemunhas."
+    }
+  },
+  {
+    "numero": 780,
+    "enunciado": "A prisão de qualquer pessoa e o local onde se encontre serão comunicados:",
+    "alternativas": {
+      "A": "Em 24 horas ao juiz, MP e família.",
+      "B": "Imediatamente ao juiz, MP e família ou pessoa indicada.",
+      "C": "Em 48 horas.",
+      "D": "Apenas à família.",
+      "E": "Apenas ao juiz."
+    },
+    "gabarito": "B",
+    "fundamentacao_correta": "Art. 306 do CPP. (PDF - Aula 04, pág. 18).",
+    "fundamentacao_incorretas": {
+      "A": "É imediata.",
+      "C": "É imediata.",
+      "D": "Também ao juiz e MP.",
+      "E": "Também ao MP e família."
+    }
+  },
+  {
+    "numero": 781,
+    "enunciado": "Nos Juizados Especiais Criminais, a citação do acusado:",
+    "alternativas": {
+      "A": "Pode ser feita por edital.",
+      "B": "Será sempre pessoal, não se admitindo a citação por edital ou por hora certa.",
+      "C": "Pode ser feita por hora certa.",
+      "D": "Será feita por carta precatória.",
+      "E": "Pode ser dispensada."
+    },
+    "gabarito": "B",
+    "fundamentacao_correta": "Art. 66 da Lei 9.099/95. (PDF - Aula 06, pág. 6).",
+    "fundamentacao_incorretas": {
+      "A": "Não é admitida.",
+      "C": "Não é admitida.",
+      "D": "A citação é pessoal ou por mandado.",
+      "E": "É ato formal."
+    }
+  },
+  {
+    "numero": 782,
+    "enunciado": "Sobre a composição civil dos danos nos Juizados Especiais Criminais, é correto afirmar que:",
+    "alternativas": {
+      "A": "Uma vez homologada, terá eficácia de título executivo a ser executado no juízo cível.",
+      "B": "Tratando-se de ação penal pública incondicionada, o acordo extingue a punibilidade.",
+      "C": "A sentença que homologa a composição civil é recorrível.",
+      "D": "A composição civil não é admitida nos crimes de ação penal privada.",
+      "E": "O acordo homologado implica renúncia ao direito de queixa apenas nos crimes de ação penal privada."
+    },
+    "gabarito": "A",
+    "fundamentacao_correta": "Art. 74 da Lei 9.099/95. (PDF - Aula 06, pág. 9).",
+    "fundamentacao_incorretas": {
+      "B": "Não extingue na incondicionada.",
+      "C": "A sentença é irrecorrível.",
+      "D": "É admitida na ação penal privada.",
+      "E": "A renúncia ocorre na ação penal privada ou pública condicionada."
+    }
+  },
+  {
+    "numero": 783,
+    "enunciado": "O recurso cabível contra a sentença que homologa a transação penal é:",
+    "alternativas": {
+      "A": "Apelação, no prazo de 10 dias.",
+      "B": "Recurso em sentido estrito, no prazo de 5 dias.",
+      "C": "Embargos de declaração, no prazo de 5 dias.",
+      "D": "Recurso ordinário constitucional.",
+      "E": "Agravo em execução."
+    },
+    "gabarito": "A",
+    "fundamentacao_correta": "Art. 76, §5º, da Lei 9.099/95. (PDF - Aula 06, pág. 10).",
+    "fundamentacao_incorretas": {
+      "B": "O recurso é a apelação.",
+      "C": "Embargos não são o recurso principal.",
+      "D": "O recurso ordinário não é cabível.",
+      "E": "O agravo é cabível na execução."
+    }
+  },
+  {
+    "numero": 784,
+    "enunciado": "Sobre os embargos de declaração nos Juizados Especiais Criminais, é correto afirmar que:",
+    "alternativas": {
+      "A": "Podem ser opostos no prazo de 5 dias, por escrito ou oralmente.",
+      "B": "Interrompem o prazo para interposição de apelação.",
+      "C": "Só são cabíveis contra sentença.",
+      "D": "Não interrompem o prazo para outros recursos.",
+      "E": "Devem ser opostos no prazo de 10 dias."
+    },
+    "gabarito": "A",
+    "fundamentacao_correta": "Art. 83 da Lei 9.099/95. (PDF - Aula 06, pág. 15).",
+    "fundamentacao_incorretas": {
+      "B": "Interrompem o prazo para apelação.",
+      "C": "Cabem contra sentença ou acórdão.",
+      "D": "Interrompem o prazo para qualquer recurso.",
+      "E": "O prazo é de 5 dias."
+    }
+  },
+  {
+    "numero": 785,
+    "enunciado": "A ação penal privada subsidiária da pública é cabível quando:",
+    "alternativas": {
+      "A": "O MP requer o arquivamento do inquérito.",
+      "B": "O MP não oferece denúncia no prazo legal.",
+      "C": "O MP oferece denúncia, mas o juiz a rejeita.",
+      "D": "O MP deixa de oferecer denúncia por falta de provas.",
+      "E": "O MP não se manifesta sobre a representação."
+    },
+    "gabarito": "B",
+    "fundamentacao_correta": "Art. 29 do CPP. (PDF - Aula 02, pág. 43).",
+    "fundamentacao_incorretas": {
+      "A": "O arquivamento não autoriza.",
+      "C": "A rejeição não autoriza.",
+      "D": "A falta de provas leva ao arquivamento.",
+      "E": "A inércia sobre a representação não gera."
+    }
+  },
+  {
+    "numero": 786,
+    "enunciado": "Sobre as condições da ação penal, assinale a alternativa correta.",
+    "alternativas": {
+      "A": "São apenas a possibilidade jurídica do pedido e o interesse de agir.",
+      "B": "A legitimidade ad causam é a pertinência subjetiva da demanda.",
+      "C": "A justa causa é uma condição da ação autônoma, conforme entendimento pacífico.",
+      "D": "O interesse de agir no processo penal é facultativo.",
+      "E": "A possibilidade jurídica do pedido exige a certeza da condenação."
+    },
+    "gabarito": "B",
+    "fundamentacao_correta": "A legitimidade é a pertinência subjetiva da demanda. (PDF - Aula 02, pág. 14).",
+    "fundamentacao_incorretas": {
+      "A": "A legitimidade também é condição.",
+      "C": "A justa causa é discutida.",
+      "D": "O interesse de agir é obrigatório.",
+      "E": "Exige apenas a tipicidade abstrata."
+    }
+  },
+  {
+    "numero": 787,
+    "enunciado": "Sobre o Inquérito Policial, é correto afirmar que:",
+    "alternativas": {
+      "A": "É um procedimento escrito, sigiloso e dispensável.",
+      "B": "A autoridade policial pode arquivá-lo se verificar a atipicidade do fato.",
+      "C": "É obrigatório para o oferecimento da denúncia.",
+      "D": "O sigilo é absoluto, não tendo o advogado acesso a nenhum elemento.",
+      "E": "A incomunicabilidade do preso é permitida por até 5 dias."
+    },
+    "gabarito": "A",
+    "fundamentacao_correta": "O IP é escrito, sigiloso e dispensável. (PDF - Aula 01, pág. 3-6).",
+    "fundamentacao_incorretas": {
+      "B": "Não pode arquivar.",
+      "C": "É dispensável.",
+      "D": "O advogado tem acesso aos elementos já documentados.",
+      "E": "A incomunicabilidade não foi recepcionada."
+    }
+  },
+  {
+    "numero": 788,
+    "enunciado": "O prazo para conclusão do inquérito policial, quando o indiciado estiver preso, é contado:",
+    "alternativas": {
+      "A": "A partir do dia em que se executar a ordem de prisão.",
+      "B": "A partir do dia da instauração do inquérito.",
+      "C": "A partir do dia da prisão em flagrante.",
+      "D": "A partir do dia da denúncia.",
+      "E": "A partir do dia da citação."
+    },
+    "gabarito": "A",
+    "fundamentacao_correta": "Art. 10 do CPP. (PDF - Aula 01, pág. 29).",
+    "fundamentacao_incorretas": {
+      "B": "O prazo é contado da prisão.",
+      "C": "Da execução da ordem de prisão.",
+      "D": "A denúncia é posterior.",
+      "E": "A citação é posterior."
+    }
+  },
+  {
+    "numero": 789,
+    "enunciado": "Sobre o arquivamento do Inquérito Policial, é correto afirmar que:",
+    "alternativas": {
+      "A": "O MP pode arquivar diretamente, sem controle judicial.",
+      "B": "O juiz pode rejeitar o pedido de arquivamento e determinar o prosseguimento.",
+      "C": "O arquivamento por atipicidade faz coisa julgada material.",
+      "D": "O arquivamento por falta de provas impede a reabertura.",
+      "E": "A autoridade policial pode arquivar o IP se o fato for atípico."
+    },
+    "gabarito": "C",
+    "fundamentacao_correta": "O arquivamento por atipicidade faz coisa julgada material. (PDF - Aula 01, pág. 36).",
+    "fundamentacao_incorretas": {
+      "A": "O STF exige submissão ao juiz.",
+      "B": "O juiz não pode rejeitar, apenas submeter à revisão.",
+      "D": "O arquivamento por falta de provas não faz coisa julgada material.",
+      "E": "A autoridade policial não pode arquivar."
+    }
+  },
+  {
+    "numero": 790,
+    "enunciado": "Sobre o Juiz das Garantias, é correto afirmar que:",
+    "alternativas": {
+      "A": "Sua competência abrange todas as infrações penais, inclusive as de menor potencial ofensivo.",
+      "B": "É responsável pelo controle da legalidade da investigação criminal.",
+      "C": "Sua competência cessa com o recebimento da denúncia.",
+      "D": "O juiz que atuou na investigação está impedido de julgar o processo.",
+      "E": "Foi declarado inconstitucional pelo STF."
+    },
+    "gabarito": "B",
+    "fundamentacao_correta": "Art. 3º-B do CPP. (PDF - Aula 00, pág. 29).",
+    "fundamentacao_incorretas": {
+      "A": "Não abrange as infrações de menor potencial ofensivo.",
+      "C": "Cessa com o oferecimento da denúncia.",
+      "D": "O art. 3º-D foi declarado inconstitucional.",
+      "E": "Foi declarado constitucional com ressalvas."
+    }
+  }
+]

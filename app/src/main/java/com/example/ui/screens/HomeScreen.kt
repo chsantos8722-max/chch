@@ -29,13 +29,16 @@ import androidx.compose.foundation.shape.CircleShape
 import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.automirrored.filled.ArrowForward
+import androidx.compose.material.icons.automirrored.filled.Logout
 import androidx.compose.material.icons.automirrored.filled.MenuBook
 import androidx.compose.material.icons.automirrored.filled.ReceiptLong
 import androidx.compose.material.icons.automirrored.filled.TrendingUp
 import androidx.compose.material.icons.filled.AccountBalance
+import androidx.compose.material.icons.filled.AdminPanelSettings
 import androidx.compose.material.icons.filled.Analytics
 import androidx.compose.material.icons.filled.AutoStories
 import androidx.compose.material.icons.filled.Bookmark
+import androidx.compose.material.icons.filled.Person
 import androidx.compose.material.icons.filled.BusinessCenter
 import androidx.compose.material.icons.filled.CheckCircle
 import androidx.compose.material.icons.filled.Close
@@ -91,6 +94,7 @@ import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.graphics.vector.ImageVector
 import androidx.compose.ui.platform.testTag
 import androidx.compose.ui.text.font.FontWeight
+import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 import androidx.compose.material.icons.filled.LocalFireDepartment
@@ -101,6 +105,11 @@ import com.example.model.EditalProgressoCompleto
 import com.example.model.PatenteProgressoCalculator
 import com.example.model.Regra70Calculator
 import com.example.model.Regra70DominioStats
+import androidx.compose.foundation.rememberScrollState
+import androidx.compose.foundation.verticalScroll
+import androidx.compose.ui.text.style.TextOverflow
+import com.example.model.UserRole
+import com.example.ui.components.AdminManagementDialog
 import com.example.ui.components.DailyCheckInCard
 import com.example.ui.components.DominioRegra70Card
 import com.example.ui.components.EditalOficialDialog
@@ -139,7 +148,11 @@ fun HomeScreen(
     onComplete15MinutesStudy: () -> Unit = {},
     onPerformCheckIn: () -> Unit = {},
     onDismissCheckInMessage: () -> Unit = {},
-    onDismissTodayCheckIn: () -> Unit = {}
+    onDismissTodayCheckIn: () -> Unit = {},
+    medalhasStats: com.example.model.QuadroMedalhasEstatisticas? = null,
+    currentUser: com.example.model.UserAccount? = null,
+    allUsers: List<com.example.model.UserAccount> = emptyList(),
+    onLogout: () -> Unit = {}
 ) {
     var showThemeSelector by rememberSaveable { mutableStateOf(false) }
     var showPatenteCard by rememberSaveable { mutableStateOf(false) }
@@ -148,6 +161,7 @@ fun HomeScreen(
     var showRegra70Dialog by rememberSaveable { mutableStateOf(false) }
     var showCheckInDialog by rememberSaveable { mutableStateOf(false) }
     var showAdminResetDialog by rememberSaveable { mutableStateOf(false) }
+    var showAdminManagementDialog by rememberSaveable { mutableStateOf(false) }
     var showEditalOficialDialog by rememberSaveable { mutableStateOf(false) }
     var showQuadroMedalhasDialog by rememberSaveable { mutableStateOf(false) }
     val drawerState = rememberDrawerState(initialValue = DrawerValue.Closed)
@@ -231,326 +245,494 @@ fun HomeScreen(
                                 modifier = Modifier.padding(horizontal = 8.dp, vertical = 3.dp)
                             )
                         }
+
+                        // Perfil do Usuário Autenticado e Salvo
+                        if (currentUser != null) {
+                            Surface(
+                                shape = RoundedCornerShape(10.dp),
+                                color = if (currentUser.role == com.example.model.UserRole.ADMIN) PoliceGold.copy(alpha = 0.15f) else PoliceBlue.copy(alpha = 0.15f),
+                                border = BorderStroke(
+                                    1.dp,
+                                    if (currentUser.role == com.example.model.UserRole.ADMIN) PoliceGold.copy(alpha = 0.4f) else PoliceBlue.copy(alpha = 0.35f)
+                                ),
+                                modifier = Modifier
+                                    .fillMaxWidth()
+                                    .testTag("drawer_user_profile_badge")
+                            ) {
+                                Row(
+                                    modifier = Modifier.padding(10.dp),
+                                    verticalAlignment = Alignment.CenterVertically,
+                                    horizontalArrangement = Arrangement.spacedBy(10.dp)
+                                ) {
+                                    Icon(
+                                        imageVector = if (currentUser.role == com.example.model.UserRole.ADMIN) Icons.Default.AdminPanelSettings else Icons.Default.Person,
+                                        contentDescription = null,
+                                        tint = if (currentUser.role == com.example.model.UserRole.ADMIN) PoliceGold else PoliceBlue,
+                                        modifier = Modifier.size(24.dp)
+                                    )
+                                    Column(verticalArrangement = Arrangement.spacedBy(2.dp)) {
+                                        Text(
+                                            text = currentUser.name,
+                                            style = MaterialTheme.typography.bodyMedium.copy(fontWeight = FontWeight.Bold),
+                                            color = MaterialTheme.colorScheme.onSurface
+                                        )
+                                        Text(
+                                            text = currentUser.role.badgeLabel,
+                                            style = MaterialTheme.typography.labelSmall.copy(
+                                                fontWeight = FontWeight.ExtraBold,
+                                                fontSize = 10.sp
+                                            ),
+                                            color = if (currentUser.role == com.example.model.UserRole.ADMIN) PoliceGold else PoliceBlue
+                                        )
+                                        Text(
+                                            text = currentUser.email,
+                                            style = MaterialTheme.typography.bodySmall.copy(fontSize = 11.sp),
+                                            color = MaterialTheme.colorScheme.onSurfaceVariant
+                                        )
+                                    }
+                                }
+                            }
+                        }
                     }
                 }
 
                 HorizontalDivider(color = MaterialTheme.colorScheme.outline.copy(alpha = 0.2f))
 
-                Spacer(modifier = Modifier.height(12.dp))
+                Spacer(modifier = Modifier.height(8.dp))
 
-                // Navigation Items
-                // Início & Disciplinas
-                NavigationDrawerItem(
-                    icon = { Icon(Icons.Default.Home, contentDescription = null, tint = PoliceGold) },
-                    label = { Text("Início & Disciplinas", fontWeight = FontWeight.Bold) },
-                    selected = true,
-                    onClick = {
-                        scope.launch { drawerState.close() }
-                    },
+                val isAdmin = currentUser?.role == UserRole.ADMIN
+
+                Column(
                     modifier = Modifier
-                        .padding(horizontal = 12.dp, vertical = 4.dp)
-                        .testTag("drawer_home_item"),
-                    colors = NavigationDrawerItemDefaults.colors(
-                        selectedContainerColor = PoliceGold.copy(alpha = 0.15f),
-                        selectedTextColor = if (isDarkMode) PoliceGoldLight else PoliceGold
-                    )
-                )
-
-                // Edital Oficial do Concurso (Escondido no menu lateral conforme solicitado)
-                NavigationDrawerItem(
-                    icon = { Icon(Icons.AutoMirrored.Filled.ReceiptLong, contentDescription = null, tint = PoliceGold) },
-                    label = { Text("Edital Oficial do Concurso", fontWeight = FontWeight.Bold) },
-                    badge = {
+                        .weight(1f)
+                        .verticalScroll(rememberScrollState())
+                ) {
+                    if (isAdmin) {
+                        // Seção Exclusiva Perfil 1 (Administrador)
                         Surface(
-                            shape = RoundedCornerShape(4.dp),
-                            color = PoliceGold.copy(alpha = 0.2f)
+                            shape = RoundedCornerShape(6.dp),
+                            color = PoliceGold.copy(alpha = 0.15f),
+                            modifier = Modifier
+                                .fillMaxWidth()
+                                .padding(horizontal = 12.dp, vertical = 6.dp)
                         ) {
-                            Text(
-                                text = "${disciplines.size} Matérias",
-                                style = MaterialTheme.typography.labelSmall.copy(
-                                    color = if (isDarkMode) PoliceGoldLight else PoliceGold,
-                                    fontWeight = FontWeight.Bold,
-                                    fontSize = 10.sp
-                                ),
-                                modifier = Modifier.padding(horizontal = 6.dp, vertical = 2.dp)
-                            )
-                        }
-                    },
-                    selected = false,
-                    onClick = {
-                        scope.launch { drawerState.close() }
-                        showEditalOficialDialog = true
-                    },
-                    modifier = Modifier
-                        .padding(horizontal = 12.dp, vertical = 4.dp)
-                        .testTag("drawer_edital_oficial_item")
-                )
-
-                // Vade Mecum (Legislação - 809 Páginas)
-                NavigationDrawerItem(
-                    icon = { Icon(Icons.AutoMirrored.Filled.MenuBook, contentDescription = null, tint = PoliceGold) },
-                    label = { Text("Vade Mecum (Legislação)", fontWeight = FontWeight.Bold) },
-                    badge = {
-                        Surface(
-                            shape = RoundedCornerShape(4.dp),
-                            color = PoliceGold.copy(alpha = 0.2f)
-                        ) {
-                            Text(
-                                text = "809 PÁGS",
-                                style = MaterialTheme.typography.labelSmall.copy(
-                                    color = PoliceGold,
-                                    fontWeight = FontWeight.ExtraBold,
-                                    fontSize = 10.sp
-                                ),
-                                modifier = Modifier.padding(horizontal = 6.dp, vertical = 2.dp)
-                            )
-                        }
-                    },
-                    selected = false,
-                    onClick = {
-                        scope.launch { drawerState.close() }
-                        onOpenVadeMecum(1)
-                    },
-                    modifier = Modifier
-                        .padding(horizontal = 12.dp, vertical = 4.dp)
-                        .testTag("drawer_vade_mecum_item")
-                )
-
-                // Quadro de Medalhas & Patentes do Exército
-                NavigationDrawerItem(
-                    icon = { Icon(Icons.Default.MilitaryTech, contentDescription = null, tint = PoliceGold) },
-                    label = { Text("Quadro de Medalhas & Patentes", fontWeight = FontWeight.Bold) },
-                    badge = {
-                        Surface(
-                            shape = RoundedCornerShape(4.dp),
-                            color = PoliceGold.copy(alpha = 0.2f)
-                        ) {
-                            Text(
-                                text = editalProgresso.patenteInfo.patenteAtual.titulo,
-                                style = MaterialTheme.typography.labelSmall.copy(
-                                    color = if (isDarkMode) PoliceGoldLight else PoliceGold,
-                                    fontWeight = FontWeight.Bold,
-                                    fontSize = 10.sp
-                                ),
-                                modifier = Modifier.padding(horizontal = 6.dp, vertical = 2.dp)
-                            )
-                        }
-                    },
-                    selected = false,
-                    onClick = {
-                        scope.launch { drawerState.close() }
-                        showQuadroMedalhasDialog = true
-                    },
-                    modifier = Modifier
-                        .padding(horizontal = 12.dp, vertical = 4.dp)
-                        .testTag("drawer_patente_item")
-                )
-
-                // Fases Vencidas no Menu Lateral
-                NavigationDrawerItem(
-                    icon = { Icon(Icons.Default.CheckCircle, contentDescription = null, tint = PoliceSuccess) },
-                    label = { Text("Fases Vencidas", fontWeight = FontWeight.Bold) },
-                    badge = {
-                        Surface(
-                            shape = RoundedCornerShape(4.dp),
-                            color = PoliceSuccess.copy(alpha = 0.2f)
-                        ) {
-                            Text(
-                                text = "${editalProgresso.fasesVencidas.size} Concluídas",
-                                style = MaterialTheme.typography.labelSmall.copy(
-                                    color = PoliceSuccess,
-                                    fontWeight = FontWeight.Bold,
-                                    fontSize = 10.sp
-                                ),
-                                modifier = Modifier.padding(horizontal = 6.dp, vertical = 2.dp)
-                            )
-                        }
-                    },
-                    selected = false,
-                    onClick = {
-                        scope.launch { drawerState.close() }
-                        showFasesVencidasDialog = true
-                    },
-                    modifier = Modifier
-                        .padding(horizontal = 12.dp, vertical = 4.dp)
-                        .testTag("drawer_fases_vencidas_item")
-                )
-
-                // Fases Abertas no Menu Lateral
-                NavigationDrawerItem(
-                    icon = { Icon(Icons.Default.LockOpen, contentDescription = null, tint = PoliceGold) },
-                    label = { Text("Fases Abertas", fontWeight = FontWeight.Bold) },
-                    badge = {
-                        Surface(
-                            shape = RoundedCornerShape(4.dp),
-                            color = PoliceGold.copy(alpha = 0.2f)
-                        ) {
-                            Text(
-                                text = "${editalProgresso.fasesAbertas.size} Abertas",
-                                style = MaterialTheme.typography.labelSmall.copy(
-                                    color = if (isDarkMode) PoliceGoldLight else PoliceGold,
-                                    fontWeight = FontWeight.Bold,
-                                    fontSize = 10.sp
-                                ),
-                                modifier = Modifier.padding(horizontal = 6.dp, vertical = 2.dp)
-                            )
-                        }
-                    },
-                    selected = false,
-                    onClick = {
-                        scope.launch { drawerState.close() }
-                        showFasesAbertasDialog = true
-                    },
-                    modifier = Modifier
-                        .padding(horizontal = 12.dp, vertical = 4.dp)
-                        .testTag("drawer_fases_abertas_item")
-                )
-
-                // Domínio Regra dos 70% no Menu Lateral
-                NavigationDrawerItem(
-                    icon = { Icon(Icons.AutoMirrored.Filled.TrendingUp, contentDescription = null, tint = PoliceGold) },
-                    label = { Text("Domínio (Regra dos 70%)", fontWeight = FontWeight.Bold) },
-                    badge = {
-                        val stats70 = if (regra70Stats.totalPhases > 0) regra70Stats else Regra70Calculator.calculate(disciplines, allPhases)
-                        Surface(
-                            shape = RoundedCornerShape(4.dp),
-                            color = PoliceGold.copy(alpha = 0.2f)
-                        ) {
-                            Text(
-                                text = "${stats70.masteredPhases}/${stats70.totalPhases}",
-                                style = MaterialTheme.typography.labelSmall.copy(
-                                    color = if (isDarkMode) PoliceGoldLight else PoliceGold,
-                                    fontWeight = FontWeight.Bold,
-                                    fontSize = 10.sp
-                                ),
-                                modifier = Modifier.padding(horizontal = 6.dp, vertical = 2.dp)
-                            )
-                        }
-                    },
-                    selected = false,
-                    onClick = {
-                        scope.launch { drawerState.close() }
-                        showRegra70Dialog = true
-                    },
-                    modifier = Modifier
-                        .padding(horizontal = 12.dp, vertical = 4.dp)
-                        .testTag("drawer_regra70_item")
-                )
-
-                // Check-in Diário no Menu Lateral
-                NavigationDrawerItem(
-                    icon = { Icon(Icons.Default.LocalFireDepartment, contentDescription = null, tint = Color(0xFFF97316)) },
-                    label = { Text("Check-in Diário", fontWeight = FontWeight.Bold) },
-                    badge = {
-                        val badgeColor = if (checkInState.isCheckedInToday) PoliceSuccess else Color(0xFFF97316)
-                        val badgeText = if (checkInState.isCheckedInToday) "🔥 Feito (+XP)" else "🔥 ${checkInState.consecutiveDays}d"
-                        Surface(
-                            shape = RoundedCornerShape(4.dp),
-                            color = badgeColor.copy(alpha = 0.2f)
-                        ) {
-                            Text(
-                                text = badgeText,
-                                style = MaterialTheme.typography.labelSmall.copy(
-                                    color = badgeColor,
-                                    fontWeight = FontWeight.Bold,
-                                    fontSize = 10.sp
-                                ),
-                                modifier = Modifier.padding(horizontal = 6.dp, vertical = 2.dp)
-                            )
-                        }
-                    },
-                    selected = false,
-                    onClick = {
-                        scope.launch { drawerState.close() }
-                        showCheckInDialog = true
-                    },
-                    modifier = Modifier
-                        .padding(horizontal = 12.dp, vertical = 4.dp)
-                        .testTag("drawer_checkin_item")
-                )
-
-                NavigationDrawerItem(
-                    icon = { Icon(Icons.Default.Bookmark, contentDescription = null, tint = PoliceError) },
-                    label = { Text("Caderno de Erros") },
-                    badge = {
-                        if (wrongQuestionsCount > 0) {
-                            Surface(
-                                shape = CircleShape,
-                                color = PoliceError.copy(alpha = 0.2f)
+                            Row(
+                                modifier = Modifier.padding(horizontal = 8.dp, vertical = 4.dp),
+                                verticalAlignment = Alignment.CenterVertically,
+                                horizontalArrangement = Arrangement.spacedBy(6.dp)
                             ) {
+                                Icon(
+                                    imageVector = Icons.Default.AdminPanelSettings,
+                                    contentDescription = null,
+                                    tint = PoliceGold,
+                                    modifier = Modifier.size(16.dp)
+                                )
                                 Text(
-                                    text = "$wrongQuestionsCount",
+                                    text = "GESTÃO & CONTROLE (PERFIL 1)",
                                     style = MaterialTheme.typography.labelSmall.copy(
-                                        color = PoliceError,
-                                        fontWeight = FontWeight.Bold
+                                        fontWeight = FontWeight.ExtraBold,
+                                        color = if (isDarkMode) PoliceGoldLight else PoliceGold,
+                                        fontSize = 10.sp,
+                                        letterSpacing = 0.5.sp
+                                    )
+                                )
+                            }
+                        }
+
+                        // Painel de Gestão & Usuários
+                        NavigationDrawerItem(
+                            icon = { Icon(Icons.Default.AdminPanelSettings, contentDescription = null, tint = PoliceGold) },
+                            label = { Text("Painel de Gestão & Usuários", fontWeight = FontWeight.Bold) },
+                            badge = {
+                                Surface(shape = RoundedCornerShape(4.dp), color = PoliceGold.copy(alpha = 0.25f)) {
+                                    Text(
+                                        text = "EXCLUSIVO",
+                                        style = MaterialTheme.typography.labelSmall.copy(
+                                            color = if (isDarkMode) PoliceGoldLight else PoliceGold,
+                                            fontWeight = FontWeight.ExtraBold,
+                                            fontSize = 9.sp
+                                        ),
+                                        modifier = Modifier.padding(horizontal = 5.dp, vertical = 2.dp)
+                                    )
+                                }
+                            },
+                            selected = false,
+                            onClick = {
+                                scope.launch { drawerState.close() }
+                                showAdminManagementDialog = true
+                            },
+                            modifier = Modifier
+                                .padding(horizontal = 12.dp, vertical = 3.dp)
+                                .testTag("drawer_admin_management_item")
+                        )
+
+                        // Reset Administrativo de Fases
+                        NavigationDrawerItem(
+                            icon = { Icon(Icons.Default.RestartAlt, contentDescription = null, tint = MaterialTheme.colorScheme.error) },
+                            label = { Text("Reset Administrativo de Fases", color = MaterialTheme.colorScheme.error, fontWeight = FontWeight.SemiBold) },
+                            selected = false,
+                            onClick = {
+                                scope.launch { drawerState.close() }
+                                showAdminResetDialog = true
+                            },
+                            modifier = Modifier
+                                .padding(horizontal = 12.dp, vertical = 3.dp)
+                                .testTag("drawer_admin_reset_item")
+                        )
+
+                        Spacer(modifier = Modifier.height(6.dp))
+                        HorizontalDivider(
+                            modifier = Modifier.padding(horizontal = 16.dp),
+                            color = MaterialTheme.colorScheme.outline.copy(alpha = 0.2f)
+                        )
+                        Spacer(modifier = Modifier.height(6.dp))
+                    } else {
+                        // Seção Perfil 2 (Usuário Comum / Concurseiro)
+                        Surface(
+                            shape = RoundedCornerShape(6.dp),
+                            color = PoliceBlue.copy(alpha = 0.15f),
+                            modifier = Modifier
+                                .fillMaxWidth()
+                                .padding(horizontal = 12.dp, vertical = 6.dp)
+                        ) {
+                            Row(
+                                modifier = Modifier.padding(horizontal = 8.dp, vertical = 4.dp),
+                                verticalAlignment = Alignment.CenterVertically,
+                                horizontalArrangement = Arrangement.spacedBy(6.dp)
+                            ) {
+                                Icon(
+                                    imageVector = Icons.Default.Person,
+                                    contentDescription = null,
+                                    tint = PoliceBlue,
+                                    modifier = Modifier.size(16.dp)
+                                )
+                                Text(
+                                    text = "FERRAMENTAS DO CONCURSEIRO (PERFIL 2)",
+                                    style = MaterialTheme.typography.labelSmall.copy(
+                                        fontWeight = FontWeight.ExtraBold,
+                                        color = PoliceBlue,
+                                        fontSize = 10.sp,
+                                        letterSpacing = 0.5.sp
+                                    )
+                                )
+                            }
+                        }
+                    }
+
+                    // Seção de Módulos de Estudo
+                    // Início & Disciplinas
+                    NavigationDrawerItem(
+                        icon = { Icon(Icons.Default.Home, contentDescription = null, tint = PoliceGold) },
+                        label = { Text("Início & Disciplinas", fontWeight = FontWeight.Bold) },
+                        selected = true,
+                        onClick = {
+                            scope.launch { drawerState.close() }
+                        },
+                        modifier = Modifier
+                            .padding(horizontal = 12.dp, vertical = 3.dp)
+                            .testTag("drawer_home_item"),
+                        colors = NavigationDrawerItemDefaults.colors(
+                            selectedContainerColor = PoliceGold.copy(alpha = 0.15f),
+                            selectedTextColor = if (isDarkMode) PoliceGoldLight else PoliceGold
+                        )
+                    )
+
+                    // Edital Oficial do Concurso
+                    NavigationDrawerItem(
+                        icon = { Icon(Icons.AutoMirrored.Filled.ReceiptLong, contentDescription = null, tint = PoliceGold) },
+                        label = { Text("Edital Oficial do Concurso", fontWeight = FontWeight.Bold) },
+                        badge = {
+                            Surface(shape = RoundedCornerShape(4.dp), color = PoliceGold.copy(alpha = 0.2f)) {
+                                Text(
+                                    text = "${disciplines.size} Matérias",
+                                    style = MaterialTheme.typography.labelSmall.copy(
+                                        color = if (isDarkMode) PoliceGoldLight else PoliceGold,
+                                        fontWeight = FontWeight.Bold,
+                                        fontSize = 10.sp
                                     ),
                                     modifier = Modifier.padding(horizontal = 6.dp, vertical = 2.dp)
                                 )
                             }
-                        }
-                    },
-                    selected = false,
-                    onClick = {
-                        scope.launch { drawerState.close() }
-                        onOpenCadernoDeErros()
-                    },
-                    modifier = Modifier
-                        .padding(horizontal = 12.dp, vertical = 4.dp)
-                        .testTag("drawer_caderno_item")
-                )
+                        },
+                        selected = false,
+                        onClick = {
+                            scope.launch { drawerState.close() }
+                            showEditalOficialDialog = true
+                        },
+                        modifier = Modifier
+                            .padding(horizontal = 12.dp, vertical = 3.dp)
+                            .testTag("drawer_edital_oficial_item")
+                    )
 
-                NavigationDrawerItem(
-                    icon = { Icon(Icons.Default.AutoStories, contentDescription = null, tint = PoliceBlue) },
-                    label = { Text("Flashcards de Revisão") },
-                    selected = false,
-                    onClick = {
-                        scope.launch { drawerState.close() }
-                        onOpenErrorFlashcards()
-                    },
-                    modifier = Modifier
-                        .padding(horizontal = 12.dp, vertical = 4.dp)
-                        .testTag("drawer_flashcards_item")
-                )
+                    // Vade Mecum (Legislação - 809 Páginas)
+                    NavigationDrawerItem(
+                        icon = { Icon(Icons.AutoMirrored.Filled.MenuBook, contentDescription = null, tint = PoliceGold) },
+                        label = { Text("Vade Mecum (Legislação)", fontWeight = FontWeight.Bold) },
+                        badge = {
+                            Surface(shape = RoundedCornerShape(4.dp), color = PoliceGold.copy(alpha = 0.2f)) {
+                                Text(
+                                    text = "809 PÁGS",
+                                    style = MaterialTheme.typography.labelSmall.copy(
+                                        color = PoliceGold,
+                                        fontWeight = FontWeight.ExtraBold,
+                                        fontSize = 10.sp
+                                    ),
+                                    modifier = Modifier.padding(horizontal = 6.dp, vertical = 2.dp)
+                                )
+                            }
+                        },
+                        selected = false,
+                        onClick = {
+                            scope.launch { drawerState.close() }
+                            onOpenVadeMecum(1)
+                        },
+                        modifier = Modifier
+                            .padding(horizontal = 12.dp, vertical = 3.dp)
+                            .testTag("drawer_vade_mecum_item")
+                    )
 
-                // Reset Administrativo de Fases no Drawer
-                NavigationDrawerItem(
-                    icon = { Icon(Icons.Default.RestartAlt, contentDescription = null, tint = MaterialTheme.colorScheme.error) },
-                    label = { Text("Reset Administrativo de Fases", color = MaterialTheme.colorScheme.error) },
-                    selected = false,
-                    onClick = {
-                        scope.launch { drawerState.close() }
-                        showAdminResetDialog = true
-                    },
-                    modifier = Modifier
-                        .padding(horizontal = 12.dp, vertical = 4.dp)
-                        .testTag("drawer_admin_reset_item")
-                )
+                    // Quadro de Medalhas & Patentes
+                    NavigationDrawerItem(
+                        icon = { Icon(Icons.Default.MilitaryTech, contentDescription = null, tint = PoliceGold) },
+                        label = { Text("Quadro de Medalhas & Patentes", fontWeight = FontWeight.Bold) },
+                        badge = {
+                            Surface(shape = RoundedCornerShape(4.dp), color = PoliceGold.copy(alpha = 0.2f)) {
+                                Text(
+                                    text = editalProgresso.patenteInfo.patenteAtual.titulo,
+                                    style = MaterialTheme.typography.labelSmall.copy(
+                                        color = if (isDarkMode) PoliceGoldLight else PoliceGold,
+                                        fontWeight = FontWeight.Bold,
+                                        fontSize = 10.sp
+                                    ),
+                                    modifier = Modifier.padding(horizontal = 6.dp, vertical = 2.dp)
+                                )
+                            }
+                        },
+                        selected = false,
+                        onClick = {
+                            scope.launch { drawerState.close() }
+                            showQuadroMedalhasDialog = true
+                        },
+                        modifier = Modifier
+                            .padding(horizontal = 12.dp, vertical = 3.dp)
+                            .testTag("drawer_patente_item")
+                    )
 
-                Spacer(modifier = Modifier.height(8.dp))
-                HorizontalDivider(
-                    modifier = Modifier.padding(horizontal = 16.dp),
-                    color = MaterialTheme.colorScheme.outline.copy(alpha = 0.2f)
-                )
-                Spacer(modifier = Modifier.height(8.dp))
+                    // Fases Vencidas
+                    NavigationDrawerItem(
+                        icon = { Icon(Icons.Default.CheckCircle, contentDescription = null, tint = PoliceSuccess) },
+                        label = { Text("Fases Vencidas", fontWeight = FontWeight.Bold) },
+                        badge = {
+                            Surface(shape = RoundedCornerShape(4.dp), color = PoliceSuccess.copy(alpha = 0.2f)) {
+                                Text(
+                                    text = "${editalProgresso.fasesVencidas.size} Concluídas",
+                                    style = MaterialTheme.typography.labelSmall.copy(
+                                        color = PoliceSuccess,
+                                        fontWeight = FontWeight.Bold,
+                                        fontSize = 10.sp
+                                    ),
+                                    modifier = Modifier.padding(horizontal = 6.dp, vertical = 2.dp)
+                                )
+                            }
+                        },
+                        selected = false,
+                        onClick = {
+                            scope.launch { drawerState.close() }
+                            showFasesVencidasDialog = true
+                        },
+                        modifier = Modifier
+                            .padding(horizontal = 12.dp, vertical = 3.dp)
+                            .testTag("drawer_fases_vencidas_item")
+                    )
 
-                // Tema do App no Drawer
-                NavigationDrawerItem(
-                    icon = {
-                        Icon(
-                            imageVector = if (isDarkMode) Icons.Default.DarkMode else Icons.Default.LightMode,
-                            contentDescription = null,
-                            tint = if (isDarkMode) PoliceGoldLight else Color(0xFFD97706)
-                        )
-                    },
-                    label = { Text(if (isDarkMode) "Modo Noturno (Tático)" else "Modo Claro (Diurno)") },
-                    selected = false,
-                    onClick = {
-                        onToggleTheme()
-                    },
-                    modifier = Modifier
-                        .padding(horizontal = 12.dp, vertical = 4.dp)
-                        .testTag("drawer_theme_toggle_item")
-                )
+                    // Fases Abertas
+                    NavigationDrawerItem(
+                        icon = { Icon(Icons.Default.LockOpen, contentDescription = null, tint = PoliceGold) },
+                        label = { Text("Fases Abertas", fontWeight = FontWeight.Bold) },
+                        badge = {
+                            Surface(shape = RoundedCornerShape(4.dp), color = PoliceGold.copy(alpha = 0.2f)) {
+                                Text(
+                                    text = "${editalProgresso.fasesAbertas.size} Abertas",
+                                    style = MaterialTheme.typography.labelSmall.copy(
+                                        color = if (isDarkMode) PoliceGoldLight else PoliceGold,
+                                        fontWeight = FontWeight.Bold,
+                                        fontSize = 10.sp
+                                    ),
+                                    modifier = Modifier.padding(horizontal = 6.dp, vertical = 2.dp)
+                                )
+                            }
+                        },
+                        selected = false,
+                        onClick = {
+                            scope.launch { drawerState.close() }
+                            showFasesAbertasDialog = true
+                        },
+                        modifier = Modifier
+                            .padding(horizontal = 12.dp, vertical = 3.dp)
+                            .testTag("drawer_fases_abertas_item")
+                    )
+
+                    // Domínio Regra dos 70%
+                    NavigationDrawerItem(
+                        icon = { Icon(Icons.AutoMirrored.Filled.TrendingUp, contentDescription = null, tint = PoliceGold) },
+                        label = { Text("Domínio (Regra dos 70%)", fontWeight = FontWeight.Bold) },
+                        badge = {
+                            val stats70 = if (regra70Stats.totalPhases > 0) regra70Stats else Regra70Calculator.calculate(disciplines, allPhases)
+                            Surface(shape = RoundedCornerShape(4.dp), color = PoliceGold.copy(alpha = 0.2f)) {
+                                Text(
+                                    text = "${stats70.masteredPhases}/${stats70.totalPhases}",
+                                    style = MaterialTheme.typography.labelSmall.copy(
+                                        color = if (isDarkMode) PoliceGoldLight else PoliceGold,
+                                        fontWeight = FontWeight.Bold,
+                                        fontSize = 10.sp
+                                    ),
+                                    modifier = Modifier.padding(horizontal = 6.dp, vertical = 2.dp)
+                                )
+                            }
+                        },
+                        selected = false,
+                        onClick = {
+                            scope.launch { drawerState.close() }
+                            showRegra70Dialog = true
+                        },
+                        modifier = Modifier
+                            .padding(horizontal = 12.dp, vertical = 3.dp)
+                            .testTag("drawer_regra70_item")
+                    )
+
+                    // Check-in Diário
+                    NavigationDrawerItem(
+                        icon = { Icon(Icons.Default.LocalFireDepartment, contentDescription = null, tint = Color(0xFFF97316)) },
+                        label = { Text("Check-in Diário", fontWeight = FontWeight.Bold) },
+                        badge = {
+                            val badgeColor = if (checkInState.isCheckedInToday) PoliceSuccess else Color(0xFFF97316)
+                            val badgeText = if (checkInState.isCheckedInToday) "🔥 Feito (+XP)" else "🔥 ${checkInState.consecutiveDays}d"
+                            Surface(shape = RoundedCornerShape(4.dp), color = badgeColor.copy(alpha = 0.2f)) {
+                                Text(
+                                    text = badgeText,
+                                    style = MaterialTheme.typography.labelSmall.copy(
+                                        color = badgeColor,
+                                        fontWeight = FontWeight.Bold,
+                                        fontSize = 10.sp
+                                    ),
+                                    modifier = Modifier.padding(horizontal = 6.dp, vertical = 2.dp)
+                                )
+                            }
+                        },
+                        selected = false,
+                        onClick = {
+                            scope.launch { drawerState.close() }
+                            showCheckInDialog = true
+                        },
+                        modifier = Modifier
+                            .padding(horizontal = 12.dp, vertical = 3.dp)
+                            .testTag("drawer_checkin_item")
+                    )
+
+                    // Caderno de Erros
+                    NavigationDrawerItem(
+                        icon = { Icon(Icons.Default.Bookmark, contentDescription = null, tint = PoliceError) },
+                        label = { Text("Caderno de Erros") },
+                        badge = {
+                            if (wrongQuestionsCount > 0) {
+                                Surface(shape = CircleShape, color = PoliceError.copy(alpha = 0.2f)) {
+                                    Text(
+                                        text = "$wrongQuestionsCount",
+                                        style = MaterialTheme.typography.labelSmall.copy(
+                                            color = PoliceError,
+                                            fontWeight = FontWeight.Bold
+                                        ),
+                                        modifier = Modifier.padding(horizontal = 6.dp, vertical = 2.dp)
+                                    )
+                                }
+                            }
+                        },
+                        selected = false,
+                        onClick = {
+                            scope.launch { drawerState.close() }
+                            onOpenCadernoDeErros()
+                        },
+                        modifier = Modifier
+                            .padding(horizontal = 12.dp, vertical = 3.dp)
+                            .testTag("drawer_caderno_item")
+                    )
+
+                    // Flashcards de Revisão
+                    NavigationDrawerItem(
+                        icon = { Icon(Icons.Default.AutoStories, contentDescription = null, tint = PoliceBlue) },
+                        label = { Text("Flashcards de Revisão") },
+                        selected = false,
+                        onClick = {
+                            scope.launch { drawerState.close() }
+                            onOpenErrorFlashcards()
+                        },
+                        modifier = Modifier
+                            .padding(horizontal = 12.dp, vertical = 3.dp)
+                            .testTag("drawer_flashcards_item")
+                    )
+
+                    Spacer(modifier = Modifier.height(8.dp))
+                    HorizontalDivider(
+                        modifier = Modifier.padding(horizontal = 16.dp),
+                        color = MaterialTheme.colorScheme.outline.copy(alpha = 0.2f)
+                    )
+                    Spacer(modifier = Modifier.height(8.dp))
+
+                    // Tema do App no Drawer
+                    NavigationDrawerItem(
+                        icon = {
+                            Icon(
+                                imageVector = if (isDarkMode) Icons.Default.DarkMode else Icons.Default.LightMode,
+                                contentDescription = null,
+                                tint = if (isDarkMode) PoliceGoldLight else Color(0xFFD97706)
+                            )
+                        },
+                        label = { Text(if (isDarkMode) "Modo Noturno (Tático)" else "Modo Claro (Diurno)") },
+                        selected = false,
+                        onClick = {
+                            onToggleTheme()
+                        },
+                        modifier = Modifier
+                            .padding(horizontal = 12.dp, vertical = 3.dp)
+                            .testTag("drawer_theme_toggle_item")
+                    )
+
+                    // Sair (Logout)
+                    NavigationDrawerItem(
+                        icon = {
+                            Icon(
+                                imageVector = Icons.AutoMirrored.Filled.Logout,
+                                contentDescription = null,
+                                tint = MaterialTheme.colorScheme.error
+                            )
+                        },
+                        label = { Text("Sair (Logout)", color = MaterialTheme.colorScheme.error, fontWeight = FontWeight.Bold) },
+                        badge = {
+                            Surface(
+                                shape = RoundedCornerShape(4.dp),
+                                color = MaterialTheme.colorScheme.error.copy(alpha = 0.15f)
+                            ) {
+                                Text(
+                                    text = "Sessão",
+                                    style = MaterialTheme.typography.labelSmall.copy(
+                                        color = MaterialTheme.colorScheme.error,
+                                        fontWeight = FontWeight.Bold,
+                                        fontSize = 10.sp
+                                    ),
+                                    modifier = Modifier.padding(horizontal = 6.dp, vertical = 2.dp)
+                                )
+                            }
+                        },
+                        selected = false,
+                        onClick = {
+                            scope.launch { drawerState.close() }
+                            onLogout()
+                        },
+                        modifier = Modifier
+                            .padding(horizontal = 12.dp, vertical = 3.dp)
+                            .testTag("drawer_logout_item")
+                    )
+                }
 
                 Spacer(modifier = Modifier.weight(1f))
 
@@ -593,7 +775,21 @@ fun HomeScreen(
             contentPadding = PaddingValues(horizontal = 16.dp, vertical = 20.dp),
             verticalArrangement = Arrangement.spacedBy(14.dp)
         ) {
-            // App Header Banner com botão do menu lateral, Recruta e no canto a patente
+            // 1. Barra de Identificação do Usuário Conectado (Passo 3)
+            item {
+                UserConnectedTopBar(
+                    currentUser = currentUser,
+                    isDarkMode = isDarkMode,
+                    onOpenAdminPanel = {
+                        if (currentUser?.role == UserRole.ADMIN) {
+                            showAdminManagementDialog = true
+                        }
+                    },
+                    onLogout = onLogout
+                )
+            }
+
+            // 2. App Header Banner com botão do menu lateral, Recruta e no canto a patente
             item {
                 HeaderCard(
                     isDarkMode = isDarkMode,
@@ -1056,8 +1252,19 @@ fun HomeScreen(
 
     // Diálogo: Quadro de Medalhas & Postos do Exército
     if (showQuadroMedalhasDialog) {
+        val effectiveMedalhas = medalhasStats ?: com.example.model.MedalhaProgressoCalculator.calcular(
+            consecutiveDaysStreak = checkInState.consecutiveDays,
+            maxConsecutiveCorrectAnswers = 0,
+            totalQuestionsAnswered = 0,
+            totalCorrectAnswers = 0,
+            allPhases = allPhases,
+            disciplines = disciplines,
+            progressRecords = emptyList(),
+            regra70Stats = regra70Stats
+        )
         QuadroDeMedalhasDialog(
             patenteInfo = editalProgresso.patenteInfo,
+            medalhasStats = effectiveMedalhas,
             isDarkMode = isDarkMode,
             onDismiss = { showQuadroMedalhasDialog = false }
         )
@@ -1080,6 +1287,200 @@ fun HomeScreen(
             },
             onDismiss = { showEditalOficialDialog = false }
         )
+    }
+
+    // Diálogo Exclusivo: Painel de Gestão & Administração (Perfil 1 - Administrador)
+    if (showAdminManagementDialog && currentUser?.role == UserRole.ADMIN) {
+        AdminManagementDialog(
+            users = allUsers,
+            disciplines = disciplines,
+            allPhases = allPhases,
+            currentUser = currentUser,
+            isDarkMode = isDarkMode,
+            onResetPhasesAdmin = {
+                onResetPhasesAdmin()
+                showAdminManagementDialog = false
+            },
+            onDismiss = { showAdminManagementDialog = false }
+        )
+    }
+}
+
+/**
+ * Barra superior de identificação do usuário conectado.
+ * Exibe nome, e-mail, perfil ativo (Perfil 1 vs Perfil 2) e botão de Sair (Logout).
+ */
+@Composable
+fun UserConnectedTopBar(
+    currentUser: com.example.model.UserAccount?,
+    isDarkMode: Boolean,
+    onOpenAdminPanel: () -> Unit = {},
+    onLogout: () -> Unit
+) {
+    val isAdmin = currentUser?.role == UserRole.ADMIN
+    val accentColor = if (isAdmin) PoliceGold else PoliceBlue
+
+    Card(
+        modifier = Modifier
+            .fillMaxWidth()
+            .testTag("user_connected_top_bar"),
+        shape = RoundedCornerShape(16.dp),
+        colors = CardDefaults.cardColors(
+            containerColor = if (isDarkMode) Color(0xFF1E293B) else Color(0xFFF1F5F9)
+        ),
+        border = BorderStroke(1.dp, accentColor.copy(alpha = 0.45f))
+    ) {
+        Row(
+            modifier = Modifier
+                .fillMaxWidth()
+                .padding(horizontal = 14.dp, vertical = 10.dp),
+            verticalAlignment = Alignment.CenterVertically,
+            horizontalArrangement = Arrangement.SpaceBetween
+        ) {
+            Row(
+                verticalAlignment = Alignment.CenterVertically,
+                horizontalArrangement = Arrangement.spacedBy(10.dp),
+                modifier = Modifier.weight(1f)
+            ) {
+                // Avatar com indicador de status online
+                Box {
+                    Surface(
+                        modifier = Modifier.size(38.dp),
+                        shape = CircleShape,
+                        color = accentColor.copy(alpha = 0.2f),
+                        border = BorderStroke(1.dp, accentColor)
+                    ) {
+                        Box(contentAlignment = Alignment.Center) {
+                            Icon(
+                                imageVector = if (isAdmin) Icons.Default.AdminPanelSettings else Icons.Default.Person,
+                                contentDescription = null,
+                                tint = accentColor,
+                                modifier = Modifier.size(20.dp)
+                            )
+                        }
+                    }
+                    // Ponto verde de status online ativo
+                    Box(
+                        modifier = Modifier
+                            .size(10.dp)
+                            .clip(CircleShape)
+                            .background(PoliceSuccess)
+                            .align(Alignment.BottomEnd)
+                    )
+                }
+
+                Column(verticalArrangement = Arrangement.spacedBy(2.dp)) {
+                    Row(
+                        verticalAlignment = Alignment.CenterVertically,
+                        horizontalArrangement = Arrangement.spacedBy(6.dp)
+                    ) {
+                        Text(
+                            text = currentUser?.name ?: "Usuário",
+                            style = MaterialTheme.typography.bodyMedium.copy(
+                                fontWeight = FontWeight.Bold,
+                                color = MaterialTheme.colorScheme.onSurface
+                            ),
+                            maxLines = 1,
+                            overflow = TextOverflow.Ellipsis
+                        )
+                        Surface(
+                            shape = RoundedCornerShape(4.dp),
+                            color = accentColor.copy(alpha = 0.2f)
+                        ) {
+                            Text(
+                                text = if (isAdmin) "PERFIL 1" else "PERFIL 2",
+                                style = MaterialTheme.typography.labelSmall.copy(
+                                    fontWeight = FontWeight.ExtraBold,
+                                    fontSize = 9.sp,
+                                    color = if (isDarkMode) PoliceGoldLight else accentColor
+                                ),
+                                modifier = Modifier.padding(horizontal = 5.dp, vertical = 1.dp)
+                            )
+                        }
+                    }
+
+                    Text(
+                        text = currentUser?.email ?: "Conectado",
+                        style = MaterialTheme.typography.bodySmall.copy(
+                            fontSize = 11.sp,
+                            color = MaterialTheme.colorScheme.onSurfaceVariant
+                        ),
+                        maxLines = 1,
+                        overflow = TextOverflow.Ellipsis
+                    )
+                }
+            }
+
+            // Ações rápidas no topo: Painel Admin (se admin) + Botão Sair (Logout)
+            Row(
+                verticalAlignment = Alignment.CenterVertically,
+                horizontalArrangement = Arrangement.spacedBy(6.dp)
+            ) {
+                if (isAdmin) {
+                    Surface(
+                        shape = RoundedCornerShape(8.dp),
+                        color = PoliceGold.copy(alpha = 0.2f),
+                        border = BorderStroke(1.dp, PoliceGold.copy(alpha = 0.5f)),
+                        modifier = Modifier
+                            .clip(RoundedCornerShape(8.dp))
+                            .clickable { onOpenAdminPanel() }
+                            .testTag("header_admin_panel_button")
+                    ) {
+                        Row(
+                            modifier = Modifier.padding(horizontal = 8.dp, vertical = 6.dp),
+                            verticalAlignment = Alignment.CenterVertically,
+                            horizontalArrangement = Arrangement.spacedBy(4.dp)
+                        ) {
+                            Icon(
+                                imageVector = Icons.Default.Shield,
+                                contentDescription = null,
+                                tint = PoliceGold,
+                                modifier = Modifier.size(14.dp)
+                            )
+                            Text(
+                                text = "Admin",
+                                style = MaterialTheme.typography.labelSmall.copy(
+                                    fontWeight = FontWeight.Bold,
+                                    color = if (isDarkMode) PoliceGoldLight else PoliceGold,
+                                    fontSize = 11.sp
+                                )
+                            )
+                        }
+                    }
+                }
+
+                Surface(
+                    shape = RoundedCornerShape(8.dp),
+                    color = MaterialTheme.colorScheme.error.copy(alpha = 0.12f),
+                    border = BorderStroke(1.dp, MaterialTheme.colorScheme.error.copy(alpha = 0.35f)),
+                    modifier = Modifier
+                        .clip(RoundedCornerShape(8.dp))
+                        .clickable { onLogout() }
+                        .testTag("header_logout_button")
+                ) {
+                    Row(
+                        modifier = Modifier.padding(horizontal = 8.dp, vertical = 6.dp),
+                        verticalAlignment = Alignment.CenterVertically,
+                        horizontalArrangement = Arrangement.spacedBy(4.dp)
+                    ) {
+                        Icon(
+                            imageVector = Icons.AutoMirrored.Filled.Logout,
+                            contentDescription = "Sair da sessão",
+                            tint = MaterialTheme.colorScheme.error,
+                            modifier = Modifier.size(14.dp)
+                        )
+                        Text(
+                            text = "Sair",
+                            style = MaterialTheme.typography.labelSmall.copy(
+                                fontWeight = FontWeight.Bold,
+                                color = MaterialTheme.colorScheme.error,
+                                fontSize = 11.sp
+                            )
+                        )
+                    }
+                }
+            }
+        }
     }
 }
 
@@ -1116,74 +1517,72 @@ private fun HeaderCard(
                 )
                 .padding(horizontal = 14.dp, vertical = 8.dp)
         ) {
-            Row(
-                modifier = Modifier.fillMaxWidth(),
-                verticalAlignment = Alignment.CenterVertically,
-                horizontalArrangement = Arrangement.SpaceBetween
+            Box(
+                modifier = Modifier
+                    .fillMaxWidth()
+                    .height(44.dp)
             ) {
-                // Grupo Esquerdo: Menu Drawer + "RECRUTA" (ou graduação atual)
-                Row(
-                    verticalAlignment = Alignment.CenterVertically,
-                    horizontalArrangement = Arrangement.spacedBy(10.dp)
+                // Canto Esquerdo: Botão do Menu Lateral (Drawer onde ficam Edital e Vade Mecum)
+                Surface(
+                    shape = CircleShape,
+                    color = MaterialTheme.colorScheme.surfaceVariant,
+                    border = BorderStroke(1.dp, MaterialTheme.colorScheme.outline.copy(alpha = 0.5f)),
+                    modifier = Modifier
+                        .size(38.dp)
+                        .clip(CircleShape)
+                        .align(Alignment.CenterStart)
+                        .clickable { onOpenDrawer() }
+                        .testTag("drawer_menu_button")
                 ) {
-                    // Botão do Menu Lateral (Drawer onde ficam Edital e Vade Mecum)
-                    Surface(
-                        shape = CircleShape,
-                        color = MaterialTheme.colorScheme.surfaceVariant,
-                        border = BorderStroke(1.dp, MaterialTheme.colorScheme.outline.copy(alpha = 0.5f)),
-                        modifier = Modifier
-                            .size(38.dp)
-                            .clip(CircleShape)
-                            .clickable { onOpenDrawer() }
-                            .testTag("drawer_menu_button")
+                    Box(
+                        modifier = Modifier.fillMaxSize(),
+                        contentAlignment = Alignment.Center
                     ) {
-                        Box(
-                            modifier = Modifier.fillMaxSize(),
-                            contentAlignment = Alignment.Center
-                        ) {
-                            Icon(
-                                imageVector = Icons.Default.Menu,
-                                contentDescription = "Abrir menu lateral",
-                                tint = MaterialTheme.colorScheme.onSurface,
-                                modifier = Modifier.size(20.dp)
-                            )
-                        }
-                    }
-
-                    // Apenas RECRUTA (ou graduação atual) em destaque na parte amarela
-                    Surface(
-                        shape = RoundedCornerShape(10.dp),
-                        color = PoliceGold.copy(alpha = 0.20f),
-                        border = BorderStroke(1.dp, PoliceGold.copy(alpha = 0.55f)),
-                        modifier = Modifier
-                            .height(38.dp)
-                            .clip(RoundedCornerShape(10.dp))
-                            .clickable { onOpenQuadroMedalhas() }
-                            .testTag("header_patente_badge")
-                    ) {
-                        Row(
-                            modifier = Modifier
-                                .fillMaxHeight()
-                                .padding(horizontal = 12.dp),
-                            verticalAlignment = Alignment.CenterVertically,
-                            horizontalArrangement = Arrangement.spacedBy(6.dp)
-                        ) {
-                            Text(
-                                text = patenteInsignia,
-                                style = MaterialTheme.typography.labelSmall.copy(
-                                    color = if (isDarkMode) PoliceGoldLight else PoliceGold,
-                                    fontWeight = FontWeight.ExtraBold,
-                                    fontSize = 12.sp,
-                                    letterSpacing = 0.5.sp
-                                ),
-                                maxLines = 1
-                            )
-                        }
+                        Icon(
+                            imageVector = Icons.Default.Menu,
+                            contentDescription = "Abrir menu lateral",
+                            tint = MaterialTheme.colorScheme.onSurface,
+                            modifier = Modifier.size(20.dp)
+                        )
                     }
                 }
 
-                // Grupo Direito: No canto a patente (platina militar do Exército) + Sol (tema)
+                // CENTRO EXATO: Apenas RECRUTA (ou graduação atual) centralizado em destaque
+                Surface(
+                    shape = RoundedCornerShape(10.dp),
+                    color = PoliceGold.copy(alpha = 0.20f),
+                    border = BorderStroke(1.dp, PoliceGold.copy(alpha = 0.55f)),
+                    modifier = Modifier
+                        .height(38.dp)
+                        .align(Alignment.Center)
+                        .clip(RoundedCornerShape(10.dp))
+                        .clickable { onOpenQuadroMedalhas() }
+                        .testTag("header_patente_badge")
+                ) {
+                    Row(
+                        modifier = Modifier
+                            .fillMaxHeight()
+                            .padding(horizontal = 14.dp),
+                        verticalAlignment = Alignment.CenterVertically,
+                        horizontalArrangement = Arrangement.Center
+                    ) {
+                        Text(
+                            text = patenteInsignia,
+                            style = MaterialTheme.typography.labelSmall.copy(
+                                color = if (isDarkMode) PoliceGoldLight else PoliceGold,
+                                fontWeight = FontWeight.ExtraBold,
+                                fontSize = 12.sp,
+                                letterSpacing = 0.5.sp
+                            ),
+                            maxLines = 1,
+                            textAlign = TextAlign.Center
+                        )
+                    }
+                }
+
+                // Canto Direito: No canto a patente (platina militar do Exército) + Sol (tema)
                 Row(
+                    modifier = Modifier.align(Alignment.CenterEnd),
                     verticalAlignment = Alignment.CenterVertically,
                     horizontalArrangement = Arrangement.spacedBy(8.dp)
                 ) {

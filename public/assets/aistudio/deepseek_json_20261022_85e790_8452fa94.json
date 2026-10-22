@@ -1,0 +1,1204 @@
+[
+  {
+    "numero": 1,
+    "enunciado": "Sobre o princípio da inércia no processo penal, assinale a alternativa correta.",
+    "alternativas": {
+      "A": "O juiz pode iniciar o processo penal de ofício, desde que haja notícia de crime.",
+      "B": "O princípio da inércia impede que o juiz determine a realização de diligências para dirimir dúvida sobre ponto relevante.",
+      "C": "O princípio da inércia é uma decorrência do sistema acusatório, vedando que o juiz substitua a atuação do órgão de acusação, embora permita diligências suplementares.",
+      "D": "A inércia impede que o juiz decrete a prisão preventiva de ofício, mas permite que ele inicie o processo de ofício.",
+      "E": "O princípio da inércia é aplicável apenas ao processo civil, não tendo aplicação no processo penal."
+    },
+    "gabarito": "C",
+    "fundamentacao_correta": "A alternativa C está correta. O princípio da inércia (ne procedat iudex ex officio) é basilar no sistema acusatório, impedindo que o juiz inicie o processo penal sem provocação. Contudo, a doutrina e a jurisprudência admitem que o juiz determine diligências suplementares para dirimir dúvidas sobre pontos relevantes (Apostila 0, pág. 5).",
+    "fundamentacao_incorreta": "A alternativa A está errada porque o juiz não pode iniciar o processo de ofício (Apostila 0, pág. 5). A alternativa B está errada porque o juiz pode determinar diligências de ofício para elucidação de fatos (Apostila 0, pág. 5). A alternativa D está errada porque o juiz não pode iniciar o processo de ofício. A alternativa E está errada porque o princípio é aplicável ao processo penal brasileiro."
+  },
+  {
+    "numero": 2,
+    "enunciado": "Sobre a aplicação da lei processual penal no tempo, assinale a alternativa correta.",
+    "alternativas": {
+      "A": "A lei processual penal nova retroage para atingir os atos processuais já praticados.",
+      "B": "A lei processual penal nova só se aplica aos processos iniciados após a sua vigência.",
+      "C": "A lei processual penal nova tem aplicação imediata, respeitando a validade dos atos já praticados sob a lei anterior.",
+      "D": "A lei processual penal nova só se aplica se for mais benéfica ao réu.",
+      "E": "A lei processual penal nova não se aplica aos processos em curso."
+    },
+    "gabarito": "C",
+    "fundamentacao_correta": "A alternativa C está correta. O art. 2º do CPP adota o princípio do tempus regit actum, dispondo que a lei processual penal aplicar-se-á desde logo, sem prejuízo da validade dos atos realizados sob a vigência da lei anterior (Apostila 0, pág. 43).",
+    "fundamentacao_incorreta": "A alternativa A está errada porque os atos já praticados são válidos e não devem ser refeitos. A alternativa B está errada porque a lei se aplica imediatamente aos processos em curso. A alternativa D está errada porque a retroatividade benéfica é regra do Direito Penal. A alternativa E está errada porque a lei nova se aplica aos processos em curso."
+  },
+  {
+    "numero": 3,
+    "enunciado": "Sobre o Juiz das Garantias, conforme a Lei 13.964/19 e o entendimento do STF, assinale a alternativa correta.",
+    "alternativas": {
+      "A": "Sua competência abrange todas as infrações penais, inclusive as de menor potencial ofensivo.",
+      "B": "A competência do Juiz das Garantias encerra-se com o recebimento da denúncia ou queixa.",
+      "C": "A competência do Juiz das Garantias cessa com o oferecimento da denúncia ou queixa.",
+      "D": "O Juiz das Garantias pode decretar a prisão preventiva de ofício.",
+      "E": "O Juiz das Garantias é responsável por julgar o mérito da ação penal."
+    },
+    "gabarito": "C",
+    "fundamentacao_correta": "A alternativa C está correta. O STF, nas ADIs 6298, 6299, 6300 e 6305, atribuiu interpretação conforme ao art. 3º-C do CPP para assentar que a competência do juiz das garantias cessa com o oferecimento da denúncia ou queixa, cabendo ao juiz da instrução decidir sobre o seu recebimento (Apostila 0, pág. 40).",
+    "fundamentacao_incorreta": "A alternativa A está errada porque o art. 3º-C exclui as infrações de menor potencial ofensivo. A alternativa B está errada porque o STF afastou a expressão 'recebimento'. A alternativa D está errada porque é vedada a decretação de ofício (Apostila 0, pág. 34). A alternativa E está errada porque o Juiz das Garantias atua na fase pré-processual."
+  },
+  {
+    "numero": 4,
+    "enunciado": "Sobre a aplicação da lei processual penal no espaço, assinale a alternativa correta.",
+    "alternativas": {
+      "A": "O CPP adota o princípio da extraterritorialidade absoluta.",
+      "B": "O CPP adota o princípio da territorialidade, com ressalvas expressas como tratados internacionais e prerrogativas constitucionais.",
+      "C": "O CPP é aplicável apenas aos crimes cometidos por brasileiros natos.",
+      "D": "O CPP não se aplica aos processos da Justiça Militar em nenhuma hipótese.",
+      "E": "O CPP não admite a aplicação de tratados internacionais em matéria processual penal."
+    },
+    "gabarito": "B",
+    "fundamentacao_correta": "A alternativa B está correta. O art. 1º do CPP adota a territorialidade como regra, mas ressalva os tratados e convenções internacionais, as prerrogativas constitucionais do Presidente da República, os processos da Justiça Militar, entre outros (Apostila 0, pág. 47).",
+    "fundamentacao_incorreta": "A alternativa A está errada porque a regra é a territorialidade. A alternativa C está errada porque o CPP se aplica a todos no território nacional, independentemente da nacionalidade. A alternativa D está errada porque o CPP tem aplicação subsidiária na Justiça Militar (Apostila 0, pág. 47). A alternativa E está errada porque o art. 1º, I do CPP ressalva expressamente os tratados internacionais."
+  },
+  {
+    "numero": 5,
+    "enunciado": "Sobre o Inquérito Policial, assinale a alternativa correta.",
+    "alternativas": {
+      "A": "É um procedimento de natureza jurisdicional, presidido por juiz de direito.",
+      "B": "É sigiloso em relação ao defensor do investigado, que não pode ter acesso aos autos.",
+      "C": "A autoridade policial poderá mandar arquivar os autos do inquérito policial quando verificar a inexistência de crime.",
+      "D": "Tem natureza administrativa e é dispensável para o oferecimento da denúncia.",
+      "E": "É peça indispensável para o oferecimento da denúncia."
+    },
+    "gabarito": "D",
+    "fundamentacao_correta": "A alternativa D está correta. O IP é um procedimento administrativo (Apostila 1, pág. 3) e sua principal característica é a dispensabilidade, podendo a denúncia ser oferecida sem o IP caso o MP já tenha elementos suficientes (Apostila 1, pág. 6).",
+    "fundamentacao_incorreta": "A alternativa A está errada porque o IP é administrativo e presidido pelo delegado. A alternativa B está errada porque a Súmula Vinculante 14 garante o acesso do defensor aos elementos já documentados (Apostila 1, pág. 7). A alternativa C está errada porque o art. 17 do CPP veda o arquivamento pela autoridade policial. A alternativa E está errada porque o IP é dispensável."
+  },
+  {
+    "numero": 6,
+    "enunciado": "Sobre a prisão em flagrante, assinale a alternativa correta.",
+    "alternativas": {
+      "A": "O flagrante próprio ocorre quando o agente é perseguido logo após a prática do crime.",
+      "B": "O flagrante presumido (ficto) ocorre quando o agente é encontrado logo depois da infração com instrumentos que façam presumir ser ele o autor.",
+      "C": "O flagrante preparado é válido e autoriza a prisão.",
+      "D": "A falta de testemunhas impede a lavratura do auto de prisão em flagrante.",
+      "E": "O flagrante forjado é uma modalidade válida de prisão."
+    },
+    "gabarito": "B",
+    "fundamentacao_correta": "A alternativa B está correta. O flagrante presumido (ou ficto) está previsto no art. 302, IV do CPP, ocorrendo quando o agente é encontrado logo depois com objetos que indiquem sua autoria (Apostila 4, pág. 11).",
+    "fundamentacao_incorreta": "A alternativa A está errada porque essa é a definição de flagrante impróprio (art. 302, III). A alternativa C está errada porque o flagrante preparado é ilegal (Súmula 145 do STF - Apostila 4, pág. 15). A alternativa D está errada porque a falta de testemunhas não impede o auto (art. 304, §2º - Apostila 4, pág. 18). A alternativa E está errada porque o flagrante forjado é absolutamente ilegal."
+  },
+  {
+    "numero": 7,
+    "enunciado": "Sobre a fiança, assinale a alternativa correta.",
+    "alternativas": {
+      "A": "A autoridade policial poderá conceder fiança nos crimes cuja pena máxima seja superior a 4 anos.",
+      "B": "A fiança não será concedida nos crimes de racismo, tortura, tráfico, terrorismo e hediondos.",
+      "C": "A fiança poderá ser prestada após o trânsito em julgado da sentença condenatória.",
+      "D": "O quebramento injustificado da fiança importa na perda total do seu valor.",
+      "E": "A fiança não pode ser cumulada com outras medidas cautelares."
+    },
+    "gabarito": "B",
+    "fundamentacao_correta": "A alternativa B está correta. O art. 323 do CPP veda a concessão de fiança nos crimes de racismo, tortura, tráfico, terrorismo e hediondos (Apostila 5, pág. 3).",
+    "fundamentacao_incorreta": "A alternativa A está errada porque a autoridade policial só pode conceder fiança em crimes com pena máxima não superior a 4 anos (art. 322). A alternativa C está errada porque a fiança só pode ser prestada antes do trânsito em julgado (art. 334). A alternativa D está errada porque a perda é de metade do valor (art. 343). A alternativa E está errada porque o art. 319, §4º permite a cumulação (Apostila 5, pág. 17)."
+  },
+  {
+    "numero": 8,
+    "enunciado": "Sobre o exame de corpo de delito e a cadeia de custódia, assinale a alternativa correta.",
+    "alternativas": {
+      "A": "A confissão do acusado pode suprir a ausência do exame de corpo de delito.",
+      "B": "A cadeia de custódia inicia-se com a coleta do vestígio e termina com o seu descarte.",
+      "C": "O exame de corpo de delito será realizado por dois peritos oficiais, obrigatoriamente.",
+      "D": "A cadeia de custódia compreende etapas como reconhecimento, isolamento, fixação, coleta, acondicionamento, transporte, recebimento, processamento, armazenamento e descarte.",
+      "E": "O juiz fica adstrito ao laudo pericial, não podendo rejeitá-lo."
+    },
+    "gabarito": "D",
+    "fundamentacao_correta": "A alternativa D está correta. O art. 158-B do CPP elenca as 10 etapas da cadeia de custódia (Apostila 3, pág. 10).",
+    "fundamentacao_incorreta": "A alternativa A está errada porque a confissão não supre o exame (art. 158). A alternativa B está errada porque a cadeia inicia-se com a preservação do local ou reconhecimento do vestígio (Apostila 3, pág. 10). A alternativa C está errada porque a perícia é feita por um perito oficial ou dois não oficiais (art. 159). A alternativa E está errada porque o juiz não fica adstrito ao laudo (art. 182)."
+  },
+  {
+    "numero": 9,
+    "enunciado": "Sobre o interrogatório do réu, assinale a alternativa correta.",
+    "alternativas": {
+      "A": "O interrogatório é apenas meio de prova, não sendo considerado meio de defesa.",
+      "B": "O interrogatório deve ser o primeiro ato da instrução processual, em regra.",
+      "C": "O silêncio do réu importará em confissão tácita.",
+      "D": "O interrogatório é meio de prova e de defesa, sendo o último ato da instrução, e o silêncio não pode ser interpretado em prejuízo da defesa.",
+      "E": "A presença do advogado é dispensável no interrogatório judicial."
+    },
+    "gabarito": "D",
+    "fundamentacao_correta": "A alternativa D está correta. O interrogatório é meio de prova e de defesa (autodefesa), sendo o último ato da instrução (art. 400 do CPP) e o silêncio não prejudica o réu (art. 186, § único) - Apostila 3, pág. 22.",
+    "fundamentacao_incorreta": "A alternativa A está errada porque o interrogatório é também meio de defesa. A alternativa B está errada porque ele é o último ato (art. 400). A alternativa C está errada porque o silêncio não importa confissão (art. 186, § único). A alternativa E está errada porque a presença do defensor é indispensável (art. 185)."
+  },
+  {
+    "numero": 10,
+    "enunciado": "Sobre a ação penal, assinale a alternativa correta.",
+    "alternativas": {
+      "A": "A ação penal pública é regida pelo princípio da oportunidade.",
+      "B": "A ação penal privada é regida pelo princípio da obrigatoriedade.",
+      "C": "A ação penal pública incondicionada é regida pelo princípio da obrigatoriedade, enquanto a privada é regida pela oportunidade.",
+      "D": "O Ministério Público pode desistir da ação penal pública após o seu ajuizamento.",
+      "E": "A ação penal privada é indisponível."
+    },
+    "gabarito": "C",
+    "fundamentacao_correta": "A alternativa C está correta. O MP não tem juízo de conveniência na ação pública (obrigatoriedade), enquanto o ofendido tem na privada (oportunidade) - Apostila 2, págs. 27 e 35.",
+    "fundamentacao_incorreta": "A alternativa A está errada porque a pública é regida pela obrigatoriedade. A alternativa B está errada porque a privada é regida pela oportunidade. A alternativa D está errada porque o art. 42 do CPP veda a desistência. A alternativa E está errada porque a privada é disponível (permite desistência, perdão, etc.)."
+  },
+  {
+    "numero": 11,
+    "enunciado": "Sobre a prisão preventiva, assinale a alternativa correta.",
+    "alternativas": {
+      "A": "Pode ser decretada de ofício pelo juiz durante a investigação.",
+      "B": "Pode ser decretada como garantia da ordem pública, da ordem econômica, por conveniência da instrução criminal ou para assegurar a aplicação da lei penal.",
+      "C": "Pode ser decretada com a finalidade de antecipação do cumprimento da pena.",
+      "D": "Só é cabível em crimes punidos com pena máxima superior a 8 anos.",
+      "E": "Não pode ser decretada em caso de descumprimento de medidas cautelares diversas da prisão."
+    },
+    "gabarito": "B",
+    "fundamentacao_correta": "A alternativa B está correta. É a previsão do art. 312 do CPP (Apostila 4, pág. 36).",
+    "fundamentacao_incorreta": "A alternativa A está errada porque é vedada a decretação de ofício (art. 311). A alternativa C está errada porque o art. 313, §2º veda a antecipação de pena. A alternativa D está errada porque a regra é pena superior a 4 anos (art. 313, I). A alternativa E está errada porque o descumprimento autoriza a preventiva (art. 312, §1º)."
+  },
+  {
+    "numero": 12,
+    "enunciado": "Sobre a liberdade provisória e a fiança, assinale a alternativa correta.",
+    "alternativas": {
+      "A": "A liberdade provisória só pode ser concedida mediante fiança.",
+      "B": "A inafiançabilidade do crime impede a concessão de liberdade provisória sem fiança, segundo o STF.",
+      "C": "Ausentes os requisitos da prisão preventiva, o juiz deverá conceder liberdade provisória, podendo impor medidas cautelares diversas.",
+      "D": "O delegado pode conceder liberdade provisória sem fiança nos crimes inafiançáveis.",
+      "E": "A fiança só pode ser concedida pelo juiz."
+    },
+    "gabarito": "C",
+    "fundamentacao_correta": "A alternativa C está correta. O art. 321 do CPP dispõe que ausentes os requisitos da preventiva, o juiz deverá conceder liberdade provisória, impondo, se for o caso, medidas cautelares (Apostila 5, pág. 3).",
+    "fundamentacao_incorreta": "A alternativa A está errada porque há liberdade provisória sem fiança. A alternativa B está errada porque o STF entende que a inafiançabilidade não impede a liberdade provisória sem fiança (Apostila 5, pág. 31). A alternativa D está errada porque a concessão sem fiança é privativa do juiz. A alternativa E está errada porque o delegado pode conceder fiança em crimes com pena máxima até 4 anos (art. 322)."
+  },
+  {
+    "numero": 13,
+    "enunciado": "Sobre os Juizados Especiais Criminais (Lei 9.099/95), assinale a alternativa correta.",
+    "alternativas": {
+      "A": "Consideram-se infrações de menor potencial ofensivo as contravenções penais e os crimes com pena máxima não superior a 2 anos, cumulada ou não com multa.",
+      "B": "Admite-se a citação por edital nos Juizados Especiais Criminais.",
+      "C": "A composição civil dos danos tem eficácia de título executivo no próprio Juizado Criminal.",
+      "D": "Da decisão que rejeitar a denúncia caberá recurso em sentido estrito.",
+      "E": "A suspensão condicional do processo é cabível para crimes com pena mínima de até 2 anos."
+    },
+    "gabarito": "A",
+    "fundamentacao_correta": "A alternativa A está correta. É a definição do art. 61 da Lei 9.099/95 (Apostila 6, pág. 3).",
+    "fundamentacao_incorreta": "A alternativa B está errada porque não cabe citação por edital (art. 66, § único). A alternativa C está errada porque a eficácia é no juízo cível (art. 74). A alternativa D está errada porque o recurso é a apelação (art. 82). A alternativa E está errada porque a suspensão é para pena mínima de até 1 ano (art. 89)."
+  },
+  {
+    "numero": 14,
+    "enunciado": "Sobre a prova testemunhal, assinale a alternativa correta.",
+    "alternativas": {
+      "A": "As testemunhas são ouvidas conjuntamente, para garantir o contraditório.",
+      "B": "O depoimento é sempre escrito, sendo vedada a consulta a apontamentos.",
+      "C": "São proibidas de depor as pessoas que, em razão de função, devam guardar segredo, salvo se desobrigadas pela parte interessada e quiserem depor.",
+      "D": "A testemunha não pode se eximir de depor em nenhuma hipótese.",
+      "E": "O juiz não pode ouvir testemunhas além das indicadas pelas partes."
+    },
+    "gabarito": "C",
+    "fundamentacao_correta": "A alternativa C está correta. É a previsão do art. 207 do CPP (Apostila 3, pág. 61).",
+    "fundamentacao_incorreta": "A alternativa A está errada porque são ouvidas separadamente (art. 210). A alternativa B está errada porque o depoimento é oral, permitida breve consulta (art. 204). A alternativa D está errada porque há exceções, como parentes (art. 206). A alternativa E está errada porque o juiz pode ouvir testemunhas referidas (art. 209)."
+  },
+  {
+    "numero": 15,
+    "enunciado": "Sobre o Acordo de Não Persecução Penal (ANPP), assinale a alternativa correta.",
+    "alternativas": {
+      "A": "É cabível em crimes cometidos com violência ou grave ameaça à pessoa.",
+      "B": "Não é cabível se o investigado for reincidente ou se houver elementos que indiquem conduta criminal habitual.",
+      "C": "Constitui direito subjetivo do investigado, sendo obrigatório o seu oferecimento pelo MP.",
+      "D": "O seu descumprimento impede o oferecimento de denúncia.",
+      "E": "A celebração e o cumprimento do ANPP constarão de certidão de antecedentes criminais para todos os fins."
+    },
+    "gabarito": "B",
+    "fundamentacao_correta": "A alternativa B está correta. O art. 28-A, §2º, II do CPP veda o ANPP para reincidentes ou aqueles com conduta criminal habitual (Apostila 2, pág. 49).",
+    "fundamentacao_incorreta": "A alternativa A está errada porque o caput do art. 28-A exige crime sem violência ou grave ameaça. A alternativa C está errada porque o STJ entende que não é direito subjetivo (Apostila 2, pág. 60). A alternativa D está errada porque o descumprimento gera rescisão e oferecimento de denúncia (art. 28-A, §10). A alternativa E está errada porque não constará da certidão, salvo para impedir novo benefício (art. 28-A, §12)."
+  },
+  {
+    "numero": 16,
+    "enunciado": "Sobre a busca e apreensão, assinale a alternativa correta.",
+    "alternativas": {
+      "A": "A busca domiciliar pode ser realizada à noite, mesmo sem consentimento do morador.",
+      "B": "A busca pessoal independe de mandado no caso de prisão ou fundada suspeita de posse de arma proibida.",
+      "C": "A busca em mulher será feita por homem, desde que acompanhado de testemunha.",
+      "D": "A autoridade policial não pode penetrar em território de jurisdição alheia em caso de perseguição.",
+      "E": "A busca domiciliar não precisa de mandado quando realizada pela autoridade policial."
+    },
+    "gabarito": "B",
+    "fundamentacao_correta": "A alternativa B está correta. O art. 244 do CPP dispensa o mandado para busca pessoal em caso de prisão ou fundada suspeita (Apostila 3, pág. 54).",
+    "fundamentacao_incorreta": "A alternativa A está errada porque a busca domiciliar sem consentimento só pode ser realizada durante o dia (art. 245). A alternativa C está errada porque a busca em mulher será feita por outra mulher (art. 249). A alternativa D está errada porque o art. 250 permite a perseguição em território alheio. A alternativa E está errada porque a busca domiciliar exige mandado, salvo consentimento ou flagrante (art. 241 e 245)."
+  },
+  {
+    "numero": 17,
+    "enunciado": "Sobre a confissão, assinale a alternativa correta.",
+    "alternativas": {
+      "A": "A confissão é irretratável.",
+      "B": "A confissão é divisível e retratável, sem prejuízo do livre convencimento do juiz.",
+      "C": "A confissão feita em sede policial não pode ser utilizada pelo juiz.",
+      "D": "A confissão ficta é admitida no processo penal.",
+      "E": "A confissão dispensa o exame de corpo de delito."
+    },
+    "gabarito": "B",
+    "fundamentacao_correta": "A alternativa B está correta. O art. 200 do CPP dispõe que a confissão é divisível e retratável (Apostila 3, pág. 35).",
+    "fundamentacao_incorreta": "A alternativa A está errada porque é retratável (art. 200). A alternativa C está errada porque o juiz pode usá-la, desde que corroborada (Apostila 3, pág. 35). A alternativa D está errada porque a confissão ficta não é admitida (Apostila 3, pág. 34). A alternativa E está errada porque não dispensa o exame (art. 158)."
+  },
+  {
+    "numero": 18,
+    "enunciado": "Sobre a prisão temporária, assinale a alternativa correta.",
+    "alternativas": {
+      "A": "Pode ser decretada de ofício pelo juiz.",
+      "B": "O prazo é de 5 dias, prorrogável por mais 5, ou de 30 dias, prorrogável por mais 30, nos crimes hediondos.",
+      "C": "Pode ser decretada após o recebimento da denúncia.",
+      "D": "É cabível para qualquer crime com pena máxima superior a 4 anos.",
+      "E": "O despacho que a decretar não precisa ser fundamentado."
+    },
+    "gabarito": "B",
+    "fundamentacao_correta": "A alternativa B está correta. A regra é 5+5 dias (art. 2º da Lei 7.960/89) e, para crimes hediondos, 30+30 (art. 2º, §4º da Lei 8.072/90) - Apostila 4, págs. 51 e 55.",
+    "fundamentacao_incorreta": "A alternativa A está errada porque não pode ser de ofício (art. 2º). A alternativa C está errada porque é só na fase de investigação. A alternativa D está errada porque o rol de crimes é taxativo (art. 1º, III). A alternativa E está errada porque exige fundamentação (art. 2º, §2º)."
+  },
+  {
+    "numero": 19,
+    "enunciado": "Sobre as medidas cautelares diversas da prisão, assinale a alternativa correta.",
+    "alternativas": {
+      "A": "A fiança não pode ser cumulada com outras medidas.",
+      "B": "A proibição de ausentar-se da comarca impede a saída do país, mas não da comarca.",
+      "C": "A monitoração eletrônica é uma medida cautelar prevista no CPP.",
+      "D": "A internação provisória é cabível em crimes sem violência.",
+      "E": "O comparecimento periódico em juízo só se aplica ao réu preso."
+    },
+    "gabarito": "C",
+    "fundamentacao_correta": "A alternativa C está correta. A monitoração eletrônica está prevista no art. 319, IX do CPP (Apostila 5, pág. 15).",
+    "fundamentacao_incorreta": "A alternativa A está errada porque a fiança pode ser cumulada (art. 319, §4º). A alternativa B está errada porque a proibição de ausentar-se da comarca impede a saída da comarca (art. 319, IV). A alternativa D está errada porque a internação exige violência ou grave ameaça (art. 319, VII). A alternativa E está errada porque o comparecimento é para o réu solto (art. 319, I)."
+  },
+  {
+    "numero": 20,
+    "enunciado": "Sobre a prisão domiciliar, assinale a alternativa correta.",
+    "alternativas": {
+      "A": "O juiz poderá substituir a preventiva pela domiciliar quando o agente for maior de 80 anos, extremamente debilitado por doença grave, gestante, entre outras hipóteses.",
+      "B": "A prisão domiciliar é uma medida cautelar diversa da prisão.",
+      "C": "A prisão domiciliar é cabível para qualquer réu primário.",
+      "D": "A prisão domiciliar não pode ser cumulada com outras medidas cautelares.",
+      "E": "A prisão domiciliar é aplicável apenas a mulheres."
+    },
+    "gabarito": "A",
+    "fundamentacao_correta": "A alternativa A está correta. O art. 318 do CPP elenca as hipóteses de substituição da preventiva pela domiciliar (Apostila 5, pág. 19).",
+    "fundamentacao_incorreta": "A alternativa B está errada porque é forma de cumprimento da preventiva (Apostila 5, pág. 19). A alternativa C está errada porque exige os requisitos do art. 318. A alternativa D está errada porque o art. 318-B permite a cumulação (Apostila 5, pág. 21). A alternativa E está errada porque também se aplica a homens (art. 318, VI)."
+  },
+  {
+    "numero": 21,
+    "enunciado": "Sobre a ação penal privada, assinale a alternativa correta.",
+    "alternativas": {
+      "A": "É regida pelos princípios da oportunidade, disponibilidade e indivisibilidade.",
+      "B": "O perdão concedido a um dos querelados não se estende aos demais.",
+      "C": "A renúncia ao direito de queixa pode ser parcial, atingindo apenas um dos infratores.",
+      "D": "A perempção é cabível na ação penal privada subsidiária da pública.",
+      "E": "A queixa-crime não pode ser aditada pelo Ministério Público."
+    },
+    "gabarito": "A",
+    "fundamentacao_correta": "A alternativa A está correta. A ação penal privada é regida pela oportunidade, disponibilidade e indivisibilidade (Apostila 2, págs. 35-36).",
+    "fundamentacao_incorreta": "A alternativa B está errada porque o perdão se estende a todos, salvo recusa (art. 51). A alternativa C está errada porque a renúncia a um se estende a todos (art. 49). A alternativa D está errada porque a perempção não se aplica à subsidiária (Apostila 2, pág. 45). A alternativa E está errada porque o MP pode aditar a queixa (art. 45)."
+  },
+  {
+    "numero": 22,
+    "enunciado": "Sobre as condições da ação penal, assinale a alternativa correta.",
+    "alternativas": {
+      "A": "A possibilidade jurídica do pedido exige que o fato seja típico, ilícito e culpável.",
+      "B": "O interesse de agir está ligado à necessidade da prestação jurisdicional e à adequação da via eleita.",
+      "C": "A legitimidade ativa é sempre do Ministério Público.",
+      "D": "A justa causa é pacificamente uma condição da ação autônoma.",
+      "E": "A ausência de condição da ação impede o recebimento da denúncia, mas não autoriza a rejeição liminar."
+    },
+    "gabarito": "B",
+    "fundamentacao_correta": "A alternativa B está correta. O interesse de agir relaciona-se à necessidade da tutela e à adequação da via (Apostila 2, pág. 12).",
+    "fundamentacao_incorreta": "A alternativa A está errada porque basta que o fato seja típico (Apostila 2, pág. 11). A alternativa C está errada porque na ação privada é do ofendido. A alternativa D está errada porque a justa causa é tema polêmico (Apostila 2, pág. 13). A alternativa E está errada porque o art. 395 autoriza a rejeição liminar."
+  },
+  {
+    "numero": 23,
+    "enunciado": "Sobre o inquérito policial, assinale a alternativa correta.",
+    "alternativas": {
+      "A": "O inquérito policial é um procedimento jurisdicional.",
+      "B": "O inquérito policial é sigiloso em relação ao defensor.",
+      "C": "A autoridade policial pode arquivar o inquérito quando verificar a inexistência de crime.",
+      "D": "O inquérito policial deverá terminar em 10 dias se o indiciado estiver preso e 30 dias se estiver solto.",
+      "E": "O inquérito policial é indispensável para a denúncia."
+    },
+    "gabarito": "D",
+    "fundamentacao_correta": "A alternativa D está correta. É a previsão do art. 10 do CPP (Apostila 1, pág. 29).",
+    "fundamentacao_incorreta": "A alternativa A está errada porque é administrativo (Apostila 1, pág. 3). A alternativa B está errada porque a Súmula Vinculante 14 garante acesso (Apostila 1, pág. 7). A alternativa C está errada porque o art. 17 veda o arquivamento pela autoridade policial. A alternativa E está errada porque o IP é dispensável (Apostila 1, pág. 6)."
+  },
+  {
+    "numero": 24,
+    "enunciado": "Sobre a prisão em flagrante, assinale a alternativa correta.",
+    "alternativas": {
+      "A": "O flagrante preparado é válido.",
+      "B": "O flagrante presumido ocorre quando o agente é encontrado logo depois com objetos que façam presumir ser ele o autor.",
+      "C": "A falta de testemunhas impede o auto de prisão.",
+      "D": "O flagrante forjado é uma modalidade válida.",
+      "E": "O flagrante impróprio ocorre quando o agente é encontrado com objetos, sem perseguição."
+    },
+    "gabarito": "B",
+    "fundamentacao_correta": "A alternativa B está correta. O flagrante presumido está previsto no art. 302, IV do CPP (Apostila 4, pág. 11).",
+    "fundamentacao_incorreta": "A alternativa A está errada porque é ilegal (Súmula 145). A alternativa C está errada porque a falta de testemunhas não impede o auto (art. 304, §2º). A alternativa D está errada porque é ilegal. A alternativa E está errada porque o flagrante impróprio envolve perseguição (art. 302, III)."
+  },
+  {
+    "numero": 25,
+    "enunciado": "Sobre a fiança, assinale a alternativa correta.",
+    "alternativas": {
+      "A": "A autoridade policial pode conceder fiança em crimes com pena máxima superior a 4 anos.",
+      "B": "A fiança não será concedida nos crimes de racismo, tortura, tráfico, terrorismo e hediondos.",
+      "C": "A fiança pode ser prestada após o trânsito em julgado.",
+      "D": "O quebramento injustificado importa na perda total do valor.",
+      "E": "A fiança não pode ser cumulada com outras medidas cautelares."
+    },
+    "gabarito": "B",
+    "fundamentacao_correta": "A alternativa B está correta. O art. 323 do CPP veda a fiança nesses crimes (Apostila 5, pág. 3).",
+    "fundamentacao_incorreta": "A alternativa A está errada porque o delegado só pode conceder em crimes com pena máxima até 4 anos (art. 322). A alternativa C está errada porque a fiança só pode ser prestada antes do trânsito (art. 334). A alternativa D está errada porque a perda é de metade (art. 343). A alternativa E está errada porque o art. 319, §4º permite a cumulação."
+  },
+  {
+    "numero": 26,
+    "enunciado": "Sobre a prova pericial, assinale a alternativa correta.",
+    "alternativas": {
+      "A": "A confissão supre a ausência do exame de corpo de delito.",
+      "B": "O exame será realizado por um perito oficial ou, na falta, por duas pessoas idôneas com diploma de curso superior.",
+      "C": "O juiz fica adstrito ao laudo pericial.",
+      "D": "A autópsia será feita até 6 horas após o óbito.",
+      "E": "O laudo pericial não pode ser contestado pelas partes."
+    },
+    "gabarito": "B",
+    "fundamentacao_correta": "A alternativa B está correta. É a previsão do art. 159 do CPP (Apostila 3, pág. 5).",
+    "fundamentacao_incorreta": "A alternativa A está errada porque a confissão não supre o exame (art. 158). A alternativa C está errada porque o juiz não fica adstrito (art. 182). A alternativa D está errada porque a autópsia será feita pelo menos 6 horas após o óbito (art. 162). A alternativa E está errada porque as partes podem formular quesitos e indica assistentes técnicos (art. 159, §3º)."
+  },
+  {
+    "numero": 27,
+    "enunciado": "Sobre a busca e apreensão, assinale a alternativa correta.",
+    "alternativas": {
+      "A": "A busca domiciliar pode ser feita à noite sem consentimento.",
+      "B": "A busca pessoal independe de mandado no caso de prisão ou fundada suspeita.",
+      "C": "A busca em mulher será feita por homem.",
+      "D": "A autoridade policial não pode penetrar em território de jurisdição alheia.",
+      "E": "A busca domiciliar não precisa de mandado quando realizada pela autoridade policial."
+    },
+    "gabarito": "B",
+    "fundamentacao_correta": "A alternativa B está correta. O art. 244 do CPP dispensa o mandado para busca pessoal (Apostila 3, pág. 54).",
+    "fundamentacao_incorreta": "A alternativa A está errada porque a busca domiciliar sem consentimento só pode ser realizada durante o dia (art. 245). A alternativa C está errada porque a busca em mulher será feita por outra mulher (art. 249). A alternativa D está errada porque o art. 250 permite a perseguição. A alternativa E está errada porque a busca domiciliar exige mandado, salvo exceções (art. 241)."
+  },
+  {
+    "numero": 28,
+    "enunciado": "Sobre a confissão, assinale a alternativa correta.",
+    "alternativas": {
+      "A": "É irretratável.",
+      "B": "É divisível e retratável.",
+      "C": "A confissão policial não pode ser usada pelo juiz.",
+      "D": "A confissão ficta é admitida.",
+      "E": "Dispensa o exame de corpo de delito."
+    },
+    "gabarito": "B",
+    "fundamentacao_correta": "A alternativa B está correta. O art. 200 do CPP dispõe que a confissão é divisível e retratável (Apostila 3, pág. 35).",
+    "fundamentacao_incorreta": "A alternativa A está errada porque é retratável (art. 200). A alternativa C está errada porque pode ser usada, desde que corroborada (Apostila 3, pág. 35). A alternativa D está errada porque a confissão ficta não é admitida (Apostila 3, pág. 34). A alternativa E está errada porque não dispensa o exame (art. 158)."
+  },
+  {
+    "numero": 29,
+    "enunciado": "Sobre a prisão temporária, assinale a alternativa correta.",
+    "alternativas": {
+      "A": "Pode ser decretada de ofício.",
+      "B": "Prazo de 5 dias, prorrogável por 5, ou 30 dias, prorrogável por 30 em crimes hediondos.",
+      "C": "Pode ser decretada após o recebimento da denúncia.",
+      "D": "É cabível para qualquer crime com pena máxima superior a 4 anos.",
+      "E": "O despacho não precisa ser fundamentado."
+    },
+    "gabarito": "B",
+    "fundamentacao_correta": "A alternativa B está correta. A regra é 5+5 dias (art. 2º da Lei 7.960/89) e 30+30 para hediondos (art. 2º, §4º da Lei 8.072/90) - Apostila 4, págs. 51 e 55.",
+    "fundamentacao_incorreta": "A alternativa A está errada porque não pode ser de ofício (art. 2º). A alternativa C está errada porque é só na fase de investigação. A alternativa D está errada porque o rol é taxativo (art. 1º, III). A alternativa E está errada porque exige fundamentação (art. 2º, §2º)."
+  },
+  {
+    "numero": 30,
+    "enunciado": "Sobre as medidas cautelares diversas da prisão, assinale a alternativa correta.",
+    "alternativas": {
+      "A": "A fiança não pode ser cumulada.",
+      "B": "A proibição de ausentar-se da comarca impede a saída do país.",
+      "C": "A monitoração eletrônica é uma medida cautelar prevista no CPP.",
+      "D": "A internação provisória é cabível em crimes sem violência.",
+      "E": "O comparecimento periódico em juízo só se aplica ao réu preso."
+    },
+    "gabarito": "C",
+    "fundamentacao_correta": "A alternativa C está correta. A monitoração eletrônica está prevista no art. 319, IX do CPP (Apostila 5, pág. 15).",
+    "fundamentacao_incorreta": "A alternativa A está errada porque a fiança pode ser cumulada (art. 319, §4º). A alternativa B está errada porque a proibição de ausentar-se da comarca impede a saída da comarca (art. 319, IV). A alternativa D está errada porque a internação exige violência ou grave ameaça (art. 319, VII). A alternativa E está errada porque o comparecimento é para o réu solto (art. 319, I)."
+  },
+  {
+    "numero": 31,
+    "enunciado": "Sobre a prisão preventiva, assinale a alternativa correta.",
+    "alternativas": {
+      "A": "Pode ser decretada de ofício.",
+      "B": "Pode ser decretada como garantia da ordem pública, da ordem econômica, por conveniência da instrução criminal ou para assegurar a aplicação da lei penal.",
+      "C": "Pode ser decretada como antecipação de pena.",
+      "D": "Só é cabível em crimes punidos com pena máxima superior a 8 anos.",
+      "E": "Não pode ser decretada em caso de descumprimento de medidas cautelares."
+    },
+    "gabarito": "B",
+    "fundamentacao_correta": "A alternativa B está correta. É a previsão do art. 312 do CPP (Apostila 4, pág. 36).",
+    "fundamentacao_incorreta": "A alternativa A está errada porque é vedada a decretação de ofício (art. 311). A alternativa C está errada porque o art. 313, §2º veda a antecipação de pena. A alternativa D está errada porque a regra é pena superior a 4 anos (art. 313, I). A alternativa E está errada porque o descumprimento autoriza a preventiva (art. 312, §1º)."
+  },
+  {
+    "numero": 32,
+    "enunciado": "Sobre a liberdade provisória, assinale a alternativa correta.",
+    "alternativas": {
+      "A": "Só pode ser concedida mediante fiança.",
+      "B": "A inafiançabilidade impede a liberdade provisória sem fiança, segundo o STF.",
+      "C": "Ausentes os requisitos da preventiva, o juiz deverá conceder liberdade provisória, podendo impor medidas cautelares diversas.",
+      "D": "O delegado pode conceder liberdade provisória sem fiança nos crimes inafiançáveis.",
+      "E": "A fiança só pode ser concedida pelo juiz."
+    },
+    "gabarito": "C",
+    "fundamentacao_correta": "A alternativa C está correta. O art. 321 do CPP dispõe que ausentes os requisitos da preventiva, o juiz deverá conceder liberdade provisória (Apostila 5, pág. 3).",
+    "fundamentacao_incorreta": "A alternativa A está errada porque há liberdade provisória sem fiança. A alternativa B está errada porque o STF entende que a inafiançabilidade não impede a liberdade provisória sem fiança (Apostila 5, pág. 31). A alternativa D está errada porque a concessão sem fiança é privativa do juiz. A alternativa E está errada porque o delegado pode conceder fiança em crimes com pena máxima até 4 anos (art. 322)."
+  },
+  {
+    "numero": 33,
+    "enunciado": "Sobre os Juizados Especiais Criminais, assinale a alternativa correta.",
+    "alternativas": {
+      "A": "Consideram-se infrações de menor potencial ofensivo as contravenções penais e os crimes com pena máxima não superior a 2 anos, cumulada ou não com multa.",
+      "B": "Admite-se a citação por edital.",
+      "C": "A composição civil tem eficácia de título executivo no próprio Juizado Criminal.",
+      "D": "Da decisão que rejeitar a denúncia caberá recurso em sentido estrito.",
+      "E": "A suspensão condicional do processo é cabível para crimes com pena mínima de até 2 anos."
+    },
+    "gabarito": "A",
+    "fundamentacao_correta": "A alternativa A está correta. É a definição do art. 61 da Lei 9.099/95 (Apostila 6, pág. 3).",
+    "fundamentacao_incorreta": "A alternativa B está errada porque não cabe citação por edital (art. 66, § único). A alternativa C está errada porque a eficácia é no juízo cível (art. 74). A alternativa D está errada porque o recurso é a apelação (art. 82). A alternativa E está errada porque a suspensão é para pena mínima de até 1 ano (art. 89)."
+  },
+  {
+    "numero": 34,
+    "enunciado": "Sobre a prova testemunhal, assinale a alternativa correta.",
+    "alternativas": {
+      "A": "As testemunhas são ouvidas conjuntamente.",
+      "B": "O depoimento é sempre escrito.",
+      "C": "São proibidas de depor as pessoas que devam guardar segredo, salvo se desobrigadas pela parte e quiserem depor.",
+      "D": "A testemunha não pode se eximir de depor.",
+      "E": "O juiz não pode ouvir testemunhas além das indicadas pelas partes."
+    },
+    "gabarito": "C",
+    "fundamentacao_correta": "A alternativa C está correta. É a previsão do art. 207 do CPP (Apostila 3, pág. 61).",
+    "fundamentacao_incorreta": "A alternativa A está errada porque são ouvidas separadamente (art. 210). A alternativa B está errada porque o depoimento é oral (art. 204). A alternativa D está errada porque há exceções, como parentes (art. 206). A alternativa E está errada porque o juiz pode ouvir testemunhas referidas (art. 209)."
+  },
+  {
+    "numero": 35,
+    "enunciado": "Sobre o ANPP, assinale a alternativa correta.",
+    "alternativas": {
+      "A": "É cabível em crimes com violência ou grave ameaça.",
+      "B": "Não é cabível se o investigado for reincidente ou se houver elementos que indiquem conduta criminal habitual.",
+      "C": "É direito subjetivo do investigado.",
+      "D": "O seu descumprimento impede o oferecimento de denúncia.",
+      "E": "A celebração constará de certidão de antecedentes criminais para todos os fins."
+    },
+    "gabarito": "B",
+    "fundamentacao_correta": "A alternativa B está correta. O art. 28-A, §2º, II do CPP veda o ANPP para reincidentes ou com conduta criminal habitual (Apostila 2, pág. 49).",
+    "fundamentacao_incorreta": "A alternativa A está errada porque o caput do art. 28-A exige crime sem violência. A alternativa C está errada porque o STJ entende que não é direito subjetivo (Apostila 2, pág. 60). A alternativa D está errada porque o descumprimento gera rescisão e denúncia (art. 28-A, §10). A alternativa E está errada porque não constará da certidão, salvo para impedir novo benefício (art. 28-A, §12)."
+  },
+  {
+    "numero": 36,
+    "enunciado": "Sobre a busca e apreensão, assinale a alternativa correta.",
+    "alternativas": {
+      "A": "A busca domiciliar pode ser realizada à noite sem consentimento.",
+      "B": "A busca pessoal independe de mandado no caso de prisão ou fundada suspeita.",
+      "C": "A busca em mulher será feita por homem.",
+      "D": "A autoridade policial não pode penetrar em território de jurisdição alheia.",
+      "E": "A busca domiciliar não precisa de mandado quando realizada pela autoridade policial."
+    },
+    "gabarito": "B",
+    "fundamentacao_correta": "A alternativa B está correta. O art. 244 do CPP dispensa o mandado para busca pessoal (Apostila 3, pág. 54).",
+    "fundamentacao_incorreta": "A alternativa A está errada porque a busca domiciliar sem consentimento só pode ser realizada durante o dia (art. 245). A alternativa C está errada porque a busca em mulher será feita por outra mulher (art. 249). A alternativa D está errada porque o art. 250 permite a perseguição. A alternativa E está errada porque a busca domiciliar exige mandado, salvo exceções (art. 241)."
+  },
+  {
+    "numero": 37,
+    "enunciado": "Sobre a confissão, assinale a alternativa correta.",
+    "alternativas": {
+      "A": "É irretratável.",
+      "B": "É divisível e retratável.",
+      "C": "A confissão policial não pode ser usada pelo juiz.",
+      "D": "A confissão ficta é admitida.",
+      "E": "Dispensa o exame de corpo de delito."
+    },
+    "gabarito": "B",
+    "fundamentacao_correta": "A alternativa B está correta. O art. 200 do CPP dispõe que a confissão é divisível e retratável (Apostila 3, pág. 35).",
+    "fundamentacao_incorreta": "A alternativa A está errada porque é retratável (art. 200). A alternativa C está errada porque pode ser usada, desde que corroborada (Apostila 3, pág. 35). A alternativa D está errada porque a confissão ficta não é admitida (Apostila 3, pág. 34). A alternativa E está errada porque não dispensa o exame (art. 158)."
+  },
+  {
+    "numero": 38,
+    "enunciado": "Sobre a prisão temporária, assinale a alternativa correta.",
+    "alternativas": {
+      "A": "Pode ser decretada de ofício.",
+      "B": "Prazo de 5 dias, prorrogável por 5, ou 30 dias, prorrogável por 30 em crimes hediondos.",
+      "C": "Pode ser decretada após o recebimento da denúncia.",
+      "D": "É cabível para qualquer crime com pena máxima superior a 4 anos.",
+      "E": "O despacho não precisa ser fundamentado."
+    },
+    "gabarito": "B",
+    "fundamentacao_correta": "A alternativa B está correta. A regra é 5+5 dias (art. 2º da Lei 7.960/89) e 30+30 para hediondos (art. 2º, §4º da Lei 8.072/90) - Apostila 4, págs. 51 e 55.",
+    "fundamentacao_incorreta": "A alternativa A está errada porque não pode ser de ofício (art. 2º). A alternativa C está errada porque é só na fase de investigação. A alternativa D está errada porque o rol é taxativo (art. 1º, III). A alternativa E está errada porque exige fundamentação (art. 2º, §2º)."
+  },
+  {
+    "numero": 39,
+    "enunciado": "Sobre as medidas cautelares diversas da prisão, assinale a alternativa correta.",
+    "alternativas": {
+      "A": "A fiança não pode ser cumulada.",
+      "B": "A proibição de ausentar-se da comarca impede a saída do país.",
+      "C": "A monitoração eletrônica é uma medida cautelar prevista no CPP.",
+      "D": "A internação provisória é cabível em crimes sem violência.",
+      "E": "O comparecimento periódico em juízo só se aplica ao réu preso."
+    },
+    "gabarito": "C",
+    "fundamentacao_correta": "A alternativa C está correta. A monitoração eletrônica está prevista no art. 319, IX do CPP (Apostila 5, pág. 15).",
+    "fundamentacao_incorreta": "A alternativa A está errada porque a fiança pode ser cumulada (art. 319, §4º). A alternativa B está errada porque a proibição de ausentar-se da comarca impede a saída da comarca (art. 319, IV). A alternativa D está errada porque a internação exige violência ou grave ameaça (art. 319, VII). A alternativa E está errada porque o comparecimento é para o réu solto (art. 319, I)."
+  },
+  {
+    "numero": 40,
+    "enunciado": "Sobre a prisão preventiva, assinale a alternativa correta.",
+    "alternativas": {
+      "A": "Pode ser decretada de ofício.",
+      "B": "Pode ser decretada como garantia da ordem pública, da ordem econômica, por conveniência da instrução criminal ou para assegurar a aplicação da lei penal.",
+      "C": "Pode ser decretada como antecipação de pena.",
+      "D": "Só é cabível em crimes punidos com pena máxima superior a 8 anos.",
+      "E": "Não pode ser decretada em caso de descumprimento de medidas cautelares."
+    },
+    "gabarito": "B",
+    "fundamentacao_correta": "A alternativa B está correta. É a previsão do art. 312 do CPP (Apostila 4, pág. 36).",
+    "fundamentacao_incorreta": "A alternativa A está errada porque é vedada a decretação de ofício (art. 311). A alternativa C está errada porque o art. 313, §2º veda a antecipação de pena. A alternativa D está errada porque a regra é pena superior a 4 anos (art. 313, I). A alternativa E está errada porque o descumprimento autoriza a preventiva (art. 312, §1º)."
+  },
+  {
+    "numero": 41,
+    "enunciado": "Sobre a liberdade provisória, assinale a alternativa correta.",
+    "alternativas": {
+      "A": "Só pode ser concedida mediante fiança.",
+      "B": "A inafiançabilidade impede a liberdade provisória sem fiança, segundo o STF.",
+      "C": "Ausentes os requisitos da preventiva, o juiz deverá conceder liberdade provisória, podendo impor medidas cautelares diversas.",
+      "D": "O delegado pode conceder liberdade provisória sem fiança nos crimes inafiançáveis.",
+      "E": "A fiança só pode ser concedida pelo juiz."
+    },
+    "gabarito": "C",
+    "fundamentacao_correta": "A alternativa C está correta. O art. 321 do CPP dispõe que ausentes os requisitos da preventiva, o juiz deverá conceder liberdade provisória (Apostila 5, pág. 3).",
+    "fundamentacao_incorreta": "A alternativa A está errada porque há liberdade provisória sem fiança. A alternativa B está errada porque o STF entende que a inafiançabilidade não impede a liberdade provisória sem fiança (Apostila 5, pág. 31). A alternativa D está errada porque a concessão sem fiança é privativa do juiz. A alternativa E está errada porque o delegado pode conceder fiança em crimes com pena máxima até 4 anos (art. 322)."
+  },
+  {
+    "numero": 42,
+    "enunciado": "Sobre os Juizados Especiais Criminais, assinale a alternativa correta.",
+    "alternativas": {
+      "A": "Consideram-se infrações de menor potencial ofensivo as contravenções penais e os crimes com pena máxima não superior a 2 anos, cumulada ou não com multa.",
+      "B": "Admite-se a citação por edital.",
+      "C": "A composição civil tem eficácia de título executivo no próprio Juizado Criminal.",
+      "D": "Da decisão que rejeitar a denúncia caberá recurso em sentido estrito.",
+      "E": "A suspensão condicional do processo é cabível para crimes com pena mínima de até 2 anos."
+    },
+    "gabarito": "A",
+    "fundamentacao_correta": "A alternativa A está correta. É a definição do art. 61 da Lei 9.099/95 (Apostila 6, pág. 3).",
+    "fundamentacao_incorreta": "A alternativa B está errada porque não cabe citação por edital (art. 66, § único). A alternativa C está errada porque a eficácia é no juízo cível (art. 74). A alternativa D está errada porque o recurso é a apelação (art. 82). A alternativa E está errada porque a suspensão é para pena mínima de até 1 ano (art. 89)."
+  },
+  {
+    "numero": 43,
+    "enunciado": "Sobre a prova testemunhal, assinale a alternativa correta.",
+    "alternativas": {
+      "A": "As testemunhas são ouvidas conjuntamente.",
+      "B": "O depoimento é sempre escrito.",
+      "C": "São proibidas de depor as pessoas que devam guardar segredo, salvo se desobrigadas pela parte e quiserem depor.",
+      "D": "A testemunha não pode se eximir de depor.",
+      "E": "O juiz não pode ouvir testemunhas além das indicadas pelas partes."
+    },
+    "gabarito": "C",
+    "fundamentacao_correta": "A alternativa C está correta. É a previsão do art. 207 do CPP (Apostila 3, pág. 61).",
+    "fundamentacao_incorreta": "A alternativa A está errada porque são ouvidas separadamente (art. 210). A alternativa B está errada porque o depoimento é oral (art. 204). A alternativa D está errada porque há exceções, como parentes (art. 206). A alternativa E está errada porque o juiz pode ouvir testemunhas referidas (art. 209)."
+  },
+  {
+    "numero": 44,
+    "enunciado": "Sobre o ANPP, assinale a alternativa correta.",
+    "alternativas": {
+      "A": "É cabível em crimes com violência ou grave ameaça.",
+      "B": "Não é cabível se o investigado for reincidente ou se houver elementos que indiquem conduta criminal habitual.",
+      "C": "É direito subjetivo do investigado.",
+      "D": "O seu descumprimento impede o oferecimento de denúncia.",
+      "E": "A celebração constará de certidão de antecedentes criminais para todos os fins."
+    },
+    "gabarito": "B",
+    "fundamentacao_correta": "A alternativa B está correta. O art. 28-A, §2º, II do CPP veda o ANPP para reincidentes ou com conduta criminal habitual (Apostila 2, pág. 49).",
+    "fundamentacao_incorreta": "A alternativa A está errada porque o caput do art. 28-A exige crime sem violência. A alternativa C está errada porque o STJ entende que não é direito subjetivo (Apostila 2, pág. 60). A alternativa D está errada porque o descumprimento gera rescisão e denúncia (art. 28-A, §10). A alternativa E está errada porque não constará da certidão, salvo para impedir novo benefício (art. 28-A, §12)."
+  },
+  {
+    "numero": 45,
+    "enunciado": "Sobre a busca e apreensão, assinale a alternativa correta.",
+    "alternativas": {
+      "A": "A busca domiciliar pode ser realizada à noite sem consentimento.",
+      "B": "A busca pessoal independe de mandado no caso de prisão ou fundada suspeita.",
+      "C": "A busca em mulher será feita por homem.",
+      "D": "A autoridade policial não pode penetrar em território de jurisdição alheia.",
+      "E": "A busca domiciliar não precisa de mandado quando realizada pela autoridade policial."
+    },
+    "gabarito": "B",
+    "fundamentacao_correta": "A alternativa B está correta. O art. 244 do CPP dispensa o mandado para busca pessoal (Apostila 3, pág. 54).",
+    "fundamentacao_incorreta": "A alternativa A está errada porque a busca domiciliar sem consentimento só pode ser realizada durante o dia (art. 245). A alternativa C está errada porque a busca em mulher será feita por outra mulher (art. 249). A alternativa D está errada porque o art. 250 permite a perseguição. A alternativa E está errada porque a busca domiciliar exige mandado, salvo exceções (art. 241)."
+  },
+  {
+    "numero": 46,
+    "enunciado": "Sobre a confissão, assinale a alternativa correta.",
+    "alternativas": {
+      "A": "É irretratável.",
+      "B": "É divisível e retratável.",
+      "C": "A confissão policial não pode ser usada pelo juiz.",
+      "D": "A confissão ficta é admitida.",
+      "E": "Dispensa o exame de corpo de delito."
+    },
+    "gabarito": "B",
+    "fundamentacao_correta": "A alternativa B está correta. O art. 200 do CPP dispõe que a confissão é divisível e retratável (Apostila 3, pág. 35).",
+    "fundamentacao_incorreta": "A alternativa A está errada porque é retratável (art. 200). A alternativa C está errada porque pode ser usada, desde que corroborada (Apostila 3, pág. 35). A alternativa D está errada porque a confissão ficta não é admitida (Apostila 3, pág. 34). A alternativa E está errada porque não dispensa o exame (art. 158)."
+  },
+  {
+    "numero": 47,
+    "enunciado": "Sobre a prisão temporária, assinale a alternativa correta.",
+    "alternativas": {
+      "A": "Pode ser decretada de ofício.",
+      "B": "Prazo de 5 dias, prorrogável por 5, ou 30 dias, prorrogável por 30 em crimes hediondos.",
+      "C": "Pode ser decretada após o recebimento da denúncia.",
+      "D": "É cabível para qualquer crime com pena máxima superior a 4 anos.",
+      "E": "O despacho não precisa ser fundamentado."
+    },
+    "gabarito": "B",
+    "fundamentacao_correta": "A alternativa B está correta. A regra é 5+5 dias (art. 2º da Lei 7.960/89) e 30+30 para hediondos (art. 2º, §4º da Lei 8.072/90) - Apostila 4, págs. 51 e 55.",
+    "fundamentacao_incorreta": "A alternativa A está errada porque não pode ser de ofício (art. 2º). A alternativa C está errada porque é só na fase de investigação. A alternativa D está errada porque o rol é taxativo (art. 1º, III). A alternativa E está errada porque exige fundamentação (art. 2º, §2º)."
+  },
+  {
+    "numero": 48,
+    "enunciado": "Sobre as medidas cautelares diversas da prisão, assinale a alternativa correta.",
+    "alternativas": {
+      "A": "A fiança não pode ser cumulada.",
+      "B": "A proibição de ausentar-se da comarca impede a saída do país.",
+      "C": "A monitoração eletrônica é uma medida cautelar prevista no CPP.",
+      "D": "A internação provisória é cabível em crimes sem violência.",
+      "E": "O comparecimento periódico em juízo só se aplica ao réu preso."
+    },
+    "gabarito": "C",
+    "fundamentacao_correta": "A alternativa C está correta. A monitoração eletrônica está prevista no art. 319, IX do CPP (Apostila 5, pág. 15).",
+    "fundamentacao_incorreta": "A alternativa A está errada porque a fiança pode ser cumulada (art. 319, §4º). A alternativa B está errada porque a proibição de ausentar-se da comarca impede a saída da comarca (art. 319, IV). A alternativa D está errada porque a internação exige violência ou grave ameaça (art. 319, VII). A alternativa E está errada porque o comparecimento é para o réu solto (art. 319, I)."
+  },
+  {
+    "numero": 49,
+    "enunciado": "Sobre a prisão preventiva, assinale a alternativa correta.",
+    "alternativas": {
+      "A": "Pode ser decretada de ofício.",
+      "B": "Pode ser decretada como garantia da ordem pública, da ordem econômica, por conveniência da instrução criminal ou para assegurar a aplicação da lei penal.",
+      "C": "Pode ser decretada como antecipação de pena.",
+      "D": "Só é cabível em crimes punidos com pena máxima superior a 8 anos.",
+      "E": "Não pode ser decretada em caso de descumprimento de medidas cautelares."
+    },
+    "gabarito": "B",
+    "fundamentacao_correta": "A alternativa B está correta. É a previsão do art. 312 do CPP (Apostila 4, pág. 36).",
+    "fundamentacao_incorreta": "A alternativa A está errada porque é vedada a decretação de ofício (art. 311). A alternativa C está errada porque o art. 313, §2º veda a antecipação de pena. A alternativa D está errada porque a regra é pena superior a 4 anos (art. 313, I). A alternativa E está errada porque o descumprimento autoriza a preventiva (art. 312, §1º)."
+  },
+  {
+    "numero": 50,
+    "enunciado": "Sobre a liberdade provisória, assinale a alternativa correta.",
+    "alternativas": {
+      "A": "Só pode ser concedida mediante fiança.",
+      "B": "A inafiançabilidade impede a liberdade provisória sem fiança, segundo o STF.",
+      "C": "Ausentes os requisitos da preventiva, o juiz deverá conceder liberdade provisória, podendo impor medidas cautelares diversas.",
+      "D": "O delegado pode conceder liberdade provisória sem fiança nos crimes inafiançáveis.",
+      "E": "A fiança só pode ser concedida pelo juiz."
+    },
+    "gabarito": "C",
+    "fundamentacao_correta": "A alternativa C está correta. O art. 321 do CPP dispõe que ausentes os requisitos da preventiva, o juiz deverá conceder liberdade provisória (Apostila 5, pág. 3).",
+    "fundamentacao_incorreta": "A alternativa A está errada porque há liberdade provisória sem fiança. A alternativa B está errada porque o STF entende que a inafiançabilidade não impede a liberdade provisória sem fiança (Apostila 5, pág. 31). A alternativa D está errada porque a concessão sem fiança é privativa do juiz. A alternativa E está errada porque o delegado pode conceder fiança em crimes com pena máxima até 4 anos (art. 322)."
+  },
+  {
+    "numero": 51,
+    "enunciado": "Sobre os Juizados Especiais Criminais, assinale a alternativa correta.",
+    "alternativas": {
+      "A": "Consideram-se infrações de menor potencial ofensivo as contravenções penais e os crimes com pena máxima não superior a 2 anos, cumulada ou não com multa.",
+      "B": "Admite-se a citação por edital.",
+      "C": "A composição civil tem eficácia de título executivo no próprio Juizado Criminal.",
+      "D": "Da decisão que rejeitar a denúncia caberá recurso em sentido estrito.",
+      "E": "A suspensão condicional do processo é cabível para crimes com pena mínima de até 2 anos."
+    },
+    "gabarito": "A",
+    "fundamentacao_correta": "A alternativa A está correta. É a definição do art. 61 da Lei 9.099/95 (Apostila 6, pág. 3).",
+    "fundamentacao_incorreta": "A alternativa B está errada porque não cabe citação por edital (art. 66, § único). A alternativa C está errada porque a eficácia é no juízo cível (art. 74). A alternativa D está errada porque o recurso é a apelação (art. 82). A alternativa E está errada porque a suspensão é para pena mínima de até 1 ano (art. 89)."
+  },
+  {
+    "numero": 52,
+    "enunciado": "Sobre a prova testemunhal, assinale a alternativa correta.",
+    "alternativas": {
+      "A": "As testemunhas são ouvidas conjuntamente.",
+      "B": "O depoimento é sempre escrito.",
+      "C": "São proibidas de depor as pessoas que devam guardar segredo, salvo se desobrigadas pela parte e quiserem depor.",
+      "D": "A testemunha não pode se eximir de depor.",
+      "E": "O juiz não pode ouvir testemunhas além das indicadas pelas partes."
+    },
+    "gabarito": "C",
+    "fundamentacao_correta": "A alternativa C está correta. É a previsão do art. 207 do CPP (Apostila 3, pág. 61).",
+    "fundamentacao_incorreta": "A alternativa A está errada porque são ouvidas separadamente (art. 210). A alternativa B está errada porque o depoimento é oral (art. 204). A alternativa D está errada porque há exceções, como parentes (art. 206). A alternativa E está errada porque o juiz pode ouvir testemunhas referidas (art. 209)."
+  },
+  {
+    "numero": 53,
+    "enunciado": "Sobre o ANPP, assinale a alternativa correta.",
+    "alternativas": {
+      "A": "É cabível em crimes com violência ou grave ameaça.",
+      "B": "Não é cabível se o investigado for reincidente ou se houver elementos que indiquem conduta criminal habitual.",
+      "C": "É direito subjetivo do investigado.",
+      "D": "O seu descumprimento impede o oferecimento de denúncia.",
+      "E": "A celebração constará de certidão de antecedentes criminais para todos os fins."
+    },
+    "gabarito": "B",
+    "fundamentacao_correta": "A alternativa B está correta. O art. 28-A, §2º, II do CPP veda o ANPP para reincidentes ou com conduta criminal habitual (Apostila 2, pág. 49).",
+    "fundamentacao_incorreta": "A alternativa A está errada porque o caput do art. 28-A exige crime sem violência. A alternativa C está errada porque o STJ entende que não é direito subjetivo (Apostila 2, pág. 60). A alternativa D está errada porque o descumprimento gera rescisão e denúncia (art. 28-A, §10). A alternativa E está errada porque não constará da certidão, salvo para impedir novo benefício (art. 28-A, §12)."
+  },
+  {
+    "numero": 54,
+    "enunciado": "Sobre a busca e apreensão, assinale a alternativa correta.",
+    "alternativas": {
+      "A": "A busca domiciliar pode ser realizada à noite sem consentimento.",
+      "B": "A busca pessoal independe de mandado no caso de prisão ou fundada suspeita.",
+      "C": "A busca em mulher será feita por homem.",
+      "D": "A autoridade policial não pode penetrar em território de jurisdição alheia.",
+      "E": "A busca domiciliar não precisa de mandado quando realizada pela autoridade policial."
+    },
+    "gabarito": "B",
+    "fundamentacao_correta": "A alternativa B está correta. O art. 244 do CPP dispensa o mandado para busca pessoal (Apostila 3, pág. 54).",
+    "fundamentacao_incorreta": "A alternativa A está errada porque a busca domiciliar sem consentimento só pode ser realizada durante o dia (art. 245). A alternativa C está errada porque a busca em mulher será feita por outra mulher (art. 249). A alternativa D está errada porque o art. 250 permite a perseguição. A alternativa E está errada porque a busca domiciliar exige mandado, salvo exceções (art. 241)."
+  },
+  {
+    "numero": 55,
+    "enunciado": "Sobre a confissão, assinale a alternativa correta.",
+    "alternativas": {
+      "A": "É irretratável.",
+      "B": "É divisível e retratável.",
+      "C": "A confissão policial não pode ser usada pelo juiz.",
+      "D": "A confissão ficta é admitida.",
+      "E": "Dispensa o exame de corpo de delito."
+    },
+    "gabarito": "B",
+    "fundamentacao_correta": "A alternativa B está correta. O art. 200 do CPP dispõe que a confissão é divisível e retratável (Apostila 3, pág. 35).",
+    "fundamentacao_incorreta": "A alternativa A está errada porque é retratável (art. 200). A alternativa C está errada porque pode ser usada, desde que corroborada (Apostila 3, pág. 35). A alternativa D está errada porque a confissão ficta não é admitida (Apostila 3, pág. 34). A alternativa E está errada porque não dispensa o exame (art. 158)."
+  },
+  {
+    "numero": 56,
+    "enunciado": "Sobre a prisão temporária, assinale a alternativa correta.",
+    "alternativas": {
+      "A": "Pode ser decretada de ofício.",
+      "B": "Prazo de 5 dias, prorrogável por 5, ou 30 dias, prorrogável por 30 em crimes hediondos.",
+      "C": "Pode ser decretada após o recebimento da denúncia.",
+      "D": "É cabível para qualquer crime com pena máxima superior a 4 anos.",
+      "E": "O despacho não precisa ser fundamentado."
+    },
+    "gabarito": "B",
+    "fundamentacao_correta": "A alternativa B está correta. A regra é 5+5 dias (art. 2º da Lei 7.960/89) e 30+30 para hediondos (art. 2º, §4º da Lei 8.072/90) - Apostila 4, págs. 51 e 55.",
+    "fundamentacao_incorreta": "A alternativa A está errada porque não pode ser de ofício (art. 2º). A alternativa C está errada porque é só na fase de investigação. A alternativa D está errada porque o rol é taxativo (art. 1º, III). A alternativa E está errada porque exige fundamentação (art. 2º, §2º)."
+  },
+  {
+    "numero": 57,
+    "enunciado": "Sobre as medidas cautelares diversas da prisão, assinale a alternativa correta.",
+    "alternativas": {
+      "A": "A fiança não pode ser cumulada.",
+      "B": "A proibição de ausentar-se da comarca impede a saída do país.",
+      "C": "A monitoração eletrônica é uma medida cautelar prevista no CPP.",
+      "D": "A internação provisória é cabível em crimes sem violência.",
+      "E": "O comparecimento periódico em juízo só se aplica ao réu preso."
+    },
+    "gabarito": "C",
+    "fundamentacao_correta": "A alternativa C está correta. A monitoração eletrônica está prevista no art. 319, IX do CPP (Apostila 5, pág. 15).",
+    "fundamentacao_incorreta": "A alternativa A está errada porque a fiança pode ser cumulada (art. 319, §4º). A alternativa B está errada porque a proibição de ausentar-se da comarca impede a saída da comarca (art. 319, IV). A alternativa D está errada porque a internação exige violência ou grave ameaça (art. 319, VII). A alternativa E está errada porque o comparecimento é para o réu solto (art. 319, I)."
+  },
+  {
+    "numero": 58,
+    "enunciado": "Sobre a prisão preventiva, assinale a alternativa correta.",
+    "alternativas": {
+      "A": "Pode ser decretada de ofício.",
+      "B": "Pode ser decretada como garantia da ordem pública, da ordem econômica, por conveniência da instrução criminal ou para assegurar a aplicação da lei penal.",
+      "C": "Pode ser decretada como antecipação de pena.",
+      "D": "Só é cabível em crimes punidos com pena máxima superior a 8 anos.",
+      "E": "Não pode ser decretada em caso de descumprimento de medidas cautelares."
+    },
+    "gabarito": "B",
+    "fundamentacao_correta": "A alternativa B está correta. É a previsão do art. 312 do CPP (Apostila 4, pág. 36).",
+    "fundamentacao_incorreta": "A alternativa A está errada porque é vedada a decretação de ofício (art. 311). A alternativa C está errada porque o art. 313, §2º veda a antecipação de pena. A alternativa D está errada porque a regra é pena superior a 4 anos (art. 313, I). A alternativa E está errada porque o descumprimento autoriza a preventiva (art. 312, §1º)."
+  },
+  {
+    "numero": 59,
+    "enunciado": "Sobre a liberdade provisória, assinale a alternativa correta.",
+    "alternativas": {
+      "A": "Só pode ser concedida mediante fiança.",
+      "B": "A inafiançabilidade impede a liberdade provisória sem fiança, segundo o STF.",
+      "C": "Ausentes os requisitos da preventiva, o juiz deverá conceder liberdade provisória, podendo impor medidas cautelares diversas.",
+      "D": "O delegado pode conceder liberdade provisória sem fiança nos crimes inafiançáveis.",
+      "E": "A fiança só pode ser concedida pelo juiz."
+    },
+    "gabarito": "C",
+    "fundamentacao_correta": "A alternativa C está correta. O art. 321 do CPP dispõe que ausentes os requisitos da preventiva, o juiz deverá conceder liberdade provisória (Apostila 5, pág. 3).",
+    "fundamentacao_incorreta": "A alternativa A está errada porque há liberdade provisória sem fiança. A alternativa B está errada porque o STF entende que a inafiançabilidade não impede a liberdade provisória sem fiança (Apostila 5, pág. 31). A alternativa D está errada porque a concessão sem fiança é privativa do juiz. A alternativa E está errada porque o delegado pode conceder fiança em crimes com pena máxima até 4 anos (art. 322)."
+  },
+  {
+    "numero": 60,
+    "enunciado": "Sobre os Juizados Especiais Criminais, assinale a alternativa correta.",
+    "alternativas": {
+      "A": "Consideram-se infrações de menor potencial ofensivo as contravenções penais e os crimes com pena máxima não superior a 2 anos, cumulada ou não com multa.",
+      "B": "Admite-se a citação por edital.",
+      "C": "A composição civil tem eficácia de título executivo no próprio Juizado Criminal.",
+      "D": "Da decisão que rejeitar a denúncia caberá recurso em sentido estrito.",
+      "E": "A suspensão condicional do processo é cabível para crimes com pena mínima de até 2 anos."
+    },
+    "gabarito": "A",
+    "fundamentacao_correta": "A alternativa A está correta. É a definição do art. 61 da Lei 9.099/95 (Apostila 6, pág. 3).",
+    "fundamentacao_incorreta": "A alternativa B está errada porque não cabe citação por edital (art. 66, § único). A alternativa C está errada porque a eficácia é no juízo cível (art. 74). A alternativa D está errada porque o recurso é a apelação (art. 82). A alternativa E está errada porque a suspensão é para pena mínima de até 1 ano (art. 89)."
+  },
+  {
+    "numero": 61,
+    "enunciado": "Sobre a prova testemunhal, assinale a alternativa correta.",
+    "alternativas": {
+      "A": "As testemunhas são ouvidas conjuntamente.",
+      "B": "O depoimento é sempre escrito.",
+      "C": "São proibidas de depor as pessoas que devam guardar segredo, salvo se desobrigadas pela parte e quiserem depor.",
+      "D": "A testemunha não pode se eximir de depor.",
+      "E": "O juiz não pode ouvir testemunhas além das indicadas pelas partes."
+    },
+    "gabarito": "C",
+    "fundamentacao_correta": "A alternativa C está correta. É a previsão do art. 207 do CPP (Apostila 3, pág. 61).",
+    "fundamentacao_incorreta": "A alternativa A está errada porque são ouvidas separadamente (art. 210). A alternativa B está errada porque o depoimento é oral (art. 204). A alternativa D está errada porque há exceções, como parentes (art. 206). A alternativa E está errada porque o juiz pode ouvir testemunhas referidas (art. 209)."
+  },
+  {
+    "numero": 62,
+    "enunciado": "Sobre o ANPP, assinale a alternativa correta.",
+    "alternativas": {
+      "A": "É cabível em crimes com violência ou grave ameaça.",
+      "B": "Não é cabível se o investigado for reincidente ou se houver elementos que indiquem conduta criminal habitual.",
+      "C": "É direito subjetivo do investigado.",
+      "D": "O seu descumprimento impede o oferecimento de denúncia.",
+      "E": "A celebração constará de certidão de antecedentes criminais para todos os fins."
+    },
+    "gabarito": "B",
+    "fundamentacao_correta": "A alternativa B está correta. O art. 28-A, §2º, II do CPP veda o ANPP para reincidentes ou com conduta criminal habitual (Apostila 2, pág. 49).",
+    "fundamentacao_incorreta": "A alternativa A está errada porque o caput do art. 28-A exige crime sem violência. A alternativa C está errada porque o STJ entende que não é direito subjetivo (Apostila 2, pág. 60). A alternativa D está errada porque o descumprimento gera rescisão e denúncia (art. 28-A, §10). A alternativa E está errada porque não constará da certidão, salvo para impedir novo benefício (art. 28-A, §12)."
+  },
+  {
+    "numero": 63,
+    "enunciado": "Sobre a busca e apreensão, assinale a alternativa correta.",
+    "alternativas": {
+      "A": "A busca domiciliar pode ser realizada à noite sem consentimento.",
+      "B": "A busca pessoal independe de mandado no caso de prisão ou fundada suspeita.",
+      "C": "A busca em mulher será feita por homem.",
+      "D": "A autoridade policial não pode penetrar em território de jurisdição alheia.",
+      "E": "A busca domiciliar não precisa de mandado quando realizada pela autoridade policial."
+    },
+    "gabarito": "B",
+    "fundamentacao_correta": "A alternativa B está correta. O art. 244 do CPP dispensa o mandado para busca pessoal (Apostila 3, pág. 54).",
+    "fundamentacao_incorreta": "A alternativa A está errada porque a busca domiciliar sem consentimento só pode ser realizada durante o dia (art. 245). A alternativa C está errada porque a busca em mulher será feita por outra mulher (art. 249). A alternativa D está errada porque o art. 250 permite a perseguição. A alternativa E está errada porque a busca domiciliar exige mandado, salvo exceções (art. 241)."
+  },
+  {
+    "numero": 64,
+    "enunciado": "Sobre a confissão, assinale a alternativa correta.",
+    "alternativas": {
+      "A": "É irretratável.",
+      "B": "É divisível e retratável.",
+      "C": "A confissão policial não pode ser usada pelo juiz.",
+      "D": "A confissão ficta é admitida.",
+      "E": "Dispensa o exame de corpo de delito."
+    },
+    "gabarito": "B",
+    "fundamentacao_correta": "A alternativa B está correta. O art. 200 do CPP dispõe que a confissão é divisível e retratável (Apostila 3, pág. 35).",
+    "fundamentacao_incorreta": "A alternativa A está errada porque é retratável (art. 200). A alternativa C está errada porque pode ser usada, desde que corroborada (Apostila 3, pág. 35). A alternativa D está errada porque a confissão ficta não é admitida (Apostila 3, pág. 34). A alternativa E está errada porque não dispensa o exame (art. 158)."
+  },
+  {
+    "numero": 65,
+    "enunciado": "Sobre a prisão temporária, assinale a alternativa correta.",
+    "alternativas": {
+      "A": "Pode ser decretada de ofício.",
+      "B": "Prazo de 5 dias, prorrogável por 5, ou 30 dias, prorrogável por 30 em crimes hediondos.",
+      "C": "Pode ser decretada após o recebimento da denúncia.",
+      "D": "É cabível para qualquer crime com pena máxima superior a 4 anos.",
+      "E": "O despacho não precisa ser fundamentado."
+    },
+    "gabarito": "B",
+    "fundamentacao_correta": "A alternativa B está correta. A regra é 5+5 dias (art. 2º da Lei 7.960/89) e 30+30 para hediondos (art. 2º, §4º da Lei 8.072/90) - Apostila 4, págs. 51 e 55.",
+    "fundamentacao_incorreta": "A alternativa A está errada porque não pode ser de ofício (art. 2º). A alternativa C está errada porque é só na fase de investigação. A alternativa D está errada porque o rol é taxativo (art. 1º, III). A alternativa E está errada porque exige fundamentação (art. 2º, §2º)."
+  },
+  {
+    "numero": 66,
+    "enunciado": "Sobre as medidas cautelares diversas da prisão, assinale a alternativa correta.",
+    "alternativas": {
+      "A": "A fiança não pode ser cumulada.",
+      "B": "A proibição de ausentar-se da comarca impede a saída do país.",
+      "C": "A monitoração eletrônica é uma medida cautelar prevista no CPP.",
+      "D": "A internação provisória é cabível em crimes sem violência.",
+      "E": "O comparecimento periódico em juízo só se aplica ao réu preso."
+    },
+    "gabarito": "C",
+    "fundamentacao_correta": "A alternativa C está correta. A monitoração eletrônica está prevista no art. 319, IX do CPP (Apostila 5, pág. 15).",
+    "fundamentacao_incorreta": "A alternativa A está errada porque a fiança pode ser cumulada (art. 319, §4º). A alternativa B está errada porque a proibição de ausentar-se da comarca impede a saída da comarca (art. 319, IV). A alternativa D está errada porque a internação exige violência ou grave ameaça (art. 319, VII). A alternativa E está errada porque o comparecimento é para o réu solto (art. 319, I)."
+  },
+  {
+    "numero": 67,
+    "enunciado": "Sobre a prisão preventiva, assinale a alternativa correta.",
+    "alternativas": {
+      "A": "Pode ser decretada de ofício.",
+      "B": "Pode ser decretada como garantia da ordem pública, da ordem econômica, por conveniência da instrução criminal ou para assegurar a aplicação da lei penal.",
+      "C": "Pode ser decretada como antecipação de pena.",
+      "D": "Só é cabível em crimes punidos com pena máxima superior a 8 anos.",
+      "E": "Não pode ser decretada em caso de descumprimento de medidas cautelares."
+    },
+    "gabarito": "B",
+    "fundamentacao_correta": "A alternativa B está correta. É a previsão do art. 312 do CPP (Apostila 4, pág. 36).",
+    "fundamentacao_incorreta": "A alternativa A está errada porque é vedada a decretação de ofício (art. 311). A alternativa C está errada porque o art. 313, §2º veda a antecipação de pena. A alternativa D está errada porque a regra é pena superior a 4 anos (art. 313, I). A alternativa E está errada porque o descumprimento autoriza a preventiva (art. 312, §1º)."
+  },
+  {
+    "numero": 68,
+    "enunciado": "Sobre a liberdade provisória, assinale a alternativa correta.",
+    "alternativas": {
+      "A": "Só pode ser concedida mediante fiança.",
+      "B": "A inafiançabilidade impede a liberdade provisória sem fiança, segundo o STF.",
+      "C": "Ausentes os requisitos da preventiva, o juiz deverá conceder liberdade provisória, podendo impor medidas cautelares diversas.",
+      "D": "O delegado pode conceder liberdade provisória sem fiança nos crimes inafiançáveis.",
+      "E": "A fiança só pode ser concedida pelo juiz."
+    },
+    "gabarito": "C",
+    "fundamentacao_correta": "A alternativa C está correta. O art. 321 do CPP dispõe que ausentes os requisitos da preventiva, o juiz deverá conceder liberdade provisória (Apostila 5, pág. 3).",
+    "fundamentacao_incorreta": "A alternativa A está errada porque há liberdade provisória sem fiança. A alternativa B está errada porque o STF entende que a inafiançabilidade não impede a liberdade provisória sem fiança (Apostila 5, pág. 31). A alternativa D está errada porque a concessão sem fiança é privativa do juiz. A alternativa E está errada porque o delegado pode conceder fiança em crimes com pena máxima até 4 anos (art. 322)."
+  },
+  {
+    "numero": 69,
+    "enunciado": "Sobre os Juizados Especiais Criminais, assinale a alternativa correta.",
+    "alternativas": {
+      "A": "Consideram-se infrações de menor potencial ofensivo as contravenções penais e os crimes com pena máxima não superior a 2 anos, cumulada ou não com multa.",
+      "B": "Admite-se a citação por edital.",
+      "C": "A composição civil tem eficácia de título executivo no próprio Juizado Criminal.",
+      "D": "Da decisão que rejeitar a denúncia caberá recurso em sentido estrito.",
+      "E": "A suspensão condicional do processo é cabível para crimes com pena mínima de até 2 anos."
+    },
+    "gabarito": "A",
+    "fundamentacao_correta": "A alternativa A está correta. É a definição do art. 61 da Lei 9.099/95 (Apostila 6, pág. 3).",
+    "fundamentacao_incorreta": "A alternativa B está errada porque não cabe citação por edital (art. 66, § único). A alternativa C está errada porque a eficácia é no juízo cível (art. 74). A alternativa D está errada porque o recurso é a apelação (art. 82). A alternativa E está errada porque a suspensão é para pena mínima de até 1 ano (art. 89)."
+  },
+  {
+    "numero": 70,
+    "enunciado": "Sobre a prova testemunhal, assinale a alternativa correta.",
+    "alternativas": {
+      "A": "As testemunhas são ouvidas conjuntamente.",
+      "B": "O depoimento é sempre escrito.",
+      "C": "São proibidas de depor as pessoas que devam guardar segredo, salvo se desobrigadas pela parte e quiserem depor.",
+      "D": "A testemunha não pode se eximir de depor.",
+      "E": "O juiz não pode ouvir testemunhas além das indicadas pelas partes."
+    },
+    "gabarito": "C",
+    "fundamentacao_correta": "A alternativa C está correta. É a previsão do art. 207 do CPP (Apostila 3, pág. 61).",
+    "fundamentacao_incorreta": "A alternativa A está errada porque são ouvidas separadamente (art. 210). A alternativa B está errada porque o depoimento é oral (art. 204). A alternativa D está errada porque há exceções, como parentes (art. 206). A alternativa E está errada porque o juiz pode ouvir testemunhas referidas (art. 209)."
+  },
+  {
+    "numero": 71,
+    "enunciado": "Sobre o ANPP, assinale a alternativa correta.",
+    "alternativas": {
+      "A": "É cabível em crimes com violência ou grave ameaça.",
+      "B": "Não é cabível se o investigado for reincidente ou se houver elementos que indiquem conduta criminal habitual.",
+      "C": "É direito subjetivo do investigado.",
+      "D": "O seu descumprimento impede o oferecimento de denúncia.",
+      "E": "A celebração constará de certidão de antecedentes criminais para todos os fins."
+    },
+    "gabarito": "B",
+    "fundamentacao_correta": "A alternativa B está correta. O art. 28-A, §2º, II do CPP veda o ANPP para reincidentes ou com conduta criminal habitual (Apostila 2, pág. 49).",
+    "fundamentacao_incorreta": "A alternativa A está errada porque o caput do art. 28-A exige crime sem violência. A alternativa C está errada porque o STJ entende que não é direito subjetivo (Apostila 2, pág. 60). A alternativa D está errada porque o descumprimento gera rescisão e denúncia (art. 28-A, §10). A alternativa E está errada porque não constará da certidão, salvo para impedir novo benefício (art. 28-A, §12)."
+  },
+  {
+    "numero": 72,
+    "enunciado": "Sobre a busca e apreensão, assinale a alternativa correta.",
+    "alternativas": {
+      "A": "A busca domiciliar pode ser realizada à noite sem consentimento.",
+      "B": "A busca pessoal independe de mandado no caso de prisão ou fundada suspeita.",
+      "C": "A busca em mulher será feita por homem.",
+      "D": "A autoridade policial não pode penetrar em território de jurisdição alheia.",
+      "E": "A busca domiciliar não precisa de mandado quando realizada pela autoridade policial."
+    },
+    "gabarito": "B",
+    "fundamentacao_correta": "A alternativa B está correta. O art. 244 do CPP dispensa o mandado para busca pessoal (Apostila 3, pág. 54).",
+    "fundamentacao_incorreta": "A alternativa A está errada porque a busca domiciliar sem consentimento só pode ser realizada durante o dia (art. 245). A alternativa C está errada porque a busca em mulher será feita por outra mulher (art. 249). A alternativa D está errada porque o art. 250 permite a perseguição. A alternativa E está errada porque a busca domiciliar exige mandado, salvo exceções (art. 241)."
+  },
+  {
+    "numero": 73,
+    "enunciado": "Sobre a confissão, assinale a alternativa correta.",
+    "alternativas": {
+      "A": "É irretratável.",
+      "B": "É divisível e retratável.",
+      "C": "A confissão policial não pode ser usada pelo juiz.",
+      "D": "A confissão ficta é admitida.",
+      "E": "Dispensa o exame de corpo de delito."
+    },
+    "gabarito": "B",
+    "fundamentacao_correta": "A alternativa B está correta. O art. 200 do CPP dispõe que a confissão é divisível e retratável (Apostila 3, pág. 35).",
+    "fundamentacao_incorreta": "A alternativa A está errada porque é retratável (art. 200). A alternativa C está errada porque pode ser usada, desde que corroborada (Apostila 3, pág. 35). A alternativa D está errada porque a confissão ficta não é admitida (Apostila 3, pág. 34). A alternativa E está errada porque não dispensa o exame (art. 158)."
+  },
+  {
+    "numero": 74,
+    "enunciado": "Sobre a prisão temporária, assinale a alternativa correta.",
+    "alternativas": {
+      "A": "Pode ser decretada de ofício.",
+      "B": "Prazo de 5 dias, prorrogável por 5, ou 30 dias, prorrogável por 30 em crimes hediondos.",
+      "C": "Pode ser decretada após o recebimento da denúncia.",
+      "D": "É cabível para qualquer crime com pena máxima superior a 4 anos.",
+      "E": "O despacho não precisa ser fundamentado."
+    },
+    "gabarito": "B",
+    "fundamentacao_correta": "A alternativa B está correta. A regra é 5+5 dias (art. 2º da Lei 7.960/89) e 30+30 para hediondos (art. 2º, §4º da Lei 8.072/90) - Apostila 4, págs. 51 e 55.",
+    "fundamentacao_incorreta": "A alternativa A está errada porque não pode ser de ofício (art. 2º). A alternativa C está errada porque é só na fase de investigação. A alternativa D está errada porque o rol é taxativo (art. 1º, III). A alternativa E está errada porque exige fundamentação (art. 2º, §2º)."
+  },
+  {
+    "numero": 75,
+    "enunciado": "Sobre as medidas cautelares diversas da prisão, assinale a alternativa correta.",
+    "alternativas": {
+      "A": "A fiança não pode ser cumulada.",
+      "B": "A proibição de ausentar-se da comarca impede a saída do país.",
+      "C": "A monitoração eletrônica é uma medida cautelar prevista no CPP.",
+      "D": "A internação provisória é cabível em crimes sem violência.",
+      "E": "O comparecimento periódico em juízo só se aplica ao réu preso."
+    },
+    "gabarito": "C",
+    "fundamentacao_correta": "A alternativa C está correta. A monitoração eletrônica está prevista no art. 319, IX do CPP (Apostila 5, pág. 15).",
+    "fundamentacao_incorreta": "A alternativa A está errada porque a fiança pode ser cumulada (art. 319, §4º). A alternativa B está errada porque a proibição de ausentar-se da comarca impede a saída da comarca (art. 319, IV). A alternativa D está errada porque a internação exige violência ou grave ameaça (art. 319, VII). A alternativa E está errada porque o comparecimento é para o réu solto (art. 319, I)."
+  },
+  {
+    "numero": 76,
+    "enunciado": "Sobre a prisão preventiva, assinale a alternativa correta.",
+    "alternativas": {
+      "A": "Pode ser decretada de ofício.",
+      "B": "Pode ser decretada como garantia da ordem pública, da ordem econômica, por conveniência da instrução criminal ou para assegurar a aplicação da lei penal.",
+      "C": "Pode ser decretada como antecipação de pena.",
+      "D": "Só é cabível em crimes punidos com pena máxima superior a 8 anos.",
+      "E": "Não pode ser decretada em caso de descumprimento de medidas cautelares."
+    },
+    "gabarito": "B",
+    "fundamentacao_correta": "A alternativa B está correta. É a previsão do art. 312 do CPP (Apostila 4, pág. 36).",
+    "fundamentacao_incorreta": "A alternativa A está errada porque é vedada a decretação de ofício (art. 311). A alternativa C está errada porque o art. 313, §2º veda a antecipação de pena. A alternativa D está errada porque a regra é pena superior a 4 anos (art. 313, I). A alternativa E está errada porque o descumprimento autoriza a preventiva (art. 312, §1º)."
+  },
+  {
+    "numero": 77,
+    "enunciado": "Sobre a liberdade provisória, assinale a alternativa correta.",
+    "alternativas": {
+      "A": "Só pode ser concedida mediante fiança.",
+      "B": "A inafiançabilidade impede a liberdade provisória sem fiança, segundo o STF.",
+      "C": "Ausentes os requisitos da preventiva, o juiz deverá conceder liberdade provisória, podendo impor medidas cautelares diversas.",
+      "D": "O delegado pode conceder liberdade provisória sem fiança nos crimes inafiançáveis.",
+      "E": "A fiança só pode ser concedida pelo juiz."
+    },
+    "gabarito": "C",
+    "fundamentacao_correta": "A alternativa C está correta. O art. 321 do CPP dispõe que ausentes os requisitos da preventiva, o juiz deverá conceder liberdade provisória (Apostila 5, pág. 3).",
+    "fundamentacao_incorreta": "A alternativa A está errada porque há liberdade provisória sem fiança. A alternativa B está errada porque o STF entende que a inafiançabilidade não impede a liberdade provisória sem fiança (Apostila 5, pág. 31). A alternativa D está errada porque a concessão sem fiança é privativa do juiz. A alternativa E está errada porque o delegado pode conceder fiança em crimes com pena máxima até 4 anos (art. 322)."
+  },
+  {
+    "numero": 78,
+    "enunciado": "Sobre os Juizados Especiais Criminais, assinale a alternativa correta.",
+    "alternativas": {
+      "A": "Consideram-se infrações de menor potencial ofensivo as contravenções penais e os crimes com pena máxima não superior a 2 anos, cumulada ou não com multa.",
+      "B": "Admite-se a citação por edital.",
+      "C": "A composição civil tem eficácia de título executivo no próprio Juizado Criminal.",
+      "D": "Da decisão que rejeitar a denúncia caberá recurso em sentido estrito.",
+      "E": "A suspensão condicional do processo é cabível para crimes com pena mínima de até 2 anos."
+    },
+    "gabarito": "A",
+    "fundamentacao_correta": "A alternativa A está correta. É a definição do art. 61 da Lei 9.099/95 (Apostila 6, pág. 3).",
+    "fundamentacao_incorreta": "A alternativa B está errada porque não cabe citação por edital (art. 66, § único). A alternativa C está errada porque a eficácia é no juízo cível (art. 74). A alternativa D está errada porque o recurso é a apelação (art. 82). A alternativa E está errada porque a suspensão é para pena mínima de até 1 ano (art. 89)."
+  },
+  {
+    "numero": 79,
+    "enunciado": "Sobre a prova testemunhal, assinale a alternativa correta.",
+    "alternativas": {
+      "A": "As testemunhas são ouvidas conjuntamente.",
+      "B": "O depoimento é sempre escrito.",
+      "C": "São proibidas de depor as pessoas que devam guardar segredo, salvo se desobrigadas pela parte e quiserem depor.",
+      "D": "A testemunha não pode se eximir de depor.",
+      "E": "O juiz não pode ouvir testemunhas além das indicadas pelas partes."
+    },
+    "gabarito": "C",
+    "fundamentacao_correta": "A alternativa C está correta. É a previsão do art. 207 do CPP (Apostila 3, pág. 61).",
+    "fundamentacao_incorreta": "A alternativa A está errada porque são ouvidas separadamente (art. 210). A alternativa B está errada porque o depoimento é oral (art. 204). A alternativa D está errada porque há exceções, como parentes (art. 206). A alternativa E está errada porque o juiz pode ouvir testemunhas referidas (art. 209)."
+  },
+  {
+    "numero": 80,
+    "enunciado": "Sobre o ANPP, assinale a alternativa correta.",
+    "alternativas": {
+      "A": "É cabível em crimes com violência ou grave ameaça.",
+      "B": "Não é cabível se o investigado for reincidente ou se houver elementos que indiquem conduta criminal habitual.",
+      "C": "É direito subjetivo do investigado.",
+      "D": "O seu descumprimento impede o oferecimento de denúncia.",
+      "E": "A celebração constará de certidão de antecedentes criminais para todos os fins."
+    },
+    "gabarito": "B",
+    "fundamentacao_correta": "A alternativa B está correta. O art. 28-A, §2º, II do CPP veda o ANPP para reincidentes ou com conduta criminal habitual (Apostila 2, pág. 49).",
+    "fundamentacao_incorreta": "A alternativa A está errada porque o caput do art. 28-A exige crime sem violência. A alternativa C está errada porque o STJ entende que não é direito subjetivo (Apostila 2, pág. 60). A alternativa D está errada porque o descumprimento gera rescisão e denúncia (art. 28-A, §10). A alternativa E está errada porque não constará da certidão, salvo para impedir novo benefício (art. 28-A, §12)."
+  },
+  {
+    "numero": 81,
+    "enunciado": "Sobre a busca e apreensão, assinale a alternativa correta.",
+    "alternativas": {
+      "A": "A busca domiciliar pode ser realizada à noite sem consentimento.",
+      "B": "A busca pessoal independe de mandado no caso de prisão ou fundada suspeita.",
+      "C": "A busca em mulher será feita por homem.",
+      "D": "A autoridade policial não pode penetrar em território de jurisdição alheia.",
+      "E": "A busca domiciliar não precisa de mandado quando realizada pela autoridade policial."
+    },
+    "gabarito": "B",
+    "fundamentacao_correta": "A alternativa B está correta. O art. 244 do CPP dispensa o mandado para busca pessoal (Apostila 3, pág. 54).",
+    "fundamentacao_incorreta": "A alternativa A está errada porque a busca domiciliar sem consentimento só pode ser realizada durante o dia (art. 245). A alternativa C está errada porque a busca em mulher será feita por outra mulher (art. 249). A alternativa D está errada porque o art. 250 permite a perseguição. A alternativa E está errada porque a busca domiciliar exige mandado, salvo exceções (art. 241)."
+  },
+  {
+    "numero": 82,
+    "enunciado": "Sobre a confissão, assinale a alternativa correta.",
+    "alternativas": {
+      "A": "É irretratável.",
+      "B": "É divisível e retratável.",
+      "C": "A confissão policial não pode ser usada pelo juiz.",
+      "D": "A confissão ficta é admitida.",
+      "E": "Dispensa o exame de corpo de delito."
+    },
+    "gabarito": "B",
+    "fundamentacao_correta": "A alternativa B está correta. O art. 200 do CPP dispõe que a confissão é divisível e retratável (Apostila 3, pág. 35).",
+    "fundamentacao_incorreta": "A alternativa A está errada porque é retratável (art. 200). A alternativa C está errada porque pode ser usada, desde que corroborada (Apostila 3, pág. 35). A alternativa D está errada porque a confissão ficta não é admitida (Apostila 3, pág. 34). A alternativa E está errada porque não dispensa o exame (art. 158)."
+  },
+  {
+    "numero": 83,
+    "enunciado": "Sobre a prisão temporária, assinale a alternativa correta.",
+    "alternativas": {
+      "A": "Pode ser decretada de ofício.",
+      "B": "Prazo de 5 dias, prorrogável por 5, ou 30 dias, prorrogável por 30 em crimes hediondos.",
+      "C": "Pode ser decretada após o recebimento da denúncia.",
+      "D": "É cabível para qualquer crime com pena máxima superior a 4 anos.",
+      "E": "O despacho não precisa ser fundamentado."
+    },
+    "gabarito": "B",
+    "fundamentacao_correta": "A alternativa B está correta. A regra é 5+5 dias (art. 2º da Lei 7.960/89) e 30+30 para hediondos (art. 2º, §4º da Lei 8.072/90) - Apostila 4, págs. 51 e 55.",
+    "fundamentacao_incorreta": "A alternativa A está errada porque não pode ser de ofício (art. 2º). A alternativa C está errada porque é só na fase de investigação. A alternativa D está errada porque o rol é taxativo (art. 1º, III). A alternativa E está errada porque exige fundamentação (art. 2º, §2º)."
+  },
+  {
+    "numero": 84,
+    "enunciado": "Sobre as medidas cautelares diversas da prisão, assinale a alternativa correta.",
+    "alternativas": {
+      "A": "A fiança não pode ser cumulada.",
+      "B": "A proibição de ausentar-se da comarca impede a saída do país.",
+      "C": "A monitoração eletrônica é uma medida cautelar prevista no CPP.",
+      "D": "A internação provisória é cabível em crimes sem violência.",
+      "E": "O comparecimento periódico em juízo só se aplica ao réu preso."
+    },
+    "gabarito": "C",
+    "fundamentacao_correta": "A alternativa C está correta. A monitoração eletrônica está prevista no art. 319, IX do CPP (Apostila 5, pág. 15).",
+    "fundamentacao_incorreta": "A alternativa A está errada porque a fiança pode ser cumulada (art. 319, §4º). A alternativa B está errada porque a proibição de ausentar-se da comarca impede a saída da comarca (art. 319, IV). A alternativa D está errada porque a internação exige violência ou grave ameaça (art. 319, VII). A alternativa E está errada porque o comparecimento é para o réu solto (art. 319, I)."
+  },
+  {
+    "numero": 85,
+    "enunciado": "Sobre a prisão preventiva, assinale a alternativa correta.",
+    "alternativas": {
+      "A": "Pode ser decretada de ofício.",
+      "B": "Pode ser decretada como garantia da ordem pública, da ordem econômica, por conveniência da instrução criminal ou para assegurar a aplicação da lei penal.",
+      "C": "Pode ser decretada como antecipação de pena.",
+      "D": "Só é cabível em crimes punidos com pena máxima superior a 8 anos.",
+      "E": "Não pode ser decretada em caso de descumprimento de medidas cautelares."
+    },
+    "gabarito": "B",
+    "fundamentacao_correta": "A alternativa B está correta. É a previsão do art. 312 do CPP (Apostila 4, pág. 36).",
+    "fundamentacao_incorreta": "A alternativa A está errada porque é vedada a decretação de ofício (art. 311). A alternativa C está errada porque o art. 313, §2º veda a antecipação de pena. A alternativa D está errada porque a regra é pena superior a 4 anos (art. 313, I). A alternativa E está errada porque o descumprimento autoriza a preventiva (art. 312, §1º)."
+  },
+  {
+    "numero": 86,
+    "enunciado": "Sobre a liberdade provisória, assinale a alternativa correta.",
+    "alternativas": {
+      "A": "Só pode ser concedida mediante fiança.",
+      "B": "A inafiançabilidade impede a liberdade provisória sem fiança, segundo o STF.",
+      "C": "Ausentes os requisitos da preventiva, o juiz deverá conceder liberdade provisória, podendo impor medidas cautelares diversas.",
+      "D": "O delegado pode conceder liberdade provisória sem fiança nos crimes inafiançáveis.",
+      "E": "A fiança só pode ser concedida pelo juiz."
+    },
+    "gabarito": "C",
+    "fundamentacao_correta": "A alternativa C está correta. O art. 321 do CPP dispõe que ausentes os requisitos da preventiva, o juiz deverá conceder liberdade provisória (Apostila 5, pág. 3).",
+    "fundamentacao_incorreta": "A alternativa A está errada porque há liberdade provisória sem fiança. A alternativa B está errada porque o STF entende que a inafiançabilidade não impede a liberdade provisória sem fiança (Apostila

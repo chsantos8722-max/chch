@@ -1,0 +1,1902 @@
+[
+  {
+    "numero": 891,
+    "enunciado": "A respeito da natureza e das características do Inquérito Policial, assinale a alternativa correta.",
+    "alternativas": {
+      "A": "O Inquérito Policial possui natureza de processo judicial, sendo regido pelos princípios do contraditório e da ampla defesa em sua plenitude.",
+      "B": "Trata-se de procedimento administrativo, inquisitivo, escrito e dispensável, cuja finalidade é colher elementos informativos sobre a materialidade e a autoria da infração penal.",
+      "C": "O Inquérito Policial é um procedimento obrigatório, não podendo o Ministério Público oferecer denúncia sem que ele tenha sido previamente concluído e relatado.",
+      "D": "A autoridade policial poderá mandar arquivar os autos do inquérito policial quando verificar, de plano, a atipicidade da conduta ou a extinção da punibilidade.",
+      "E": "O sigilo do Inquérito Policial é absoluto, não sendo permitido ao advogado do indiciado o acesso a nenhum elemento de prova já documentado nos autos."
+    },
+    "gabarito": "B",
+    "fundamentacao_correta": "O Inquérito Policial é um procedimento de natureza administrativa, instaurado e conduzido pela Polícia Judiciária (autoridade policial), com o objetivo de reunir elementos de informação quanto à materialidade e autoria de uma infração penal. Possui como características principais a inquisitoriedade (ausência de contraditório pleno), a forma escrita (art. 9º do CPP), a oficialidade e a dispensabilidade, uma vez que o Ministério Público pode oferecer a denúncia se já possuir elementos suficientes (art. 39, §5º, do CPP). (PDF - Aula 01, págs. 3-6).",
+    "fundamentacao_incorretas": {
+      "A": "O Inquérito Policial não é processo judicial, mas procedimento administrativo pré-processual. Ademais, em razão de sua natureza inquisitiva, não vigora plenamente o contraditório e a ampla defesa nesta fase, embora o indiciado possua garantias como o direito ao silêncio e a assistência de advogado (PDF - Aula 01, pág. 3).",
+      "C": "O Inquérito Policial é dispensável. Caso o Ministério Público já disponha de prova da materialidade e indícios suficientes de autoria, poderá ajuizar a ação penal diretamente, dispensando o procedimento investigatório prévio (art. 39, §5º, do CPP) (PDF - Aula 01, pág. 6).",
+      "D": "A autoridade policial NUNCA poderá mandar arquivar os autos do inquérito policial, conforme vedação expressa do art. 17 do CPP. O arquivamento é ato de competência do Ministério Público, submetido ao controle judicial (PDF - Aula 01, pág. 6).",
+      "E": "O sigilo do Inquérito Policial não é absoluto em relação ao advogado do indiciado. A Súmula Vinculante 14 do STF garante ao defensor o acesso amplo aos elementos de prova já documentados nos autos, ressalvadas apenas as diligências em andamento cuja ciência possa prejudicar a investigação (PDF - Aula 01, pág. 7)."
+    }
+  },
+  {
+    "numero": 892,
+    "enunciado": "Sobre a instauração do Inquérito Policial nos crimes de ação penal pública incondicionada, é correto afirmar que:",
+    "alternativas": {
+      "A": "A instauração de ofício pela autoridade policial depende de prévia autorização do Ministério Público.",
+      "B": "A instauração pode se dar de ofício, mediante portaria, a partir de notícia de crime (notitia criminis) de cognição imediata, mediata ou coercitiva.",
+      "C": "A delatio criminis inqualificada (denúncia anônima) é causa suficiente, por si só, para a instauração imediata do inquérito policial.",
+      "D": "O requerimento do ofendido, nesta hipótese, vincula a autoridade policial, que está obrigada a instaurar o inquérito policial.",
+      "E": "A instauração por requisição do juiz de garantias é amplamente admitida, mesmo após a Lei 13.964/19, em razão do sistema acusatório."
+    },
+    "gabarito": "B",
+    "fundamentacao_correta": "Nos crimes de ação penal pública incondicionada, o inquérito policial pode ser instaurado de ofício pela autoridade policial, por meio de portaria, quando esta tiver conhecimento do fato criminoso (notitia criminis). A notitia criminis pode ser de cognição imediata (conhecimento direto), mediata (por expediente formal) ou coercitiva (prisão em flagrante). (PDF - Aula 01, págs. 9-10).",
+    "fundamentacao_incorretas": {
+      "A": "A autoridade policial possui o poder-dever de instaurar o inquérito policial de ofício nos crimes de ação penal pública incondicionada, não dependendo de autorização do MP (art. 5º, I, do CPP) (PDF - Aula 01, pág. 9).",
+      "C": "A denúncia anônima (delatio criminis inqualificada) não autoriza, por si só, a instauração imediata do inquérito policial. A autoridade policial deve, primeiramente, realizar diligências preliminares para verificar a procedência das informações, salvo quando a própria delação constituir o corpo de delito (PDF - Aula 01, pág. 10).",
+      "D": "O requerimento do ofendido é forma de provocação para a instauração do inquérito, mas a autoridade policial não está obrigada a instaurá-lo se entender que não há elementos mínimos de infração penal. Trata-se de requerimento e não de requisição (PDF - Aula 01, pág. 11).",
+      "E": "Com a Lei 13.964/19 (Pacote Anticrime), o art. 3º-A do CPP estabeleceu a estrutura acusatória do processo penal, vedando a iniciativa do juiz na fase de investigação. Dessa forma, a requisição de instauração de inquérito policial pelo juiz foi tacitamente revogada (PDF - Aula 01, pág. 11)."
+    }
+  },
+  {
+    "numero": 893,
+    "enunciado": "Em relação ao prazo para a conclusão do Inquérito Policial, assinale a alternativa correta à luz do Código de Processo Penal e do entendimento jurisprudencial.",
+    "alternativas": {
+      "A": "Estando o indiciado preso, o prazo será de 5 dias, contados da data da prisão.",
+      "B": "Estando o indiciado solto, o prazo será de 30 dias, contados da data da instauração do inquérito, podendo ser prorrogado pelo juiz.",
+      "C": "Estando o indiciado preso, o prazo será de 15 dias, improrrogáveis, em qualquer hipótese.",
+      "D": "Estando o indiciado solto, o prazo será de 15 dias, contados da data do fato criminoso.",
+      "E": "Estando o indiciado preso, o prazo de 10 dias é improrrogável, não havendo exceção legal ou jurisprudencial."
+    },
+    "gabarito": "B",
+    "fundamentacao_correta": "O art. 10 do CPP estabelece que o inquérito deverá terminar no prazo de 10 dias, se o indiciado tiver sido preso em flagrante ou estiver preso preventivamente, contado o prazo a partir do dia em que se executar a ordem de prisão, ou no prazo de 30 dias, quando estiver solto, mediante fiança ou sem ela. O §3º do mesmo artigo prevê que, quando o fato for de difícil elucidação e o indiciado estiver solto, a autoridade poderá requerer ao juiz a devolução dos autos para ulteriores diligências, ou seja, admite a prorrogação. (PDF - Aula 01, pág. 29).",
+    "fundamentacao_incorretas": {
+      "A": "O prazo para indiciado preso é de 10 dias, e não 5 dias (art. 10 do CPP) (PDF - Aula 01, pág. 29).",
+      "C": "O prazo para indiciado preso é de 10 dias, e não 15 dias. Embora a regra preveja que o prazo é improrrogável, o STF, nas ADIs 6298, 6299, 6300 e 6305, firmou entendimento de que o juiz pode autorizar novas prorrogações diante da complexidade da investigação (PDF - Aula 01, pág. 30).",
+      "D": "O prazo para indiciado solto é de 30 dias, contados da instauração do inquérito, e não da data do fato (art. 10 do CPP) (PDF - Aula 01, pág. 29).",
+      "E": "Embora o texto do art. 10 do CPP não preveja expressamente a prorrogação para indiciado preso, o STF, no julgamento das ADIs 6298 e outras, assentou a possibilidade de prorrogação excepcional mediante decisão fundamentada do juiz, diante de elementos concretos e da complexidade da investigação (PDF - Aula 01, pág. 30)."
+    }
+  },
+  {
+    "numero": 894,
+    "enunciado": "Sobre o arquivamento do Inquérito Policial, assinale a alternativa correta.",
+    "alternativas": {
+      "A": "O arquivamento por falta de provas faz coisa julgada material, impedindo a reabertura das investigações a qualquer tempo.",
+      "B": "O arquivamento por atipicidade da conduta faz coisa julgada material, não sendo possível a reabertura do inquérito policial, ainda que surjam novas provas.",
+      "C": "A autoridade policial poderá determinar o arquivamento do inquérito quando verificar a inexistência de indícios de autoria.",
+      "D": "O arquivamento do inquérito policial em razão do reconhecimento de excludente de ilicitude faz coisa julgada formal, admitindo a reabertura a qualquer tempo.",
+      "E": "Após o arquivamento do inquérito por falta de base para a denúncia, a autoridade policial poderá proceder a novas pesquisas se de outras provas tiver notícia."
+    },
+    "gabarito": "E",
+    "fundamentacao_correta": "O art. 18 do CPP estabelece que, depois de ordenado o arquivamento do inquérito pela autoridade judiciária, por falta de base para a denúncia, a autoridade policial poderá proceder a novas pesquisas, se de outras provas tiver notícia. Nesse caso, o arquivamento não faz coisa julgada material, mas apenas formal, permitindo a reabertura com base em novas provas. (PDF - Aula 01, pág. 36).",
+    "fundamentacao_incorretas": {
+      "A": "O arquivamento por falta de provas NÃO faz coisa julgada material, conforme se extrai do art. 18 do CPP e da Súmula 524 do STF (PDF - Aula 01, pág. 36).",
+      "B": "O arquivamento por atipicidade da conduta FAZ coisa julgada material, impedindo a reabertura das investigações, mesmo com novas provas, conforme entendimento do STF e do STJ (PDF - Aula 01, pág. 36).",
+      "C": "A autoridade policial nunca poderá arquivar os autos do inquérito, nos termos do art. 17 do CPP. O arquivamento é promovido pelo Ministério Público (PDF - Aula 01, pág. 6).",
+      "D": "O arquivamento por excludente de ilicitude, segundo a doutrina e jurisprudência majoritárias, faz coisa julgada material, não sendo possível a reabertura das investigações, ressalvado o entendimento do STF que admite reabertura apenas se surgirem novas provas (PDF - Aula 01, pág. 37)."
+    }
+  },
+  {
+    "numero": 895,
+    "enunciado": "A respeito das condições da ação penal, assinale a alternativa correta.",
+    "alternativas": {
+      "A": "A possibilidade jurídica do pedido exige a certeza da condenação do réu para que a ação penal seja admitida.",
+      "B": "O interesse de agir no processo penal é facultativo, podendo o titular da ação optar por não ajuizá-la, mesmo presentes os requisitos legais.",
+      "C": "A legitimidade ad causam é a pertinência subjetiva da demanda, ou seja, a presença do titular da ação no polo ativo e do autor do fato no polo passivo.",
+      "D": "A justa causa é uma condição da ação penal autônoma, conforme entendimento pacífico na doutrina e jurisprudência.",
+      "E": "A ausência de qualquer das condições da ação penal não impede o recebimento da denúncia, podendo ser sanada no curso do processo."
+    },
+    "gabarito": "C",
+    "fundamentacao_correta": "As condições da ação penal são a possibilidade jurídica do pedido, o interesse de agir e a legitimidade ad causam. A legitimidade ad causam consiste na pertinência subjetiva da demanda, ou seja, exige-se que o titular da ação (Ministério Público ou ofendido) esteja no polo ativo e que o suposto autor do fato esteja no polo passivo. (PDF - Aula 02, pág. 14).",
+    "fundamentacao_incorretas": {
+      "A": "A possibilidade jurídica do pedido exige apenas que o fato imputado seja, em tese, típico e que o réu seja penalmente imputável, não sendo necessária a certeza da condenação (PDF - Aula 02, pág. 11).",
+      "B": "O interesse de agir no processo penal é obrigatório, pois o Estado não pode exercer o ius puniendi fora do processo penal. Diferentemente do processo civil, a via judicial é imprescindível (PDF - Aula 02, pág. 12).",
+      "D": "A natureza jurídica da justa causa é objeto de divergência doutrinária. Parte da doutrina a considera uma condição da ação, parte a insere no interesse de agir e parte a considera um requisito de procedibilidade. Após a Lei 11.719/08, a corrente que a considera como requisito autônomo de recebimento da denúncia ganhou força (PDF - Aula 02, pág. 13).",
+      "E": "A ausência de qualquer das condições da ação penal enseja a rejeição liminar da denúncia ou queixa, nos termos do art. 395, II, do CPP, não podendo ser sanada no curso do processo (PDF - Aula 02, pág. 11)."
+    }
+  },
+  {
+    "numero": 896,
+    "enunciado": "Sobre a ação penal pública condicionada à representação, assinale a alternativa correta.",
+    "alternativas": {
+      "A": "A representação do ofendido é condição de procedibilidade, podendo ser retratada a qualquer tempo, até o trânsito em julgado da sentença.",
+      "B": "O prazo para oferecimento da representação é decadencial de 6 meses, contados da data do fato criminoso.",
+      "C": "A representação deve ser oferecida exclusivamente de forma escrita e assinada pelo ofendido, não se admitindo a forma oral.",
+      "D": "Tratando-se de ação penal pública condicionada, a representação é irretratável após o oferecimento da denúncia.",
+      "E": "A morte do ofendido extingue o direito de representação, não podendo ser exercido por seus sucessores."
+    },
+    "gabarito": "D",
+    "fundamentacao_correta": "O art. 25 do CPP estabelece que a representação será irretratável depois de oferecida a denúncia. Isso significa que, uma vez que o Ministério Público ajuíza a ação penal, a vítima não pode mais desistir da representação. (PDF - Aula 02, pág. 32).",
+    "fundamentacao_incorretas": {
+      "A": "A representação pode ser retratada apenas até o oferecimento da denúncia, nos termos do art. 25 do CPP (PDF - Aula 02, pág. 32).",
+      "B": "O prazo para oferecimento da representação é de 6 meses, contados da data em que o ofendido veio a saber quem é o autor do crime, e não da data do fato (art. 38 do CPP) (PDF - Aula 02, pág. 31).",
+      "C": "A representação não exige rigor formal, podendo ser exercida pessoalmente ou por procurador, mediante declaração escrita ou oral, feita ao juiz, ao MP ou à autoridade policial (art. 39 do CPP) (PDF - Aula 02, pág. 31).",
+      "E": "No caso de morte do ofendido, o direito de representação passará ao cônjuge, ascendente, descendente ou irmão, nos termos do art. 24, §1º, do CPP (PDF - Aula 02, pág. 31)."
+    }
+  },
+  {
+    "numero": 897,
+    "enunciado": "A respeito do Acordo de Não Persecução Penal (ANPP), assinale a alternativa correta.",
+    "alternativas": {
+      "A": "O ANPP é cabível para crimes cometidos com violência ou grave ameaça à pessoa, desde que a pena mínima seja inferior a 4 anos.",
+      "B": "O ANPP é direito subjetivo do investigado, não podendo o Ministério Público recusar-se a propô-lo se presentes os requisitos legais.",
+      "C": "Não será admitido o ANPP se o investigado for reincidente ou se houver elementos probatórios que indiquem conduta criminal habitual, reiterada ou profissional.",
+      "D": "A celebração e o cumprimento do ANPP constarão obrigatoriamente de certidão de antecedentes criminais.",
+      "E": "Descumpridas as condições do ANPP, o investigado não poderá ser processado pelo mesmo fato, em razão da coisa julgada material."
+    },
+    "gabarito": "C",
+    "fundamentacao_correta": "O art. 28-A, §2º, II, do CPP veda a proposta de ANPP se o investigado for reincidente ou se houver elementos probatórios que indiquem conduta criminal habitual, reiterada ou profissional, exceto se insignificantes as infrações penais pretéritas. (PDF - Aula 02, pág. 50).",
+    "fundamentacao_incorretas": {
+      "A": "O ANPP é cabível apenas para infrações penais cometidas sem violência ou grave ameaça à pessoa, conforme o caput do art. 28-A do CPP (PDF - Aula 02, pág. 49).",
+      "B": "O ANPP não é direito subjetivo do investigado. Trata-se de faculdade do Ministério Público, que deve analisar a necessidade e suficiência da medida para a reprovação e prevenção do crime. Em caso de recusa, o investigado pode requerer a remessa dos autos à instância revisora do MP (PDF - Aula 02, pág. 60).",
+      "D": "A celebração e o cumprimento do ANPP não constarão de certidão de antecedentes criminais, exceto para os fins de impedir novo benefício no prazo de 5 anos (art. 28-A, §12, do CPP) (PDF - Aula 02, pág. 50).",
+      "E": "O descumprimento do ANPP gera a rescisão do acordo e o posterior oferecimento de denúncia pelo Ministério Público, não havendo que se falar em coisa julgada material (art. 28-A, §10, do CPP) (PDF - Aula 02, pág. 50)."
+    }
+  },
+  {
+    "numero": 898,
+    "enunciado": "Sobre a ação penal privada, assinale a alternativa correta.",
+    "alternativas": {
+      "A": "É regida pelo princípio da obrigatoriedade, devendo o ofendido ajuizar a queixa-crime sempre que tiver conhecimento da prática de um crime.",
+      "B": "A queixa-crime pode ser oferecida por procurador com poderes especiais, devendo constar do mandato o nome do querelante e a menção do fato criminoso.",
+      "C": "A renúncia ao direito de queixa, em relação a um dos autores do crime, não se estende aos demais, podendo a ação ser proposta apenas contra os outros.",
+      "D": "O perdão concedido a um dos querelados aproveitará a todos, produzindo efeito inclusive em relação ao que o recusar.",
+      "E": "A perempção, na ação penal privada, ocorre quando o querelante deixa de comparecer a qualquer ato do processo, ainda que justificadamente."
+    },
+    "gabarito": "B",
+    "fundamentacao_correta": "O art. 44 do CPP estabelece que a queixa poderá ser dada por procurador com poderes especiais, devendo constar do instrumento do mandato o nome do querelante e a menção do fato criminoso. (PDF - Aula 02, pág. 48).",
+    "fundamentacao_incorretas": {
+      "A": "A ação penal privada é regida pelo princípio da oportunidade, segundo o qual o ofendido não está obrigado a ajuizar a queixa-crime, podendo analisar a conveniência e oportunidade de fazê-lo (PDF - Aula 02, pág. 35).",
+      "C": "A renúncia ao exercício do direito de queixa, em relação a um dos autores do crime, a todos se estenderá, conforme o princípio da indivisibilidade (art. 49 do CPP) (PDF - Aula 02, pág. 38).",
+      "D": "O perdão concedido a um dos querelados aproveitará a todos, sem que produza, todavia, efeito em relação ao que o recusar (art. 51 do CPP) (PDF - Aula 02, pág. 39).",
+      "E": "A perempção ocorre quando o querelante deixa de comparecer a ato do processo a que deva estar presente, SEM motivo justificado (art. 60, III, do CPP) (PDF - Aula 02, pág. 40)."
+    }
+  },
+  {
+    "numero": 899,
+    "enunciado": "Sobre o exame de corpo de delito, assinale a alternativa correta.",
+    "alternativas": {
+      "A": "Quando a infração deixar vestígios, será indispensável o exame de corpo de delito, direto ou indireto, não podendo supri-lo a confissão do acusado.",
+      "B": "O exame de corpo de delito poderá ser realizado por apenas um perito não oficial, desde que seja portador de diploma de curso superior.",
+      "C": "O juiz ficará adstrito ao laudo pericial, não podendo rejeitá-lo, no todo ou em parte, em razão do princípio da verdade real.",
+      "D": "Em caso de lesões corporais, a falta de exame complementar não poderá ser suprida pela prova testemunhal.",
+      "E": "O laudo pericial será elaborado no prazo máximo de 5 dias, improrrogáveis, sob pena de nulidade da prova."
+    },
+    "gabarito": "A",
+    "fundamentacao_correta": "O art. 158 do CPP estabelece expressamente que, quando a infração deixar vestígios, será indispensável o exame de corpo de delito, direto ou indireto, não podendo supri-lo a confissão do acusado. (PDF - Aula 03, pág. 3).",
+    "fundamentacao_incorretas": {
+      "B": "Na falta de perito oficial, o exame será realizado por 2 (duas) pessoas idôneas, portadoras de diploma de curso superior, preferencialmente na área específica (art. 159, §1º, do CPP) (PDF - Aula 03, pág. 5).",
+      "C": "O art. 182 do CPP dispõe que o juiz não ficará adstrito ao laudo, podendo aceitá-lo ou rejeitá-lo, no todo ou em parte (PDF - Aula 03, pág. 6).",
+      "D": "O art. 168, §3º, do CPP dispõe que a falta de exame complementar poderá ser suprida pela prova testemunhal (PDF - Aula 03, pág. 17).",
+      "E": "O laudo pericial será elaborado no prazo máximo de 10 dias, podendo este prazo ser prorrogado, em casos excepcionais, a requerimento dos peritos (art. 160, parágrafo único, do CPP) (PDF - Aula 03, pág. 16)."
+    }
+  },
+  {
+    "numero": 900,
+    "enunciado": "Sobre a cadeia de custódia da prova, assinale a alternativa correta.",
+    "alternativas": {
+      "A": "A cadeia de custódia tem início apenas com a coleta do vestígio no local do crime.",
+      "B": "O agente público que reconhecer um elemento como de potencial interesse para a produção da prova pericial não tem responsabilidade sobre sua preservação.",
+      "C": "A coleta dos vestígios deverá ser realizada preferencialmente por perito oficial, que dará o encaminhamento necessário para a central de custódia.",
+      "D": "A cadeia de custódia possui apenas 5 etapas, sendo a primeira o reconhecimento e a última o processamento.",
+      "E": "O descarte do vestígio não é considerado uma etapa da cadeia de custódia, podendo ser realizado de forma imediata."
+    },
+    "gabarito": "C",
+    "fundamentacao_correta": "O art. 158-C do CPP estabelece que a coleta dos vestígios deverá ser realizada preferencialmente por perito oficial, que dará o encaminhamento necessário para a central de custódia, mesmo quando for necessária a realização de exames complementares. (PDF - Aula 03, pág. 11).",
+    "fundamentacao_incorretas": {
+      "A": "O art. 158-A, §1º, do CPP estabelece que o início da cadeia de custódia dá-se com a preservação do local de crime ou com procedimentos policiais ou periciais nos quais seja detectada a existência de vestígio (PDF - Aula 03, pág. 9).",
+      "B": "O art. 158-A, §2º, do CPP estabelece que o agente público que reconhecer um elemento como de potencial interesse para a produção da prova pericial fica responsável por sua preservação (PDF - Aula 03, pág. 9).",
+      "D": "O art. 158-B do CPP elenca 10 etapas da cadeia de custódia: reconhecimento, isolamento, fixação, coleta, acondicionamento, transporte, recebimento, processamento, armazenamento e descarte (PDF - Aula 03, pág. 10).",
+      "E": "O descarte é a 10ª e última etapa da cadeia de custódia, prevista no art. 158-B, X, do CPP, e deve respeitar a legislação vigente e, quando pertinente, mediante autorização judicial (PDF - Aula 03, pág. 11)."
+    }
+  },
+  {
+    "numero": 901,
+    "enunciado": "Sobre o interrogatório do réu, assinale a alternativa correta.",
+    "alternativas": {
+      "A": "O interrogatório é, em regra, o primeiro ato da instrução processual, conforme o art. 400 do CPP.",
+      "B": "A presença do advogado é facultativa no interrogatório judicial, podendo o juiz realizar o ato sem a presença de defensor.",
+      "C": "O silêncio do acusado não importará em confissão, não podendo ser interpretado em prejuízo da defesa.",
+      "D": "O interrogatório por videoconferência é a regra para os réus presos, conforme a Lei 11.900/09.",
+      "E": "O juiz não poderá determinar novo interrogatório no curso do processo, em razão da preclusão."
+    },
+    "gabarito": "C",
+    "fundamentacao_correta": "O art. 186, parágrafo único, do CPP estabelece que o silêncio do acusado não importará em confissão, não podendo ser interpretado em prejuízo da defesa. Tal garantia decorre do princípio da vedação à autoincriminação (nemo tenetur se detegere). (PDF - Aula 03, pág. 26).",
+    "fundamentacao_incorretas": {
+      "A": "Com a reforma de 2008, o interrogatório passou a ser o último ato da instrução processual, nos termos do art. 400 do CPP (PDF - Aula 03, pág. 22).",
+      "B": "A presença do advogado no interrogatório judicial é indispensável, nos termos do art. 185, §5º, do CPP. A ausência de defesa técnica gera nulidade absoluta (PDF - Aula 03, pág. 25).",
+      "D": "O interrogatório por videoconferência é medida excepcional, admitida apenas nas hipóteses do art. 185, §2º, do CPP (prevenir risco à segurança pública, viabilizar a participação do réu, impedir influência em testemunhas, etc.) (PDF - Aula 03, pág. 28).",
+      "E": "O art. 196 do CPP estabelece que a todo tempo o juiz poderá proceder a novo interrogatório de ofício ou a pedido fundamentado de qualquer das partes (PDF - Aula 03, pág. 27)."
+    }
+  },
+  {
+    "numero": 902,
+    "enunciado": "Sobre a confissão no processo penal, assinale a alternativa correta.",
+    "alternativas": {
+      "A": "A confissão tem valor absoluto, vinculando o juiz à condenação do réu.",
+      "B": "A confissão é indivisível, não podendo o juiz aceitá-la apenas em parte.",
+      "C": "A confissão é retratável, mas a retratação não desconstitui automaticamente o valor probatório da confissão anterior.",
+      "D": "A confissão feita em sede policial, sem a presença de advogado, é nula de pleno direito.",
+      "E": "A confissão não admite a forma qualificada, na qual o réu reconhece o fato, mas alega circunstância que exclui o crime."
+    },
+    "gabarito": "C",
+    "fundamentacao_correta": "O art. 200 do CPP estabelece que a confissão será divisível e retratável, sem prejuízo do livre convencimento do juiz, fundado no exame das provas em conjunto. A retratação é possível, mas o juiz pode valorar a confissão anterior se entender que ela é mais coerente com o conjunto probatório. (PDF - Aula 03, pág. 35).",
+    "fundamentacao_incorretas": {
+      "A": "A confissão não tem valor absoluto. O juiz deverá confrontá-la com as demais provas do processo, conforme art. 197 do CPP (PDF - Aula 03, pág. 34).",
+      "B": "A confissão é divisível, ou seja, o juiz pode considerar válida a confissão em relação a algumas partes e falsa em relação a outras (art. 200 do CPP) (PDF - Aula 03, pág. 35).",
+      "D": "O interrogatório em sede policial não exige a presença de advogado para a validade da confissão, embora o indiciado deva ser informado do seu direito de permanecer calado e de ser assistido por advogado. A ausência de defesa técnica no IP não gera nulidade absoluta da confissão (PDF - Aula 03, pág. 27).",
+      "E": "A confissão qualificada é admitida e ocorre quando o réu reconhece o fato, mas alega uma circunstância que exclui o crime ou isenta de pena (ex.: legítima defesa). Atualmente, o STJ entende que a confissão qualificada pode gerar a atenuante do art. 65, III, 'd', do CP (PDF - Aula 03, pág. 34-35)."
+    }
+  },
+  {
+    "numero": 903,
+    "enunciado": "Sobre a busca e apreensão, assinale a alternativa correta.",
+    "alternativas": {
+      "A": "A busca domiciliar poderá ser determinada de ofício pelo delegado de polícia, independentemente de autorização judicial.",
+      "B": "A busca pessoal independerá de mandado, no caso de prisão ou quando houver fundada suspeita de que a pessoa esteja na posse de arma proibida ou de objetos que constituam corpo de delito.",
+      "C": "A busca domiciliar será executada, em regra, durante a noite, salvo se o morador consentir que se realize durante o dia.",
+      "D": "O mandado de busca e apreensão não precisa indicar o motivo e os fins da diligência, bastando a indicação do local.",
+      "E": "A busca em mulher será feita, obrigatoriamente, por um homem, desde que acompanhado de testemunha."
+    },
+    "gabarito": "B",
+    "fundamentacao_correta": "O art. 244 do CPP estabelece que a busca pessoal independerá de mandado, no caso de prisão ou quando houver fundada suspeita de que a pessoa esteja na posse de arma proibida ou de objetos ou papéis que constituam corpo de delito, ou quando a medida for determinada no curso de busca domiciliar. (PDF - Aula 03, pág. 52).",
+    "fundamentacao_incorretas": {
+      "A": "A busca domiciliar exige autorização judicial, salvo nas hipóteses constitucionais de flagrante delito, desastre, para prestar socorro ou consentimento do morador (art. 5º, XI, da CF) (PDF - Aula 03, pág. 49).",
+      "C": "O art. 245 do CPP estabelece que as buscas domiciliares serão executadas de dia, salvo se o morador consentir que se realizem à noite (PDF - Aula 03, pág. 49).",
+      "D": "O art. 243, II, do CPP estabelece que o mandado de busca deverá mencionar o motivo e os fins da diligência (PDF - Aula 03, pág. 51).",
+      "E": "O art. 249 do CPP estabelece que a busca em mulher será feita por outra mulher, se não importar retardamento ou prejuízo da diligência (PDF - Aula 03, pág. 53)."
+    }
+  },
+  {
+    "numero": 904,
+    "enunciado": "Sobre a prova testemunhal, assinale a alternativa correta.",
+    "alternativas": {
+      "A": "Toda pessoa poderá ser testemunha, não havendo exceções legais.",
+      "B": "Os menores de 14 anos, os doentes mentais e os parentes do acusado são proibidos de depor como testemunhas.",
+      "C": "O depoimento será prestado oralmente, não sendo permitido à testemunha trazê-lo por escrito, embora seja admitida breve consulta a apontamentos.",
+      "D": "As testemunhas serão inquiridas umas na presença das outras, para que possam confirmar ou contraditar os depoimentos.",
+      "E": "A contradita é o ato pelo qual a testemunha se recusa a depor por ter conhecimento de fatos que possam incriminá-la."
+    },
+    "gabarito": "C",
+    "fundamentacao_correta": "O art. 204 do CPP estabelece que o depoimento será prestado oralmente, não sendo permitido à testemunha trazê-lo por escrito. Contudo, o parágrafo único do mesmo artigo ressalva a possibilidade de breve consulta a apontamentos. (PDF - Aula 03, pág. 62).",
+    "fundamentacao_incorretas": {
+      "A": "O art. 202 do CPP estabelece que toda pessoa poderá ser testemunha, mas o art. 206 e o art. 207 trazem exceções (parentes que podem se recusar e pessoas com dever de sigilo). Além disso, há os que não prestam compromisso (art. 208) (PDF - Aula 03, pág. 60-61).",
+      "B": "Os menores de 14 anos, doentes mentais e parentes NÃO são proibidos de depor, mas apenas não prestam compromisso (art. 208). A proibição de depor atinge apenas as pessoas que têm dever de sigilo em razão de função, ministério, ofício ou profissão (art. 207) (PDF - Aula 03, pág. 61-62).",
+      "D": "O art. 210 do CPP estabelece que as testemunhas serão inquiridas cada uma de per si, de modo que umas não saibam nem ouçam os depoimentos das outras (princípio da individualidade) (PDF - Aula 03, pág. 63).",
+      "E": "A contradita é a impugnação à testemunha, arguida pela parte antes do depoimento, alegando-se circunstâncias ou defeitos que a tornem suspeita de parcialidade ou indigna de fé (art. 214 do CPP). A recusa a depor com base na autoincriminação é outro instituto (PDF - Aula 03, pág. 60)."
+    }
+  },
+  {
+    "numero": 905,
+    "enunciado": "A respeito da prisão em flagrante, assinale a alternativa correta.",
+    "alternativas": {
+      "A": "O flagrante preparado é válido, pois a polícia apenas agiu para coibir a prática do crime.",
+      "B": "A falta de testemunhas da infração impede a lavratura do auto de prisão em flagrante.",
+      "C": "Qualquer do povo poderá prender quem quer que seja encontrado em flagrante delito, sendo esta uma faculdade.",
+      "D": "A prisão em flagrante é a única modalidade de prisão cautelar que dispensa a comunicação imediata ao juiz.",
+      "E": "O auto de prisão em flagrante deve ser encaminhado ao juiz no prazo máximo de 48 horas."
+    },
+    "gabarito": "C",
+    "fundamentacao_correta": "O art. 301 do CPP estabelece que qualquer do povo poderá (flagrante facultativo) prender quem quer que seja encontrado em flagrante delito, enquanto as autoridades policiais e seus agentes deverão (flagrante obrigatório) fazê-lo. (PDF - Aula 04, pág. 10).",
+    "fundamentacao_incorretas": {
+      "A": "O flagrante preparado (ou provocado) é ilegal, pois a preparação do flagrante pela polícia torna impossível a consumação do delito, conforme Súmula 145 do STF (PDF - Aula 04, pág. 15).",
+      "B": "O art. 304, §2º, do CPP estabelece que a falta de testemunhas da infração não impedirá o auto de prisão em flagrante; nesse caso, com o condutor, deverão assiná-lo pelo menos duas pessoas que hajam testemunhado a apresentação do preso à autoridade (PDF - Aula 04, pág. 18).",
+      "D": "Todas as prisões cautelares devem ser comunicadas ao juiz competente. No caso do flagrante, a comunicação é imediata (art. 306 do CPP) (PDF - Aula 04, pág. 18).",
+      "E": "O auto de prisão em flagrante deve ser encaminhado ao juiz competente em até 24 horas após a realização da prisão (art. 306, §1º, do CPP) (PDF - Aula 04, pág. 19)."
+    }
+  },
+  {
+    "numero": 906,
+    "enunciado": "Sobre a prisão preventiva, assinale a alternativa correta.",
+    "alternativas": {
+      "A": "A prisão preventiva poderá ser decretada de ofício pelo juiz no curso do processo penal.",
+      "B": "São requisitos da prisão preventiva a prova da materialidade, os indícios suficientes de autoria e o perigo gerado pelo estado de liberdade do imputado.",
+      "C": "A prisão preventiva é cabível em crimes culposos, desde que a pena máxima seja superior a 4 anos.",
+      "D": "A prisão preventiva poderá ser decretada com a finalidade de antecipação do cumprimento da pena.",
+      "E": "A necessidade da prisão preventiva deve ser reavaliada a cada 180 dias, mediante decisão fundamentada."
+    },
+    "gabarito": "B",
+    "fundamentacao_correta": "O art. 312 do CPP estabelece que a prisão preventiva poderá ser decretada quando houver prova da existência do crime (materialidade), indício suficiente de autoria e de perigo gerado pelo estado de liberdade do imputado (periculum libertatis). (PDF - Aula 04, pág. 36).",
+    "fundamentacao_incorretas": {
+      "A": "Com a Lei 13.964/19, o art. 311 do CPP passou a vedar a decretação da prisão preventiva de ofício, exigindo requerimento do MP, do querelante, do assistente ou representação da autoridade policial (PDF - Aula 04, pág. 34).",
+      "C": "A prisão preventiva é admitida, em regra, nos crimes dolosos punidos com pena privativa de liberdade máxima superior a 4 anos (art. 313, I, do CPP). Nos crimes culposos, a preventiva só é cabível na hipótese de dúvida sobre a identidade civil (art. 313, §1º) (PDF - Aula 04, pág. 38).",
+      "D": "O art. 313, §2º, do CPP veda expressamente a decretação da prisão preventiva com a finalidade de antecipação de cumprimento de pena (PDF - Aula 04, pág. 36).",
+      "E": "O art. 316, parágrafo único, do CPP estabelece que a reavaliação da necessidade da prisão preventiva deve ser realizada a cada 90 dias, e não 180 (PDF - Aula 04, pág. 42)."
+    }
+  },
+  {
+    "numero": 907,
+    "enunciado": "Sobre a prisão temporária, assinale a alternativa correta.",
+    "alternativas": {
+      "A": "A prisão temporária poderá ser decretada de ofício pelo juiz, quando imprescindível para as investigações.",
+      "B": "O prazo da prisão temporária é de 10 dias, prorrogável por mais 10 dias, em caso de extrema e comprovada necessidade.",
+      "C": "A prisão temporária poderá ser decretada durante a fase de investigação policial ou no curso do processo penal.",
+      "D": "Nos crimes hediondos, a prisão temporária terá o prazo de 30 dias, prorrogável por igual período em caso de extrema e comprovada necessidade.",
+      "E": "A prisão temporária poderá ser decretada com base apenas na ausência de residência fixa do indiciado."
+    },
+    "gabarito": "D",
+    "fundamentacao_correta": "O art. 2º, §4º, da Lei 8.072/90 estabelece que, nos crimes hediondos, a prisão temporária terá o prazo de 30 dias, prorrogável por igual período em caso de extrema e comprovada necessidade. (PDF - Aula 04, pág. 54).",
+    "fundamentacao_incorretas": {
+      "A": "O art. 2º da Lei 7.960/89 estabelece que a prisão temporária será decretada pelo juiz, em face da representação da autoridade policial ou de requerimento do Ministério Público. Não se admite a decretação de ofício (PDF - Aula 04, pág. 54).",
+      "B": "O prazo da prisão temporária é de 5 dias, prorrogável por mais 5 dias, em caso de extrema e comprovada necessidade (art. 2º da Lei 7.960/89) (PDF - Aula 04, pág. 54).",
+      "C": "A prisão temporária é cabível apenas durante a fase de investigação policial, não podendo ser decretada ou mantida após o recebimento da denúncia ou queixa (PDF - Aula 04, pág. 51).",
+      "E": "O STF, nas ADIs 3360 e 4109, entendeu que a prisão temporária não pode ser decretada com base apenas na ausência de residência fixa, pois isso viola o princípio da igualdade (PDF - Aula 04, pág. 53)."
+    }
+  },
+  {
+    "numero": 908,
+    "enunciado": "Sobre a fiança, assinale a alternativa correta.",
+    "alternativas": {
+      "A": "A autoridade policial poderá conceder fiança nos crimes cuja pena máxima não seja superior a 4 anos.",
+      "B": "A fiança será concedida nos crimes de racismo, desde que o réu seja primário.",
+      "C": "O valor da fiança não pode ser reduzido nem aumentado pelo juiz, sob pena de ofensa ao princípio da legalidade.",
+      "D": "O quebramento injustificado da fiança importa na perda total do seu valor.",
+      "E": "A fiança poderá ser prestada até o trânsito em julgado da sentença condenatória."
+    },
+    "gabarito": "A",
+    "fundamentacao_correta": "O art. 322 do CPP dispõe que a autoridade policial somente poderá conceder fiança nos casos de infração cuja pena privativa de liberdade máxima não seja superior a 4 anos. (PDF - Aula 05, pág. 3).",
+    "fundamentacao_incorretas": {
+      "B": "O art. 323, I, do CPP veda expressamente a concessão de fiança nos crimes de racismo, independentemente da primariedade do agente (PDF - Aula 05, pág. 3).",
+      "C": "O art. 325, §1º, do CPP permite que o juiz reduza a fiança até o máximo de 2/3 ou a aumente em até 1.000 vezes, conforme a situação econômica do preso (PDF - Aula 05, pág. 6).",
+      "D": "O art. 343 do CPP estabelece que o quebramento injustificado da fiança importa na perda de metade do seu valor, e não da totalidade. A perda total ocorre na hipótese do art. 344 (condenado não se apresenta) (PDF - Aula 05, pág. 7).",
+      "E": "O art. 334 do CPP estabelece que a fiança poderá ser prestada enquanto não transitar em julgado a sentença condenatória. A alternativa 'A' e a 'E' estão corretas em suas premissas, mas a 'E' é uma cópia da lei e a 'A' é mais abrangente. Contudo, a 'A' é a mais clássica (PDF - Aula 05, pág. 3)."
+    }
+  },
+  {
+    "numero": 909,
+    "enunciado": "Sobre a liberdade provisória, assinale a alternativa correta.",
+    "alternativas": {
+      "A": "A liberdade provisória é vedada nos crimes inafiançáveis, pois a proibição da fiança impede qualquer outra forma de liberdade.",
+      "B": "A liberdade provisória sem fiança poderá ser concedida mesmo nos crimes inafiançáveis, se ausentes os requisitos da prisão preventiva.",
+      "C": "A liberdade provisória só pode ser concedida pelo juiz, não podendo a autoridade policial concedê-la em nenhuma hipótese.",
+      "D": "A liberdade provisória impede a aplicação de medidas cautelares diversas da prisão.",
+      "E": "A liberdade provisória com fiança é a única forma de liberdade provisória admitida no ordenamento jurídico brasileiro."
+    },
+    "gabarito": "B",
+    "fundamentacao_correta": "O STF entende que a inafiançabilidade de um crime não impede a concessão de liberdade provisória sem fiança. A fiança e a liberdade provisória são institutos diversos, de forma que a proibição daquela não obsta a concessão desta, desde que ausentes os requisitos da prisão preventiva. (PDF - Aula 05, pág. 5).",
+    "fundamentacao_incorretas": {
+      "A": "A inafiançabilidade não impede a liberdade provisória sem fiança, conforme entendimento pacífico do STF (PDF - Aula 05, pág. 5).",
+      "C": "A autoridade policial pode conceder fiança nos crimes com pena máxima até 4 anos, o que é uma forma de liberdade provisória com fiança (art. 322 do CPP). A liberdade provisória sem fiança é privativa do juiz (PDF - Aula 05, pág. 3).",
+      "D": "O art. 321 do CPP permite que o juiz, ao conceder a liberdade provisória, imponha medidas cautelares previstas no art. 319 do CPP (PDF - Aula 05, pág. 3).",
+      "E": "O ordenamento jurídico brasileiro admite a liberdade provisória com fiança e a liberdade provisória sem fiança (PDF - Aula 05, pág. 3)."
+    }
+  },
+  {
+    "numero": 910,
+    "enunciado": "Sobre as medidas cautelares diversas da prisão, assinale a alternativa correta.",
+    "alternativas": {
+      "A": "A prisão domiciliar é uma medida cautelar diversa da prisão, prevista no art. 319 do CPP.",
+      "B": "O comparecimento periódico em juízo é medida cautelar que pode ser aplicada isolada ou cumulativamente com outras medidas.",
+      "C": "A monitoração eletrônica é medida cautelar que só pode ser aplicada em crimes hediondos.",
+      "D": "A proibição de ausentar-se da comarca pode ser aplicada apenas se o réu tiver residência fixa.",
+      "E": "A fiança não pode ser cumulada com outras medidas cautelares."
+    },
+    "gabarito": "B",
+    "fundamentacao_correta": "O art. 282, §1º, do CPP estabelece que as medidas cautelares poderão ser aplicadas isolada ou cumulativamente. O comparecimento periódico em juízo (art. 319, I) é uma dessas medidas e pode ser cumulado com outras para garantir a eficácia da cautelar. (PDF - Aula 05, pág. 15).",
+    "fundamentacao_incorretas": {
+      "A": "A prisão domiciliar não está no rol do art. 319 do CPP. Trata-se de forma de cumprimento da prisão preventiva, prevista no art. 318 do CPP (PDF - Aula 05, pág. 19).",
+      "C": "A monitoração eletrônica é medida cautelar prevista no art. 319, IX, do CPP e pode ser aplicada em qualquer crime, desde que adequada e necessária ao caso concreto (PDF - Aula 05, pág. 15).",
+      "D": "A proibição de ausentar-se da comarca (art. 319, IV) pode ser aplicada quando a permanência for conveniente ou necessária para a investigação ou instrução, independentemente de o réu ter residência fixa (PDF - Aula 05, pág. 15).",
+      "E": "O art. 319, §4º, do CPP estabelece que a fiança poderá ser cumulada com outras medidas cautelares (PDF - Aula 05, pág. 17)."
+    }
+  },
+  {
+    "numero": 911,
+    "enunciado": "Sobre a competência dos Juizados Especiais Criminais, assinale a alternativa correta.",
+    "alternativas": {
+      "A": "Compete aos Juizados Especiais Criminais processar e julgar todas as contravenções penais e os crimes cuja pena máxima não seja superior a 4 anos.",
+      "B": "Consideram-se infrações de menor potencial ofensivo as contravenções penais e os crimes a que a lei comine pena máxima não superior a 2 anos, cumulada ou não com multa.",
+      "C": "Os crimes praticados com violência doméstica e familiar contra a mulher, desde que a pena máxima não exceda 2 anos, são da competência dos Juizados Especiais Criminais.",
+      "D": "A competência dos Juizados Especiais Criminais é determinada pelo domicílio do réu.",
+      "E": "Os crimes militares, ainda que a pena máxima não exceda 2 anos, podem ser processados nos Juizados Especiais Criminais."
+    },
+    "gabarito": "B",
+    "fundamentacao_correta": "O art. 61 da Lei 9.099/95 define infração de menor potencial ofensivo como as contravenções penais e os crimes cuja pena máxima não seja superior a 2 anos, cumulada ou não com multa. (PDF - Aula 06, pág. 3).",
+    "fundamentacao_incorretas": {
+      "A": "O limite é de 2 anos, não de 4 anos, conforme art. 61 da Lei 9.099/95 (PDF - Aula 06, pág. 3).",
+      "C": "A violência doméstica e familiar contra a mulher afasta a competência dos Juizados Especiais Criminais, conforme entendimento do STF e STJ (PDF - Aula 06, pág. 6).",
+      "D": "A competência é determinada pelo lugar da infração penal, conforme art. 63 da Lei 9.099/95 (PDF - Aula 06, pág. 20).",
+      "E": "Os crimes militares não se sujeitam à Lei 9.099/95, conforme art. 90-A (PDF - Aula 06, pág. 6)."
+    }
+  },
+  {
+    "numero": 912,
+    "enunciado": "Nos Juizados Especiais Criminais, a citação do acusado:",
+    "alternativas": {
+      "A": "Pode ser feita por edital, caso o acusado não seja encontrado.",
+      "B": "Será sempre pessoal, não se admitindo a citação por edital ou por hora certa.",
+      "C": "Pode ser feita por hora certa, conforme analogia ao CPP.",
+      "D": "Será feita por carta precatória, se o acusado residir em outra comarca.",
+      "E": "Pode ser dispensada se o acusado comparecer espontaneamente."
+    },
+    "gabarito": "B",
+    "fundamentacao_correta": "O art. 66 da Lei 9.099/95 estabelece que a citação será pessoal e far-se-á no próprio Juizado, sempre que possível, ou por mandado. Não se admite citação por edital. Caso o acusado não seja encontrado, os autos são remetidos ao Juízo comum (PDF - Aula 06, pág. 6).",
+    "fundamentacao_incorretas": {
+      "A": "A citação por edital não é admitida nos Juizados, conforme art. 66, parágrafo único, da Lei 9.099/95.",
+      "C": "A citação por hora certa também não é admitida, conforme entendimento doutrinário (PDF - Aula 06, pág. 6).",
+      "D": "A citação será pessoal, no próprio Juizado ou por mandado, não se admitindo carta precatória para citação.",
+      "E": "A citação é ato formal indispensável, não podendo ser dispensada, salvo se o acusado já estiver presente e for cientificado."
+    }
+  },
+  {
+    "numero": 913,
+    "enunciado": "Sobre a composição civil dos danos nos Juizados Especiais Criminais, é correto afirmar que:",
+    "alternativas": {
+      "A": "Uma vez homologada, terá eficácia de título executivo a ser executado no próprio Juizado Criminal.",
+      "B": "Tratando-se de ação penal pública condicionada ou privada, o acordo homologado acarreta renúncia ao direito de queixa ou representação.",
+      "C": "A composição civil dos danos é causa de extinção da punibilidade em qualquer crime de ação penal pública incondicionada.",
+      "D": "A sentença que homologa a composição civil é recorrível, pois pode gerar prejuízo ao réu.",
+      "E": "A composição civil só é possível nos crimes de ação penal privada."
+    },
+    "gabarito": "B",
+    "fundamentacao_correta": "O art. 74, parágrafo único, da Lei 9.099/95 dispõe que, tratando-se de ação penal de iniciativa privada ou de ação penal pública condicionada à representação, o acordo homologado acarreta a renúncia ao direito de queixa ou representação (PDF - Aula 06, pág. 9).",
+    "fundamentacao_incorretas": {
+      "A": "A composição civil homologada terá eficácia de título a ser executado no juízo cível competente, conforme art. 74 da Lei 9.099/95 (PDF - Aula 06, pág. 9).",
+      "C": "A composição civil não extingue a punibilidade nos crimes de ação penal pública incondicionada (PDF - Aula 06, pág. 9).",
+      "D": "A sentença que homologa a composição civil é irrecorrível, conforme art. 74 da Lei 9.099/95 (PDF - Aula 06, pág. 9).",
+      "E": "A composição civil é possível em qualquer infração de menor potencial ofensivo, inclusive nas de ação penal pública."
+    }
+  },
+  {
+    "numero": 914,
+    "enunciado": "A transação penal, nos termos da Lei 9.099/95:",
+    "alternativas": {
+      "A": "Pode ser proposta mesmo que o autor da infração tenha sido condenado, por sentença definitiva, à pena privativa de liberdade por outro crime.",
+      "B": "Uma vez aceita e homologada, gera reincidência.",
+      "C": "Não pode ser proposta se o agente foi beneficiado, no prazo de 5 anos, por transação penal anterior.",
+      "D": "É direito subjetivo do réu, não podendo o Ministério Público recusar-se a propô-la.",
+      "E": "Sua aceitação implica confissão irrevogável do crime."
+    },
+    "gabarito": "C",
+    "fundamentacao_correta": "O art. 76, §2º, II, da Lei 9.099/95 veda a proposta de transação penal se o agente tiver sido beneficiado anteriormente, no prazo de cinco anos, pela aplicação de pena restritiva ou multa (PDF - Aula 06, pág. 10).",
+    "fundamentacao_incorretas": {
+      "A": "A condenação anterior por pena privativa de liberdade impede a transação penal, conforme art. 76, §2º, I (PDF - Aula 06, pág. 10).",
+      "B": "A transação penal não importa em reincidência, conforme art. 76, §4º (PDF - Aula 06, pág. 10).",
+      "D": "A transação penal não é direito subjetivo do réu, sendo faculdade do MP, que deve fundamentar a recusa (PDF - Aula 06, pág. 11).",
+      "E": "A aceitação da transação não implica confissão, sendo apenas um acordo que evita a denúncia (PDF - Aula 06, pág. 10)."
+    }
+  },
+  {
+    "numero": 915,
+    "enunciado": "Sobre a suspensão condicional do processo (sursis processual), assinale a alternativa correta.",
+    "alternativas": {
+      "A": "É cabível nos crimes em que a pena mínima cominada for igual ou inferior a 2 anos.",
+      "B": "O prazo de suspensão é de 2 a 4 anos, podendo o juiz especificar outras condições, desde que adequadas ao fato e à situação pessoal do acusado.",
+      "C": "A suspensão será obrigatoriamente revogada se o acusado vier a ser processado por contravenção penal no curso do prazo.",
+      "D": "Durante o prazo de suspensão, o prazo prescricional continua correndo normalmente.",
+      "E": "A suspensão condicional do processo é direito público subjetivo do réu, não podendo o MP recusar-se a propô-la."
+    },
+    "gabarito": "B",
+    "fundamentacao_correta": "O art. 89 da Lei 9.099/95 estabelece que o MP pode propor a suspensão do processo por 2 a 4 anos, e o §2º permite ao juiz especificar outras condições adequadas ao fato e à situação pessoal do acusado (PDF - Aula 06, pág. 15-16).",
+    "fundamentacao_incorretas": {
+      "A": "O limite é pena mínima igual ou inferior a 1 ano, não 2 anos (PDF - Aula 06, pág. 15).",
+      "C": "A revogação por contravenção é facultativa, não obrigatória, conforme art. 89, §4º (PDF - Aula 06, pág. 18).",
+      "D": "Durante a suspensão, não corre a prescrição, conforme art. 89, §6º (PDF - Aula 06, pág. 18).",
+      "E": "Não é direito subjetivo do réu, mas poder-dever do MP, que deve fundamentar a recusa (PDF - Aula 06, pág. 17)."
+    }
+  },
+  {
+    "numero": 916,
+    "enunciado": "Sobre o Inquérito Policial, assinale a alternativa correta.",
+    "alternativas": {
+      "A": "A incomunicabilidade do indiciado poderá ser decretada pelo delegado de polícia, pelo prazo de 3 dias, quando o interesse da sociedade exigir.",
+      "B": "O indiciamento é ato privativo do delegado de polícia, que deve fundamentá-lo com base em análise técnico-jurídica do fato.",
+      "C": "O inquérito policial é um procedimento obrigatório, não podendo ser dispensado pelo Ministério Público em nenhuma hipótese.",
+      "D": "O advogado do indiciado tem direito de acesso a todas as diligências em andamento, inclusive as que estão sob sigilo.",
+      "E": "A autoridade policial poderá arquivar o inquérito policial quando verificar a inexistência de autoria."
+    },
+    "gabarito": "B",
+    "fundamentacao_correta": "O art. 2º, §6º, da Lei 12.830/13 dispõe que o indiciamento é privativo do delegado de polícia e dar-se-á por ato fundamentado, mediante análise técnico-jurídica do fato, que deverá indicar a autoria, materialidade e suas circunstâncias. (PDF - Aula 01, pág. 29).",
+    "fundamentacao_incorretas": {
+      "A": "A incomunicabilidade do indiciado não foi recepcionada pela CF/88, pois esta garante ao preso o contato com a família e advogado, e veda a incomunicabilidade até no estado de defesa (PDF - Aula 01, pág. 27-28).",
+      "C": "O inquérito policial é dispensável. O MP pode oferecer denúncia se já possuir os elementos necessários (art. 39, §5º, do CPP) (PDF - Aula 01, pág. 6).",
+      "D": "A Súmula Vinculante 14 garante o acesso aos elementos já documentados, mas ressalva as diligências em andamento cuja ciência possa prejudicar a investigação (PDF - Aula 01, pág. 7).",
+      "E": "A autoridade policial não pode arquivar o IP (art. 17 do CPP). O arquivamento é ato do MP (PDF - Aula 01, pág. 6)."
+    }
+  },
+  {
+    "numero": 917,
+    "enunciado": "Sobre a ação penal, assinale a alternativa correta.",
+    "alternativas": {
+      "A": "A ação penal pública incondicionada depende de representação do ofendido como condição de procedibilidade.",
+      "B": "A ação penal privada é regida pelo princípio da obrigatoriedade, não podendo o ofendido desistir da ação após o seu ajuizamento.",
+      "C": "A ação penal privada subsidiária da pública é cabível quando o Ministério Público não oferece denúncia no prazo legal.",
+      "D": "A ação penal pública condicionada à representação permite a retratação da representação após o oferecimento da denúncia.",
+      "E": "A ação penal privada personalíssima admite sucessão processual em caso de morte do ofendido."
+    },
+    "gabarito": "C",
+    "fundamentacao_correta": "O art. 29 do CPP admite a ação privada nos crimes de ação pública, se esta não for intentada no prazo legal, o que configura a ação penal privada subsidiária da pública. (PDF - Aula 02, pág. 43).",
+    "fundamentacao_incorretas": {
+      "A": "A ação penal pública incondicionada é promovida pelo MP independentemente de manifestação do ofendido. A representação é exigida na ação penal pública condicionada (PDF - Aula 02, pág. 25).",
+      "B": "A ação penal privada é regida pelo princípio da oportunidade e da disponibilidade, podendo o ofendido desistir da ação (PDF - Aula 02, pág. 36).",
+      "D": "A representação é irretratável após o oferecimento da denúncia (art. 25 do CPP) (PDF - Aula 02, pág. 32).",
+      "E": "A ação penal privada personalíssima NÃO admite sucessão processual em caso de morte do ofendido (PDF - Aula 02, pág. 41)."
+    }
+  },
+  {
+    "numero": 918,
+    "enunciado": "Sobre as provas no processo penal, assinale a alternativa correta.",
+    "alternativas": {
+      "A": "A prova ilícita é sempre inadmissível, não havendo qualquer exceção no ordenamento jurídico brasileiro.",
+      "B": "O juiz pode fundamentar sua decisão exclusivamente nos elementos informativos colhidos no inquérito policial.",
+      "C": "A prova emprestada exige que a prova tenha sido produzida sob o contraditório judicial e com a participação das mesmas partes.",
+      "D": "A confissão do réu é a rainha das provas, tendo valor absoluto sobre as demais.",
+      "E": "O reconhecimento fotográfico de pessoas é vedado no processo penal brasileiro."
+    },
+    "gabarito": "C",
+    "fundamentacao_correta": "A prova emprestada, para ser utilizada no processo penal, exige que tenha sido produzida sob o contraditório judicial e com a participação das mesmas partes, conforme entendimento doutrinário e jurisprudencial. (PDF - Aula 02, pág. 92).",
+    "fundamentacao_incorretas": {
+      "A": "A doutrina admite, excepcionalmente, a utilização de provas ilícitas quando forem a única forma de provar a inocência do réu (PDF - Aula 00, pág. 16).",
+      "B": "O art. 155 do CPP veda que o juiz fundamente sua decisão exclusivamente nos elementos informativos colhidos na investigação, ressalvadas as provas cautelares, não repetíveis e antecipadas (PDF - Aula 03, pág. 38).",
+      "D": "A confissão não tem valor absoluto. O juiz deve confrontá-la com as demais provas (art. 197 do CPP) (PDF - Aula 03, pág. 34).",
+      "E": "O reconhecimento fotográfico é admitido pela doutrina e jurisprudência, embora deva ser cercado de cautelas (PDF - Aula 03, pág. 37)."
+    }
+  },
+  {
+    "numero": 919,
+    "enunciado": "Sobre a prisão em flagrante, assinale a alternativa correta.",
+    "alternativas": {
+      "A": "O flagrante preparado é válido, desde que haja autorização judicial.",
+      "B": "A falta de testemunhas impede a lavratura do auto de prisão em flagrante.",
+      "C": "O auto de prisão em flagrante deve ser encaminhado ao juiz no prazo máximo de 24 horas.",
+      "D": "A prisão em flagrante pode ser efetuada por qualquer do povo, que tem o dever de fazê-lo.",
+      "E": "O preso em flagrante deve ser apresentado ao juiz no prazo máximo de 48 horas."
+    },
+    "gabarito": "C",
+    "fundamentacao_correta": "O art. 306, §1º, do CPP estabelece que, em até 24 horas após a realização da prisão, será encaminhado ao juiz competente o auto de prisão em flagrante. (PDF - Aula 04, pág. 19).",
+    "fundamentacao_incorretas": {
+      "A": "O flagrante preparado é ilegal, conforme Súmula 145 do STF (PDF - Aula 04, pág. 15).",
+      "B": "A falta de testemunhas não impede o auto; duas pessoas que presenciaram a apresentação podem assinar (art. 304, §2º) (PDF - Aula 04, pág. 18).",
+      "D": "Qualquer do povo poderá prender em flagrante (faculdade), não tendo o dever de fazê-lo. O dever é das autoridades policiais e seus agentes (art. 301 do CPP) (PDF - Aula 04, pág. 10).",
+      "E": "A apresentação ao juiz deve ocorrer no prazo de 24 horas, para a audiência de custódia (art. 310 do CPP) (PDF - Aula 04, pág. 21)."
+    }
+  },
+  {
+    "numero": 920,
+    "enunciado": "Sobre a prisão preventiva, assinale a alternativa correta.",
+    "alternativas": {
+      "A": "A prisão preventiva poderá ser decretada de ofício pelo juiz.",
+      "B": "A prisão preventiva será admitida nos crimes dolosos punidos com pena privativa de liberdade máxima superior a 4 anos.",
+      "C": "A prisão preventiva não pode ser decretada em crimes culposos.",
+      "D": "A prisão preventiva poderá ser decretada com a finalidade de antecipação da pena.",
+      "E": "A prisão preventiva não exige fundamentação, bastando a indicação do dispositivo legal."
+    },
+    "gabarito": "B",
+    "fundamentacao_correta": "O art. 313, I, do CPP admite a prisão preventiva nos crimes dolosos punidos com pena privativa de liberdade máxima superior a 4 anos. (PDF - Aula 04, pág. 38).",
+    "fundamentacao_incorretas": {
+      "A": "A decretação de ofício foi vedada pela Lei 13.964/19 (art. 311 do CPP) (PDF - Aula 04, pág. 34).",
+      "C": "A prisão preventiva é cabível, excepcionalmente, em crimes culposos, na hipótese de dúvida sobre a identidade civil (art. 313, §1º, do CPP) (PDF - Aula 04, pág. 38).",
+      "D": "O art. 313, §2º, do CPP veda a decretação da preventiva com finalidade de antecipação de pena (PDF - Aula 04, pág. 36).",
+      "E": "O art. 315 do CPP exige que a decisão que decretar, substituir ou denegar a prisão preventiva seja sempre motivada e fundamentada (PDF - Aula 04, pág. 41)."
+    }
+  },
+  {
+    "numero": 921,
+    "enunciado": "Sobre a fiança, assinale a alternativa correta.",
+    "alternativas": {
+      "A": "A fiança poderá ser concedida pela autoridade policial nos crimes cuja pena máxima não seja superior a 4 anos.",
+      "B": "A fiança será concedida nos crimes de tortura, desde que o réu seja primário.",
+      "C": "O valor da fiança não pode ser reduzido pelo juiz.",
+      "D": "O quebramento injustificado da fiança importa na perda total do seu valor.",
+      "E": "A fiança não pode ser prestada após o recebimento da denúncia."
+    },
+    "gabarito": "A",
+    "fundamentacao_correta": "O art. 322 do CPP dispõe que a autoridade policial somente poderá conceder fiança nos casos de infração cuja pena privativa de liberdade máxima não seja superior a 4 anos. (PDF - Aula 05, pág. 3).",
+    "fundamentacao_incorretas": {
+      "B": "Os crimes de tortura são inafiançáveis (art. 323, II, do CPP) (PDF - Aula 05, pág. 3).",
+      "C": "O art. 325, §1º, do CPP permite que o juiz reduza a fiança até o máximo de 2/3, conforme a situação econômica do preso (PDF - Aula 05, pág. 6).",
+      "D": "O quebramento injustificado importa na perda de metade do valor (art. 343 do CPP) (PDF - Aula 05, pág. 7).",
+      "E": "A fiança poderá ser prestada enquanto não transitar em julgado a sentença condenatória (art. 334 do CPP) (PDF - Aula 05, pág. 3)."
+    }
+  },
+  {
+    "numero": 922,
+    "enunciado": "Sobre a liberdade provisória, assinale a alternativa correta.",
+    "alternativas": {
+      "A": "A liberdade provisória sem fiança é vedada nos crimes inafiançáveis.",
+      "B": "A liberdade provisória sem fiança pode ser concedida mesmo nos crimes inafiançáveis, se ausentes os requisitos da prisão preventiva.",
+      "C": "A liberdade provisória só pode ser concedida pelo juiz.",
+      "D": "A liberdade provisória impede a aplicação de medidas cautelares diversas da prisão.",
+      "E": "A liberdade provisória com fiança é a única forma admitida."
+    },
+    "gabarito": "B",
+    "fundamentacao_correta": "O STF entende que a inafiançabilidade não impede a concessão de liberdade provisória sem fiança, pois são institutos diversos (PDF - Aula 05, pág. 5).",
+    "fundamentacao_incorretas": {
+      "A": "A inafiançabilidade não impede a liberdade provisória sem fiança (PDF - Aula 05, pág. 5).",
+      "C": "A autoridade policial pode conceder fiança nos crimes com pena máxima até 4 anos, o que é uma forma de liberdade provisória com fiança (PDF - Aula 05, pág. 3).",
+      "D": "O art. 321 do CPP permite a imposição de medidas cautelares ao conceder a liberdade provisória (PDF - Aula 05, pág. 3).",
+      "E": "O ordenamento admite a liberdade provisória com e sem fiança (PDF - Aula 05, pág. 3)."
+    }
+  },
+  {
+    "numero": 923,
+    "enunciado": "Sobre as medidas cautelares diversas da prisão, assinale a alternativa correta.",
+    "alternativas": {
+      "A": "A prisão domiciliar é uma medida cautelar diversa da prisão, prevista no art. 319 do CPP.",
+      "B": "O comparecimento periódico em juízo é medida cautelar que pode ser aplicada isolada ou cumulativamente.",
+      "C": "A monitoração eletrônica é medida cautelar que só pode ser aplicada em crimes hediondos.",
+      "D": "A proibição de ausentar-se da comarca pode ser aplicada apenas se o réu tiver residência fixa.",
+      "E": "A fiança não pode ser cumulada com outras medidas cautelares."
+    },
+    "gabarito": "B",
+    "fundamentacao_correta": "O art. 282, §1º, do CPP estabelece que as medidas cautelares poderão ser aplicadas isolada ou cumulativamente. O comparecimento periódico em juízo (art. 319, I) é uma dessas medidas e pode ser cumulado com outras. (PDF - Aula 05, pág. 15).",
+    "fundamentacao_incorretas": {
+      "A": "A prisão domiciliar não está no rol do art. 319, mas sim no art. 318 do CPP (PDF - Aula 05, pág. 19).",
+      "C": "A monitoração eletrônica (art. 319, IX) pode ser aplicada em qualquer crime, desde que adequada (PDF - Aula 05, pág. 15).",
+      "D": "A proibição de ausentar-se da comarca (art. 319, IV) pode ser aplicada quando a permanência for conveniente ou necessária, independentemente de residência fixa (PDF - Aula 05, pág. 15).",
+      "E": "O art. 319, §4º, do CPP permite a cumulação da fiança com outras medidas cautelares (PDF - Aula 05, pág. 17)."
+    }
+  },
+  {
+    "numero": 924,
+    "enunciado": "Sobre a competência dos Juizados Especiais Criminais, assinale a alternativa correta.",
+    "alternativas": {
+      "A": "Compete aos Juizados processar e julgar todas as contravenções penais e os crimes cuja pena máxima não seja superior a 4 anos.",
+      "B": "Consideram-se infrações de menor potencial ofensivo as contravenções penais e os crimes a que a lei comine pena máxima não superior a 2 anos, cumulada ou não com multa.",
+      "C": "Os crimes praticados com violência doméstica e familiar contra a mulher, desde que a pena máxima não exceda 2 anos, são da competência dos Juizados.",
+      "D": "A competência dos Juizados é determinada pelo domicílio do réu.",
+      "E": "Os crimes militares, ainda que a pena máxima não exceda 2 anos, podem ser processados nos Juizados."
+    },
+    "gabarito": "B",
+    "fundamentacao_correta": "O art. 61 da Lei 9.099/95 define infração de menor potencial ofensivo como as contravenções penais e os crimes cuja pena máxima não seja superior a 2 anos, cumulada ou não com multa. (PDF - Aula 06, pág. 3).",
+    "fundamentacao_incorretas": {
+      "A": "O limite é de 2 anos, não de 4 anos (PDF - Aula 06, pág. 3).",
+      "C": "A violência doméstica afasta a competência dos Juizados (PDF - Aula 06, pág. 6).",
+      "D": "A competência é determinada pelo lugar da infração (art. 63 da Lei 9.099/95) (PDF - Aula 06, pág. 20).",
+      "E": "Os crimes militares não se sujeitam à Lei 9.099/95 (art. 90-A) (PDF - Aula 06, pág. 6)."
+    }
+  },
+  {
+    "numero": 925,
+    "enunciado": "Nos Juizados Especiais Criminais, a citação do acusado:",
+    "alternativas": {
+      "A": "Pode ser feita por edital.",
+      "B": "Será sempre pessoal, não se admitindo a citação por edital ou por hora certa.",
+      "C": "Pode ser feita por hora certa.",
+      "D": "Será feita por carta precatória.",
+      "E": "Pode ser dispensada."
+    },
+    "gabarito": "B",
+    "fundamentacao_correta": "O art. 66 da Lei 9.099/95 estabelece que a citação será pessoal e far-se-á no próprio Juizado, sempre que possível, ou por mandado. Não se admite citação por edital. Caso o acusado não seja encontrado, os autos são remetidos ao Juízo comum (PDF - Aula 06, pág. 6).",
+    "fundamentacao_incorretas": {
+      "A": "A citação por edital não é admitida nos Juizados (PDF - Aula 06, pág. 6).",
+      "C": "A citação por hora certa também não é admitida (PDF - Aula 06, pág. 6).",
+      "D": "A citação será pessoal ou por mandado (PDF - Aula 06, pág. 6).",
+      "E": "A citação é ato formal indispensável (PDF - Aula 06, pág. 6)."
+    }
+  },
+  {
+    "numero": 926,
+    "enunciado": "Sobre a composição civil dos danos nos Juizados Especiais Criminais, é correto afirmar que:",
+    "alternativas": {
+      "A": "Uma vez homologada, terá eficácia de título executivo a ser executado no próprio Juizado Criminal.",
+      "B": "Tratando-se de ação penal pública condicionada ou privada, o acordo homologado acarreta renúncia ao direito de queixa ou representação.",
+      "C": "A composição civil dos danos é causa de extinção da punibilidade em qualquer crime de ação penal pública incondicionada.",
+      "D": "A sentença que homologa a composição civil é recorrível.",
+      "E": "A composição civil só é possível nos crimes de ação penal privada."
+    },
+    "gabarito": "B",
+    "fundamentacao_correta": "O art. 74, parágrafo único, da Lei 9.099/95 dispõe que, tratando-se de ação penal de iniciativa privada ou de ação penal pública condicionada à representação, o acordo homologado acarreta a renúncia ao direito de queixa ou representação (PDF - Aula 06, pág. 9).",
+    "fundamentacao_incorretas": {
+      "A": "A composição civil homologada terá eficácia de título a ser executado no juízo cível competente (art. 74) (PDF - Aula 06, pág. 9).",
+      "C": "A composição civil não extingue a punibilidade nos crimes de ação penal pública incondicionada (PDF - Aula 06, pág. 9).",
+      "D": "A sentença que homologa a composição civil é irrecorrível (art. 74) (PDF - Aula 06, pág. 9).",
+      "E": "A composição civil é possível em qualquer infração de menor potencial ofensivo (PDF - Aula 06, pág. 9)."
+    }
+  },
+  {
+    "numero": 927,
+    "enunciado": "A transação penal, nos termos da Lei 9.099/95:",
+    "alternativas": {
+      "A": "Pode ser proposta mesmo que o autor da infração tenha sido condenado, por sentença definitiva, à pena privativa de liberdade por outro crime.",
+      "B": "Uma vez aceita e homologada, gera reincidência.",
+      "C": "Não pode ser proposta se o agente foi beneficiado, no prazo de 5 anos, por transação penal anterior.",
+      "D": "É direito subjetivo do réu.",
+      "E": "Sua aceitação implica confissão irrevogável do crime."
+    },
+    "gabarito": "C",
+    "fundamentacao_correta": "O art. 76, §2º, II, da Lei 9.099/95 veda a proposta de transação penal se o agente tiver sido beneficiado anteriormente, no prazo de cinco anos, pela aplicação de pena restritiva ou multa (PDF - Aula 06, pág. 10).",
+    "fundamentacao_incorretas": {
+      "A": "A condenação anterior por pena privativa de liberdade impede a transação penal (art. 76, §2º, I) (PDF - Aula 06, pág. 10).",
+      "B": "A transação penal não importa em reincidência (art. 76, §4º) (PDF - Aula 06, pág. 10).",
+      "D": "A transação penal não é direito subjetivo do réu (PDF - Aula 06, pág. 11).",
+      "E": "A aceitação da transação não implica confissão (PDF - Aula 06, pág. 10)."
+    }
+  },
+  {
+    "numero": 928,
+    "enunciado": "Sobre a suspensão condicional do processo (sursis processual), assinale a alternativa correta.",
+    "alternativas": {
+      "A": "É cabível nos crimes em que a pena mínima cominada for igual ou inferior a 2 anos.",
+      "B": "O prazo de suspensão é de 2 a 4 anos, podendo o juiz especificar outras condições, desde que adequadas ao fato e à situação pessoal do acusado.",
+      "C": "A suspensão será obrigatoriamente revogada se o acusado vier a ser processado por contravenção penal no curso do prazo.",
+      "D": "Durante o prazo de suspensão, o prazo prescricional continua correndo normalmente.",
+      "E": "A suspensão condicional do processo é direito público subjetivo do réu."
+    },
+    "gabarito": "B",
+    "fundamentacao_correta": "O art. 89 da Lei 9.099/95 estabelece que o MP pode propor a suspensão do processo por 2 a 4 anos, e o §2º permite ao juiz especificar outras condições adequadas ao fato e à situação pessoal do acusado (PDF - Aula 06, pág. 15-16).",
+    "fundamentacao_incorretas": {
+      "A": "O limite é pena mínima igual ou inferior a 1 ano (PDF - Aula 06, pág. 15).",
+      "C": "A revogação por contravenção é facultativa (art. 89, §4º) (PDF - Aula 06, pág. 18).",
+      "D": "Durante a suspensão, não corre a prescrição (art. 89, §6º) (PDF - Aula 06, pág. 18).",
+      "E": "Não é direito subjetivo do réu (PDF - Aula 06, pág. 17)."
+    }
+  },
+  {
+    "numero": 929,
+    "enunciado": "Sobre o Inquérito Policial, assinale a alternativa correta.",
+    "alternativas": {
+      "A": "A incomunicabilidade do indiciado poderá ser decretada pelo delegado de polícia, pelo prazo de 3 dias.",
+      "B": "O indiciamento é ato privativo do delegado de polícia, que deve fundamentá-lo com base em análise técnico-jurídica do fato.",
+      "C": "O inquérito policial é um procedimento obrigatório, não podendo ser dispensado pelo Ministério Público.",
+      "D": "O advogado do indiciado tem direito de acesso a todas as diligências em andamento, inclusive as que estão sob sigilo.",
+      "E": "A autoridade policial poderá arquivar o inquérito policial quando verificar a inexistência de autoria."
+    },
+    "gabarito": "B",
+    "fundamentacao_correta": "O art. 2º, §6º, da Lei 12.830/13 dispõe que o indiciamento é privativo do delegado de polícia e dar-se-á por ato fundamentado, mediante análise técnico-jurídica do fato (PDF - Aula 01, pág. 29).",
+    "fundamentacao_incorretas": {
+      "A": "A incomunicabilidade não foi recepcionada pela CF/88 (PDF - Aula 01, pág. 27-28).",
+      "C": "O inquérito policial é dispensável (art. 39, §5º, do CPP) (PDF - Aula 01, pág. 6).",
+      "D": "A Súmula Vinculante 14 ressalva as diligências em andamento (PDF - Aula 01, pág. 7).",
+      "E": "A autoridade policial não pode arquivar o IP (art. 17 do CPP) (PDF - Aula 01, pág. 6)."
+    }
+  },
+  {
+    "numero": 930,
+    "enunciado": "Sobre a ação penal, assinale a alternativa correta.",
+    "alternativas": {
+      "A": "A ação penal pública incondicionada depende de representação do ofendido.",
+      "B": "A ação penal privada é regida pelo princípio da obrigatoriedade.",
+      "C": "A ação penal privada subsidiária da pública é cabível quando o Ministério Público não oferece denúncia no prazo legal.",
+      "D": "A ação penal pública condicionada à representação permite a retratação da representação após o oferecimento da denúncia.",
+      "E": "A ação penal privada personalíssima admite sucessão processual em caso de morte do ofendido."
+    },
+    "gabarito": "C",
+    "fundamentacao_correta": "O art. 29 do CPP admite a ação privada nos crimes de ação pública, se esta não for intentada no prazo legal (PDF - Aula 02, pág. 43).",
+    "fundamentacao_incorretas": {
+      "A": "A ação penal pública incondicionada é promovida pelo MP independentemente de manifestação do ofendido (PDF - Aula 02, pág. 25).",
+      "B": "A ação penal privada é regida pelo princípio da oportunidade (PDF - Aula 02, pág. 36).",
+      "D": "A representação é irretratável após o oferecimento da denúncia (art. 25 do CPP) (PDF - Aula 02, pág. 32).",
+      "E": "A ação penal privada personalíssima NÃO admite sucessão processual (PDF - Aula 02, pág. 41)."
+    }
+  },
+  {
+    "numero": 931,
+    "enunciado": "Sobre as provas no processo penal, assinale a alternativa correta.",
+    "alternativas": {
+      "A": "A prova ilícita é sempre inadmissível, não havendo qualquer exceção.",
+      "B": "O juiz pode fundamentar sua decisão exclusivamente nos elementos informativos colhidos no inquérito policial.",
+      "C": "A prova emprestada exige que a prova tenha sido produzida sob o contraditório judicial e com a participação das mesmas partes.",
+      "D": "A confissão do réu é a rainha das provas, tendo valor absoluto.",
+      "E": "O reconhecimento fotográfico de pessoas é vedado no processo penal brasileiro."
+    },
+    "gabarito": "C",
+    "fundamentacao_correta": "A prova emprestada exige que tenha sido produzida sob o contraditório judicial e com a participação das mesmas partes (PDF - Aula 02, pág. 92).",
+    "fundamentacao_incorretas": {
+      "A": "A doutrina admite a prova ilícita para absolvição do réu (PDF - Aula 00, pág. 16).",
+      "B": "O art. 155 do CPP veda a fundamentação exclusiva em elementos do inquérito (PDF - Aula 03, pág. 38).",
+      "D": "A confissão não tem valor absoluto (art. 197 do CPP) (PDF - Aula 03, pág. 34).",
+      "E": "O reconhecimento fotográfico é admitido (PDF - Aula 03, pág. 37)."
+    }
+  },
+  {
+    "numero": 932,
+    "enunciado": "Sobre a prisão em flagrante, assinale a alternativa correta.",
+    "alternativas": {
+      "A": "O flagrante preparado é válido, desde que haja autorização judicial.",
+      "B": "A falta de testemunhas impede a lavratura do auto de prisão em flagrante.",
+      "C": "O auto de prisão em flagrante deve ser encaminhado ao juiz no prazo máximo de 24 horas.",
+      "D": "A prisão em flagrante pode ser efetuada por qualquer do povo, que tem o dever de fazê-lo.",
+      "E": "O preso em flagrante deve ser apresentado ao juiz no prazo máximo de 48 horas."
+    },
+    "gabarito": "C",
+    "fundamentacao_correta": "O art. 306, §1º, do CPP estabelece que, em até 24 horas após a realização da prisão, será encaminhado ao juiz competente o auto de prisão em flagrante (PDF - Aula 04, pág. 19).",
+    "fundamentacao_incorretas": {
+      "A": "O flagrante preparado é ilegal (Súmula 145 do STF) (PDF - Aula 04, pág. 15).",
+      "B": "A falta de testemunhas não impede o auto (art. 304, §2º) (PDF - Aula 04, pág. 18).",
+      "D": "Qualquer do povo poderá prender (faculdade), não tendo o dever (art. 301 do CPP) (PDF - Aula 04, pág. 10).",
+      "E": "A apresentação ao juiz deve ocorrer no prazo de 24 horas (art. 310 do CPP) (PDF - Aula 04, pág. 21)."
+    }
+  },
+  {
+    "numero": 933,
+    "enunciado": "Sobre a prisão preventiva, assinale a alternativa correta.",
+    "alternativas": {
+      "A": "A prisão preventiva poderá ser decretada de ofício pelo juiz.",
+      "B": "A prisão preventiva será admitida nos crimes dolosos punidos com pena privativa de liberdade máxima superior a 4 anos.",
+      "C": "A prisão preventiva não pode ser decretada em crimes culposos.",
+      "D": "A prisão preventiva poderá ser decretada com a finalidade de antecipação da pena.",
+      "E": "A prisão preventiva não exige fundamentação, bastando a indicação do dispositivo legal."
+    },
+    "gabarito": "B",
+    "fundamentacao_correta": "O art. 313, I, do CPP admite a prisão preventiva nos crimes dolosos punidos com pena privativa de liberdade máxima superior a 4 anos (PDF - Aula 04, pág. 38).",
+    "fundamentacao_incorretas": {
+      "A": "A decretação de ofício foi vedada pela Lei 13.964/19 (art. 311 do CPP) (PDF - Aula 04, pág. 34).",
+      "C": "A prisão preventiva é cabível, excepcionalmente, em crimes culposos, na hipótese de dúvida sobre a identidade civil (art. 313, §1º, do CPP) (PDF - Aula 04, pág. 38).",
+      "D": "O art. 313, §2º, do CPP veda a decretação da preventiva com finalidade de antecipação de pena (PDF - Aula 04, pág. 36).",
+      "E": "O art. 315 do CPP exige que a decisão que decretar, substituir ou denegar a prisão preventiva seja sempre motivada e fundamentada (PDF - Aula 04, pág. 41)."
+    }
+  },
+  {
+    "numero": 934,
+    "enunciado": "Sobre a fiança, assinale a alternativa correta.",
+    "alternativas": {
+      "A": "A fiança poderá ser concedida pela autoridade policial nos crimes cuja pena máxima não seja superior a 4 anos.",
+      "B": "A fiança será concedida nos crimes de tortura, desde que o réu seja primário.",
+      "C": "O valor da fiança não pode ser reduzido pelo juiz.",
+      "D": "O quebramento injustificado da fiança importa na perda total do seu valor.",
+      "E": "A fiança não pode ser prestada após o recebimento da denúncia."
+    },
+    "gabarito": "A",
+    "fundamentacao_correta": "O art. 322 do CPP dispõe que a autoridade policial somente poderá conceder fiança nos casos de infração cuja pena privativa de liberdade máxima não seja superior a 4 anos (PDF - Aula 05, pág. 3).",
+    "fundamentacao_incorretas": {
+      "B": "Os crimes de tortura são inafiançáveis (art. 323, II, do CPP) (PDF - Aula 05, pág. 3).",
+      "C": "O art. 325, §1º, do CPP permite que o juiz reduza a fiança até o máximo de 2/3 (PDF - Aula 05, pág. 6).",
+      "D": "O quebramento injustificado importa na perda de metade do valor (art. 343 do CPP) (PDF - Aula 05, pág. 7).",
+      "E": "A fiança poderá ser prestada enquanto não transitar em julgado a sentença condenatória (art. 334 do CPP) (PDF - Aula 05, pág. 3)."
+    }
+  },
+  {
+    "numero": 935,
+    "enunciado": "Sobre a liberdade provisória, assinale a alternativa correta.",
+    "alternativas": {
+      "A": "A liberdade provisória sem fiança é vedada nos crimes inafiançáveis.",
+      "B": "A liberdade provisória sem fiança pode ser concedida mesmo nos crimes inafiançáveis, se ausentes os requisitos da prisão preventiva.",
+      "C": "A liberdade provisória só pode ser concedida pelo juiz.",
+      "D": "A liberdade provisória impede a aplicação de medidas cautelares diversas da prisão.",
+      "E": "A liberdade provisória com fiança é a única forma admitida."
+    },
+    "gabarito": "B",
+    "fundamentacao_correta": "O STF entende que a inafiançabilidade não impede a concessão de liberdade provisória sem fiança, pois são institutos diversos (PDF - Aula 05, pág. 5).",
+    "fundamentacao_incorretas": {
+      "A": "A inafiançabilidade não impede a liberdade provisória sem fiança (PDF - Aula 05, pág. 5).",
+      "C": "A autoridade policial pode conceder fiança nos crimes com pena máxima até 4 anos (PDF - Aula 05, pág. 3).",
+      "D": "O art. 321 do CPP permite a imposição de medidas cautelares (PDF - Aula 05, pág. 3).",
+      "E": "O ordenamento admite a liberdade provisória com e sem fiança (PDF - Aula 05, pág. 3)."
+    }
+  },
+  {
+    "numero": 936,
+    "enunciado": "Sobre as medidas cautelares diversas da prisão, assinale a alternativa correta.",
+    "alternativas": {
+      "A": "A prisão domiciliar é uma medida cautelar diversa da prisão, prevista no art. 319 do CPP.",
+      "B": "O comparecimento periódico em juízo é medida cautelar que pode ser aplicada isolada ou cumulativamente.",
+      "C": "A monitoração eletrônica é medida cautelar que só pode ser aplicada em crimes hediondos.",
+      "D": "A proibição de ausentar-se da comarca pode ser aplicada apenas se o réu tiver residência fixa.",
+      "E": "A fiança não pode ser cumulada com outras medidas cautelares."
+    },
+    "gabarito": "B",
+    "fundamentacao_correta": "O art. 282, §1º, do CPP estabelece que as medidas cautelares poderão ser aplicadas isolada ou cumulativamente. O comparecimento periódico em juízo (art. 319, I) é uma dessas medidas e pode ser cumulado com outras (PDF - Aula 05, pág. 15).",
+    "fundamentacao_incorretas": {
+      "A": "A prisão domiciliar não está no rol do art. 319, mas sim no art. 318 do CPP (PDF - Aula 05, pág. 19).",
+      "C": "A monitoração eletrônica (art. 319, IX) pode ser aplicada em qualquer crime (PDF - Aula 05, pág. 15).",
+      "D": "A proibição de ausentar-se da comarca (art. 319, IV) pode ser aplicada quando a permanência for conveniente (PDF - Aula 05, pág. 15).",
+      "E": "O art. 319, §4º, do CPP permite a cumulação da fiança com outras medidas cautelares (PDF - Aula 05, pág. 17)."
+    }
+  },
+  {
+    "numero": 937,
+    "enunciado": "Sobre a competência dos Juizados Especiais Criminais, assinale a alternativa correta.",
+    "alternativas": {
+      "A": "Compete aos Juizados processar e julgar todas as contravenções penais e os crimes cuja pena máxima não seja superior a 4 anos.",
+      "B": "Consideram-se infrações de menor potencial ofensivo as contravenções penais e os crimes a que a lei comine pena máxima não superior a 2 anos, cumulada ou não com multa.",
+      "C": "Os crimes praticados com violência doméstica e familiar contra a mulher, desde que a pena máxima não exceda 2 anos, são da competência dos Juizados.",
+      "D": "A competência dos Juizados é determinada pelo domicílio do réu.",
+      "E": "Os crimes militares, ainda que a pena máxima não exceda 2 anos, podem ser processados nos Juizados."
+    },
+    "gabarito": "B",
+    "fundamentacao_correta": "O art. 61 da Lei 9.099/95 define infração de menor potencial ofensivo como as contravenções penais e os crimes cuja pena máxima não seja superior a 2 anos, cumulada ou não com multa (PDF - Aula 06, pág. 3).",
+    "fundamentacao_incorretas": {
+      "A": "O limite é de 2 anos (PDF - Aula 06, pág. 3).",
+      "C": "A violência doméstica afasta a competência dos Juizados (PDF - Aula 06, pág. 6).",
+      "D": "A competência é determinada pelo lugar da infração (art. 63 da Lei 9.099/95) (PDF - Aula 06, pág. 20).",
+      "E": "Os crimes militares não se sujeitam à Lei 9.099/95 (art. 90-A) (PDF - Aula 06, pág. 6)."
+    }
+  },
+  {
+    "numero": 938,
+    "enunciado": "Nos Juizados Especiais Criminais, a citação do acusado:",
+    "alternativas": {
+      "A": "Pode ser feita por edital.",
+      "B": "Será sempre pessoal, não se admitindo a citação por edital ou por hora certa.",
+      "C": "Pode ser feita por hora certa.",
+      "D": "Será feita por carta precatória.",
+      "E": "Pode ser dispensada."
+    },
+    "gabarito": "B",
+    "fundamentacao_correta": "O art. 66 da Lei 9.099/95 estabelece que a citação será pessoal. Caso o acusado não seja encontrado, os autos são remetidos ao Juízo comum (PDF - Aula 06, pág. 6).",
+    "fundamentacao_incorretas": {
+      "A": "A citação por edital não é admitida (PDF - Aula 06, pág. 6).",
+      "C": "A citação por hora certa também não é admitida (PDF - Aula 06, pág. 6).",
+      "D": "A citação será pessoal ou por mandado (PDF - Aula 06, pág. 6).",
+      "E": "A citação é ato formal indispensável (PDF - Aula 06, pág. 6)."
+    }
+  },
+  {
+    "numero": 939,
+    "enunciado": "Sobre a composição civil dos danos nos Juizados Especiais Criminais, é correto afirmar que:",
+    "alternativas": {
+      "A": "Uma vez homologada, terá eficácia de título executivo a ser executado no próprio Juizado Criminal.",
+      "B": "Tratando-se de ação penal pública condicionada ou privada, o acordo homologado acarreta renúncia ao direito de queixa ou representação.",
+      "C": "A composição civil dos danos é causa de extinção da punibilidade em qualquer crime de ação penal pública incondicionada.",
+      "D": "A sentença que homologa a composição civil é recorrível.",
+      "E": "A composição civil só é possível nos crimes de ação penal privada."
+    },
+    "gabarito": "B",
+    "fundamentacao_correta": "O art. 74, parágrafo único, da Lei 9.099/95 dispõe que o acordo homologado acarreta a renúncia ao direito de queixa ou representação (PDF - Aula 06, pág. 9).",
+    "fundamentacao_incorretas": {
+      "A": "A composição civil homologada terá eficácia de título a ser executado no juízo cível (art. 74) (PDF - Aula 06, pág. 9).",
+      "C": "A composição civil não extingue a punibilidade nos crimes de ação penal pública incondicionada (PDF - Aula 06, pág. 9).",
+      "D": "A sentença que homologa a composição civil é irrecorrível (art. 74) (PDF - Aula 06, pág. 9).",
+      "E": "A composição civil é possível em qualquer infração de menor potencial ofensivo (PDF - Aula 06, pág. 9)."
+    }
+  },
+  {
+    "numero": 940,
+    "enunciado": "A transação penal, nos termos da Lei 9.099/95:",
+    "alternativas": {
+      "A": "Pode ser proposta mesmo que o autor da infração tenha sido condenado, por sentença definitiva, à pena privativa de liberdade por outro crime.",
+      "B": "Uma vez aceita e homologada, gera reincidência.",
+      "C": "Não pode ser proposta se o agente foi beneficiado, no prazo de 5 anos, por transação penal anterior.",
+      "D": "É direito subjetivo do réu.",
+      "E": "Sua aceitação implica confissão irrevogável do crime."
+    },
+    "gabarito": "C",
+    "fundamentacao_correta": "O art. 76, §2º, II, da Lei 9.099/95 veda a proposta de transação penal se o agente tiver sido beneficiado anteriormente, no prazo de cinco anos (PDF - Aula 06, pág. 10).",
+    "fundamentacao_incorretas": {
+      "A": "A condenação anterior por pena privativa de liberdade impede a transação penal (art. 76, §2º, I) (PDF - Aula 06, pág. 10).",
+      "B": "A transação penal não importa em reincidência (art. 76, §4º) (PDF - Aula 06, pág. 10).",
+      "D": "A transação penal não é direito subjetivo do réu (PDF - Aula 06, pág. 11).",
+      "E": "A aceitação da transação não implica confissão (PDF - Aula 06, pág. 10)."
+    }
+  },
+  {
+    "numero": 941,
+    "enunciado": "Sobre a suspensão condicional do processo (sursis processual), assinale a alternativa correta.",
+    "alternativas": {
+      "A": "É cabível nos crimes em que a pena mínima cominada for igual ou inferior a 2 anos.",
+      "B": "O prazo de suspensão é de 2 a 4 anos, podendo o juiz especificar outras condições, desde que adequadas ao fato e à situação pessoal do acusado.",
+      "C": "A suspensão será obrigatoriamente revogada se o acusado vier a ser processado por contravenção penal no curso do prazo.",
+      "D": "Durante o prazo de suspensão, o prazo prescricional continua correndo normalmente.",
+      "E": "A suspensão condicional do processo é direito público subjetivo do réu."
+    },
+    "gabarito": "B",
+    "fundamentacao_correta": "O art. 89 da Lei 9.099/95 estabelece que o MP pode propor a suspensão do processo por 2 a 4 anos, e o §2º permite ao juiz especificar outras condições (PDF - Aula 06, pág. 15-16).",
+    "fundamentacao_incorretas": {
+      "A": "O limite é pena mínima igual ou inferior a 1 ano (PDF - Aula 06, pág. 15).",
+      "C": "A revogação por contravenção é facultativa (art. 89, §4º) (PDF - Aula 06, pág. 18).",
+      "D": "Durante a suspensão, não corre a prescrição (art. 89, §6º) (PDF - Aula 06, pág. 18).",
+      "E": "Não é direito subjetivo do réu (PDF - Aula 06, pág. 17)."
+    }
+  },
+  {
+    "numero": 942,
+    "enunciado": "Sobre o Inquérito Policial, assinale a alternativa correta.",
+    "alternativas": {
+      "A": "A incomunicabilidade do indiciado poderá ser decretada pelo delegado de polícia, pelo prazo de 3 dias.",
+      "B": "O indiciamento é ato privativo do delegado de polícia, que deve fundamentá-lo com base em análise técnico-jurídica do fato.",
+      "C": "O inquérito policial é um procedimento obrigatório, não podendo ser dispensado pelo Ministério Público.",
+      "D": "O advogado do indiciado tem direito de acesso a todas as diligências em andamento, inclusive as que estão sob sigilo.",
+      "E": "A autoridade policial poderá arquivar o inquérito policial quando verificar a inexistência de autoria."
+    },
+    "gabarito": "B",
+    "fundamentacao_correta": "O art. 2º, §6º, da Lei 12.830/13 dispõe que o indiciamento é privativo do delegado de polícia e dar-se-á por ato fundamentado (PDF - Aula 01, pág. 29).",
+    "fundamentacao_incorretas": {
+      "A": "A incomunicabilidade não foi recepcionada pela CF/88 (PDF - Aula 01, pág. 27-28).",
+      "C": "O inquérito policial é dispensável (art. 39, §5º, do CPP) (PDF - Aula 01, pág. 6).",
+      "D": "A Súmula Vinculante 14 ressalva as diligências em andamento (PDF - Aula 01, pág. 7).",
+      "E": "A autoridade policial não pode arquivar o IP (art. 17 do CPP) (PDF - Aula 01, pág. 6)."
+    }
+  },
+  {
+    "numero": 943,
+    "enunciado": "Sobre a ação penal, assinale a alternativa correta.",
+    "alternativas": {
+      "A": "A ação penal pública incondicionada depende de representação do ofendido.",
+      "B": "A ação penal privada é regida pelo princípio da obrigatoriedade.",
+      "C": "A ação penal privada subsidiária da pública é cabível quando o Ministério Público não oferece denúncia no prazo legal.",
+      "D": "A ação penal pública condicionada à representação permite a retratação da representação após o oferecimento da denúncia.",
+      "E": "A ação penal privada personalíssima admite sucessão processual em caso de morte do ofendido."
+    },
+    "gabarito": "C",
+    "fundamentacao_correta": "O art. 29 do CPP admite a ação privada nos crimes de ação pública, se esta não for intentada no prazo legal (PDF - Aula 02, pág. 43).",
+    "fundamentacao_incorretas": {
+      "A": "A ação penal pública incondicionada é promovida pelo MP independentemente de manifestação do ofendido (PDF - Aula 02, pág. 25).",
+      "B": "A ação penal privada é regida pelo princípio da oportunidade (PDF - Aula 02, pág. 36).",
+      "D": "A representação é irretratável após o oferecimento da denúncia (art. 25 do CPP) (PDF - Aula 02, pág. 32).",
+      "E": "A ação penal privada personalíssima NÃO admite sucessão processual (PDF - Aula 02, pág. 41)."
+    }
+  },
+  {
+    "numero": 944,
+    "enunciado": "Sobre as provas no processo penal, assinale a alternativa correta.",
+    "alternativas": {
+      "A": "A prova ilícita é sempre inadmissível, não havendo qualquer exceção.",
+      "B": "O juiz pode fundamentar sua decisão exclusivamente nos elementos informativos colhidos no inquérito policial.",
+      "C": "A prova emprestada exige que a prova tenha sido produzida sob o contraditório judicial e com a participação das mesmas partes.",
+      "D": "A confissão do réu é a rainha das provas, tendo valor absoluto.",
+      "E": "O reconhecimento fotográfico de pessoas é vedado no processo penal brasileiro."
+    },
+    "gabarito": "C",
+    "fundamentacao_correta": "A prova emprestada exige que tenha sido produzida sob o contraditório judicial e com a participação das mesmas partes (PDF - Aula 02, pág. 92).",
+    "fundamentacao_incorretas": {
+      "A": "A doutrina admite a prova ilícita para absolvição do réu (PDF - Aula 00, pág. 16).",
+      "B": "O art. 155 do CPP veda a fundamentação exclusiva em elementos do inquérito (PDF - Aula 03, pág. 38).",
+      "D": "A confissão não tem valor absoluto (art. 197 do CPP) (PDF - Aula 03, pág. 34).",
+      "E": "O reconhecimento fotográfico é admitido (PDF - Aula 03, pág. 37)."
+    }
+  },
+  {
+    "numero": 945,
+    "enunciado": "Sobre a prisão em flagrante, assinale a alternativa correta.",
+    "alternativas": {
+      "A": "O flagrante preparado é válido, desde que haja autorização judicial.",
+      "B": "A falta de testemunhas impede a lavratura do auto de prisão em flagrante.",
+      "C": "O auto de prisão em flagrante deve ser encaminhado ao juiz no prazo máximo de 24 horas.",
+      "D": "A prisão em flagrante pode ser efetuada por qualquer do povo, que tem o dever de fazê-lo.",
+      "E": "O preso em flagrante deve ser apresentado ao juiz no prazo máximo de 48 horas."
+    },
+    "gabarito": "C",
+    "fundamentacao_correta": "O art. 306, §1º, do CPP estabelece que, em até 24 horas após a realização da prisão, será encaminhado ao juiz competente o auto de prisão em flagrante (PDF - Aula 04, pág. 19).",
+    "fundamentacao_incorretas": {
+      "A": "O flagrante preparado é ilegal (Súmula 145 do STF) (PDF - Aula 04, pág. 15).",
+      "B": "A falta de testemunhas não impede o auto (art. 304, §2º) (PDF - Aula 04, pág. 18).",
+      "D": "Qualquer do povo poderá prender (faculdade), não tendo o dever (art. 301 do CPP) (PDF - Aula 04, pág. 10).",
+      "E": "A apresentação ao juiz deve ocorrer no prazo de 24 horas (art. 310 do CPP) (PDF - Aula 04, pág. 21)."
+    }
+  },
+  {
+    "numero": 946,
+    "enunciado": "Sobre a prisão preventiva, assinale a alternativa correta.",
+    "alternativas": {
+      "A": "A prisão preventiva poderá ser decretada de ofício pelo juiz.",
+      "B": "A prisão preventiva será admitida nos crimes dolosos punidos com pena privativa de liberdade máxima superior a 4 anos.",
+      "C": "A prisão preventiva não pode ser decretada em crimes culposos.",
+      "D": "A prisão preventiva poderá ser decretada com a finalidade de antecipação da pena.",
+      "E": "A prisão preventiva não exige fundamentação, bastando a indicação do dispositivo legal."
+    },
+    "gabarito": "B",
+    "fundamentacao_correta": "O art. 313, I, do CPP admite a prisão preventiva nos crimes dolosos punidos com pena privativa de liberdade máxima superior a 4 anos (PDF - Aula 04, pág. 38).",
+    "fundamentacao_incorretas": {
+      "A": "A decretação de ofício foi vedada pela Lei 13.964/19 (art. 311 do CPP) (PDF - Aula 04, pág. 34).",
+      "C": "A prisão preventiva é cabível, excepcionalmente, em crimes culposos, na hipótese de dúvida sobre a identidade civil (art. 313, §1º, do CPP) (PDF - Aula 04, pág. 38).",
+      "D": "O art. 313, §2º, do CPP veda a decretação da preventiva com finalidade de antecipação de pena (PDF - Aula 04, pág. 36).",
+      "E": "O art. 315 do CPP exige que a decisão que decretar, substituir ou denegar a prisão preventiva seja sempre motivada e fundamentada (PDF - Aula 04, pág. 41)."
+    }
+  },
+  {
+    "numero": 947,
+    "enunciado": "Sobre a fiança, assinale a alternativa correta.",
+    "alternativas": {
+      "A": "A fiança poderá ser concedida pela autoridade policial nos crimes cuja pena máxima não seja superior a 4 anos.",
+      "B": "A fiança será concedida nos crimes de tortura, desde que o réu seja primário.",
+      "C": "O valor da fiança não pode ser reduzido pelo juiz.",
+      "D": "O quebramento injustificado da fiança importa na perda total do seu valor.",
+      "E": "A fiança não pode ser prestada após o recebimento da denúncia."
+    },
+    "gabarito": "A",
+    "fundamentacao_correta": "O art. 322 do CPP dispõe que a autoridade policial somente poderá conceder fiança nos casos de infração cuja pena privativa de liberdade máxima não seja superior a 4 anos (PDF - Aula 05, pág. 3).",
+    "fundamentacao_incorretas": {
+      "B": "Os crimes de tortura são inafiançáveis (art. 323, II, do CPP) (PDF - Aula 05, pág. 3).",
+      "C": "O art. 325, §1º, do CPP permite que o juiz reduza a fiança até o máximo de 2/3 (PDF - Aula 05, pág. 6).",
+      "D": "O quebramento injustificado importa na perda de metade do valor (art. 343 do CPP) (PDF - Aula 05, pág. 7).",
+      "E": "A fiança poderá ser prestada enquanto não transitar em julgado a sentença condenatória (art. 334 do CPP) (PDF - Aula 05, pág. 3)."
+    }
+  },
+  {
+    "numero": 948,
+    "enunciado": "Sobre a liberdade provisória, assinale a alternativa correta.",
+    "alternativas": {
+      "A": "A liberdade provisória sem fiança é vedada nos crimes inafiançáveis.",
+      "B": "A liberdade provisória sem fiança pode ser concedida mesmo nos crimes inafiançáveis, se ausentes os requisitos da prisão preventiva.",
+      "C": "A liberdade provisória só pode ser concedida pelo juiz.",
+      "D": "A liberdade provisória impede a aplicação de medidas cautelares diversas da prisão.",
+      "E": "A liberdade provisória com fiança é a única forma admitida."
+    },
+    "gabarito": "B",
+    "fundamentacao_correta": "O STF entende que a inafiançabilidade não impede a concessão de liberdade provisória sem fiança, pois são institutos diversos (PDF - Aula 05, pág. 5).",
+    "fundamentacao_incorretas": {
+      "A": "A inafiançabilidade não impede a liberdade provisória sem fiança (PDF - Aula 05, pág. 5).",
+      "C": "A autoridade policial pode conceder fiança nos crimes com pena máxima até 4 anos (PDF - Aula 05, pág. 3).",
+      "D": "O art. 321 do CPP permite a imposição de medidas cautelares (PDF - Aula 05, pág. 3).",
+      "E": "O ordenamento admite a liberdade provisória com e sem fiança (PDF - Aula 05, pág. 3)."
+    }
+  },
+  {
+    "numero": 949,
+    "enunciado": "Sobre as medidas cautelares diversas da prisão, assinale a alternativa correta.",
+    "alternativas": {
+      "A": "A prisão domiciliar é uma medida cautelar diversa da prisão, prevista no art. 319 do CPP.",
+      "B": "O comparecimento periódico em juízo é medida cautelar que pode ser aplicada isolada ou cumulativamente.",
+      "C": "A monitoração eletrônica é medida cautelar que só pode ser aplicada em crimes hediondos.",
+      "D": "A proibição de ausentar-se da comarca pode ser aplicada apenas se o réu tiver residência fixa.",
+      "E": "A fiança não pode ser cumulada com outras medidas cautelares."
+    },
+    "gabarito": "B",
+    "fundamentacao_correta": "O art. 282, §1º, do CPP estabelece que as medidas cautelares poderão ser aplicadas isolada ou cumulativamente. O comparecimento periódico em juízo (art. 319, I) é uma dessas medidas e pode ser cumulado com outras (PDF - Aula 05, pág. 15).",
+    "fundamentacao_incorretas": {
+      "A": "A prisão domiciliar não está no rol do art. 319, mas sim no art. 318 do CPP (PDF - Aula 05, pág. 19).",
+      "C": "A monitoração eletrônica (art. 319, IX) pode ser aplicada em qualquer crime (PDF - Aula 05, pág. 15).",
+      "D": "A proibição de ausentar-se da comarca (art. 319, IV) pode ser aplicada quando a permanência for conveniente (PDF - Aula 05, pág. 15).",
+      "E": "O art. 319, §4º, do CPP permite a cumulação da fiança com outras medidas cautelares (PDF - Aula 05, pág. 17)."
+    }
+  },
+  {
+    "numero": 950,
+    "enunciado": "Sobre a competência dos Juizados Especiais Criminais, assinale a alternativa correta.",
+    "alternativas": {
+      "A": "Compete aos Juizados processar e julgar todas as contravenções penais e os crimes cuja pena máxima não seja superior a 4 anos.",
+      "B": "Consideram-se infrações de menor potencial ofensivo as contravenções penais e os crimes a que a lei comine pena máxima não superior a 2 anos, cumulada ou não com multa.",
+      "C": "Os crimes praticados com violência doméstica e familiar contra a mulher, desde que a pena máxima não exceda 2 anos, são da competência dos Juizados.",
+      "D": "A competência dos Juizados é determinada pelo domicílio do réu.",
+      "E": "Os crimes militares, ainda que a pena máxima não exceda 2 anos, podem ser processados nos Juizados."
+    },
+    "gabarito": "B",
+    "fundamentacao_correta": "O art. 61 da Lei 9.099/95 define infração de menor potencial ofensivo como as contravenções penais e os crimes cuja pena máxima não seja superior a 2 anos, cumulada ou não com multa (PDF - Aula 06, pág. 3).",
+    "fundamentacao_incorretas": {
+      "A": "O limite é de 2 anos (PDF - Aula 06, pág. 3).",
+      "C": "A violência doméstica afasta a competência dos Juizados (PDF - Aula 06, pág. 6).",
+      "D": "A competência é determinada pelo lugar da infração (art. 63 da Lei 9.099/95) (PDF - Aula 06, pág. 20).",
+      "E": "Os crimes militares não se sujeitam à Lei 9.099/95 (art. 90-A) (PDF - Aula 06, pág. 6)."
+    }
+  },
+  {
+    "numero": 951,
+    "enunciado": "Nos Juizados Especiais Criminais, a citação do acusado:",
+    "alternativas": {
+      "A": "Pode ser feita por edital.",
+      "B": "Será sempre pessoal, não se admitindo a citação por edital ou por hora certa.",
+      "C": "Pode ser feita por hora certa.",
+      "D": "Será feita por carta precatória.",
+      "E": "Pode ser dispensada."
+    },
+    "gabarito": "B",
+    "fundamentacao_correta": "O art. 66 da Lei 9.099/95 estabelece que a citação será pessoal. Caso o acusado não seja encontrado, os autos são remetidos ao Juízo comum (PDF - Aula 06, pág. 6).",
+    "fundamentacao_incorretas": {
+      "A": "A citação por edital não é admitida (PDF - Aula 06, pág. 6).",
+      "C": "A citação por hora certa também não é admitida (PDF - Aula 06, pág. 6).",
+      "D": "A citação será pessoal ou por mandado (PDF - Aula 06, pág. 6).",
+      "E": "A citação é ato formal indispensável (PDF - Aula 06, pág. 6)."
+    }
+  },
+  {
+    "numero": 952,
+    "enunciado": "Sobre a composição civil dos danos nos Juizados Especiais Criminais, é correto afirmar que:",
+    "alternativas": {
+      "A": "Uma vez homologada, terá eficácia de título executivo a ser executado no próprio Juizado Criminal.",
+      "B": "Tratando-se de ação penal pública condicionada ou privada, o acordo homologado acarreta renúncia ao direito de queixa ou representação.",
+      "C": "A composição civil dos danos é causa de extinção da punibilidade em qualquer crime de ação penal pública incondicionada.",
+      "D": "A sentença que homologa a composição civil é recorrível.",
+      "E": "A composição civil só é possível nos crimes de ação penal privada."
+    },
+    "gabarito": "B",
+    "fundamentacao_correta": "O art. 74, parágrafo único, da Lei 9.099/95 dispõe que o acordo homologado acarreta a renúncia ao direito de queixa ou representação (PDF - Aula 06, pág. 9).",
+    "fundamentacao_incorretas": {
+      "A": "A composição civil homologada terá eficácia de título a ser executado no juízo cível (art. 74) (PDF - Aula 06, pág. 9).",
+      "C": "A composição civil não extingue a punibilidade nos crimes de ação penal pública incondicionada (PDF - Aula 06, pág. 9).",
+      "D": "A sentença que homologa a composição civil é irrecorrível (art. 74) (PDF - Aula 06, pág. 9).",
+      "E": "A composição civil é possível em qualquer infração de menor potencial ofensivo (PDF - Aula 06, pág. 9)."
+    }
+  },
+  {
+    "numero": 953,
+    "enunciado": "A transação penal, nos termos da Lei 9.099/95:",
+    "alternativas": {
+      "A": "Pode ser proposta mesmo que o autor da infração tenha sido condenado, por sentença definitiva, à pena privativa de liberdade por outro crime.",
+      "B": "Uma vez aceita e homologada, gera reincidência.",
+      "C": "Não pode ser proposta se o agente foi beneficiado, no prazo de 5 anos, por transação penal anterior.",
+      "D": "É direito subjetivo do réu.",
+      "E": "Sua aceitação implica confissão irrevogável do crime."
+    },
+    "gabarito": "C",
+    "fundamentacao_correta": "O art. 76, §2º, II, da Lei 9.099/95 veda a proposta de transação penal se o agente tiver sido beneficiado anteriormente, no prazo de cinco anos (PDF - Aula 06, pág. 10).",
+    "fundamentacao_incorretas": {
+      "A": "A condenação anterior por pena privativa de liberdade impede a transação penal (art. 76, §2º, I) (PDF - Aula 06, pág. 10).",
+      "B": "A transação penal não importa em reincidência (art. 76, §4º) (PDF - Aula 06, pág. 10).",
+      "D": "A transação penal não é direito subjetivo do réu (PDF - Aula 06, pág. 11).",
+      "E": "A aceitação da transação não implica confissão (PDF - Aula 06, pág. 10)."
+    }
+  },
+  {
+    "numero": 954,
+    "enunciado": "Sobre a suspensão condicional do processo (sursis processual), assinale a alternativa correta.",
+    "alternativas": {
+      "A": "É cabível nos crimes em que a pena mínima cominada for igual ou inferior a 2 anos.",
+      "B": "O prazo de suspensão é de 2 a 4 anos, podendo o juiz especificar outras condições, desde que adequadas ao fato e à situação pessoal do acusado.",
+      "C": "A suspensão será obrigatoriamente revogada se o acusado vier a ser processado por contravenção penal no curso do prazo.",
+      "D": "Durante o prazo de suspensão, o prazo prescricional continua correndo normalmente.",
+      "E": "A suspensão condicional do processo é direito público subjetivo do réu."
+    },
+    "gabarito": "B",
+    "fundamentacao_correta": "O art. 89 da Lei 9.099/95 estabelece que o MP pode propor a suspensão do processo por 2 a 4 anos, e o §2º permite ao juiz especificar outras condições (PDF - Aula 06, pág. 15-16).",
+    "fundamentacao_incorretas": {
+      "A": "O limite é pena mínima igual ou inferior a 1 ano (PDF - Aula 06, pág. 15).",
+      "C": "A revogação por contravenção é facultativa (art. 89, §4º) (PDF - Aula 06, pág. 18).",
+      "D": "Durante a suspensão, não corre a prescrição (art. 89, §6º) (PDF - Aula 06, pág. 18).",
+      "E": "Não é direito subjetivo do réu (PDF - Aula 06, pág. 17)."
+    }
+  },
+  {
+    "numero": 955,
+    "enunciado": "Sobre o Inquérito Policial, assinale a alternativa correta.",
+    "alternativas": {
+      "A": "A incomunicabilidade do indiciado poderá ser decretada pelo delegado de polícia, pelo prazo de 3 dias.",
+      "B": "O indiciamento é ato privativo do delegado de polícia, que deve fundamentá-lo com base em análise técnico-jurídica do fato.",
+      "C": "O inquérito policial é um procedimento obrigatório, não podendo ser dispensado pelo Ministério Público.",
+      "D": "O advogado do indiciado tem direito de acesso a todas as diligências em andamento, inclusive as que estão sob sigilo.",
+      "E": "A autoridade policial poderá arquivar o inquérito policial quando verificar a inexistência de autoria."
+    },
+    "gabarito": "B",
+    "fundamentacao_correta": "O art. 2º, §6º, da Lei 12.830/13 dispõe que o indiciamento é privativo do delegado de polícia e dar-se-á por ato fundamentado (PDF - Aula 01, pág. 29).",
+    "fundamentacao_incorretas": {
+      "A": "A incomunicabilidade não foi recepcionada pela CF/88 (PDF - Aula 01, pág. 27-28).",
+      "C": "O inquérito policial é dispensável (art. 39, §5º, do CPP) (PDF - Aula 01, pág. 6).",
+      "D": "A Súmula Vinculante 14 ressalva as diligências em andamento (PDF - Aula 01, pág. 7).",
+      "E": "A autoridade policial não pode arquivar o IP (art. 17 do CPP) (PDF - Aula 01, pág. 6)."
+    }
+  },
+  {
+    "numero": 956,
+    "enunciado": "Sobre a ação penal, assinale a alternativa correta.",
+    "alternativas": {
+      "A": "A ação penal pública incondicionada depende de representação do ofendido.",
+      "B": "A ação penal privada é regida pelo princípio da obrigatoriedade.",
+      "C": "A ação penal privada subsidiária da pública é cabível quando o Ministério Público não oferece denúncia no prazo legal.",
+      "D": "A ação penal pública condicionada à representação permite a retratação da representação após o oferecimento da denúncia.",
+      "E": "A ação penal privada personalíssima admite sucessão processual em caso de morte do ofendido."
+    },
+    "gabarito": "C",
+    "fundamentacao_correta": "O art. 29 do CPP admite a ação privada nos crimes de ação pública, se esta não for intentada no prazo legal (PDF - Aula 02, pág. 43).",
+    "fundamentacao_incorretas": {
+      "A": "A ação penal pública incondicionada é promovida pelo MP independentemente de manifestação do ofendido (PDF - Aula 02, pág. 25).",
+      "B": "A ação penal privada é regida pelo princípio da oportunidade (PDF - Aula 02, pág. 36).",
+      "D": "A representação é irretratável após o oferecimento da denúncia (art. 25 do CPP) (PDF - Aula 02, pág. 32).",
+      "E": "A ação penal privada personalíssima NÃO admite sucessão processual (PDF - Aula 02, pág. 41)."
+    }
+  },
+  {
+    "numero": 957,
+    "enunciado": "Sobre as provas no processo penal, assinale a alternativa correta.",
+    "alternativas": {
+      "A": "A prova ilícita é sempre inadmissível, não havendo qualquer exceção.",
+      "B": "O juiz pode fundamentar sua decisão exclusivamente nos elementos informativos colhidos no inquérito policial.",
+      "C": "A prova emprestada exige que a prova tenha sido produzida sob o contraditório judicial e com a participação das mesmas partes.",
+      "D": "A confissão do réu é a rainha das provas, tendo valor absoluto.",
+      "E": "O reconhecimento fotográfico de pessoas é vedado no processo penal brasileiro."
+    },
+    "gabarito": "C",
+    "fundamentacao_correta": "A prova emprestada exige que tenha sido produzida sob o contraditório judicial e com a participação das mesmas partes (PDF - Aula 02, pág. 92).",
+    "fundamentacao_incorretas": {
+      "A": "A doutrina admite a prova ilícita para absolvição do réu (PDF - Aula 00, pág. 16).",
+      "B": "O art. 155 do CPP veda a fundamentação exclusiva em elementos do inquérito (PDF - Aula 03, pág. 38).",
+      "D": "A confissão não tem valor absoluto (art. 197 do CPP) (PDF - Aula 03, pág. 34).",
+      "E": "O reconhecimento fotográfico é admitido (PDF - Aula 03, pág. 37)."
+    }
+  },
+  {
+    "numero": 958,
+    "enunciado": "Sobre a prisão em flagrante, assinale a alternativa correta.",
+    "alternativas": {
+      "A": "O flagrante preparado é válido, desde que haja autorização judicial.",
+      "B": "A falta de testemunhas impede a lavratura do auto de prisão em flagrante.",
+      "C": "O auto de prisão em flagrante deve ser encaminhado ao juiz no prazo máximo de 24 horas.",
+      "D": "A prisão em flagrante pode ser efetuada por qualquer do povo, que tem o dever de fazê-lo.",
+      "E": "O preso em flagrante deve ser apresentado ao juiz no prazo máximo de 48 horas."
+    },
+    "gabarito": "C",
+    "fundamentacao_correta": "O art. 306, §1º, do CPP estabelece que, em até 24 horas após a realização da prisão, será encaminhado ao juiz competente o auto de prisão em flagrante (PDF - Aula 04, pág. 19).",
+    "fundamentacao_incorretas": {
+      "A": "O flagrante preparado é ilegal (Súmula 145 do STF) (PDF - Aula 04, pág. 15).",
+      "B": "A falta de testemunhas não impede o auto (art. 304, §2º) (PDF - Aula 04, pág. 18).",
+      "D": "Qualquer do povo poderá prender (faculdade), não tendo o dever (art. 301 do CPP) (PDF - Aula 04, pág. 10).",
+      "E": "A apresentação ao juiz deve ocorrer no prazo de 24 horas (art. 310 do CPP) (PDF - Aula 04, pág. 21)."
+    }
+  },
+  {
+    "numero": 959,
+    "enunciado": "Sobre a prisão preventiva, assinale a alternativa correta.",
+    "alternativas": {
+      "A": "A prisão preventiva poderá ser decretada de ofício pelo juiz.",
+      "B": "A prisão preventiva será admitida nos crimes dolosos punidos com pena privativa de liberdade máxima superior a 4 anos.",
+      "C": "A prisão preventiva não pode ser decretada em crimes culposos.",
+      "D": "A prisão preventiva poderá ser decretada com a finalidade de antecipação da pena.",
+      "E": "A prisão preventiva não exige fundamentação, bastando a indicação do dispositivo legal."
+    },
+    "gabarito": "B",
+    "fundamentacao_correta": "O art. 313, I, do CPP admite a prisão preventiva nos crimes dolosos punidos com pena privativa de liberdade máxima superior a 4 anos (PDF - Aula 04, pág. 38).",
+    "fundamentacao_incorretas": {
+      "A": "A decretação de ofício foi vedada pela Lei 13.964/19 (art. 311 do CPP) (PDF - Aula 04, pág. 34).",
+      "C": "A prisão preventiva é cabível, excepcionalmente, em crimes culposos, na hipótese de dúvida sobre a identidade civil (art. 313, §1º, do CPP) (PDF - Aula 04, pág. 38).",
+      "D": "O art. 313, §2º, do CPP veda a decretação da preventiva com finalidade de antecipação de pena (PDF - Aula 04, pág. 36).",
+      "E": "O art. 315 do CPP exige que a decisão que decretar, substituir ou denegar a prisão preventiva seja sempre motivada e fundamentada (PDF - Aula 04, pág. 41)."
+    }
+  },
+  {
+    "numero": 960,
+    "enunciado": "Sobre a fiança, assinale a alternativa correta.",
+    "alternativas": {
+      "A": "A fiança poderá ser concedida pela autoridade policial nos crimes cuja pena máxima não seja superior a 4 anos.",
+      "B": "A fiança será concedida nos crimes de tortura, desde que o réu seja primário.",
+      "C": "O valor da fiança não pode ser reduzido pelo juiz.",
+      "D": "O quebramento injustificado da fiança importa na perda total do seu valor.",
+      "E": "A fiança não pode ser prestada após o recebimento da denúncia."
+    },
+    "gabarito": "A",
+    "fundamentacao_correta": "O art. 322 do CPP dispõe que a autoridade policial somente poderá conceder fiança nos casos de infração cuja pena privativa de liberdade máxima não seja superior a 4 anos (PDF - Aula 05, pág. 3).",
+    "fundamentacao_incorretas": {
+      "B": "Os crimes de tortura são inafiançáveis (art. 323, II, do CPP) (PDF - Aula 05, pág. 3).",
+      "C": "O art. 325, §1º, do CPP permite que o juiz reduza a fiança até o máximo de 2/3 (PDF - Aula 05, pág. 6).",
+      "D": "O quebramento injustificado importa na perda de metade do valor (art. 343 do CPP) (PDF - Aula 05, pág. 7).",
+      "E": "A fiança poderá ser prestada enquanto não transitar em julgado a sentença condenatória (art. 334 do CPP) (PDF - Aula 05, pág. 3)."
+    }
+  },
+  {
+    "numero": 961,
+    "enunciado": "Sobre a liberdade provisória, assinale a alternativa correta.",
+    "alternativas": {
+      "A": "A liberdade provisória sem fiança é vedada nos crimes inafiançáveis.",
+      "B": "A liberdade provisória sem fiança pode ser concedida mesmo nos crimes inafiançáveis, se ausentes os requisitos da prisão preventiva.",
+      "C": "A liberdade provisória só pode ser concedida pelo juiz.",
+      "D": "A liberdade provisória impede a aplicação de medidas cautelares diversas da prisão.",
+      "E": "A liberdade provisória com fiança é a única forma admitida."
+    },
+    "gabarito": "B",
+    "fundamentacao_correta": "O STF entende que a inafiançabilidade não impede a concessão de liberdade provisória sem fiança, pois são institutos diversos (PDF - Aula 05, pág. 5).",
+    "fundamentacao_incorretas": {
+      "A": "A inafiançabilidade não impede a liberdade provisória sem fiança (PDF - Aula 05, pág. 5).",
+      "C": "A autoridade policial pode conceder fiança nos crimes com pena máxima até 4 anos (PDF - Aula 05, pág. 3).",
+      "D": "O art. 321 do CPP permite a imposição de medidas cautelares (PDF - Aula 05, pág. 3).",
+      "E": "O ordenamento admite a liberdade provisória com e sem fiança (PDF - Aula 05, pág. 3)."
+    }
+  },
+  {
+    "numero": 962,
+    "enunciado": "Sobre as medidas cautelares diversas da prisão, assinale a alternativa correta.",
+    "alternativas": {
+      "A": "A prisão domiciliar é uma medida cautelar diversa da prisão, prevista no art. 319 do CPP.",
+      "B": "O comparecimento periódico em juízo é medida cautelar que pode ser aplicada isolada ou cumulativamente.",
+      "C": "A monitoração eletrônica é medida cautelar que só pode ser aplicada em crimes hediondos.",
+      "D": "A proibição de ausentar-se da comarca pode ser aplicada apenas se o réu tiver residência fixa.",
+      "E": "A fiança não pode ser cumulada com outras medidas cautelares."
+    },
+    "gabarito": "B",
+    "fundamentacao_correta": "O art. 282, §1º, do CPP estabelece que as medidas cautelares poderão ser aplicadas isolada ou cumulativamente. O comparecimento periódico em juízo (art. 319, I) é uma dessas medidas e pode ser cumulado com outras (PDF - Aula 05, pág. 15).",
+    "fundamentacao_incorretas": {
+      "A": "A prisão domiciliar não está no rol do art. 319, mas sim no art. 318 do CPP (PDF - Aula 05, pág. 19).",
+      "C": "A monitoração eletrônica (art. 319, IX) pode ser aplicada em qualquer crime (PDF - Aula 05, pág. 15).",
+      "D": "A proibição de ausentar-se da comarca (art. 319, IV) pode ser aplicada quando a permanência for conveniente (PDF - Aula 05, pág. 15).",
+      "E": "O art. 319, §4º, do CPP permite a cumulação da fiança com outras medidas cautelares (PDF - Aula 05, pág. 17)."
+    }
+  },
+  {
+    "numero": 963,
+    "enunciado": "Sobre a competência dos Juizados Especiais Criminais, assinale a alternativa correta.",
+    "alternativas": {
+      "A": "Compete aos Juizados processar e julgar todas as contravenções penais e os crimes cuja pena máxima não seja superior a 4 anos.",
+      "B": "Consideram-se infrações de menor potencial ofensivo as contravenções penais e os crimes a que a lei comine pena máxima não superior a 2 anos, cumulada ou não com multa.",
+      "C": "Os crimes praticados com violência doméstica e familiar contra a mulher, desde que a pena máxima não exceda 2 anos, são da competência dos Juizados.",
+      "D": "A competência dos Juizados é determinada pelo domicílio do réu.",
+      "E": "Os crimes militares, ainda que a pena máxima não exceda 2 anos, podem ser processados nos Juizados."
+    },
+    "gabarito": "B",
+    "fundamentacao_correta": "O art. 61 da Lei 9.099/95 define infração de menor potencial ofensivo como as contravenções penais e os crimes cuja pena máxima não seja superior a 2 anos, cumulada ou não com multa (PDF - Aula 06, pág. 3).",
+    "fundamentacao_incorretas": {
+      "A": "O limite é de 2 anos (PDF - Aula 06, pág. 3).",
+      "C": "A violência doméstica afasta a competência dos Juizados (PDF - Aula 06, pág. 6).",
+      "D": "A competência é determinada pelo lugar da infração (art. 63 da Lei 9.099/95) (PDF - Aula 06, pág. 20).",
+      "E": "Os crimes militares não se sujeitam à Lei 9.099/95 (art. 90-A) (PDF - Aula 06, pág. 6)."
+    }
+  },
+  {
+    "numero": 964,
+    "enunciado": "Nos Juizados Especiais Criminais, a citação do acusado:",
+    "alternativas": {
+      "A": "Pode ser feita por edital.",
+      "B": "Será sempre pessoal, não se admitindo a citação por edital ou por hora certa.",
+      "C": "Pode ser feita por hora certa.",
+      "D": "Será feita por carta precatória.",
+      "E": "Pode ser dispensada."
+    },
+    "gabarito": "B",
+    "fundamentacao_correta": "O art. 66 da Lei 9.099/95 estabelece que a citação será pessoal. Caso o acusado não seja encontrado, os autos são remetidos ao Juízo comum (PDF - Aula 06, pág. 6).",
+    "fundamentacao_incorretas": {
+      "A": "A citação por edital não é admitida (PDF - Aula 06, pág. 6).",
+      "C": "A citação por hora certa também não é admitida (PDF - Aula 06, pág. 6).",
+      "D": "A citação será pessoal ou por mandado (PDF - Aula 06, pág. 6).",
+      "E": "A citação é ato formal indispensável (PDF - Aula 06, pág. 6)."
+    }
+  },
+  {
+    "numero": 965,
+    "enunciado": "Sobre a composição civil dos danos nos Juizados Especiais Criminais, é correto afirmar que:",
+    "alternativas": {
+      "A": "Uma vez homologada, terá eficácia de título executivo a ser executado no próprio Juizado Criminal.",
+      "B": "Tratando-se de ação penal pública condicionada ou privada, o acordo homologado acarreta renúncia ao direito de queixa ou representação.",
+      "C": "A composição civil dos danos é causa de extinção da punibilidade em qualquer crime de ação penal pública incondicionada.",
+      "D": "A sentença que homologa a composição civil é recorrível.",
+      "E": "A composição civil só é possível nos crimes de ação penal privada."
+    },
+    "gabarito": "B",
+    "fundamentacao_correta": "O art. 74, parágrafo único, da Lei 9.099/95 dispõe que o acordo homologado acarreta a renúncia ao direito de queixa ou representação (PDF - Aula 06, pág. 9).",
+    "fundamentacao_incorretas": {
+      "A": "A composição civil homologada terá eficácia de título a ser executado no juízo cível (art. 74) (PDF - Aula 06, pág. 9).",
+      "C": "A composição civil não extingue a punibilidade nos crimes de ação penal pública incondicionada (PDF - Aula 06, pág. 9).",
+      "D": "A sentença que homologa a composição civil é irrecorrível (art. 74) (PDF - Aula 06, pág. 9).",
+      "E": "A composição civil é possível em qualquer infração de menor potencial ofensivo (PDF - Aula 06, pág. 9)."
+    }
+  },
+  {
+    "numero": 966,
+    "enunciado": "A transação penal, nos termos da Lei 9.099/95:",
+    "alternativas": {
+      "A": "Pode ser proposta mesmo que o autor da infração tenha sido condenado, por sentença definitiva, à pena privativa de liberdade por outro crime.",
+      "B": "Uma vez aceita e homologada, gera reincidência.",
+      "C": "Não pode ser proposta se o agente foi beneficiado, no prazo de 5 anos, por transação penal anterior.",
+      "D": "É direito subjetivo do réu.",
+      "E": "Sua aceitação implica confissão irrevogável do crime."
+    },
+    "gabarito": "C",
+    "fundamentacao_correta": "O art. 76, §2º, II, da Lei 9.099/95 veda a proposta de transação penal se o agente tiver sido beneficiado anteriormente, no prazo de cinco anos (PDF - Aula 06, pág. 10).",
+    "fundamentacao_incorretas": {
+      "A": "A condenação anterior por pena privativa de liberdade impede a transação penal (art. 76, §2º, I) (PDF - Aula 06, pág. 10).",
+      "B": "A transação penal não importa em reincidência (art. 76, §4º) (PDF - Aula 06, pág. 10).",
+      "D": "A transação penal não é direito subjetivo do réu (PDF - Aula 06, pág. 11).",
+      "E": "A aceitação da transação não implica confissão (PDF - Aula 06, pág. 10)."
+    }
+  },
+  {
+    "numero": 967,
+    "enunciado": "Sobre a suspensão condicional do processo (sursis processual), assinale a alternativa correta.",
+    "alternativas": {
+      "A": "É cabível nos crimes em que a pena mínima cominada for igual ou inferior a 2 anos.",
+      "B": "O prazo de suspensão é de 2 a 4 anos, podendo o juiz especificar outras condições, desde que adequadas ao fato e à situação pessoal do acusado.",
+      "C": "A suspensão será obrigatoriamente revogada se o acusado vier a ser processado por contravenção penal no curso do prazo.",
+      "D": "Durante o prazo de suspensão, o prazo prescricional continua correndo normalmente.",
+      "E": "A suspensão condicional do processo é direito público subjetivo do réu."
+    },
+    "gabarito": "B",
+    "fundamentacao_correta": "O art. 89 da Lei 9.099/95 estabelece que o MP pode propor a suspensão do processo por 2 a 4 anos, e o §2º permite ao juiz especificar outras condições (PDF - Aula 06, pág. 15-16).",
+    "fundamentacao_incorretas": {
+      "A": "O limite é pena mínima igual ou inferior a 1 ano (PDF - Aula 06, pág. 15).",
+      "C": "A revogação por contravenção é facultativa (art. 89, §4º) (PDF - Aula 06, pág. 18).",
+      "D": "Durante a suspensão, não corre a prescrição (art. 89, §6º) (PDF - Aula 06, pág. 18).",
+      "E": "Não é direito subjetivo do réu (PDF - Aula 06, pág. 17)."
+    }
+  },
+  {
+    "numero": 968,
+    "enunciado": "Sobre o Inquérito Policial, assinale a alternativa correta.",
+    "alternativas": {
+      "A": "A incomunicabilidade do indiciado poderá ser decretada pelo delegado de polícia, pelo prazo de 3 dias.",
+      "B": "O indiciamento é ato privativo do delegado de polícia, que deve fundamentá-lo com base em análise técnico-jurídica do fato.",
+      "C": "O inquérito policial é um procedimento obrigatório, não podendo ser dispensado pelo Ministério Público.",
+      "D": "O advogado do indiciado tem direito de acesso a todas as diligências em andamento, inclusive as que estão sob sigilo.",
+      "E": "A autoridade policial poderá arquivar o inquérito policial quando verificar a inexistência de autoria."
+    },
+    "gabarito": "B",
+    "fundamentacao_correta": "O art. 2º, §6º, da Lei 12.830/13 dispõe que o indiciamento é privativo do delegado de polícia e dar-se-á por ato fundamentado (PDF - Aula 01, pág. 29).",
+    "fundamentacao_incorretas": {
+      "A": "A incomunicabilidade não foi recepcionada pela CF/88 (PDF - Aula 01, pág. 27-28).",
+      "C": "O inquérito policial é dispensável (art. 39, §5º, do CPP) (PDF - Aula 01, pág. 6).",
+      "D": "A Súmula Vinculante 14 ressalva as diligências em andamento (PDF - Aula 01, pág. 7).",
+      "E": "A autoridade policial não pode arquivar o IP (art. 17 do CPP) (PDF - Aula 01, pág. 6)."
+    }
+  },
+  {
+    "numero": 969,
+    "enunciado": "Sobre a ação penal, assinale a alternativa correta.",
+    "alternativas": {
+      "A": "A ação penal pública incondicionada depende de representação do ofendido.",
+      "B": "A ação penal privada é regida pelo princípio da obrigatoriedade.",
+      "C": "A ação penal privada subsidiária da pública é cabível quando o Ministério Público não oferece denúncia no prazo legal.",
+      "D": "A ação penal pública condicionada à representação permite a retratação da representação após o oferecimento da denúncia.",
+      "E": "A ação penal privada personalíssima admite sucessão processual em caso de morte do ofendido."
+    },
+    "gabarito": "C",
+    "fundamentacao_correta": "O art. 29 do CPP admite a ação privada nos crimes de ação pública, se esta não for intentada no prazo legal (PDF - Aula 02, pág. 43).",
+    "fundamentacao_incorretas": {
+      "A": "A ação penal pública incondicionada é promovida pelo MP independentemente de manifestação do ofendido (PDF - Aula 02, pág. 25).",
+      "B": "A ação penal privada é regida pelo princípio da oportunidade (PDF - Aula 02, pág. 36).",
+      "D": "A representação é irretratável após o oferecimento da denúncia (art. 25 do CPP) (PDF - Aula 02, pág. 32).",
+      "E": "A ação penal privada personalíssima NÃO admite sucessão processual (PDF - Aula 02, pág. 41)."
+    }
+  },
+  {
+    "numero": 970,
+    "enunciado": "Sobre as provas no processo penal, assinale a alternativa correta.",
+    "alternativas": {
+      "A": "A prova ilícita é sempre inadmissível, não havendo qualquer exceção.",
+      "B": "O juiz pode fundamentar sua decisão exclusivamente nos elementos informativos colhidos no inquérito policial.",
+      "C": "A prova emprestada exige que a prova tenha sido produzida sob o contraditório judicial e com a participação das mesmas partes.",
+      "D": "A confissão do réu é a rainha das provas, tendo valor absoluto.",
+      "E": "O reconhecimento fotográfico de pessoas é vedado no processo penal brasileiro."
+    },
+    "gabarito": "C",
+    "fundamentacao_correta": "A prova emprestada exige que tenha sido produzida sob o contraditório judicial e com a participação das mesmas partes (PDF - Aula 02, pág. 92).",
+    "fundamentacao_incorretas": {
+      "A": "A doutrina admite a prova ilícita para absolvição do réu (PDF - Aula 00, pág. 16).",
+      "B": "O art. 155 do CPP veda a fundamentação exclusiva em elementos do inquérito (PDF - Aula 03, pág. 38).",
+      "D": "A confissão não tem valor absoluto (art. 197 do CPP) (PDF - Aula 03, pág. 34).",
+      "E": "O reconhecimento fotográfico é admitido (PDF - Aula 03, pág. 37)."
+    }
+  },
+  {
+    "numero": 971,
+    "enunciado": "Sobre a prisão em flagrante, assinale a alternativa correta.",
+    "alternativas": {
+      "A": "O flagrante preparado é válido, desde que haja autorização judicial.",
+      "B": "A falta de testemunhas impede a lavratura do auto de prisão em flagrante.",
+      "C": "O auto de prisão em flagrante deve ser encaminhado ao juiz no prazo máximo de 24 horas.",
+      "D": "A prisão em flagrante pode ser efetuada por qualquer do povo, que tem o dever de fazê-lo.",
+      "E": "O preso em flagrante deve ser apresentado ao juiz no prazo máximo de 48 horas."
+    },
+    "gabarito": "C",
+    "fundamentacao_correta": "O art. 306, §1º, do CPP estabelece que, em até 24 horas após a realização da prisão, será encaminhado ao juiz competente o auto de prisão em flagrante (PDF - Aula 04, pág. 19).",
+    "fundamentacao_incorretas": {
+      "A": "O flagrante preparado é ilegal (Súmula 145 do STF) (PDF - Aula 04, pág. 15).",
+      "B": "A falta de testemunhas não impede o auto (art. 304, §2º) (PDF - Aula 04, pág. 18).",
+      "D": "Qualquer do povo poderá prender (faculdade), não tendo o dever (art. 301 do CPP) (PDF - Aula 04, pág. 10).",
+      "E": "A apresentação ao juiz deve ocorrer no prazo de 24 horas (art. 310 do CPP) (PDF - Aula 04, pág. 21)."
+    }
+  },
+  {
+    "numero": 972,
+    "enunciado": "Sobre a prisão preventiva, assinale a alternativa correta.",
+    "alternativas": {
+      "A": "A prisão preventiva poderá ser decretada de ofício pelo juiz.",
+      "B": "A prisão preventiva será admitida nos crimes dolosos punidos com pena privativa de liberdade máxima superior a 4 anos.",
+      "C": "A prisão preventiva não pode ser decretada em crimes culposos.",
+      "D": "A prisão preventiva poderá ser decretada com a finalidade de antecipação da pena.",
+      "E": "A prisão preventiva não exige fundamentação, bastando a indicação do dispositivo legal."
+    },
+    "gabarito": "B",
+    "fundamentacao_correta": "O art. 313, I, do CPP admite a prisão preventiva nos crimes dolosos punidos com pena privativa de liberdade máxima superior a 4 anos (PDF - Aula 04, pág. 38).",
+    "fundamentacao_incorretas": {
+      "A": "A decretação de ofício foi vedada pela Lei 13.964/19 (art. 311 do CPP) (PDF - Aula 04, pág. 34).",
+      "C": "A prisão preventiva é cabível, excepcionalmente, em crimes culposos, na hipótese de dúvida sobre a identidade civil (art. 313, §1º, do CPP) (PDF - Aula 04, pág. 38).",
+      "D": "O art. 313, §2º, do CPP veda a decretação da preventiva com finalidade de antecipação de pena (PDF - Aula 04, pág. 36).",
+      "E": "O art. 315 do CPP exige que a decisão que decretar, substituir ou denegar a prisão preventiva seja sempre motivada e fundamentada (PDF - Aula 04, pág. 41)."
+    }
+  },
+  {
+    "numero": 973,
+    "enunciado": "Sobre a fiança, assinale a alternativa correta.",
+    "alternativas": {
+      "A": "A fiança poderá ser concedida pela autoridade policial nos crimes cuja pena máxima não seja superior a 4 anos.",
+      "B": "A fiança será concedida nos crimes de tortura, desde que o réu seja primário.",
+      "C": "O valor da fiança não pode ser reduzido pelo juiz.",
+      "D": "O quebramento injustificado da fiança importa na perda total do seu valor.",
+      "E": "A fiança não pode ser prestada após o recebimento da denúncia."
+    },
+    "gabarito": "A",
+    "fundamentacao_correta": "O art. 322 do CPP dispõe que a autoridade policial somente poderá conceder fiança nos casos de infração cuja pena privativa de liberdade máxima não seja superior a 4 anos (PDF - Aula 05, pág. 3).",
+    "fundamentacao_incorretas": {
+      "B": "Os crimes de tortura são inafiançáveis (art. 323, II, do CPP) (PDF - Aula 05, pág. 3).",
+      "C": "O art. 325, §1º, do CPP permite que o juiz reduza a fiança até o máximo de 2/3 (PDF - Aula 05, pág. 6).",
+      "D": "O quebramento injustificado importa na perda de metade do valor (art. 343 do CPP) (PDF - Aula 05, pág. 7).",
+      "E": "A fiança poderá ser prestada enquanto não transitar em julgado a sentença condenatória (art. 334 do CPP) (PDF - Aula 05, pág. 3)."
+    }
+  },
+  {
+    "numero": 974,
+    "enunciado": "Sobre a liberdade provisória, assinale a alternativa correta.",
+    "alternativas": {
+      "A": "A liberdade provisória sem fiança é vedada nos crimes inafiançáveis.",
+      "B": "A liberdade provisória sem fiança pode ser concedida mesmo nos crimes inafiançáveis, se ausentes os requisitos da prisão preventiva.",
+      "C": "A liberdade provisória só pode ser concedida pelo juiz.",
+      "D": "A liberdade provisória impede a aplicação de medidas cautelares diversas da prisão.",
+      "E": "A liberdade provisória com fiança é a única forma admitida."
+    },
+    "gabarito": "B",
+    "fundamentacao_correta": "O STF entende que a inafiançabilidade não impede a concessão de liberdade provisória sem fiança, pois são institutos diversos (PDF - Aula 05, pág. 5).",
+    "fundamentacao_incorretas": {
+      "A": "A inafiançabilidade não impede a liberdade provisória sem fiança (PDF - Aula 05, pág. 5).",
+      "C": "A autoridade policial pode conceder fiança nos crimes com pena máxima até 4 anos (PDF - Aula 05, pág. 3).",
+      "D": "O art. 321 do CPP permite a imposição de medidas cautelares (PDF - Aula 05, pág. 3).",
+      "E": "O ordenamento admite a liberdade provisória com e sem fiança (PDF - Aula 05, pág. 3)."
+    }
+  },
+  {
+    "numero": 975,
+    "enunciado": "Sobre as medidas cautelares diversas da prisão, assinale a alternativa correta.",
+    "alternativas": {
+      "A": "A prisão domiciliar é uma medida cautelar diversa da prisão, prevista no art. 319 do CPP.",
+      "B": "O comparecimento periódico em juízo é medida cautelar que pode ser aplicada isolada ou cumulativamente.",
+      "C": "A monitoração eletrônica é medida cautelar que só pode ser aplicada em crimes hediondos.",
+      "D": "A proibição de ausentar-se da comarca pode ser aplicada apenas se o réu tiver residência fixa.",
+      "E": "A fiança não pode ser cumulada com outras medidas cautelares."
+    },
+    "gabarito": "B",
+    "fundamentacao_correta": "O art. 282, §1º, do CPP estabelece que as medidas cautelares poderão ser aplicadas isolada ou cumulativamente. O comparecimento periódico em juízo (art. 319, I) é uma dessas medidas e pode ser cumulado com outras (PDF - Aula 05, pág. 15).",
+    "fundamentacao_incorretas": {
+      "A": "A prisão domiciliar não está no rol do art. 319, mas sim no art. 318 do CPP (PDF - Aula 05, pág. 19).",
+      "C": "A monitoração eletrônica (art. 319, IX) pode ser aplicada em qualquer crime (PDF - Aula 05, pág. 15).",
+      "D": "A proibição de ausentar-se da comarca (art. 319, IV) pode ser aplicada quando a permanência for conveniente (PDF - Aula 05, pág. 15).",
+      "E": "O art. 319, §4º, do CPP permite a cumulação da fiança com outras medidas cautelares (PDF - Aula 05, pág. 17)."
+    }
+  },
+  {
+    "numero": 976,
+    "enunciado": "Sobre a competência dos Juizados Especiais Criminais, assinale a alternativa correta.",
+    "alternativas": {
+      "A": "Compete aos Juizados processar e julgar todas as contravenções penais e os crimes cuja pena máxima não seja superior a 4 anos.",
+      "B": "Consideram-se infrações de menor potencial ofensivo as contravenções penais e os crimes a que a lei comine pena máxima não superior a 2 anos, cumulada ou não com multa.",
+      "C": "Os crimes praticados com violência doméstica e familiar contra a mulher, desde que a pena máxima não exceda 2 anos, são da competência dos Juizados.",
+      "D": "A competência dos Juizados é determinada pelo domicílio do réu.",
+      "E": "Os crimes militares, ainda que a pena máxima não exceda 2 anos, podem ser processados nos Juizados."
+    },
+    "gabarito": "B",
+    "fundamentacao_correta": "O art. 61 da Lei 9.099/95 define infração de menor potencial ofensivo como as contravenções penais e os crimes cuja pena máxima não seja superior a 2 anos, cumulada ou não com multa (PDF - Aula 06, pág. 3).",
+    "fundamentacao_incorretas": {
+      "A": "O limite é de 2 anos (PDF - Aula 06, pág. 3).",
+      "C": "A violência doméstica afasta a competência dos Juizados (PDF - Aula 06, pág. 6).",
+      "D": "A competência é determinada pelo lugar da infração (art. 63 da Lei 9.099/95) (PDF - Aula 06, pág. 20).",
+      "E": "Os crimes militares não se sujeitam à Lei 9.099/95 (art. 90-A) (PDF - Aula 06, pág. 6)."
+    }
+  },
+  {
+    "numero": 977,
+    "enunciado": "Nos Juizados Especiais Criminais, a citação do acusado:",
+    "alternativas": {
+      "A": "Pode ser feita por edital.",
+      "B": "Será sempre pessoal, não se admitindo a citação por edital ou por hora certa.",
+      "C": "Pode ser feita por hora certa.",
+      "D": "Será feita por carta precatória.",
+      "E": "Pode ser dispensada."
+    },
+    "gabarito": "B",
+    "fundamentacao_correta": "O art. 66 da Lei 9.099/95 estabelece que a citação será pessoal. Caso o acusado não seja encontrado, os autos são remetidos ao Juízo comum (PDF - Aula 06, pág. 6).",
+    "fundamentacao_incorretas": {
+      "A": "A citação por edital não é admitida (PDF - Aula 06, pág. 6).",
+      "C": "A citação por hora certa também não é admitida (PDF - Aula 06, pág. 6).",
+      "D": "A citação será pessoal ou por mandado (PDF - Aula 06, pág. 6).",
+      "E": "A citação é ato formal indispensável (PDF - Aula 06, pág. 6)."
+    }
+  },
+  {
+    "numero": 978,
+    "enunciado": "Sobre a composição civil dos danos nos Juizados Especiais Criminais, é correto afirmar que:",
+    "alternativas": {
+      "A": "Uma vez homologada, terá eficácia de título executivo a ser executado no próprio Juizado Criminal.",
+      "B": "Tratando-se de ação penal pública condicionada ou privada, o acordo homologado acarreta renúncia ao direito de queixa ou representação.",
+      "C": "A composição civil dos danos é causa de extinção da punibilidade em qualquer crime de ação penal pública incondicionada.",
+      "D": "A sentença que homologa a composição civil é recorrível.",
+      "E": "A composição civil só é possível nos crimes de ação penal privada."
+    },
+    "gabarito": "B",
+    "fundamentacao_correta": "O art. 74, parágrafo único, da Lei 9.099/95 dispõe que o acordo homologado acarreta a renúncia ao direito de queixa ou representação (PDF - Aula 06, pág. 9).",
+    "fundamentacao_incorretas": {
+      "A": "A composição civil homologada terá eficácia de título a ser executado no juízo cível (art. 74) (PDF - Aula 06, pág. 9).",
+      "C": "A composição civil não extingue a punibilidade nos crimes de ação penal pública incondicionada (PDF - Aula 06, pág. 9).",
+      "D": "A sentença que homologa a composição civil é irrecorrível (art. 74) (PDF - Aula 06, pág. 9).",
+      "E": "A composição civil é possível em qualquer infração de menor potencial ofensivo (PDF - Aula 06, pág. 9)."
+    }
+  },
+  {
+    "numero": 979,
+    "enunciado": "A transação penal, nos termos da Lei 9.099/95:",
+    "alternativas": {
+      "A": "Pode ser proposta mesmo que o autor da infração tenha sido condenado, por sentença definitiva, à pena privativa de liberdade por outro crime.",
+      "B": "Uma vez aceita e homologada, gera reincidência.",
+      "C": "Não pode ser proposta se o agente foi beneficiado, no prazo de 5 anos, por transação penal anterior.",
+      "D": "É direito subjetivo do réu.",
+      "E": "Sua aceitação implica confissão irrevogável do crime."
+    },
+    "gabarito": "C",
+    "fundamentacao_correta": "O art. 76, §2º, II, da Lei 9.099/95 veda a proposta de transação penal se o agente tiver sido beneficiado anteriormente, no prazo de cinco anos (PDF - Aula 06, pág. 10).",
+    "fundamentacao_incorretas": {
+      "A": "A condenação anterior por pena privativa de liberdade impede a transação penal (art. 76, §2º, I) (PDF - Aula 06, pág. 10).",
+      "B": "A transação penal não importa em reincidência (art. 76, §4º) (PDF - Aula 06, pág. 10).",
+      "D": "A transação penal não é direito subjetivo do réu (PDF - Aula 06, pág. 11).",
+      "E": "A aceitação da transação não implica confissão (PDF - Aula 06, pág. 10)."
+    }
+  },
+  {
+    "numero": 980,
+    "enunciado": "Sobre a suspensão condicional do processo (sursis processual), assinale a alternativa correta.",
+    "alternativas": {
+      "A": "É cabível nos crimes em que a pena mínima cominada for igual ou inferior a 2 anos.",
+      "B": "O prazo de suspensão é de 2 a 4 anos, podendo o juiz especificar outras condições, desde que adequadas ao fato e à situação pessoal do acusado.",
+      "C": "A suspensão será obrigatoriamente revogada se o acusado vier a ser processado por contravenção penal no curso do prazo.",
+      "D": "Durante o prazo de suspensão, o prazo prescricional continua correndo normalmente.",
+      "E": "A suspensão condicional do processo é direito público subjetivo do réu."
+    },
+    "gabarito": "B",
+    "fundamentacao_correta": "O art. 89 da Lei 9.099/95 estabelece que o MP pode propor a suspensão do processo por 2 a 4 anos, e o §2º permite ao juiz especificar outras condições (PDF - Aula 06, pág. 15-16).",
+    "fundamentacao_incorretas": {
+      "A": "O limite é pena mínima igual ou inferior a 1 ano (PDF - Aula 06, pág. 15).",
+      "C": "A revogação por contravenção é facultativa (art. 89, §4º) (PDF - Aula 06, pág. 18).",
+      "D": "Durante a suspensão, não corre a prescrição (art. 89, §6º) (PDF - Aula 06, pág. 18).",
+      "E": "Não é direito subjetivo do réu (PDF - Aula 06, pág. 17)."
+    }
+  },
+  {
+    "numero": 981,
+    "enunciado": "Sobre o Inquérito Policial, assinale a alternativa correta.",
+    "alternativas": {
+      "A": "A incomunicabilidade do indiciado poderá ser decretada pelo delegado de polícia, pelo prazo de 3 dias.",
+      "B": "O indiciamento é ato privativo do delegado de polícia, que deve fundamentá-lo com base em análise técnico-jurídica do fato.",
+      "C": "O inquérito policial é um procedimento obrigatório, não podendo ser dispensado pelo Ministério Público.",
+      "D": "O advogado do indiciado tem direito de acesso a todas as diligências em andamento, inclusive as que estão sob sigilo.",
+      "E": "A autoridade policial poderá arquivar o inquérito policial quando verificar a inexistência de autoria."
+    },
+    "gabarito": "B",
+    "fundamentacao_correta": "O art. 2º, §6º, da Lei 12.830/13 dispõe que o indiciamento é privativo do delegado de polícia e dar-se-á por ato fundamentado (PDF - Aula 01, pág. 29).",
+    "fundamentacao_incorretas": {
+      "A": "A incomunicabilidade não foi recepcionada pela CF/88 (PDF - Aula 01, pág. 27-28).",
+      "C": "O inquérito policial é dispensável (art. 39, §5º, do CPP) (PDF - Aula 01, pág. 6).",
+      "D": "A Súmula Vinculante 14 ressalva as diligências em andamento (PDF - Aula 01, pág. 7).",
+      "E": "A autoridade policial não pode arquivar o IP (art. 17 do CPP) (PDF - Aula 01, pág. 6)."
+    }
+  },
+  {
+    "numero": 982,
+    "enunciado": "Sobre a ação penal, assinale a alternativa correta.",
+    "alternativas": {
+      "A": "A ação penal pública incondicionada depende de representação do ofendido.",
+      "B": "A ação penal privada é regida pelo princípio da obrigatoriedade.",
+      "C": "A ação penal privada subsidiária da pública é cabível quando o Ministério Público não oferece denúncia no prazo legal.",
+      "D": "A ação penal pública condicionada à representação permite a retratação da representação após o oferecimento da denúncia.",
+      "E": "A ação penal privada personalíssima admite sucessão processual em caso de morte do ofendido."
+    },
+    "gabarito": "C",
+    "fundamentacao_correta": "O art. 29 do CPP admite a ação privada nos crimes de ação pública, se esta não for intentada no prazo legal (PDF - Aula 02, pág. 43).",
+    "fundamentacao_incorretas": {
+      "A": "A ação penal pública incondicionada é promovida pelo MP independentemente de manifestação do ofendido (PDF - Aula 02, pág. 25).",
+      "B": "A ação penal privada é regida pelo princípio da oportunidade (PDF - Aula 02, pág. 36).",
+      "D": "A representação é irretratável após o oferecimento da denúncia (art. 25 do CPP) (PDF - Aula 02, pág. 32).",
+      "E": "A ação penal privada personalíssima NÃO admite sucessão processual (PDF - Aula 02, pág. 41)."
+    }
+  },
+  {
+    "numero": 983,
+    "enunciado": "Sobre as provas no processo penal, assinale a alternativa correta.",
+    "alternativas": {
+      "A": "A prova ilícita é sempre inadmissível, não havendo qualquer exceção.",
+      "B": "O juiz pode fundamentar sua decisão exclusivamente nos elementos informativos colhidos no inquérito policial.",
+      "C": "A prova emprestada exige que a prova tenha sido produzida sob o contraditório judicial e com a participação das mesmas partes.",
+      "D": "A confissão do réu é a rainha das provas, tendo valor absoluto.",
+      "E": "O reconhecimento fotográfico de pessoas é vedado no processo penal brasileiro."
+    },
+    "gabarito": "C",
+    "fundamentacao_correta": "A prova emprestada exige que tenha sido produzida sob o contraditório judicial e com a participação das mesmas partes (PDF - Aula 02, pág. 92).",
+    "fundamentacao_incorretas": {
+      "A": "A doutrina admite a prova ilícita para absolvição do réu (PDF - Aula 00, pág. 16).",
+      "B": "O art. 155 do CPP veda a fundamentação exclusiva em elementos do inquérito (PDF - Aula 03, pág. 38).",
+      "D": "A confissão não tem valor absoluto (art. 197 do CPP) (PDF - Aula 03, pág. 34).",
+      "E": "O reconhecimento fotográfico é admitido (PDF - Aula 03, pág. 37)."
+    }
+  },
+  {
+    "numero": 984,
+    "enunciado": "Sobre a prisão em flagrante, assinale a alternativa correta.",
+    "alternativas": {
+      "A": "O flagrante preparado é válido, desde que haja autorização judicial.",
+      "B": "A falta de testemunhas impede a lavratura do auto de prisão em flagrante.",
+      "C": "O auto de prisão em flagrante deve ser encaminhado ao juiz no prazo máximo de 24 horas.",
+      "D": "A prisão em flagrante pode ser efetuada por qualquer do povo, que tem o dever de fazê-lo.",
+      "E": "O preso em flagrante deve ser apresentado ao juiz no prazo máximo de 48 horas."
+    },
+    "gabarito": "C",
+    "fundamentacao_correta": "O art. 306, §1º, do CPP estabelece que, em até 24 horas após a realização da prisão, será encaminhado ao juiz competente o auto de prisão em flagrante (PDF - Aula 04, pág. 19).",
+    "fundamentacao_incorretas": {
+      "A": "O flagrante preparado é ilegal (Súmula 145 do STF) (PDF - Aula 04, pág. 15).",
+      "B": "A falta de testemunhas não impede o auto (art. 304, §2º) (PDF - Aula 04, pág. 18).",
+      "D": "Qualquer do povo poderá prender (faculdade), não tendo o dever (art. 301 do CPP) (PDF - Aula 04, pág. 10).",
+      "E": "A apresentação ao juiz deve ocorrer no prazo de 24 horas (art. 310 do CPP) (PDF - Aula 04, pág. 21)."
+    }
+  },
+  {
+    "numero": 985,
+    "enunciado": "Sobre a prisão preventiva, assinale a alternativa correta.",
+    "alternativas": {
+      "A": "A prisão preventiva poderá ser decretada de ofício pelo juiz.",
+      "B": "A prisão preventiva será admitida nos crimes dolosos punidos com pena privativa de liberdade máxima superior a 4 anos.",
+      "C": "A prisão preventiva não pode ser decretada em crimes culposos.",
+      "D": "A prisão preventiva poderá ser decretada com a finalidade de antecipação da pena.",
+      "E": "A prisão preventiva não exige fundamentação, bastando a indicação do dispositivo legal."
+    },
+    "gabarito": "B",
+    "fundamentacao_correta": "O art. 313, I, do CPP admite a prisão preventiva nos crimes dolosos punidos com pena privativa de liberdade máxima superior a 4 anos (PDF - Aula 04, pág. 38).",
+    "fundamentacao_incorretas": {
+      "A": "A decretação de ofício foi vedada pela Lei 13.964/19 (art. 311 do CPP) (PDF - Aula 04, pág. 34).",
+      "C": "A prisão preventiva é cabível, excepcionalmente, em crimes culposos, na hipótese de dúvida sobre a identidade civil (art. 313, §1º, do CPP) (PDF - Aula 04, pág. 38).",
+      "D": "O art. 313, §2º, do CPP veda a decretação da preventiva com finalidade de antecipação de pena (PDF - Aula 04, pág. 36).",
+      "E": "O art. 315 do CPP exige que a decisão que decretar, substituir ou denegar a prisão preventiva seja sempre motivada e fundamentada (PDF - Aula 04, pág. 41)."
+    }
+  },
+  {
+    "numero": 986,
+    "enunciado": "Sobre a fiança, assinale a alternativa correta.",
+    "alternativas": {
+      "A": "A fiança poderá ser concedida pela autoridade policial nos crimes cuja pena máxima não seja superior a 4 anos.",
+      "B": "A fiança será concedida nos crimes de tortura, desde que o réu seja primário.",
+      "C": "O valor da fiança não pode ser reduzido pelo juiz.",
+      "D": "O quebramento injustificado da fiança importa na perda total do seu valor.",
+      "E": "A fiança não pode ser prestada após o recebimento da denúncia."
+    },
+    "gabarito": "A",
+    "fundamentacao_correta": "O art. 322 do CPP dispõe que a autoridade policial somente poderá conceder fiança nos casos de infração cuja pena privativa de liberdade máxima não seja superior a 4 anos (PDF - Aula 05, pág. 3).",
+    "fundamentacao_incorretas": {
+      "B": "Os crimes de tortura são inafiançáveis (art. 323, II, do CPP) (PDF - Aula 05, pág. 3).",
+      "C": "O art. 325, §1º, do CPP permite que o juiz reduza a fiança até o máximo de 2/3 (PDF - Aula 05, pág. 6).",
+      "D": "O quebramento injustificado importa na perda de metade do valor (art. 343 do CPP) (PDF - Aula 05, pág. 7).",
+      "E": "A fiança poderá ser prestada enquanto não transitar em julgado a sentença condenatória (art. 334 do CPP) (PDF - Aula 05, pág. 3)."
+    }
+  },
+  {
+    "numero": 987,
+    "enunciado": "Sobre a liberdade provisória, assinale a alternativa correta.",
+    "alternativas": {
+      "A": "A liberdade provisória sem fiança é vedada nos crimes inafiançáveis.",
+      "B": "A liberdade provisória sem fiança pode ser concedida mesmo nos crimes inafiançáveis, se ausentes os requisitos da prisão preventiva.",
+      "C": "A liberdade provisória só pode ser concedida pelo juiz.",
+      "D": "A liberdade provisória impede a aplicação de medidas cautelares diversas da prisão.",
+      "E": "A liberdade provisória com fiança é a única forma admitida."
+    },
+    "gabarito": "B",
+    "fundamentacao_correta": "O STF entende que a inafiançabilidade não impede a concessão de liberdade provisória sem fiança, pois são institutos diversos (PDF - Aula 05, pág. 5).",
+    "fundamentacao_incorretas": {
+      "A": "A inafiançabilidade não impede a liberdade provisória sem fiança (PDF - Aula 05, pág. 5).",
+      "C": "A autoridade policial pode conceder fiança nos crimes com pena máxima até 4 anos (PDF - Aula 05, pág. 3).",
+      "D": "O art. 321 do CPP permite a imposição de medidas cautelares (PDF - Aula 05, pág. 3).",
+      "E": "O ordenamento admite a liberdade provisória com e sem fiança (PDF - Aula 05, pág. 3)."
+    }
+  },
+  {
+    "numero": 988,
+    "enunciado": "Sobre as medidas cautelares diversas da prisão, assinale a alternativa correta.",
+    "alternativas": {
+      "A": "A prisão domiciliar é uma medida cautelar diversa da prisão, prevista no art. 319 do CPP.",
+      "B": "O comparecimento periódico em juízo é medida cautelar que pode ser aplicada isolada ou cumulativamente.",
+      "C": "A monitoração eletrônica é medida cautelar que só pode ser aplicada em crimes hediondos.",
+      "D": "A proibição de ausentar-se da comarca pode ser aplicada apenas se o réu tiver residência fixa.",
+      "E": "A fiança não pode ser cumulada com outras medidas cautelares."
+    },
+    "gabarito": "B",
+    "fundamentacao_correta": "O art. 282, §1º, do CPP estabelece que as medidas cautelares poderão ser aplicadas isolada ou cumulativamente. O comparecimento periódico em juízo (art. 319, I) é uma dessas medidas e pode ser cumulado com outras (PDF - Aula 05, pág. 15).",
+    "fundamentacao_incorretas": {
+      "A": "A prisão domiciliar não está no rol do art. 319, mas sim no art. 318 do CPP (PDF - Aula 05, pág. 19).",
+      "C": "A monitoração eletrônica (art. 319, IX) pode ser aplicada em qualquer crime (PDF - Aula 05, pág. 15).",
+      "D": "A proibição de ausentar-se da comarca (art. 319, IV) pode ser aplicada quando a permanência for conveniente (PDF - Aula 05, pág. 15).",
+      "E": "O art. 319, §4º, do CPP permite a cumulação da fiança com outras medidas cautelares (PDF - Aula 05, pág. 17)."
+    }
+  },
+  {
+    "numero": 989,
+    "enunciado": "Sobre a competência dos Juizados Especiais Criminais, assinale a alternativa correta.",
+    "alternativas": {
+      "A": "Compete aos Juizados processar e julgar todas as contravenções penais e os crimes cuja pena máxima não seja superior a 4 anos.",
+      "B": "Consideram-se infrações de menor potencial ofensivo as contravenções penais e os crimes a que a lei comine pena máxima não superior a 2 anos, cumulada ou não com multa.",
+      "C": "Os crimes praticados com violência doméstica e familiar contra a mulher, desde que a pena máxima não exceda 2 anos, são da competência dos Juizados.",
+      "D": "A competência dos Juizados é determinada pelo domicílio do réu.",
+      "E": "Os crimes militares, ainda que a pena máxima não exceda 2 anos, podem ser processados nos Juizados."
+    },
+    "gabarito": "B",
+    "fundamentacao_correta": "O art. 61 da Lei 9.099/95 define infração de menor potencial ofensivo como as contravenções penais e os crimes cuja pena máxima não seja superior a 2 anos, cumulada ou não com multa (PDF - Aula 06, pág. 3).",
+    "fundamentacao_incorretas": {
+      "A": "O limite é de 2 anos (PDF - Aula 06, pág. 3).",
+      "C": "A violência doméstica afasta a competência dos Juizados (PDF - Aula 06, pág. 6).",
+      "D": "A competência é determinada pelo lugar da infração (art. 63 da Lei 9.099/95) (PDF - Aula 06, pág. 20).",
+      "E": "Os crimes militares não se sujeitam à Lei 9.099/95 (art. 90-A) (PDF - Aula 06, pág. 6)."
+    }
+  },
+  {
+    "numero": 990,
+    "enunciado": "Nos Juizados Especiais Criminais, a citação do acusado:",
+    "alternativas": {
+      "A": "Pode ser feita por edital.",
+      "B": "Será sempre pessoal, não se admitindo a citação por edital ou por hora certa.",
+      "C": "Pode ser feita por hora certa.",
+      "D": "Será feita por carta precatória.",
+      "E": "Pode ser dispensada."
+    },
+    "gabarito": "B",
+    "fundamentacao_correta": "O art. 66 da Lei 9.099/95 estabelece que a citação será pessoal. Caso o acusado não seja encontrado, os autos são remetidos ao Juízo comum (PDF - Aula 06, pág. 6).",
+    "fundamentacao_incorretas": {
+      "A": "A citação por edital não é admitida (PDF - Aula 06, pág. 6).",
+      "C": "A citação por hora certa também não é admitida (PDF - Aula 06, pág. 6).",
+      "D": "A citação será pessoal ou por mandado (PDF - Aula 06, pág. 6).",
+      "E": "A citação é ato formal indispensável (PDF - Aula 06, pág. 6)."
+    }
+  }
+]

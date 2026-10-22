@@ -440,34 +440,47 @@ class QuestionRepository(
         phases.addAll(PenalQuestionsSeed.getPhases())
         questions.addAll(PenalQuestionsSeed.getQuestions())
 
-        // 2. Direito Processual Penal Phases
-        phases.add(
-            PhaseEntity(
-                id = "proc_penal_fase_1",
-                disciplineId = "direito_processual_penal",
-                phaseNumber = 1,
-                title = "Fase 01: Inquérito Policial e Prisão em Flagrante",
-                subtitle = "3 Questões Essenciais",
-                focusDescription = "Indisponibilidade do IP, Espécies de Flagrante e Provas Ilícitas",
-                requiredScorePercent = 70,
-                isUnlocked = true
-            )
-        )
-        phases.add(
-            PhaseEntity(
-                id = "proc_penal_fase_2",
-                disciplineId = "direito_processual_penal",
-                phaseNumber = 2,
-                title = "Fase 02: Ação Penal e Medidas Cautelares",
-                subtitle = "Desbloqueio com 70% de acerto",
-                focusDescription = "Busca Domiciliar, ANPP (Art. 28-A) e Prisão Preventiva",
-                requiredScorePercent = 70,
-                isUnlocked = false
-            )
-        )
+        // 2. Direito Processual Penal Phases (Carrega dinamicamente as questões da pasta de assets)
+        val procPenalAssetQuestions = if (context != null) {
+            AssetQuestionsLoader.loadQuestionsForDiscipline(context, "direito_processual_penal")
+        } else emptyList()
 
-        // Questions for proc_penal_fase_1
-        questions.add(
+        if (procPenalAssetQuestions.isNotEmpty()) {
+            val procPenalPhases = AssetQuestionsLoader.buildPhasesForQuestions(
+                disciplineId = "direito_processual_penal",
+                disciplineTitle = "Direito Processual Penal",
+                questions = procPenalAssetQuestions
+            )
+            phases.addAll(procPenalPhases)
+            questions.addAll(procPenalAssetQuestions)
+        } else {
+            phases.add(
+                PhaseEntity(
+                    id = "proc_penal_fase_1",
+                    disciplineId = "direito_processual_penal",
+                    phaseNumber = 1,
+                    title = "Fase 01: Inquérito Policial e Prisão em Flagrante",
+                    subtitle = "3 Questões Essenciais",
+                    focusDescription = "Indisponibilidade do IP, Espécies de Flagrante e Provas Ilícitas",
+                    requiredScorePercent = 70,
+                    isUnlocked = true
+                )
+            )
+            phases.add(
+                PhaseEntity(
+                    id = "proc_penal_fase_2",
+                    disciplineId = "direito_processual_penal",
+                    phaseNumber = 2,
+                    title = "Fase 02: Ação Penal e Medidas Cautelares",
+                    subtitle = "Desbloqueio com 70% de acerto",
+                    focusDescription = "Busca Domiciliar, ANPP (Art. 28-A) e Prisão Preventiva",
+                    requiredScorePercent = 70,
+                    isUnlocked = false
+                )
+            )
+
+            // Questions for proc_penal_fase_1
+            questions.add(
             QuestionEntity(
                 questionId = "proc_q1",
                 phaseId = "proc_penal_fase_1",
@@ -565,6 +578,7 @@ class QuestionRepository(
                 )
             )
         )
+    }
 
         // 3. Direito Constitucional Phases
         phases.add(
