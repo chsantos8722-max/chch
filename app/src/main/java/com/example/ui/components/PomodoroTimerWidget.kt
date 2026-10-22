@@ -124,6 +124,7 @@ fun PomodoroTimerWidget(
                 finishedModeName = currentMode.label
                 if (!currentMode.isBreak) {
                     completedCycles += 1
+                    com.example.data.MedalhasManager.getInstance(context).recordPomodoroBlockCompleted()
                 }
                 showCompletionDialog = true
             }

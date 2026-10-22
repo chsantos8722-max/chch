@@ -35,7 +35,6 @@ data class EditalProgressStats(
 )
 
 sealed class Screen {
-    data object Login : Screen()
     data object Home : Screen()
     data class PhaseSelection(val disciplineId: String) : Screen()
     data class Playing(val disciplineId: String, val phaseId: String) : Screen()

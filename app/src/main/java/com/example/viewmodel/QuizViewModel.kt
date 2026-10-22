@@ -30,7 +30,7 @@ import kotlinx.coroutines.flow.update
 import kotlinx.coroutines.launch
 
 data class QuizUiState(
-    val screen: Screen = Screen.Login,
+    val screen: Screen = Screen.Home,
     val disciplines: List<DisciplineEntity> = emptyList(),
     val selectedDiscipline: DisciplineEntity? = null,
     val phases: List<PhaseEntity> = emptyList(),
@@ -56,9 +56,7 @@ data class QuizUiState(
     val isLoading: Boolean = false,
     val isDarkMode: Boolean = true,
     val checkInState: com.example.model.DailyCheckInState = com.example.model.DailyCheckInState(),
-    val checkInMessage: String? = null,
-    val medalhaTrackerState: com.example.data.MedalhaStatsTracker.TrackerState = com.example.data.MedalhaStatsTracker.TrackerState(),
-    val currentUser: com.example.model.UserAccount? = null
+    val checkInMessage: String? = null
 ) {
     val currentQuestion: QuestionEntity?
         get() = currentQuestions.getOrNull(currentQuestionIndex)
@@ -75,27 +73,13 @@ data class QuizUiState(
             streakDays = checkInState.consecutiveDays
         )
 
-    val quadroMedalhasStats: com.example.model.QuadroMedalhasEstatisticas
-        get() = com.example.model.MedalhaProgressoCalculator.calcular(
-            consecutiveDaysStreak = checkInState.consecutiveDays,
-            maxConsecutiveCorrectAnswers = medalhaTrackerState.maxStreakAcertos,
-            totalQuestionsAnswered = medalhaTrackerState.totalQuestoesRespondidas.coerceAtLeast(progressRecords.sumOf { it.totalCount }),
-            totalCorrectAnswers = medalhaTrackerState.totalQuestoesCorretas.coerceAtLeast(progressRecords.sumOf { it.correctCount }),
-            allPhases = allPhases,
-            disciplines = disciplines,
-            progressRecords = progressRecords,
-            regra70Stats = regra70Stats
-        )
-
     fun getPhasesForDiscipline(disciplineId: String): List<PhaseEntity> =
         allPhases.filter { it.disciplineId == disciplineId }
 }
 
 class QuizViewModel(
     private val repository: QuestionRepository,
-    private val checkInManager: com.example.data.DailyCheckInManager? = null,
-    private val medalhaStatsTracker: com.example.data.MedalhaStatsTracker? = null,
-    private val userManager: com.example.data.UserManager? = null
+    private val checkInManager: com.example.data.DailyCheckInManager? = null
 ) : ViewModel() {
 
     private val _uiState = MutableStateFlow(QuizUiState())
@@ -106,25 +90,11 @@ class QuizViewModel(
     private var phasesJob: Job? = null
 
     init {
-        // Carrega usuário autenticado previamente se houver sessão ativa
-        userManager?.getCurrentUser()?.let { user ->
-            _uiState.update { it.copy(currentUser = user) }
-        }
-
         // Collect check-in state
         checkInManager?.let { manager ->
             viewModelScope.launch {
                 manager.checkInState.collectLatest { checkIn ->
                     _uiState.update { it.copy(checkInState = checkIn) }
-                }
-            }
-        }
-
-        // Collect medal tracker state
-        medalhaStatsTracker?.let { tracker ->
-            viewModelScope.launch {
-                tracker.state.collectLatest { trackerState ->
-                    _uiState.update { it.copy(medalhaTrackerState = trackerState) }
                 }
             }
         }
@@ -417,8 +387,6 @@ class QuizViewModel(
             )
         }
 
-        medalhaStatsTracker?.onQuestionAnswered(isCorrect)
-
         viewModelScope.launch {
             if (isCorrect) {
                 repository.recordCorrectAnswer(currentQ.questionId)
@@ -539,75 +507,6 @@ class QuizViewModel(
         _uiState.update {
             it.copy(
                 screen = Screen.PhaseSelection(discId),
-                selectedAlternative = null,
-                hasAnswered = false
-            )
-        }
-    }
-
-    fun getPresetTestAccounts(): List<com.example.model.UserAccount> {
-        return userManager?.getPresetTestAccounts() ?: emptyList()
-    }
-
-    fun getAllUsers(): List<com.example.model.UserAccount> {
-        return userManager?.getAllUsers() ?: emptyList()
-    }
-
-    fun login(email: String, password: String): String? {
-        val manager = userManager
-        if (manager == null) {
-            _uiState.update { it.copy(screen = Screen.Home) }
-            return null
-        }
-
-        return when (val result = manager.authenticate(email, password)) {
-            is com.example.data.UserAuthResult.Success -> {
-                _uiState.update {
-                    it.copy(
-                        screen = Screen.Home,
-                        currentUser = result.user
-                    )
-                }
-                null
-            }
-            is com.example.data.UserAuthResult.Failure -> {
-                result.message
-            }
-        }
-    }
-
-    fun registerUser(
-        name: String,
-        email: String,
-        password: String,
-        role: com.example.model.UserRole
-    ): String? {
-        val manager = userManager ?: return "Gerenciador de usuários indisponível."
-        return when (val result = manager.registerUser(name, email, password, role)) {
-            is com.example.data.UserAuthResult.Success -> {
-                _uiState.update {
-                    it.copy(
-                        screen = Screen.Home,
-                        currentUser = result.user
-                    )
-                }
-                null
-            }
-            is com.example.data.UserAuthResult.Failure -> {
-                result.message
-            }
-        }
-    }
-
-    fun logout() {
-        stopTimer()
-        userManager?.logout()
-        _uiState.update {
-            it.copy(
-                screen = Screen.Login,
-                currentUser = null,
-                selectedDiscipline = null,
-                selectedPhase = null,
                 selectedAlternative = null,
                 hasAnswered = false
             )
@@ -790,14 +689,12 @@ class QuizViewModel(
 
 class QuizViewModelFactory(
     private val repository: QuestionRepository,
-    private val checkInManager: com.example.data.DailyCheckInManager? = null,
-    private val medalhaStatsTracker: com.example.data.MedalhaStatsTracker? = null,
-    private val userManager: com.example.data.UserManager? = null
+    private val checkInManager: com.example.data.DailyCheckInManager? = null
 ) : ViewModelProvider.Factory {
     @Suppress("UNCHECKED_CAST")
     override fun <T : ViewModel> create(modelClass: Class<T>): T {
         if (modelClass.isAssignableFrom(QuizViewModel::class.java)) {
-            return QuizViewModel(repository, checkInManager, medalhaStatsTracker, userManager) as T
+            return QuizViewModel(repository, checkInManager) as T
         }
         throw IllegalArgumentException("Unknown ViewModel class")
     }

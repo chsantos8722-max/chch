@@ -24,6 +24,7 @@ data class DailyCheckInState(
     val todayStudySeconds: Int = 0,
     val isCheckedInToday: Boolean = false,
     val totalPatenteXp: Int = 0,
+    val totalAssiduidadeDays: Int = 0,
     val lastCheckInDate: String? = null,
     val lastDismissedDate: String? = null,
     val lastShownDate: String? = null,

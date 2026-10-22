@@ -28,6 +28,3 @@ Thumbs.db
 # Keystores & Secrets
 .env
 debug.keystore
-
-# Firebase CLI Logs
-*-debug.log

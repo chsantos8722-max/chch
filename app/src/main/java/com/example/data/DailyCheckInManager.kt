@@ -50,12 +50,14 @@ class DailyCheckInManager(context: Context) {
 
         val historySet = prefs.getStringSet(KEY_HISTORY_DATES, emptySet()) ?: emptySet()
         val weekDays = DailyCheckInHelper.buildWeekDaysStatus(historySet)
+        val assiduidadeTotal = historySet.size.coerceAtLeast(if (isCheckedInToday) 1 else 0).coerceAtLeast(streak)
 
         return DailyCheckInState(
             consecutiveDays = streak,
             todayStudySeconds = todaySeconds,
             isCheckedInToday = isCheckedInToday,
             totalPatenteXp = totalXp,
+            totalAssiduidadeDays = assiduidadeTotal,
             lastCheckInDate = lastCheckIn,
             lastDismissedDate = lastDismissedDate,
             lastShownDate = if (shouldShowToday) today else lastShownDate,
@@ -129,6 +131,7 @@ class DailyCheckInManager(context: Context) {
             consecutiveDays = newStreak,
             isCheckedInToday = true,
             totalPatenteXp = newTotalXp,
+            totalAssiduidadeDays = historySet.size.coerceAtLeast(newStreak),
             lastCheckInDate = today,
             lastDismissedDate = today,
             lastShownDate = today,

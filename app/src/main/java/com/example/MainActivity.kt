@@ -23,7 +23,6 @@ import com.example.ui.screens.CadernoDeErrosScreen
 import com.example.ui.screens.ErrorFlashcardsScreen
 import com.example.ui.screens.ErrorReviewCompletedScreen
 import com.example.ui.screens.HomeScreen
-import com.example.ui.screens.LoginScreen
 import com.example.ui.screens.PhaseResultScreen
 import com.example.ui.screens.PhaseSelectionScreen
 import com.example.ui.screens.QuizPlayScreen
@@ -44,12 +43,10 @@ class MainActivity : ComponentActivity() {
         val repository = (application as? FasePolicialApplication)?.repository
             ?: QuestionRepository(AppDatabase.buildDatabase(applicationContext), applicationContext)
         val checkInManager = DailyCheckInManager(applicationContext)
-        val medalhaStatsTracker = com.example.data.MedalhaStatsTracker(applicationContext)
-        val userManager = com.example.data.UserManager(applicationContext)
 
         setContent {
             val viewModel: QuizViewModel = androidx.lifecycle.viewmodel.compose.viewModel(
-                factory = QuizViewModelFactory(repository, checkInManager, medalhaStatsTracker, userManager)
+                factory = QuizViewModelFactory(repository, checkInManager)
             )
             val simuladoViewModel: SimuladoViewModel = androidx.lifecycle.viewmodel.compose.viewModel(
                 factory = SimuladoViewModelFactory(repository, checkInManager)
@@ -69,22 +66,6 @@ class MainActivity : ComponentActivity() {
                         label = "screen_transition"
                     ) { targetScreen ->
                         when (targetScreen) {
-                            is Screen.Login -> {
-                                LoginScreen(
-                                    isDarkMode = isDarkMode,
-                                    presetAccounts = viewModel.getPresetTestAccounts(),
-                                    onLogin = { email, password ->
-                                        viewModel.login(email, password)
-                                    },
-                                    onRegister = { name, email, password, role ->
-                                        viewModel.registerUser(name, email, password, role)
-                                    },
-                                    onToggleTheme = {
-                                        viewModel.toggleTheme()
-                                    }
-                                )
-                            }
-
                             is Screen.Home -> {
                                 HomeScreen(
                                     disciplines = uiState.disciplines,
@@ -92,10 +73,7 @@ class MainActivity : ComponentActivity() {
                                     regra70Stats = uiState.regra70Stats,
                                     allPhases = uiState.allPhases,
                                     editalProgresso = uiState.editalProgresso,
-                                    medalhasStats = uiState.quadroMedalhasStats,
                                     wrongQuestionsCount = uiState.wrongQuestionsCount,
-                                    currentUser = uiState.currentUser,
-                                    allUsers = viewModel.getAllUsers(),
                                     isDarkMode = isDarkMode,
                                     checkInState = uiState.checkInState,
                                     checkInMessage = uiState.checkInMessage,
@@ -123,9 +101,6 @@ class MainActivity : ComponentActivity() {
                                     },
                                     onOpenVadeMecum = { page ->
                                         viewModel.openVadeMecum(page)
-                                    },
-                                    onLogout = {
-                                        viewModel.logout()
                                     }
                                 )
                             }
