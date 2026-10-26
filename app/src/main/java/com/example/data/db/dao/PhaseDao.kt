@@ -65,4 +65,8 @@ interface PhaseDao {
 
     @Query("DELETE FROM phases WHERE id = :id")
     suspend fun deletePhaseById(id: String)
+
+    @Query("DELETE FROM phases WHERE disciplineId = :disciplineId")
+    suspend fun deletePhasesByDiscipline(disciplineId: String)
 }
+

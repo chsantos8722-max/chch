@@ -77,4 +77,8 @@ interface QuestionDao {
 
     @Query("DELETE FROM questions WHERE questionId = :questionId")
     suspend fun deleteQuestionById(questionId: String)
+
+    @Query("DELETE FROM questions WHERE disciplineId = :disciplineId")
+    suspend fun deleteQuestionsByDiscipline(disciplineId: String)
 }
+

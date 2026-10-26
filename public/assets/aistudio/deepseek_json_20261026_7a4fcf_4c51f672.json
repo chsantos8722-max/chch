@@ -1,0 +1,344 @@
+[
+  {
+    "enunciado": "A colocação do pronome oblíquo átono está correta em: \"Em se tratando de concursos públicos, a dedicação é fundamental.\"",
+    "alternativas": [
+      {"letra": "A", "texto": "A próclise é obrigatória devido à presença da preposição \"em\" iniciando a oração."},
+      {"letra": "B", "texto": "A ênclise seria a forma mais adequada, pois não há palavras atrativas."},
+      {"letra": "C", "texto": "A próclise é facultativa, pois a oração está iniciando com uma preposição."},
+      {"letra": "D", "texto": "A mesóclise seria a forma correta para manter a norma-padrão."},
+      {"letra": "E", "texto": "A colocação está incorreta, pois verbos no gerúndio exigem ênclise."}
+    ],
+    "gabarito": "A",
+    "explicacao_correta": "A alternativa A está correta. A expressão \"Em se tratando\" é um caso clássico de próclise obrigatória, cristalizado na língua portuguesa. A preposição \"em\" antes do verbo no gerúndio atrai o pronome.",
+    "explicacoes_incorretas": {
+      "B": "A ênclise (tratando-se) é considerada incorreta nesse contexto específico, sendo a próclise a forma consagrada.",
+      "C": "A próclise não é facultativa; a estrutura \"Em se tratando\" é fixa.",
+      "D": "A mesóclise só é aplicável a verbos no futuro do presente ou futuro do pretérito, o que não é o caso do gerúndio.",
+      "E": "A afirmação é incorreta, pois o gerúndio antecedido da preposição \"em\" exige próclise."
+    }
+  },
+  {
+    "enunciado": "Em relação à regência do verbo \"preferir\", assinale a alternativa que respeita a norma-padrão da língua portuguesa.",
+    "alternativas": [
+      {"letra": "A", "texto": "Prefiro mais estudar do que trabalhar."},
+      {"letra": "B", "texto": "Prefiro estudar do que trabalhar."},
+      {"letra": "C", "texto": "Prefiro estudar a trabalhar."},
+      {"letra": "D", "texto": "Prefiro mais estudar a trabalhar."},
+      {"letra": "E", "texto": "Prefiro antes estudar que trabalhar."}
+    ],
+    "gabarito": "C",
+    "explicacao_correta": "A alternativa C está correta. O verbo \"preferir\" é transitivo direto e indireto (VTDI) e exige a preposição \"a\" (Prefiro uma coisa a outra). Não se deve usar \"mais\" ou \"do que\" na estrutura.",
+    "explicacoes_incorretas": {
+      "A": "Uso incorreto da palavra \"mais\" e da conjunção \"do que\". O correto é \"Prefiro estudar a trabalhar\".",
+      "B": "Uso incorreto da conjunção \"do que\". O verbo preferir exige a preposição \"a\".",
+      "D": "Uso redundante de \"mais\" e incorreto da preposição.",
+      "E": "Uso incorreto do advérbio \"antes\" e da conjunção \"que\"."
+    }
+  },
+  {
+    "enunciado": "Assinale a alternativa que preenche corretamente as lacunas do período: \"___ muitos anos que não viajo, mas ___ várias pessoas que ainda se lembram de mim.\"",
+    "alternativas": [
+      {"letra": "A", "texto": "Fazem / existe"},
+      {"letra": "B", "texto": "Faz / existem"},
+      {"letra": "C", "texto": "Faz / existe"},
+      {"letra": "D", "texto": "Fazem / existem"},
+      {"letra": "E", "texto": "Faz / houveram"}
+    ],
+    "gabarito": "B",
+    "explicacao_correta": "A alternativa B está correta. O verbo \"fazer\" indicando tempo decorrido é impessoal e fica no singular (Faz muitos anos). O verbo \"existir\" é pessoal e concorda com o sujeito (várias pessoas), indo para o plural (existem).",
+    "explicacoes_incorretas": {
+      "A": "\"Fazem\" está incorreto, pois o verbo fazer indicando tempo é impessoal. \"Existe\" está incorreto, pois deveria concordar com o plural \"várias pessoas\".",
+      "C": "\"Existe\" está incorreto, pois o verbo existir concorda com o sujeito plural.",
+      "D": "\"Fazem\" está incorreto, pois o verbo fazer indicando tempo é impessoal.",
+      "E": "\"Houveram\" está incorreto, pois o verbo haver no sentido de existir é impessoal e fica no singular (houve)."
+    }
+  },
+  {
+    "enunciado": "Assinale a alternativa que justifica corretamente o uso da vírgula na frase: \"Eu estudei muito, e meu irmão não estudou nada.\"",
+    "alternativas": [
+      {"letra": "A", "texto": "A vírgula separa orações com sujeitos diferentes."},
+      {"letra": "B", "texto": "A vírgula é obrigatória antes de qualquer conjunção aditiva."},
+      {"letra": "C", "texto": "A vírgula separa o sujeito do predicado."},
+      {"letra": "D", "texto": "A vírgula é utilizada para isolar um aposto."},
+      {"letra": "E", "texto": "A vírgula é proibida antes da conjunção \"e\" em todos os casos."}
+    ],
+    "gabarito": "A",
+    "explicacao_correta": "A alternativa A está correta. A conjunção \"e\" está ligando duas orações que possuem sujeitos diferentes (\"Eu\" e \"meu irmão\"). Nesse caso, o uso da vírgula é recomendado, embora facultativo, para dar clareza.",
+    "explicacoes_incorretas": {
+      "B": "A vírgula não é obrigatória antes de qualquer conjunção aditiva; é facultativa quando os sujeitos são diferentes e geralmente evitada quando são iguais.",
+      "C": "A vírgula não está separando sujeito e predicado.",
+      "D": "Não há aposto na frase.",
+      "E": "A vírgula não é proibida antes do \"e\" em todos os casos; ela é usada quando há sujeitos diferentes, em polissíndetos, ou para evitar ambiguidade."
+    }
+  },
+  {
+    "enunciado": "No que se refere ao emprego da crase, assinale a alternativa que apresenta um erro gramatical.",
+    "alternativas": [
+      {"letra": "A", "texto": "Entreguei o documento àquelas pessoas."},
+      {"letra": "B", "texto": "Refiro-me à Vossa Excelência."},
+      {"letra": "C", "texto": "Cheguei à casa de meus avós."},
+      {"letra": "D", "texto": "Assisti à peça teatral ontem."},
+      {"letra": "E", "texto": "Entreguei o prêmio à aluna destaque."}
+    ],
+    "gabarito": "B",
+    "explicacao_correta": "A alternativa B apresenta um erro. Não se usa crase antes de pronomes de tratamento que não admitem artigo feminino, como \"Vossa Excelência\". O correto seria \"Refiro-me a Vossa Excelência\".",
+    "explicacoes_incorretas": {
+      "A": "A crase está correta, pois o verbo entregar exige a preposição \"a\" e o pronome \"aquelas\" inicia com \"a\".",
+      "C": "A crase está correta, pois \"casa\" está especificada (casa de meus avós).",
+      "D": "A crase está correta, pois o verbo assistir (ver) exige a preposição \"a\" e \"peça\" admite artigo \"a\".",
+      "E": "A crase está correta, pois o verbo entregar exige \"a\" e \"aluna\" admite artigo \"a\"."
+    }
+  },
+  {
+    "enunciado": "Assinale a alternativa que substitui o conectivo \"porque\" na frase \"Não fui à festa porque estava chovendo\", mantendo o mesmo sentido e a correção gramatical.",
+    "alternativas": [
+      {"letra": "A", "texto": "visto que"},
+      {"letra": "B", "texto": "portanto"},
+      {"letra": "C", "texto": "mas"},
+      {"letra": "D", "texto": "embora"},
+      {"letra": "E", "texto": "conquanto"}
+    ],
+    "gabarito": "A",
+    "explicacao_correta": "A alternativa A está correta. O conectivo \"porque\" é uma conjunção causal. A locução \"visto que\" também tem valor causal, podendo substituí-lo sem alterar o sentido.",
+    "explicacoes_incorretas": {
+      "B": "\"Portanto\" é uma conjunção conclusiva, que expressa conclusão, e não causa.",
+      "C": "\"Mas\" é uma conjunção adversativa, que expressa oposição.",
+      "D": "\"Embora\" é uma conjunção concessiva, que expressa concessão.",
+      "E": "\"Conquanto\" é uma conjunção concessiva."
+    }
+  },
+  {
+    "enunciado": "Assinale a alternativa que corrige a impropriedade vocabular do período: \"O prefeito ratificou a lei, ou seja, alterou o texto original.\"",
+    "alternativas": [
+      {"letra": "A", "texto": "O prefeito retificou a lei, ou seja, alterou o texto original."},
+      {"letra": "B", "texto": "O prefeito ratificou a lei, confirmando o texto original."},
+      {"letra": "C", "texto": "O prefeito retificou a lei, confirmando o texto original."},
+      {"letra": "D", "texto": "O prefeito ratificou a lei, ou seja, revogou o texto original."},
+      {"letra": "E", "texto": "O prefeito fragilizou a lei, ou seja, alterou o texto original."}
+    ],
+    "gabarito": "A",
+    "explicacao_correta": "A alternativa A está correta. O verbo \"retificar\" significa corrigir, alterar. O verbo \"ratificar\" significa confirmar, validar. Como o texto diz que o texto original foi alterado, o correto é \"retificou\".",
+    "explicacoes_incorretas": {
+      "B": "A frase está correta gramaticalmente, mas o sentido de \"ratificar\" (confirmar) não combina com a explicação \"alterou o texto original\".",
+      "C": "A explicação \"confirmando o texto original\" contradiz o verbo \"retificar\" (alterar).",
+      "D": "\"Revogar\" significa anular, não alterar. Além disso, \"ratificar\" não combina com revogar.",
+      "E": "\"Fragilizar\" não é sinônimo de alterar."
+    }
+  },
+  {
+    "enunciado": "Considerando a interpretação de texto, assinale a alternativa que apresenta uma inferência correta a partir do seguinte trecho: \"O policial, com seu olhar atento, percebeu o nervosismo do suspeito e decidiu abordá-lo.\"",
+    "alternativas": [
+      {"letra": "A", "texto": "O suspeito estava necessariamente cometendo um crime."},
+      {"letra": "B", "texto": "O policial agiu com base em indícios observados no comportamento do suspeito."},
+      {"letra": "C", "texto": "O suspeito foi preso em flagrante."},
+      {"letra": "D", "texto": "O policial conhecia o suspeito de outros crimes."},
+      {"letra": "E", "texto": "O suspeito estava nervoso porque tinha medo de altura."}
+    ],
+    "gabarito": "B",
+    "explicacao_correta": "A alternativa B está correta. O texto afirma que o policial percebeu o nervosismo do suspeito e, por isso, decidiu abordá-lo. Isso é uma inferência lógica: a abordagem foi motivada por um indício (o nervosismo).",
+    "explicacoes_incorretas": {
+      "A": "O texto não afirma que o suspeito cometeu um crime, apenas que estava nervoso e foi abordado.",
+      "C": "O texto diz que ele decidiu abordá-lo, não que o prendeu.",
+      "D": "O texto não menciona que o policial já conhecia o suspeito.",
+      "E": "O texto não menciona medo de altura, trata-se de uma extrapolação."
+    }
+  },
+  {
+    "enunciado": "De acordo com o Manual de Redação da Presidência da República, assinale a alternativa que apresenta o vocativo adequado para uma comunicação dirigida ao Presidente da República.",
+    "alternativas": [
+      {"letra": "A", "texto": "Senhor Presidente,"},
+      {"letra": "B", "texto": "Excelentíssimo Senhor Presidente da República,"},
+      {"letra": "C", "texto": "Prezado Senhor Presidente,"},
+      {"letra": "D", "texto": "Digníssimo Senhor Presidente,"},
+      {"letra": "E", "texto": "Ilustríssimo Senhor Presidente,"}
+    ],
+    "gabarito": "B",
+    "explicacao_correta": "A alternativa B está correta. De acordo com o manual, para os Chefes dos Poderes (Presidente da República, do Congresso Nacional e do STF), utiliza-se o vocativo \"Excelentíssimo Senhor\" seguido do cargo.",
+    "explicacoes_incorretas": {
+      "A": "\"Senhor Presidente\" é o vocativo utilizado para as demais autoridades, não para o Presidente da República.",
+      "C": "\"Prezado Senhor Presidente\" não é a forma prevista no manual para Chefes de Poder.",
+      "D": "\"Digníssimo\" foi abolido das comunicações oficiais.",
+      "E": "\"Ilustríssimo\" foi abolido das comunicações oficiais."
+    }
+  },
+  {
+    "enunciado": "Assinale a alternativa que classifica corretamente a partícula \"se\" no trecho \"Precisa-se de médicos no hospital\".",
+    "alternativas": [
+      {"letra": "A", "texto": "Pronome apassivador"},
+      {"letra": "B", "texto": "Índice de indeterminação do sujeito"},
+      {"letra": "C", "texto": "Pronome reflexivo"},
+      {"letra": "D", "texto": "Conjunção condicional"},
+      {"letra": "E", "texto": "Parte integrante do verbo"}
+    ],
+    "gabarito": "B",
+    "explicacao_correta": "A alternativa B está correta. O verbo \"precisar\" é transitivo indireto (precisa-se DE algo). A estrutura VTI + SE configura índice de indeterminação do sujeito, pois não há um agente determinado para a ação.",
+    "explicacoes_incorretas": {
+      "A": "O pronome apassivador ocorre com verbos transitivos diretos (VTD + SE), o que não é o caso do verbo precisar.",
+      "C": "Não há reflexividade, pois o sujeito não pratica a ação em si mesmo.",
+      "D": "Não há ideia de condição.",
+      "E": "O verbo precisar não é pronominal."
+    }
+  },
+  {
+    "enunciado": "Assinale a alternativa em que a forma verbal \"requerer\" está conjugada corretamente no presente do indicativo.",
+    "alternativas": [
+      {"letra": "A", "texto": "Eu requero o benefício."},
+      {"letra": "B", "texto": "Eu requeiro o benefício."},
+      {"letra": "C", "texto": "Eu requiro o benefício."},
+      {"letra": "D", "texto": "Eu requer o benefício."},
+      {"letra": "E", "texto": "Eu requeiro o benefício (com acento diferencial)."}
+    ],
+    "gabarito": "B",
+    "explicacao_correta": "A alternativa B está correta. O verbo \"requerer\" é irregular e, na primeira pessoa do singular do presente do indicativo, recebe um \"i\": Eu requeiro.",
+    "explicacoes_incorretas": {
+      "A": "\"Requero\" está incorreto.",
+      "C": "\"Requir o\" está incorreto.",
+      "D": "\"Requer\" é a terceira pessoa do singular (ele requer).",
+      "E": "O verbo requerer não possui acento diferencial na primeira pessoa do presente do indicativo (requeiro)."
+    }
+  },
+  {
+    "enunciado": "Assinale a alternativa em que a concordância nominal está correta de acordo com a norma-padrão.",
+    "alternativas": [
+      {"letra": "A", "texto": "É necessário paciência."},
+      {"letra": "B", "texto": "É necessária a paciência."},
+      {"letra": "C", "texto": "É necessário a paciência."},
+      {"letra": "D", "texto": "É necessárias paciência."},
+      {"letra": "E", "texto": "É necessário as paciências."}
+    ],
+    "gabarito": "B",
+    "explicacao_correta": "A alternativa B está correta. A expressão \"É necessário\" é invariável quando não há artigo determinando o substantivo. Como há o artigo \"a\" (a paciência), o adjetivo deve concordar com ele (É necessária a paciência).",
+    "explicacoes_incorretas": {
+      "A": "Sem artigo, a expressão é invariável (É necessário paciência).",
+      "C": "Há uma incoerência, pois o artigo \"a\" exige a concordância do adjetivo.",
+      "D": "\"Necessárias\" está no plural, mas o substantivo está no singular.",
+      "E": "\"Necessário\" está no singular e o substantivo no plural, gerando erro."
+    }
+  },
+  {
+    "enunciado": "Sobre o uso dos travessões no período \"O policial — um homem de poucas palavras — resolveu o caso\", assinale a alternativa correta.",
+    "alternativas": [
+      {"letra": "A", "texto": "Os travessões isolam um aposto explicativo."},
+      {"letra": "B", "texto": "Os travessões isolam o vocativo."},
+      {"letra": "C", "texto": "Os travessões separam orações coordenadas."},
+      {"letra": "D", "texto": "Os travessões indicam a fala de um personagem."},
+      {"letra": "E", "texto": "Os travessões isolam um complemento nominal."}
+    ],
+    "gabarito": "A",
+    "explicacao_correta": "A alternativa A está correta. O termo entre travessões \"um homem de poucas palavras\" explica ou caracteriza o termo anterior \"O policial\", funcionando como um aposto explicativo (que poderia ser isolado por vírgulas ou parênteses).",
+    "explicacoes_incorretas": {
+      "B": "Não há vocativo (chamamento).",
+      "C": "Não há orações coordenadas no trecho isolado.",
+      "D": "Não há discurso direto ou fala de personagem.",
+      "E": "O termo não é exigido por um nome (complemento nominal), mas sim uma explicação."
+    }
+  },
+  {
+    "enunciado": "Assinale a alternativa em que o verbo \"assistir\" está empregado com a regência correta e o sentido de \"ajudar\".",
+    "alternativas": [
+      {"letra": "A", "texto": "O enfermeiro assistiu ao paciente."},
+      {"letra": "B", "texto": "O enfermeiro assistiu o paciente."},
+      {"letra": "C", "texto": "O enfermeiro assistiu de o paciente."},
+      {"letra": "D", "texto": "O enfermeiro assistiu no paciente."},
+      {"letra": "E", "texto": "O enfermeiro assistiu para o paciente."}
+    ],
+    "gabarito": "B",
+    "explicacao_correta": "A alternativa B está correta. No sentido de \"ajudar, dar assistência\", o verbo \"assistir\" é transitivo direto, ou seja, não exige preposição. Portanto, \"assistiu o paciente\" está correto.",
+    "explicacoes_incorretas": {
+      "A": "A preposição \"a\" é usada quando o verbo tem o sentido de \"ver, presenciar\", não de ajudar.",
+      "C": "Uso incorreto de preposições.",
+      "D": "Uso incorreto de preposição.",
+      "E": "Uso incorreto de preposição."
+    }
+  },
+  {
+    "enunciado": "Assinale a alternativa que apresenta o uso correto da crase.",
+    "alternativas": [
+      {"letra": "A", "texto": "Vou à Paris nas próximas férias."},
+      {"letra": "B", "texto": "Vou a Paris nas próximas férias."},
+      {"letra": "C", "texto": "Vou à Bahia nas próximas férias."},
+      {"letra": "D", "texto": "Vou à Roma nas próximas férias."},
+      {"letra": "E", "texto": "Vou à Lisboa nas próximas férias."}
+    ],
+    "gabarito": "C",
+    "explicacao_correta": "A alternativa C está correta. A palavra \"Bahia\" aceita o artigo definido feminino \"a\" (A Bahia é linda), portanto, a fusão da preposição \"a\" (exigida pelo verbo ir) com o artigo \"a\" resulta em crase. Já Paris, Roma e Lisboa não admitem artigo (vou a Paris, a Roma, a Lisboa).",
+    "explicacoes_incorretas": {
+      "A": "\"Paris\" não admite artigo feminino, logo, não há crase.",
+      "B": "A frase está correta, mas não apresenta crase. A questão pede a alternativa que apresenta o uso correto da crase.",
+      "D": "\"Roma\" não admite artigo feminino, logo, não há crase.",
+      "E": "\"Lisboa\" não admite artigo feminino, logo, não há crase."
+    }
+  },
+  {
+    "enunciado": "Sobre a interpretação de texto, assinale a alternativa que apresenta a ideia central do fragmento: \"A tecnologia tem facilitado a vida moderna, mas também tem criado um abismo social entre aqueles que têm acesso a ela e os que estão excluídos digitalmente.\"",
+    "alternativas": [
+      {"letra": "A", "texto": "A tecnologia é prejudicial à sociedade."},
+      {"letra": "B", "texto": "A exclusão digital é um problema que precisa ser resolvido."},
+      {"letra": "C", "texto": "A tecnologia facilita a vida de todos."},
+      {"letra": "D", "texto": "O abismo social é causado apenas pela falta de tecnologia."},
+      {"letra": "E", "texto": "A tecnologia deve ser abolida para evitar a exclusão."}
+    ],
+    "gabarito": "B",
+    "explicacao_correta": "A alternativa B está correta. O texto aponta uma dualidade: a tecnologia facilita a vida, mas cria um abismo social (exclusão digital). A ideia central é justamente destacar essa problemática, ou seja, a exclusão digital como um problema a ser enfrentado.",
+    "explicacoes_incorretas": {
+      "A": "O texto não afirma que a tecnologia é totalmente prejudicial, mas sim que tem um lado negativo.",
+      "C": "O texto afirma o contrário, ao destacar que há excluídos digitais.",
+      "D": "O texto não afirma que essa é a única causa do abismo social.",
+      "E": "O texto não propõe a abolição da tecnologia."
+    }
+  },
+  {
+    "enunciado": "Assinale a alternativa que classifica corretamente o tipo textual predominante no fragmento: \"Para preparar o bolo, bata as claras em neve, adicione o açúcar e misture delicadamente. Em seguida, leve ao forno pré-aquecido por 30 minutos.\"",
+    "alternativas": [
+      {"letra": "A", "texto": "Narrativo"},
+      {"letra": "B", "texto": "Descritivo"},
+      {"letra": "C", "texto": "Injuntivo"},
+      {"letra": "D", "texto": "Dissertativo-argumentativo"},
+      {"letra": "E", "texto": "Expositivo"}
+    ],
+    "gabarito": "C",
+    "explicacao_correta": "A alternativa C está correta. O texto apresenta instruções, comandos e procedimentos (bata, adicione, leve), características marcantes do tipo textual injuntivo (ou instrucional), típico de receitas e manuais.",
+    "explicacoes_incorretas": {
+      "A": "Não há uma narrativa com personagens, tempo e espaço.",
+      "B": "Não há uma descrição detalhada de um objeto ou cena.",
+      "D": "Não há uma tese sendo defendida.",
+      "E": "Não há apenas exposição de informações sem a finalidade de instruir."
+    }
+  },
+  {
+    "enunciado": "Assinale a alternativa que preenche corretamente a lacuna, considerando o uso do pronome relativo \"cujo\": \"O escritor, ___ obra foi premiada, está em Brasília.\"",
+    "alternativas": [
+      {"letra": "A", "texto": "cujo a"},
+      {"letra": "B", "texto": "cuja"},
+      {"letra": "C", "texto": "cujo"},
+      {"letra": "D", "texto": "o qual"},
+      {"letra": "E", "texto": "de quem"}
+    ],
+    "gabarito": "B",
+    "explicacao_correta": "A alternativa B está correta. O pronome relativo \"cujo\" (e suas variações) indica posse e concorda com o substantivo que vem depois (obra, que é feminino). Além disso, não se usa artigo após o \"cujo\" (cujo a está errado). Como \"obra\" é feminino, usa-se \"cuja\".",
+    "explicacoes_incorretas": {
+      "A": "Uso incorreto do artigo \"a\" após o pronome \"cujo\".",
+      "C": "\"Cujo\" está no masculino, mas deveria concordar com \"obra\" (feminino).",
+      "D": "\"O qual\" não indica posse.",
+      "E": "\"De quem\" não é o pronome relativo adequado para a estrutura."
+    }
+  },
+  {
+    "enunciado": "Assinale a alternativa que apresenta a grafia correta das palavras, considerando as regras ortográficas e o emprego de certos vocábulos.",
+    "alternativas": [
+      {"letra": "A", "texto": "excessão, expedidor, excelente"},
+      {"letra": "B", "texto": "exceção, expedidor, excelente"},
+      {"letra": "C", "texto": "excessão, expedidor, esplêndido"},
+      {"letra": "D", "texto": "exceção, espedidor, excelente"},
+      {"letra": "E", "texto": "exceção, expedidor, exelente"}
+    ],
+    "gabarito": "B",
+    "explicacao_correta": "A alternativa B está correta. As grafias corretas são: exceção (com \"ç\" após o \"e\" e \"c\" antes do \"e\"), expedidor (com \"x\" e \"p\") e excelente (com \"x\" e \"c\").",
+    "explicacoes_incorretas": {
+      "A": "\"Excessão\" está incorreta (o correto é exceção).",
+      "C": "\"Excessão\" está incorreta.",
+      "D": "\"Espedidor\" está incorreto (o correto é expedidor com x).",
+      "E": "\"Exelente\" está incorreto (o correto é excelente com c)."
+    }
+  }
+]

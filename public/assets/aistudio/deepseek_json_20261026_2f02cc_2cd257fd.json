@@ -1,0 +1,542 @@
+[
+  {
+    "enunciado": "Assinale a alternativa em que o uso do acento grave indicativo de crase é FACULTATIVO.",
+    "alternativas": [
+      {"letra": "A", "texto": "Entreguei o documento à diretora da escola."},
+      {"letra": "B", "texto": "Refiro-me àquela situação delicada."},
+      {"letra": "C", "texto": "Cheguei à casa de meus pais para o jantar."},
+      {"letra": "D", "texto": "Fui até à delegacia prestar depoimento."},
+      {"letra": "E", "texto": "Assisti à peça teatral com muita atenção."}
+    ],
+    "gabarito": "D",
+    "explicacao_correta": "A alternativa D está correta. O uso da crase é facultativo após a preposição \"até\", pois ela já é uma preposição, podendo-se usar \"Fui até a delegacia\" ou \"Fui até à delegacia\".",
+    "explicacoes_incorretas": {
+      "A": "A crase é obrigatória, pois o verbo entregar exige a preposição \"a\" e o substantivo \"diretora\" admite o artigo \"a\".",
+      "B": "A crase é obrigatória pela fusão da preposição \"a\" com o pronome demonstrativo \"aquela\".",
+      "C": "A crase é obrigatória, pois \"casa\" está especificada (casa de meus pais).",
+      "E": "A crase é obrigatória, pois o verbo assistir (no sentido de ver) exige a preposição \"a\" e \"peça\" admite o artigo \"a\"."
+    }
+  },
+  {
+    "enunciado": "No que se refere à concordância verbal, assinale a alternativa que apresenta erro de acordo com a norma-padrão.",
+    "alternativas": [
+      {"letra": "A", "texto": "Fazem dez anos que o policial se aposentou."},
+      {"letra": "B", "texto": "Existem muitas pessoas interessadas no cargo."},
+      {"letra": "C", "texto": "Havia vários suspeitos na cena do crime."},
+      {"letra": "D", "texto": "Deve haver recursos para a investigação."},
+      {"letra": "E", "texto": "A maioria dos candidatos foi aprovada."}
+    ],
+    "gabarito": "A",
+    "explicacao_correta": "A alternativa A está incorreta. O verbo \"fazer\" indicando tempo decorrido é impessoal, portanto, deve permanecer na 3ª pessoa do singular: \"Faz dez anos\".",
+    "explicacoes_incorretas": {
+      "B": "O verbo \"existir\" é pessoal e concorda com o sujeito \"muitas pessoas\".",
+      "C": "O verbo \"haver\" no sentido de existir é impessoal e fica no singular (Havia).",
+      "D": "O verbo \"haver\" transmite a impessoalidade para a locução verbal, ficando no singular (Deve haver).",
+      "E": "Com expressões partitivas (a maioria de), o verbo pode concordar com o núcleo ou com o determinante. Ambas estão corretas."
+    }
+  },
+  {
+    "enunciado": "Assinale a alternativa que classifica corretamente o termo destacado em: \"O policial comprou um carro novo para patrulhar as ruas.\"",
+    "alternativas": [
+      {"letra": "A", "texto": "Sujeito simples"},
+      {"letra": "B", "texto": "Objeto direto"},
+      {"letra": "C", "texto": "Objeto indireto"},
+      {"letra": "D", "texto": "Predicativo do sujeito"},
+      {"letra": "E", "texto": "Adjunto adnominal"}
+    ],
+    "gabarito": "B",
+    "explicacao_correta": "A alternativa B está correta. O verbo \"comprar\" é transitivo direto e o termo \"um carro novo\" completa o seu sentido sem preposição, exercendo a função de objeto direto.",
+    "explicacoes_incorretas": {
+      "A": "O sujeito é \"O policial\".",
+      "C": "O objeto indireto exigiria preposição.",
+      "D": "O predicativo do sujeito atribui característica ao sujeito por meio de verbo de ligação.",
+      "E": "O adjunto adnominal acompanha o substantivo, mas neste caso, \"um carro novo\" é o complemento do verbo."
+    }
+  },
+  {
+    "enunciado": "Sobre as regras de colocação pronominal, assinale a alternativa INCORRETA.",
+    "alternativas": [
+      {"letra": "A", "texto": "Em \"Não me diga o que fazer\", a próclise é obrigatória."},
+      {"letra": "B", "texto": "Em \"Diga-me a verdade\", a ênclise é a forma correta."},
+      {"letra": "C", "texto": "Em \"Dar-te-ei uma resposta\", a mesóclise está correta."},
+      {"letra": "D", "texto": "Em \"Me empresta o carro\", a próclise está correta na norma-padrão."},
+      {"letra": "E", "texto": "Em \"Que Deus te abençoe\", a próclise é atrativa pelo pronome relativo."}
+    ],
+    "gabarito": "D",
+    "explicacao_correta": "A alternativa D é a incorreta. Não se deve iniciar período com pronome oblíquo átono na norma-padrão. O correto seria \"Empresta-me o carro\".",
+    "explicacoes_incorretas": {
+      "A": "A palavra negativa \"Não\" atrai o pronome, sendo a próclise obrigatória.",
+      "B": "O verbo está no imperativo afirmativo e não há palavra atrativa, logo, a ênclise é correta.",
+      "C": "A mesóclise é obrigatória no futuro do presente (Darei) quando não houver atração.",
+      "E": "O pronome \"Que\" atrai o pronome \"te\" (próclise)."
+    }
+  },
+  {
+    "enunciado": "Assinale a alternativa em que a pontuação está corretamente empregada.",
+    "alternativas": [
+      {"letra": "A", "texto": "O suspeito, saiu correndo da cena do crime."},
+      {"letra": "B", "texto": "Os policiais, que agiram rápido prenderam o suspeito."},
+      {"letra": "C", "texto": "Ele comprou pão, leite, café e açúcar."},
+      {"letra": "D", "texto": "A prova foi difícil, no entanto, ninguém reclamou."},
+      {"letra": "E", "texto": "A menina disse: que não queria falar."}
+    ],
+    "gabarito": "C",
+    "explicacao_correta": "A alternativa C está correta. A vírgula é utilizada para separar elementos de mesma função sintática em uma enumeração (pão, leite, café e açúcar).",
+    "explicacoes_incorretas": {
+      "A": "A vírgula separa indevidamente o sujeito (O suspeito) do seu verbo (saiu).",
+      "B": "A oração adjetiva \"que agiram rápido\" é restritiva, logo não deveria ser separada por vírgula; e faltou uma vírgula após \"rápido\".",
+      "D": "O conectivo \"no entanto\" está deslocado e deve vir entre vírgulas (A prova foi difícil, no entanto, ninguém reclamou), mas faltou isolar a oração coordenada de forma correta.",
+      "E": "Os dois-pontos não devem ser usados antes de uma conjunção integrante (que). O correto seria \"A menina disse que não queria falar\"."
+    }
+  },
+  {
+    "enunciado": "Em relação à regência do verbo \"visar\", assinale a alternativa incorreta segundo a norma-padrão.",
+    "alternativas": [
+      {"letra": "A", "texto": "O policial visou o alvo com precisão."},
+      {"letra": "B", "texto": "O candidato visa ao cargo de delegado."},
+      {"letra": "C", "texto": "Ele visou o passaporte antes de viajar."},
+      {"letra": "D", "texto": "Estudamos visando à aprovação no concurso."},
+      {"letra": "E", "texto": "Ele visou o cargo público com dedicação."}
+    ],
+    "gabarito": "E",
+    "explicacao_correta": "A alternativa E está incorreta. No sentido de \"almejar, ter como objetivo\", o verbo \"visar\" é transitivo indireto e exige a preposição \"a\". O correto seria \"visou ao cargo público\".",
+    "explicacoes_incorretas": {
+      "A": "No sentido de \"mirar\", o verbo é transitivo direto (sem preposição).",
+      "B": "No sentido de \"almejar\", exige a preposição \"a\" (visa ao cargo).",
+      "C": "No sentido de \"dar visto\", é transitivo direto.",
+      "D": "No sentido de \"ter como objetivo\", exige a preposição \"a\" (visando à aprovação)."
+    }
+  },
+  {
+    "enunciado": "Assinale a alternativa que substitui o termo destacado em: \"Ele resolveu o problema, PORQUE era muito inteligente\", mantendo a correção e o sentido.",
+    "alternativas": [
+      {"letra": "A", "texto": "portanto"},
+      {"letra": "B", "texto": "visto que"},
+      {"letra": "C", "texto": "mas"},
+      {"letra": "D", "texto": "embora"},
+      {"letra": "E", "texto": "conquanto"}
+    ],
+    "gabarito": "B",
+    "explicacao_correta": "A alternativa B está correta. A conjunção \"porque\" introduz uma causa (era inteligente). \"Visto que\" também é uma conjunção causal, podendo substituí-la sem prejuízo de sentido.",
+    "explicacoes_incorretas": {
+      "A": "\"Portanto\" expressa conclusão.",
+      "C": "\"Mas\" expressa oposição.",
+      "D": "\"Embora\" expressa concessão.",
+      "E": "\"Conquanto\" expressa concessão."
+    }
+  },
+  {
+    "enunciado": "Assinale a alternativa que preenche corretamente as lacunas: \"___ pouco tempo, o suspeito foi visto ___ perto do local do crime.\"",
+    "alternativas": [
+      {"letra": "A", "texto": "A / a"},
+      {"letra": "B", "texto": "Há / a"},
+      {"letra": "C", "texto": "A / há"},
+      {"letra": "D", "texto": "Há / há"},
+      {"letra": "E", "texto": "Há / à"}
+    ],
+    "gabarito": "B",
+    "explicacao_correta": "A alternativa B está correta. Na primeira lacuna, usa-se \"Há\" (verbo haver, indicando tempo decorrido). Na segunda, usa-se \"a\" (preposição, indicando distância).",
+    "explicacoes_incorretas": {
+      "A": "A primeira lacuna indica tempo passado e exige \"Há\" (ou Faz).",
+      "C": "A segunda lacuna indica distância e não pede o verbo \"haver\".",
+      "D": "A segunda lacuna não indica tempo decorrido, portanto não se usa \"há\".",
+      "E": "Não há crase antes de advérbio de lugar (perto)."
+    }
+  },
+  {
+    "enunciado": "Sobre a concordância nominal, assinale a alternativa em que o adjetivo está corretamente empregado.",
+    "alternativas": [
+      {"letra": "A", "texto": "É proibido a entrada de animais."},
+      {"letra": "B", "texto": "É proibida entrada de animais."},
+      {"letra": "C", "texto": "É proibida a entrada de animais."},
+      {"letra": "D", "texto": "É proibidas a entrada de animais."},
+      {"letra": "E", "texto": "É proibido as entradas de animais."}
+    ],
+    "gabarito": "C",
+    "explicacao_correta": "A alternativa C está correta. Quando o sujeito é determinado por artigo, a expressão \"é proibido\" concorda com ele em gênero e número. Como o sujeito é \"a entrada\", o correto é \"É proibida a entrada\".",
+    "explicacoes_incorretas": {
+      "A": "Há a presença do artigo \"a\", o que exige a concordância \"proibida\".",
+      "B": "A ausência de artigo faria a expressão ser invariável, mas a presença de \"entrada\" com artigo exige concordância.",
+      "D": "O sujeito \"a entrada\" está no singular.",
+      "E": "O sujeito \"as entradas\" está no plural e o adjetivo está no singular."
+    }
+  },
+  {
+    "enunciado": "Assinale a alternativa em que o verbo \"assistir\" foi empregado no sentido de \"morar\" ou \"residir\".",
+    "alternativas": [
+      {"letra": "A", "texto": "O policial assistiu ao jogo na arquibancada."},
+      {"letra": "B", "texto": "O médico assistiu o paciente com presteza."},
+      {"letra": "C", "texto": "Assiste razão ao réu neste processo."},
+      {"letra": "D", "texto": "O juiz assiste em Brasília há dez anos."},
+      {"letra": "E", "texto": "O professor assistiu à palestra sobre segurança."}
+    ],
+    "gabarito": "D",
+    "explicacao_correta": "A alternativa D está correta. No sentido de \"morar, residir\", o verbo \"assistir\" é intransitivo e é acompanhado de adjunto adverbial de lugar (assiste em Brasília).",
+    "explicacoes_incorretas": {
+      "A": "Sentido de ver/presenciar (VTI).",
+      "B": "Sentido de ajudar (VTD).",
+      "C": "Sentido de caber/pertencer (VTI).",
+      "E": "Sentido de ver/presenciar (VTI)."
+    }
+  },
+  {
+    "enunciado": "Assinale a alternativa que apresenta o uso correto do pronome relativo \"cujo\".",
+    "alternativas": [
+      {"letra": "A", "texto": "O candidato cujo o pai é policial foi aprovado."},
+      {"letra": "B", "texto": "A casa cuja a porta está aberta é a minha."},
+      {"letra": "C", "texto": "O policial cujas armas foram apreendidas prestou depoimento."},
+      {"letra": "D", "texto": "A pessoa de cujo eu falei chegou."},
+      {"letra": "E", "texto": "O livro cujo de que gosto é este."}
+    ],
+    "gabarito": "C",
+    "explicacao_correta": "A alternativa C está correta. O pronome \"cujo\" (e suas variações) indica posse, não pode ser seguido de artigo e concorda com o substantivo posterior. Em \"cujas armas\", concorda com \"armas\" (feminino plural) e indica posse em relação a \"policial\".",
+    "explicacoes_incorretas": {
+      "A": "Não se usa artigo após \"cujo\" (cujo o está errado).",
+      "B": "Não se usa artigo após \"cujo\" (cuja a está errado).",
+      "D": "\"Cujo\" não pode ser usado com preposição \"de\".",
+      "E": "\"Cujo de que\" é uma construção redundante e incorreta."
+    }
+  },
+  {
+    "enunciado": "Assinale a alternativa que classifica corretamente o tipo textual predominante no fragmento: \"O policial chegou à cena do crime. Viu o suspeito correndo, sacou a arma e ordenou que ele parasse. O suspeito obedeceu e foi detido.\"",
+    "alternativas": [
+      {"letra": "A", "texto": "Descritivo"},
+      {"letra": "B", "texto": "Narrativo"},
+      {"letra": "C", "texto": "Dissertativo-argumentativo"},
+      {"letra": "D", "texto": "Injuntivo"},
+      {"letra": "E", "texto": "Expositivo"}
+    ],
+    "gabarito": "B",
+    "explicacao_correta": "A alternativa B está correta. O texto apresenta uma sequência de ações (chegou, viu, sacou, ordenou, obedeceu, foi detido) com personagens (policial, suspeito) e progressão temporal, características do tipo narrativo.",
+    "explicacoes_incorretas": {
+      "A": "Não há descrição detalhada de objetos ou cenas.",
+      "C": "Não há defesa de uma tese.",
+      "D": "Não há instruções ou comandos.",
+      "E": "Não há apenas exposição de conhecimentos sem progressão temporal."
+    }
+  },
+  {
+    "enunciado": "Assinale a alternativa em que o período está corretamente pontuado.",
+    "alternativas": [
+      {"letra": "A", "texto": "O delegado, solicitou, que os policiais ficassem atentos."},
+      {"letra": "B", "texto": "O delegado solicitou que, os policiais ficassem atentos."},
+      {"letra": "C", "texto": "O delegado solicitou que os policiais, ficassem atentos."},
+      {"letra": "D", "texto": "O delegado solicitou que os policiais ficassem, atentos."},
+      {"letra": "E", "texto": "O delegado solicitou que os policiais ficassem atentos."}
+    ],
+    "gabarito": "E",
+    "explicacao_correta": "A alternativa E está correta. Não há necessidade de vírgulas no período, pois os termos estão na ordem direta (sujeito, verbo, complemento) e não há elementos que exijam isolamento.",
+    "explicacoes_incorretas": {
+      "A": "As vírgulas separam o sujeito do verbo e o verbo do complemento indevidamente.",
+      "B": "A vírgula separa o verbo do seu complemento.",
+      "C": "A vírgula separa o sujeito do verbo.",
+      "D": "A vírgula separa o verbo do predicativo."
+    }
+  },
+  {
+    "enunciado": "Assinale a alternativa que emprega corretamente o verbo \"haver\" no sentido de \"existir\".",
+    "alternativas": [
+      {"letra": "A", "texto": "Houveram muitos protestos na cidade."},
+      {"letra": "B", "texto": "Haviam vários policiais na cena."},
+      {"letra": "C", "texto": "Houve muitos acidentes na estrada."},
+      {"letra": "D", "texto": "Hão de existir soluções para o caso."},
+      {"letra": "E", "texto": "Haverão novas regras para o concurso."}
+    ],
+    "gabarito": "C",
+    "explicacao_correta": "A alternativa C está correta. O verbo \"haver\" no sentido de \"existir\" é impessoal, ou seja, não possui sujeito e permanece sempre na 3ª pessoa do singular.",
+    "explicacoes_incorretas": {
+      "A": "\"Houveram\" está incorreto; o verbo haver impessoal não vai para o plural.",
+      "B": "\"Haviam\" está incorreto; o verbo haver impessoal não vai para o plural.",
+      "D": "\"Hão\" está incorreto; o verbo haver impessoal fica no singular (Há de existir).",
+      "E": "\"Haverão\" está incorreto; o verbo haver impessoal fica no singular."
+    }
+  },
+  {
+    "enunciado": "Considerando a coesão textual, assinale a alternativa em que o pronome destacado exerce função ANAFÓRICA.",
+    "alternativas": [
+      {"letra": "A", "texto": "Eu só pensava nisto: passar no concurso."},
+      {"letra": "B", "texto": "Este é o suspeito: o homem de camisa azul."},
+      {"letra": "C", "texto": "O policial prendeu o suspeito. Este confessou o crime."},
+      {"letra": "D", "texto": "Quero o seguinte: que você estude."},
+      {"letra": "E", "texto": "A prova foi difícil, mas espero que esta seja anulada."}
+    ],
+    "gabarito": "C",
+    "explicacao_correta": "A alternativa C está correta. A anáfora ocorre quando o pronome retoma um termo já mencionado anteriormente. Em \"Este confessou o crime\", o pronome \"Este\" retoma \"o suspeito\", mencionado na oração anterior.",
+    "explicacoes_incorretas": {
+      "A": "O pronome \"nisto\" é catafórico, pois anuncia algo que será mencionado depois (passar no concurso).",
+      "B": "O pronome \"Este\" é catafórico, pois anuncia o termo \"o homem de camisa azul\".",
+      "D": "O pronome \"o\" (em o seguinte) é catafórico, pois anuncia a oração posterior.",
+      "E": "O pronome \"esta\" é catafórico em relação à prova, que já foi mencionada, mas o foco é a retomada de uma ideia futura."
+    }
+  },
+  {
+    "enunciado": "Assinale a alternativa em que a conjunção destacada estabelece uma relação de CONCESSÃO.",
+    "alternativas": [
+      {"letra": "A", "texto": "Estudou muito, PORQUE queria passar."},
+      {"letra": "B", "texto": "EMBORA estivesse cansado, o policial continuou o trabalho."},
+      {"letra": "C", "texto": "Se você estudar, passará no concurso."},
+      {"letra": "D", "texto": "Ele é inteligente, MAS é preguiçoso."},
+      {"letra": "E", "texto": "Fez o que pôde PARA QUE todos fossem aprovados."}
+    ],
+    "gabarito": "B",
+    "explicacao_correta": "A alternativa B está correta. A conjunção \"Embora\" introduz uma oração subordinada adverbial concessiva, que expressa um fato que poderia impedir a ação principal, mas não impede.",
+    "explicacoes_incorretas": {
+      "A": "A conjunção \"porque\" expressa causa.",
+      "C": "A conjunção \"Se\" expressa condição.",
+      "D": "A conjunção \"Mas\" expressa oposição (adversativa).",
+      "E": "A locução \"Para que\" expressa finalidade."
+    }
+  },
+  {
+    "enunciado": "Sobre o uso do pronome de tratamento na Redação Oficial, assinale a alternativa INCORRETA.",
+    "alternativas": [
+      {"letra": "A", "texto": "O pronome \"Vossa Excelência\" é usado para autoridades de alto escalão, como Ministros e Governadores."},
+      {"letra": "B", "texto": "O vocativo \"Excelentíssimo Senhor\" é usado apenas para os chefes dos três Poderes."},
+      {"letra": "C", "texto": "Os pronomes de tratamento concordam com a terceira pessoa, embora se refiram à segunda."},
+      {"letra": "D", "texto": "O vocativo \"Senhor\" é utilizado para as demais autoridades que não são chefes de Poder."},
+      {"letra": "E", "texto": "A abreviatura de Vossa Excelência é V.Ex.ª, e a concordância é feita com o gênero do substantivo \"Excelência\"."}
+    ],
+    "gabarito": "E",
+    "explicacao_correta": "A alternativa E é a incorreta. Os adjetivos e locuções referentes aos pronomes de tratamento concordam com o gênero (masculino/feminino) da pessoa a quem se referem, e não com o substantivo que compõe o pronome (Excelência é feminino, mas se referindo a um homem, a concordância será masculina: \"Vossa Excelência está cansado\").",
+    "explicacoes_incorretas": {
+      "A": "A afirmação está correta.",
+      "B": "A afirmação está correta.",
+      "C": "A afirmação está correta.",
+      "D": "A afirmação está correta."
+    }
+  },
+  {
+    "enunciado": "Assinale a alternativa em que a regência nominal está CORRETA.",
+    "alternativas": [
+      {"letra": "A", "texto": "Ele está desejoso com o cargo de delegado."},
+      {"letra": "B", "texto": "Ele é favorável de que o réu seja solto."},
+      {"letra": "C", "texto": "Ele está apto para assumir a função."},
+      {"letra": "D", "texto": "Ele tem aversão de injustiças."},
+      {"letra": "E", "texto": "Ele está ávido de justiça."}
+    ],
+    "gabarito": "C",
+    "explicacao_correta": "A alternativa C está correta. O adjetivo \"apto\" exige a preposição \"para\" ou \"a\" (apto para algo / apto a algo).",
+    "explicacoes_incorretas": {
+      "A": "\"Desejoso\" exige a preposição \"de\" (desejoso do cargo).",
+      "B": "\"Favorável\" exige a preposição \"a\" (favorável a que).",
+      "D": "\"Aversão\" exige a preposição \"a\" (aversão a injustiças).",
+      "E": "\"Ávido\" exige a preposição \"por\" (ávido por justiça)."
+    }
+  },
+  {
+    "enunciado": "Assinale a alternativa que classifica corretamente a oração destacada em: \"O policial agiu RAPIDAMENTE.\"",
+    "alternativas": [
+      {"letra": "A", "texto": "Oração subordinada adverbial causal"},
+      {"letra": "B", "texto": "Adjunto adverbial de modo"},
+      {"letra": "C", "texto": "Oração subordinada adjetiva"},
+      {"letra": "D", "texto": "Predicativo do sujeito"},
+      {"letra": "E", "texto": "Objeto direto"}
+    ],
+    "gabarito": "B",
+    "explicacao_correta": "A alternativa B está correta. O termo \"rapidamente\" é um advérbio que modifica o verbo \"agiu\", indicando a circunstância de modo (como ele agiu).",
+    "explicacoes_incorretas": {
+      "A": "Não há conjunção causal.",
+      "C": "Não há pronome relativo que caracterize uma oração adjetiva.",
+      "D": "Não há verbo de ligação.",
+      "E": "Não há complemento verbal direto."
+    }
+  },
+  {
+    "enunciado": "Sobre a colocação pronominal, assinale a alternativa em que a próclise é OBRIGATÓRIA.",
+    "alternativas": [
+      {"letra": "A", "texto": "Empreste-me o livro."},
+      {"letra": "B", "texto": "Dar-lhe-ei uma resposta."},
+      {"letra": "C", "texto": "Talvez me acompanhe na prova."},
+      {"letra": "D", "texto": "Ajudar-te-ei no que for preciso."},
+      {"letra": "E", "texto": "Levante-se agora."}
+    ],
+    "gabarito": "C",
+    "explicacao_correta": "A alternativa C está correta. O advérbio \"Talvez\" é uma palavra atrativa (invariável), o que exige a próclise obrigatória.",
+    "explicacoes_incorretas": {
+      "A": "A ênclise é correta no imperativo afirmativo sem atração.",
+      "B": "A mesóclise é a regra no futuro do presente sem atração.",
+      "D": "A mesóclise é a regra no futuro do presente sem atração.",
+      "E": "A ênclise é correta no imperativo afirmativo sem atração."
+    }
+  },
+  {
+    "enunciado": "Assinale a alternativa em que a concordância verbal está CORRETA.",
+    "alternativas": [
+      {"letra": "A", "texto": "Fazem dois anos que o policial foi promovido."},
+      {"letra": "B", "texto": "Existe muitas pessoas na fila do banco."},
+      {"letra": "C", "texto": "Houveram vários acidentes na estrada."},
+      {"letra": "D", "texto": "Deve haver muitos suspeitos no local."},
+      {"letra": "E", "texto": "Haviam muitas provas difíceis no concurso."}
+    ],
+    "gabarito": "D",
+    "explicacao_correta": "A alternativa D está correta. O verbo \"haver\" é impessoal e transmite essa impessoalidade ao verbo auxiliar \"dever\", que fica no singular: \"Deve haver\".",
+    "explicacoes_incorretas": {
+      "A": "\"Fazem\" está incorreto; o verbo fazer indicando tempo é impessoal (Faz dois anos).",
+      "B": "\"Existe\" está incorreto; o verbo existir é pessoal e concorda com o plural (Existem muitas pessoas).",
+      "C": "\"Houveram\" está incorreto; o verbo haver impessoal fica no singular.",
+      "E": "\"Haviam\" está incorreto; o verbo haver impessoal fica no singular."
+    }
+  },
+  {
+    "enunciado": "Assinale a alternativa que substitui o termo \"mas\" na frase \"Estudei muito, mas não passei\", mantendo o mesmo valor semântico.",
+    "alternativas": [
+      {"letra": "A", "texto": "portanto"},
+      {"letra": "B", "texto": "porque"},
+      {"letra": "C", "texto": "contudo"},
+      {"letra": "D", "texto": "logo"},
+      {"letra": "E", "texto": "pois"}
+    ],
+    "gabarito": "C",
+    "explicacao_correta": "A alternativa C está correta. \"Mas\" é uma conjunção adversativa. \"Contudo\" também é uma conjunção adversativa, podendo substituí-la sem alterar o sentido.",
+    "explicacoes_incorretas": {
+      "A": "\"Portanto\" é conclusiva.",
+      "B": "\"Porque\" é causal.",
+      "D": "\"Logo\" é conclusiva.",
+      "E": "\"Pois\" pode ser causal ou explicativa."
+    }
+  },
+  {
+    "enunciado": "Assinale a alternativa que corrige a impropriedade vocabular do período: \"O aluno foi reprovado porque não cumpriu as regras da escola com o devido rigor.\"",
+    "alternativas": [
+      {"letra": "A", "texto": "O aluno foi reprovado porque não infringiu as regras da escola."},
+      {"letra": "B", "texto": "O aluno foi reprovado porque não ratificou as regras da escola."},
+      {"letra": "C", "texto": "O aluno foi reprovado porque não cumpriu as regras da escola com o devido rigor."},
+      {"letra": "D", "texto": "O aluno foi reprovado porque não retificou as regras da escola."},
+      {"letra": "E", "texto": "O aluno foi reprovado porque não infligiu as regras da escola."}
+    ],
+    "gabarito": "C",
+    "explicacao_correta": "A alternativa C é a mais adequada, pois não há erro na frase original. O verbo \"cumprir\" (obedecer) está corretamente empregado com o sentido de seguir as regras.",
+    "explicacoes_incorretas": {
+      "A": "\"Infringir\" significa violar; o aluno não cumpriu as regras, mas não necessariamente as violou.",
+      "B": "\"Ratificar\" significa confirmar; o aluno não confirmou as regras.",
+      "D": "\"Retificar\" significa corrigir; o aluno não corrigiu as regras.",
+      "E": "\"Infligir\" significa aplicar pena; não se aplica a regras."
+    }
+  },
+  {
+    "enunciado": "Assinale a alternativa que classifica corretamente a partícula \"se\" em: \"Trata-se de uma questão complexa.\"",
+    "alternativas": [
+      {"letra": "A", "texto": "Pronome apassivador"},
+      {"letra": "B", "texto": "Índice de indeterminação do sujeito"},
+      {"letra": "C", "texto": "Pronome reflexivo"},
+      {"letra": "D", "texto": "Parte integrante do verbo"},
+      {"letra": "E", "texto": "Conjunção condicional"}
+    ],
+    "gabarito": "B",
+    "explicacao_correta": "A alternativa B está correta. O verbo \"tratar\" com a preposição \"de\" (trata-se de) configura uma estrutura de verbo transitivo indireto acompanhado da partícula \"se\", que indetermina o sujeito (não sabemos quem trata).",
+    "explicacoes_incorretas": {
+      "A": "O pronome apassivador exige verbo transitivo direto (VTD + SE).",
+      "C": "Não há reflexividade, pois não há um sujeito praticando a ação.",
+      "D": "O verbo não é pronominal.",
+      "E": "Não há condição."
+    }
+  },
+  {
+    "enunciado": "Assinale a alternativa que classifica corretamente a oração destacada em: \"O candidato que estudou foi aprovado.\"",
+    "alternativas": [
+      {"letra": "A", "texto": "Oração subordinada adverbial temporal"},
+      {"letra": "B", "texto": "Oração subordinada substantiva subjetiva"},
+      {"letra": "C", "texto": "Oração subordinada adjetiva restritiva"},
+      {"letra": "D", "texto": "Oração subordinada adjetiva explicativa"},
+      {"letra": "E", "texto": "Oração coordenada sindética aditiva"}
+    ],
+    "gabarito": "C",
+    "explicacao_correta": "A alternativa C está correta. A oração \"que estudou\" é introduzida pelo pronome relativo \"que\" e restringe o sentido do antecedente \"candidato\" (apenas o que estudou foi aprovado). Como não há vírgulas, é uma adjetiva restritiva.",
+    "explicacoes_incorretas": {
+      "A": "Não há sentido temporal.",
+      "B": "Não há sujeito oracional substantivo.",
+      "D": "A oração é restritiva, pois não há vírgula.",
+      "E": "Não é coordenada, pois depende sintaticamente do termo \"candidato\"."
+    }
+  },
+  {
+    "enunciado": "Sobre a pontuação, assinale a alternativa que explica corretamente o uso dos dois-pontos no período: \"Só tenho uma certeza: a aprovação virá.\"",
+    "alternativas": [
+      {"letra": "A", "texto": "Introduzir uma citação direta."},
+      {"letra": "B", "texto": "Introduzir uma enumeração de itens."},
+      {"letra": "C", "texto": "Introduzir um aposto explicativo ou uma oração apositiva."},
+      {"letra": "D", "texto": "Separar o sujeito do predicado."},
+      {"letra": "E", "texto": "Marcar a omissão de um termo."}
+    ],
+    "gabarito": "C",
+    "explicacao_correta": "A alternativa C está correta. Os dois-pontos introduzem um termo ou oração que explica, esclarece ou desenvolve o sentido do termo anterior (\"certeza\").",
+    "explicacoes_incorretas": {
+      "A": "Não há citação direta.",
+      "B": "Não há enumeração.",
+      "D": "O uso dos dois-pontos não separa sujeito e predicado.",
+      "E": "Não há omissão de termo."
+    }
+  },
+  {
+    "enunciado": "De acordo com a norma-padrão, assinale a alternativa em que o pronome oblíquo átono está corretamente posicionado.",
+    "alternativas": [
+      {"letra": "A", "texto": "Me diga a verdade."},
+      {"letra": "B", "texto": "Nunca me diga a verdade."},
+      {"letra": "C", "texto": "Diga-me-ia a verdade."},
+      {"letra": "D", "texto": "Tendo me dito a verdade."},
+      {"letra": "E", "texto": "Diga-me a verdade."}
+    ],
+    "gabarito": "B",
+    "explicacao_correta": "A alternativa B está correta. O advérbio \"Nunca\" atrai o pronome, exigindo a próclise (Nunca me diga).",
+    "explicacoes_incorretas": {
+      "A": "Não se inicia período com pronome oblíquo átono.",
+      "C": "Não há mesóclise com o verbo \"diga\" (imperativo).",
+      "D": "Não se usa pronome após o particípio (dito).",
+      "E": "A ênclise (Diga-me) está correta no imperativo, mas a banca pode considerar a próclise a única correta em alguns contextos. A letra B é a mais inequívoca."
+    }
+  },
+  {
+    "enunciado": "Assinale a alternativa em que a crase é PROIBIDA.",
+    "alternativas": [
+      {"letra": "A", "texto": "Entreguei o relatório à diretora."},
+      {"letra": "B", "texto": "Assisti à peça teatral."},
+      {"letra": "C", "texto": "Cheguei à casa de meus pais."},
+      {"letra": "D", "texto": "Fui até à delegacia."},
+      {"letra": "E", "texto": "Vou a Brasília."}
+    ],
+    "gabarito": "E",
+    "explicacao_correta": "A alternativa E está correta. Não ocorre crase antes de palavras que não admitem artigo, como \"Brasília\" (Vou a Brasília).",
+    "explicacoes_incorretas": {
+      "A": "A crase é obrigatória.",
+      "B": "A crase é obrigatória.",
+      "C": "A crase é obrigatória.",
+      "D": "A crase é facultativa, mas não proibida."
+    }
+  },
+  {
+    "enunciado": "Assinale a alternativa em que o uso do verbo \"haver\" está INCORRETO.",
+    "alternativas": [
+      {"letra": "A", "texto": "Havia muitos policiais na rua."},
+      {"letra": "B", "texto": "Houve um acidente na esquina."},
+      {"letra": "C", "texto": "Houveram muitas reclamações."},
+      {"letra": "D", "texto": "Deve haver soluções para o caso."},
+      {"letra": "E", "texto": "Há de existir uma saída."}
+    ],
+    "gabarito": "C",
+    "explicacao_correta": "A alternativa C está incorreta. O verbo \"haver\" no sentido de \"existir\" é impessoal e deve permanecer no singular: \"Houve muitas reclamações\".",
+    "explicacoes_incorretas": {
+      "A": "O verbo haver está corretamente no singular.",
+      "B": "O verbo haver está corretamente no singular.",
+      "D": "O verbo haver transmite impessoalidade ao auxiliar, ficando no singular.",
+      "E": "O verbo haver está corretamente no singular."
+    }
+  },
+  {
+    "enunciado": "Assinale a alternativa em que o termo destacado exerce a função de SUJEITO.",
+    "alternativas": [
+      {"letra": "A", "texto": "O policial prendeu O SUSPEITO."},
+      {"letra": "B", "texto": "O SUSPEITO foi preso ontem."},
+      {"letra": "C", "texto": "O policial entregou O RELATÓRIO."},
+      {"letra": "D", "texto": "A população aplaudiu O POLICIAL."},
+      {"letra": "E", "texto": "O juiz condenou O RÉU."}
+    ],
+    "gabarito": "B",
+    "explicacao_correta": "A alternativa B está correta. \"O suspeito\" é o sujeito paciente da oração \"O suspeito foi preso ontem\".",
+    "explicacoes_incorretas": {
+      "A": "\"O suspeito\" é objeto direto.",
+      "C": "\"O relatório\" é objeto direto.",
+      "D": "\"O policial\" é objeto direto.",
+      "E": "\"O réu\" é objeto direto."
+    }
+  }
+]

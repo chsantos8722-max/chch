@@ -308,7 +308,7 @@ class QuestionRepository(
 
     suspend fun ensureSeeded() = withContext(Dispatchers.IO) {
         if (categoryDao.getCategoryCount() > 0 && disciplineDao.getDisciplineCount() > 0 && questionDao.getQuestionCount() > 0) {
-            val portugueseQuestions = questionDao.getQuestionsByPhaseSync("portugues_fase_1")
+            val portugueseQuestions = questionDao.getQuestionsByDisciplineSync("lingua_portuguesa")
             if (portugueseQuestions.isEmpty()) {
                 phaseDao.insertPhases(PortugueseQuestionsSeed.getPhases())
                 questionDao.insertQuestions(PortugueseQuestionsSeed.getQuestions())
@@ -790,18 +790,24 @@ class QuestionRepository(
         try {
             val disciplines = disciplineDao.getAllDisciplinesSync()
             for (discipline in disciplines) {
-                val assetQuestions = AssetQuestionsLoader.loadQuestionsForDiscipline(ctx, discipline.disciplineId)
-                if (assetQuestions.isNotEmpty()) {
-                    val currentCount = questionDao.getQuestionsByDisciplineCount(discipline.disciplineId)
-                    if (currentCount < assetQuestions.size) {
-                        val phases = AssetQuestionsLoader.buildPhasesForQuestions(
-                            disciplineId = discipline.disciplineId,
-                            disciplineTitle = discipline.title,
-                            questions = assetQuestions
-                        )
-                        phaseDao.insertPhases(phases)
-                        questionDao.insertQuestions(assetQuestions)
+                try {
+                    val assetQuestions = AssetQuestionsLoader.loadQuestionsForDiscipline(ctx, discipline.disciplineId)
+                    if (assetQuestions.isNotEmpty()) {
+                        val currentCount = questionDao.getQuestionsByDisciplineCount(discipline.disciplineId)
+                        if (currentCount < assetQuestions.size) {
+                            questionDao.deleteQuestionsByDiscipline(discipline.disciplineId)
+                            phaseDao.deletePhasesByDiscipline(discipline.disciplineId)
+                            val phases = AssetQuestionsLoader.buildPhasesForQuestions(
+                                disciplineId = discipline.disciplineId,
+                                disciplineTitle = discipline.title,
+                                questions = assetQuestions
+                            )
+                            phaseDao.insertPhases(phases)
+                            questionDao.insertQuestions(assetQuestions)
+                        }
                     }
+                } catch (e: Exception) {
+                    android.util.Log.e("QuestionRepository", "Error in loadDynamicDisciplineAssets for ${discipline.disciplineId}", e)
                 }
             }
         } catch (e: Exception) {

@@ -32,7 +32,7 @@ object AssetQuestionsLoader {
         // Mapeamento e aliases de pastas
         val folderCandidates = listOf(
             disciplineId,
-            disciplineId.replace("lingua_", ""),
+            if (disciplineId == "lingua_portuguesa") "portugues" else disciplineId.replace("lingua_", ""),
             disciplineId.replace("direito_", "")
         )
 
@@ -176,16 +176,31 @@ object AssetQuestionsLoader {
                     }
                     is JSONArray -> {
                         for (idx in 0 until altRaw.length()) {
-                            val rawText = altRaw.optString(idx, "").trim()
-                            if (rawText.isNotBlank()) {
-                                val match = Regex("""^([A-Ea-e])[\)\.\-:\s]+(.*)$""").find(rawText)
-                                if (match != null) {
-                                    val letter = match.groupValues[1].uppercase()
-                                    val textOnly = match.groupValues[2].trim()
-                                    alternativesList.add(Alternative(letter, textOnly.ifBlank { rawText }))
-                                } else {
-                                    val assignedLetter = defaultLetters.getOrElse(idx) { ('A' + idx).toString() }
-                                    alternativesList.add(Alternative(assignedLetter, rawText))
+                            val item = altRaw.opt(idx)
+                            if (item is JSONObject) {
+                                val letter = item.optString("letra")
+                                    .ifBlank { item.optString("letter") }
+                                    .ifBlank { defaultLetters.getOrElse(idx) { ('A' + idx).toString() } }
+                                    .uppercase()
+                                val altText = item.optString("texto")
+                                    .ifBlank { item.optString("text") }
+                                    .ifBlank { item.optString("descricao") }
+                                    .trim()
+                                if (altText.isNotBlank()) {
+                                    alternativesList.add(Alternative(letter, altText))
+                                }
+                            } else {
+                                val rawText = altRaw.optString(idx, "").trim()
+                                if (rawText.isNotBlank()) {
+                                    val match = Regex("""^([A-Ea-e])[\)\.\-:\s]+(.*)$""").find(rawText)
+                                    if (match != null) {
+                                        val letter = match.groupValues[1].uppercase()
+                                        val textOnly = match.groupValues[2].trim()
+                                        alternativesList.add(Alternative(letter, textOnly.ifBlank { rawText }))
+                                    } else {
+                                        val assignedLetter = defaultLetters.getOrElse(idx) { ('A' + idx).toString() }
+                                        alternativesList.add(Alternative(assignedLetter, rawText))
+                                    }
                                 }
                             }
                         }
@@ -220,6 +235,7 @@ object AssetQuestionsLoader {
             }
 
             val legalBasis = obj.optString("fundamentacao_correta")
+                .ifBlank { obj.optString("explicacao_correta") }
                 .ifBlank { obj.optString("fundamentacaoCerta") }
                 .ifBlank { obj.optString("explicacao") }
                 .ifBlank { obj.optString("comentario") }
@@ -235,6 +251,7 @@ object AssetQuestionsLoader {
             val wrongRaw = when {
                 obj.has("fundamentacao_erradas") -> obj.get("fundamentacao_erradas")
                 obj.has("fundamentacao_incorretas") -> obj.get("fundamentacao_incorretas")
+                obj.has("explicacoes_incorretas") -> obj.get("explicacoes_incorretas")
                 obj.has("fundamentacaoIncorretas") -> obj.get("fundamentacaoIncorretas")
                 else -> null
             }

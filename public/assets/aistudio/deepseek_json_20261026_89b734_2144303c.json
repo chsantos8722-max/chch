@@ -1,0 +1,175 @@
+{
+  "questoes": [
+    {
+      "tema": "Colocação Pronominal: Mesóclise",
+      "enunciado": "Sobre as regras de colocação pronominal, assinale a alternativa em que a próclise, a ênclise ou a mesóclise está corretamente empregada de acordo com a norma padrão.",
+      "alternativas": {
+        "A": "Me empresta o seu caderno, por favor.",
+        "B": "Dir-lhe-ei toda a verdade amanhã.",
+        "C": "Tinha emprestado-lhe o dinheiro na semana passada.",
+        "D": "Não faça-se de vítima, pois a culpa é sua.",
+        "E": "Quando ele se retirou, todos aplaudiram-o."
+      },
+      "resposta_correta": "B",
+      "fundamentacao_correta": "A alternativa B está correta. Com verbos no futuro do presente (direi) ou futuro do pretérito (diria), quando não houver palavra atrativa exigindo próclise, deve-se usar a mesóclise (pronome no meio do verbo): Dir-lhe-ei.",
+      "fundamentacao_incorretas": {
+        "A": "Incorreta: não se deve iniciar período com pronome oblíquo átono. O correto seria 'Empresta-me'.",
+        "C": "Incorreta: não se admite pronome oblíquo átono após particípio. O correto seria 'Tinha-lhe emprestado' ou 'Tinha emprestado a ele'.",
+        "D": "Incorreta: a palavra negativa 'não' é atrativa e exige próclise. O correto é 'Não se faça'.",
+        "E": "Incorreta: o pronome 'se' está proclítico à conjunção 'quando' (correto), mas o pronome 'o' está enclítico ao verbo 'aplaudiram' mesmo havendo uma oração subordinada antes. O correto seria 'todos o aplaudiram' por atração remota ou, preferencialmente, reescrever para evitar ambiguidade."
+      }
+    },
+    {
+      "tema": "Verbos: Futuro do Subjuntivo x Infinitivo",
+      "enunciado": "Considerando a correta conjugação dos verbos e a diferença entre o futuro do subjuntivo e o infinitivo, assinale a alternativa em que o verbo está empregado corretamente.",
+      "alternativas": {
+        "A": "Quando eu ver o resultado, ficarei feliz.",
+        "B": "Para virmos à sua casa, precisamos de transporte.",
+        "C": "Se ele propor essa ideia, todos concordarão.",
+        "D": "Quando você vir para o Brasil, avise-me.",
+        "E": "Estou ansioso para que ele entreter as crianças."
+      },
+      "resposta_correta": "D",
+      "fundamentacao_correta": "A alternativa D está correta. 'Vir' no futuro do subjuntivo (quando você vier) exige a forma 'vier'. A forma 'vir' é o infinitivo ou o futuro do subjuntivo do verbo 'ver' (quando eu vir). Portanto, 'Quando você vier' é o correto.",
+      "fundamentacao_incorretas": {
+        "A": "Incorreta: o futuro do subjuntivo do verbo 'ver' é 'vir' (Quando eu vir). A forma 'ver' é infinitivo.",
+        "B": "Incorreta: o infinitivo do verbo 'vir' é 'vir'. 'Virmos' é correto para a 1ª pessoa do plural do infinitivo, mas a frase exige o infinitivo impessoal ou pessoal corretamente flexionado. Porém, a forma 'propor' (C) e 'entreter' (E) estão erradas.",
+        "C": "Incorreta: o futuro do subjuntivo do verbo 'propor' é 'propuser' (Se ele propuser).",
+        "E": "Incorreta: o futuro do subjuntivo do verbo 'entreter' é 'entretiver' (para que ele entretiver). O infinitivo 'entreter' está correto, mas a construção 'para que ele entreter' está agramatical."
+      }
+    },
+    {
+      "tema": "Vozes Verbais: Voz Passiva Sintética",
+      "enunciado": "Assinale a alternativa em que a conversão da voz ativa para a voz passiva sintética (pronominal) foi realizada de forma correta.",
+      "alternativas": {
+        "A": "O governo vendeu os imóveis -> Vendeu-se os imóveis.",
+        "B": "Os alunos leram o livro -> Leram-se o livro.",
+        "C": "A empresa demitiu os funcionários -> Demitiu-se os funcionários.",
+        "D": "Os pesquisadores desenvolveram novas vacinas -> Desenvolveram-se novas vacinas.",
+        "E": "A menina quebrou o brinquedo -> Quebrou-se o brinquedo."
+      },
+      "resposta_correta": "D",
+      "fundamentacao_correta": "A alternativa D está correta. Na voz passiva sintética (VTD + SE), o objeto direto da voz ativa torna-se sujeito paciente. Como 'novas vacinas' está no plural, o verbo deve ir para o plural: 'Desenvolveram-se novas vacinas'.",
+      "fundamentacao_incorretas": {
+        "A": "Incorreta: o sujeito paciente 'os imóveis' está no plural, o verbo deveria ser 'Venderam-se'.",
+        "B": "Incorreta: o sujeito paciente 'o livro' está no singular, o verbo deveria ser 'Leu-se'.",
+        "C": "Incorreta: o sujeito paciente 'os funcionários' está no plural, o verbo deveria ser 'Demitiram-se'.",
+        "E": "Incorreta: o sujeito paciente 'o brinquedo' está no singular, o verbo deveria ser 'Quebrou-se' (embora a frase seja possível, a concordância está errada se pensarmos na voz passiva, mas a questão pede a conversão correta)."
+      }
+    },
+    {
+      "tema": "Sintaxe: Funções da Partícula SE",
+      "enunciado": "Em “Trata-se de uma questão complexa, que não se resolve facilmente.”, as duas ocorrências da partícula “se” classificam-se, respectivamente, como:",
+      "alternativas": {
+        "A": "Pronome apassivador e índice de indeterminação do sujeito.",
+        "B": "Índice de indeterminação do sujeito e pronome apassivador.",
+        "C": "Parte integrante do verbo e pronome reflexivo.",
+        "D": "Conjunção condicional e pronome apassivador.",
+        "E": "Pronome reflexivo e índice de indeterminação do sujeito."
+      },
+      "resposta_correta": "B",
+      "fundamentacao_correta": "A alternativa B está correta. Em 'Trata-se de', temos VTI + SE, formando sujeito indeterminado (Índice de Indeterminação do Sujeito). Em 'se resolve', temos VTD + SE, formando voz passiva sintética (Pronome Apassivador), pois 'a questão é resolvida'.",
+      "fundamentacao_incorretas": {
+        "A": "Incorreta: a primeira ocorrência é PIS e a segunda é PA.",
+        "C": "Incorreta: o primeiro 'se' é PIS, o segundo é PA.",
+        "D": "Incorreta: não há conjunção condicional no primeiro 'se'.",
+        "E": "Incorreta: não há pronome reflexivo no primeiro 'se'."
+      }
+    },
+    {
+      "tema": "Pontuação: Uso dos Dois-Pontos",
+      "enunciado": "Sobre o emprego dos dois-pontos no período “O prefeito revelou apenas uma intenção: permanecer no cargo até o fim do mandato.”, assinale a alternativa correta.",
+      "alternativas": {
+        "A": "Introduzem uma citação literal.",
+        "B": "Separaram uma oração coordenada adversativa.",
+        "C": "Introduzem um aposto explicativo.",
+        "D": "Indicam a supressão de uma palavra.",
+        "E": "Introduzem uma enumeração de mais de três itens."
+      },
+      "resposta_correta": "C",
+      "fundamentacao_correta": "A alternativa C está correta. Os dois-pontos estão introduzindo um aposto explicativo, que esclarece qual é a 'intenção' revelada pelo prefeito: permanecer no cargo.",
+      "fundamentacao_incorretas": {
+        "A": "Incorreta: não há reprodução de fala literal.",
+        "B": "Incorreta: não há relação de oposição entre as partes.",
+        "D": "Incorreta: não há omissão de termo.",
+        "E": "Incorreta: não há enumeração, mas um único termo explicativo."
+      }
+    },
+    {
+      "tema": "Concordância Verbal: Sujeito Composto Posposto",
+      "enunciado": "Assinale a alternativa em que a concordância verbal está correta de acordo com a norma padrão.",
+      "alternativas": {
+        "A": "Chegou os alunos e o professor para a aula.",
+        "B": "Chegaram os alunos e o professor para a aula.",
+        "C": "Chegaram o professor e os alunos para a aula.",
+        "D": "Tanto A quanto B estão corretas.",
+        "E": "Nenhuma das alternativas está correta."
+      },
+      "resposta_correta": "D",
+      "fundamentacao_correta": "A alternativa D está correta. Quando o sujeito composto está posposto ao verbo, a concordância pode ser feita com o núcleo mais próximo (concordância atrativa) ou com os dois núcleos (concordância gramatical). Portanto, 'Chegou os alunos e o professor' e 'Chegaram os alunos e o professor' são ambas corretas, assim como 'Chegaram o professor e os alunos'.",
+      "fundamentacao_incorretas": {
+        "A": "Incorreta: a alternativa A está correta, mas não é a única.",
+        "B": "Incorreta: a alternativa B está correta, mas não é a única.",
+        "C": "Incorreta: a alternativa C está correta, mas não é a única.",
+        "E": "Incorreta: existem alternativas corretas."
+      }
+    },
+    {
+      "tema": "Crase: Casos Facultativos",
+      "enunciado": "Em “Entreguei o convite à sua assessoria”, o emprego da crase é facultativo. Isso ocorre porque:",
+      "alternativas": {
+        "A": "Antes de pronomes possessivos femininos, o artigo é facultativo.",
+        "B": "O verbo 'entregar' não exige preposição.",
+        "C": "O substantivo 'assessoria' é abstrato.",
+        "D": "A crase nunca é usada antes de pronomes.",
+        "E": "O termo 'sua' é um pronome reto."
+      },
+      "resposta_correta": "A",
+      "fundamentacao_correta": "A alternativa A está correta. Antes de pronomes possessivos adjetivos femininos (minha, tua, sua, nossa, vossa), o artigo definido 'a' é facultativo. Consequentemente, a crase (fusão da preposição 'a' com o artigo 'a') também é facultativa.",
+      "fundamentacao_incorretas": {
+        "B": "Incorreta: 'entregar' é VTDI e exige a preposição 'a' para o objeto indireto.",
+        "C": "Incorreta: a natureza do substantivo não é o motivo da facultabilidade.",
+        "D": "Incorreta: a crase pode ocorrer antes de alguns pronomes (ex: aquele, aquela, a qual).",
+        "E": "Incorreta: 'sua' é pronome possessivo."
+      }
+    },
+    {
+      "tema": "Tipologia Textual: Dissertação",
+      "enunciado": "Leia o trecho: “A adoção de transporte público gratuito não deve ser tratada como despesa, mas como investimento. Ao reduzir o número de carros nas vias, o município diminui congestionamentos, melhora a qualidade do ar e libera espaço urbano para outras atividades.” O tipo textual predominante é:",
+      "alternativas": {
+        "A": "Narrativo, pois relata a implantação de um sistema.",
+        "B": "Descritivo, pois enumera características do transporte.",
+        "C": "Injuntivo, pois ordena ao leitor que use transporte público.",
+        "D": "Dissertativo-argumentativo, pois defende uma tese com argumentos.",
+        "E": "Expositivo puro, pois não há posicionamento do autor."
+      },
+      "resposta_correta": "D",
+      "fundamentacao_correta": "A alternativa D está correta. O texto defende uma tese (a gratuidade deve ser vista como investimento) e apresenta argumentos para convencer o leitor, o que caracteriza a dissertação argumentativa.",
+      "fundamentacao_incorretas": {
+        "A": "Incorreta: não há narração de fatos em sequência temporal.",
+        "B": "Incorreta: não há descrição estática.",
+        "C": "Incorreta: não há comandos ou instruções.",
+        "E": "Incorreta: há posicionamento explícito do autor."
+      }
+    },
+    {
+      "tema": "Redação Oficial: Padrão Ofício",
+      "enunciado": "De acordo com o Manual de Redação da Presidência da República, sobre o padrão ofício, é correto afirmar que:",
+      "alternativas": {
+        "A": "O aviso, o ofício e o memorando ainda são três expedientes distintos, com finalidades e formas próprias.",
+        "B": "O memorando foi abolido, e o ofício passou a ser utilizado para todas as formas de comunicação oficial.",
+        "C": "O ofício é utilizado apenas para comunicações externas.",
+        "D": "O aviso é expedido exclusivamente por Ministros de Estado.",
+        "E": "A distinção entre os expedientes se baseia apenas na hierarquia dos destinatários."
+      },
+      "resposta_correta": "B",
+      "fundamentacao_correta": "A alternativa B está correta. O MRPR unificou o aviso, o ofício e o memorando em um único expediente: o ofício. Ele passou a adotar nomenclatura e diagramação únicas, extinguindo as distinções anteriores.",
+      "fundamentacao_incorretas": {
+        "A": "Incorreta: o MRPR unificou os três expedientes no padrão ofício.",
+        "C": "Incorreta: o ofício passou a ser usado tanto para comunicações externas quanto internas.",
+        "D": "Incorreta: essa era a regra antiga, abolida após a unificação.",
+        "E": "Incorreta: a unificação eliminou as distinções baseadas na hierarquia ou finalidade."
+      }
+    }
+  ]
+}

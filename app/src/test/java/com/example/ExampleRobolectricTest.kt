@@ -31,6 +31,12 @@ class ExampleRobolectricTest {
         val context = ApplicationProvider.getApplicationContext<Context>()
         database = Room.inMemoryDatabaseBuilder(context, AppDatabase::class.java)
             .allowMainThreadQueries()
+            .addCallback(object : androidx.room.RoomDatabase.Callback() {
+                override fun onOpen(db: androidx.sqlite.db.SupportSQLiteDatabase) {
+                    super.onOpen(db)
+                    db.execSQL("PRAGMA foreign_keys = ON;")
+                }
+            })
             .build()
         repository = QuestionRepository(database)
     }
@@ -49,6 +55,8 @@ class ExampleRobolectricTest {
 
     @Test
     fun databaseSeedingIntegrity() = runBlocking {
+        val context = ApplicationProvider.getApplicationContext<Context>()
+        repository = QuestionRepository(database, context)
         repository.ensureSeeded()
 
         val disciplines = repository.getAllDisciplines().first()

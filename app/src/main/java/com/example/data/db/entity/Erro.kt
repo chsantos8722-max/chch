@@ -13,14 +13,6 @@ import androidx.room.PrimaryKey
  */
 @Entity(
     tableName = "user_mistakes",
-    foreignKeys = [
-        ForeignKey(
-            entity = Questao::class,
-            parentColumns = ["questionId"],
-            childColumns = ["questionId"],
-            onDelete = ForeignKey.CASCADE
-        )
-    ],
     indices = [
         Index(value = ["questionId"]),
         Index(value = ["isResolved"])

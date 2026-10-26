@@ -1,0 +1,973 @@
+{
+  "questoes": [
+    {
+      "tema": "Tipologia Textual: Descrição",
+      "enunciado": "Leia o trecho: 'A sala era ampla, com paredes brancas e janelas altas que deixavam entrar uma luz difusa. Ao fundo, uma estante antiga de madeira escura exibia livros gastos e objetos de porcelana.' Predomina, nesse trecho, a tipologia:",
+      "alternativas": {
+        "A": "Narrativa, pois há uma sequência de ações no tempo.",
+        "B": "Injuntiva, pois orienta o leitor a organizar a sala.",
+        "C": "Descritiva, pois caracteriza um ambiente por meio de traços estáticos.",
+        "D": "Argumentativa, pois defende a beleza da sala.",
+        "E": "Dissertativa expositiva, pois explica um conceito."
+      },
+      "resposta_correta": "C",
+      "fundamentacao_correta": "A alternativa C está correta. O trecho pormenoriza características do ambiente (dimensão, cor, objetos), sem progressão de ações. Predomina a descrição.",
+      "fundamentacao_incorretas": {
+        "A": "Incorreta: não há encadeamento de ações nem personagens em movimento.",
+        "B": "Incorreta: não há instruções ou ordens.",
+        "D": "Incorreta: não há defesa de tese.",
+        "E": "Incorreta: não se explica um conceito; caracteriza-se uma cena."
+      }
+    },
+    {
+      "tema": "Funções da Linguagem",
+      "enunciado": "A função da linguagem que tem como foco o próprio código, ou seja, a língua explicando a si mesma, é chamada de:",
+      "alternativas": {
+        "A": "Emotiva",
+        "B": "Referencial",
+        "C": "Conativa",
+        "D": "Metalinguística",
+        "E": "Fática"
+      },
+      "resposta_correta": "D",
+      "fundamentacao_correta": "A alternativa D está correta. A função metalinguística foca no código utilizado na transmissão da mensagem. É a linguagem falando sobre a própria linguagem (verbetes, gramáticas, aulas de português).",
+      "fundamentacao_incorretas": {
+        "A": "Incorreta: a função emotiva foca no emissor.",
+        "B": "Incorreta: a função referencial foca no assunto/contexto.",
+        "C": "Incorreta: a função conativa foca no receptor.",
+        "E": "Incorreta: a função fática foca no canal de comunicação."
+      }
+    },
+    {
+      "tema": "Coesão Textual: Anáfora e Catáfora",
+      "enunciado": "Leia o trecho: 'O pesquisador afirmou que os dados obtidos no primeiro semestre, embora ainda preliminares, já indicavam uma mudança no padrão de consumo. Essa mudança, porém, não deve ser interpretada como definitiva.' O pronome 'Essa' exerce função:",
+      "alternativas": {
+        "A": "Catafórica, pois antecipa a informação que será apresentada.",
+        "B": "Anafórica, pois retoma a expressão 'uma mudança no padrão de consumo'.",
+        "C": "Dêitica, pois aponta para o tempo presente da fala.",
+        "D": "Expletiva, podendo ser retirado sem prejuízo de sentido.",
+        "E": "Possessiva, indicando posse sobre o termo anterior."
+      },
+      "resposta_correta": "B",
+      "fundamentacao_correta": "A alternativa B está correta. O pronome 'Essa' retoma anaforicamente a expressão anterior 'uma mudança no padrão de consumo', evitando repetição.",
+      "fundamentacao_incorretas": {
+        "A": "Incorreta: a catafórica ocorreria se o pronome anunciasse algo que ainda será dito.",
+        "C": "Incorreta: não há referência exofórica/temporal.",
+        "D": "Incorreta: o pronome é referencial e essencial para a coesão.",
+        "E": "Incorreta: 'Essa' é pronome demonstrativo, não possessivo."
+      }
+    },
+    {
+      "tema": "Semântica: Polissemia",
+      "enunciado": "Leia: 'A rede social da empresa foi criada para integrar funcionários. Já a rede social em que ele passou a tarde discutia política.' Sobre a expressão 'rede social' nas duas ocorrências, assinale a alternativa correta.",
+      "alternativas": {
+        "A": "Trata-se de homonímia perfeita.",
+        "B": "Trata-se de paronímia.",
+        "C": "A segunda ocorrência é um erro gramatical.",
+        "D": "A mesma expressão assume sentidos diferentes conforme o contexto, o que caracteriza polissemia.",
+        "E": "As duas ocorrências são sinônimas perfeitas."
+      },
+      "resposta_correta": "D",
+      "fundamentacao_correta": "A alternativa D está correta. 'Rede social' pode designar plataforma digital ou rede de relações sociais. A mesma expressão reveste-se de sentidos diferentes no contexto, o que caracteriza polissemia.",
+      "fundamentacao_incorretas": {
+        "A": "Incorreta: não se trata de duas palavras distintas com mesma grafia, mas de uma expressão com mais de um sentido.",
+        "B": "Incorreta: parônimos são palavras parecidas, mas diferentes.",
+        "C": "Incorreta: o sentido de rede de relações sociais é legítimo.",
+        "E": "Incorreta: não há sinonímia perfeita; há sentidos distintos."
+      }
+    },
+    {
+      "tema": "Crase: Locuções Femininas",
+      "enunciado": "Assinale a alternativa em que o uso da crase é obrigatório em uma locução adverbial feminina.",
+      "alternativas": {
+        "A": "Entreguei o convite à sua assessoria.",
+        "B": "Cheguei à casa de meus pais.",
+        "C": "Virei à esquerda depois do semáforo.",
+        "D": "Entreguei o presente à ele.",
+        "E": "Fui até à cidade vizinha."
+      },
+      "resposta_correta": "C",
+      "fundamentacao_correta": "A alternativa C está correta. As locuções adverbiais femininas (à esquerda, à direita, às vezes, à noite) sempre recebem o acento grave, sendo a crase obrigatória.",
+      "fundamentacao_incorretas": {
+        "A": "Incorreta: antes de pronome possessivo adjetivo, a crase é facultativa.",
+        "B": "Incorreta: 'casa' no sentido de lar não admite artigo, logo não há crase (salvo se especificada: à casa de meus pais, a depender do contexto e da regência).",
+        "D": "Incorreta: não há crase antes de pronome pessoal reto.",
+        "E": "Incorreta: a preposição 'até' é facultativa em relação à crase (até a ou até à)."
+      }
+    },
+    {
+      "tema": "Concordância Verbal: Verbo Haver",
+      "enunciado": "Sobre a concordância do verbo 'haver' no sentido de existir, assinale a alternativa correta.",
+      "alternativas": {
+        "A": "O verbo 'haver' deve concordar com o sujeito.",
+        "B": "O verbo 'haver' impessoal permanece sempre no singular.",
+        "C": "O verbo 'haver' impessoal pode ir para o plural.",
+        "D": "O verbo 'haver' impessoal concorda com o objeto direto.",
+        "E": "O verbo 'haver' impessoal fica no plural se o objeto estiver no plural."
+      },
+      "resposta_correta": "B",
+      "fundamentacao_correta": "A alternativa B está correta. O verbo 'haver' com sentido de existir é impessoal, não possui sujeito e permanece na terceira pessoa do singular: 'Havia muitos candidatos'.",
+      "fundamentacao_incorretas": {
+        "A": "Incorreta: verbo impessoal não concorda com sujeito.",
+        "C": "Incorreta: não vai ao plural.",
+        "D": "Incorreta: não há concordância com objeto direto.",
+        "E": "Incorreta: permanece no singular independentemente do termo que o segue."
+      }
+    },
+    {
+      "tema": "Pontuação: Uso da Vírgula",
+      "enunciado": "Assinale a alternativa em que a vírgula está corretamente empregada.",
+      "alternativas": {
+        "A": "João, comprou um carro novo.",
+        "B": "Ele entregou, o relatório ao diretor.",
+        "C": "Na casa de minha namorada, vou jogar xadrez.",
+        "D": "Comprei frutas legumes cereais e carnes magras.",
+        "E": "A vida é bela, mas, é difícil."
+      },
+      "resposta_correta": "C",
+      "fundamentacao_correta": "A alternativa C está correta. A vírgula separa o adjunto adverbial deslocado ('Na casa de minha namorada') do restante da oração.",
+      "fundamentacao_incorretas": {
+        "A": "Incorreta: a vírgula separa indevidamente o sujeito ('João') do verbo ('comprou').",
+        "B": "Incorreta: a vírgula separa o verbo ('entregou') do complemento ('o relatório').",
+        "D": "Incorreta: a vírgula é obrigatória para separar os itens da enumeração.",
+        "E": "Incorreta: não se usa vírgula após o 'mas', mas antes dele."
+      }
+    },
+    {
+      "tema": "Regência Verbal: Preferir",
+      "enunciado": "Assinale a alternativa em que a regência do verbo 'preferir' está de acordo com a norma culta.",
+      "alternativas": {
+        "A": "Prefiro mais estudar do que trabalhar.",
+        "B": "Prefiro estudar a trabalhar.",
+        "C": "Prefiro antes estudar do que trabalhar.",
+        "D": "Prefiro estudar do que trabalhar.",
+        "E": "Prefiro mais estudar a trabalhar."
+      },
+      "resposta_correta": "B",
+      "fundamentacao_correta": "A alternativa B está correta. O verbo 'preferir' exige a preposição 'a' no objeto indireto, não admitindo expressões como 'mais... do que' ou 'antes... do que'. A estrutura correta é: Preferir uma coisa A outra.",
+      "fundamentacao_incorretas": {
+        "A": "Incorreta: uso de 'mais... do que' é condenado pela norma.",
+        "C": "Incorreta: uso de 'antes... do que' é incorreto.",
+        "D": "Incorreta: 'do que' não é a preposição exigida.",
+        "E": "Incorreta: redundância com 'mais'."
+      }
+    },
+    {
+      "tema": "Sintaxe: Oração Subordinada Substantiva Objetiva Direta",
+      "enunciado": "Em “O coordenador informou que a reunião seria adiada.”, a oração iniciada por “que” exerce a função de:",
+      "alternativas": {
+        "A": "Sujeito.",
+        "B": "Complemento nominal.",
+        "C": "Aposto.",
+        "D": "Predicativo do sujeito.",
+        "E": "Objeto direto."
+      },
+      "resposta_correta": "E",
+      "fundamentacao_correta": "A alternativa E está correta. A oração pode ser substituída por 'ISTO': 'O coordenador informou isto'. Quem informa, informa algo; portanto, é objeto direto (oração subordinada substantiva objetiva direta).",
+      "fundamentacao_incorretas": {
+        "A": "Incorreta: o sujeito de 'informou' é 'O coordenador'.",
+        "B": "Incorreta: complemento nominal completa nome.",
+        "C": "Incorreta: aposto é termo explicativo.",
+        "D": "Incorreta: predicativo exige verbo de ligação."
+      }
+    },
+    {
+      "tema": "Ortografia: Regras do Hífen",
+      "enunciado": "Assinale a alternativa em que todas as palavras estão corretamente grafadas quanto ao uso do hífen.",
+      "alternativas": {
+        "A": "micro-ondas, anti-inflamatório, auto-observação",
+        "B": "microondas, antiinflamatório, autoobservação",
+        "C": "micro-ondas, antiinflamatório, auto-observação",
+        "D": "microondas, anti-inflamatório, autoobservação",
+        "E": "micro-ondas, anti-inflamatório, autoobservação"
+      },
+      "resposta_correta": "A",
+      "fundamentacao_correta": "A alternativa A está correta. Usa-se hífen em vogais iguais (micro-ondas, anti-inflamatório, auto-observação).",
+      "fundamentacao_incorretas": {
+        "B": "Incorreta: não se usa hífen em vogais diferentes (microondas, autoobservação) e usa-se em iguais (anti-inflamatório).",
+        "C": "Incorreta: 'antiinflamatório' está sem hífen indevidamente.",
+        "D": "Incorreta: 'microondas' e 'autoobservação' estão sem hífen indevidamente.",
+        "E": "Incorreta: 'autoobservação' está sem hífen indevidamente."
+      }
+    },
+    {
+      "tema": "Redação Oficial: Pronomes de Tratamento",
+      "enunciado": "De acordo com o Manual de Redação da Presidência da República (MRPR), para se dirigir a um Ministro de Estado, deve-se utilizar o pronome de tratamento:",
+      "alternativas": {
+        "A": "Vossa Senhoria",
+        "B": "Vossa Excelência",
+        "C": "Vossa Magnificência",
+        "D": "Vossa Eminência",
+        "E": "Vossa Santidade"
+      },
+      "resposta_correta": "B",
+      "fundamentacao_correta": "A alternativa B está correta. Ministros de Estado são tratados por 'Vossa Excelência'.",
+      "fundamentacao_incorretas": {
+        "A": "Incorreta: Vossa Senhoria é para autoridades de menor escalão.",
+        "C": "Incorreta: Vossa Magnificência é para Reitores de Universidades.",
+        "D": "Incorreta: Vossa Eminência é para Cardeais.",
+        "E": "Incorreta: Vossa Santidade é para o Papa."
+      }
+    },
+    {
+      "tema": "Semântica: Denotação e Conotação",
+      "enunciado": "Leia: “Na negociação, ele foi uma raposa: escondeu as intenções reais e conduziu a conversa com astúcia.” A palavra 'raposa' foi empregada em sentido:",
+      "alternativas": {
+        "A": "Denotativo, pois indica o animal raposa.",
+        "B": "Conotativo, pois designa figuradamente uma pessoa astuta.",
+        "C": "Expletivo, sem valor semântico.",
+        "D": "Próprio, pois negociações só ocorrem com animais.",
+        "E": "Como pronome indefinido."
+      },
+      "resposta_correta": "B",
+      "fundamentacao_correta": "A alternativa B está correta. No contexto, 'raposa' não designa o animal, mas atribui figuradamente a característica de astúcia. Trata-se de sentido conotativo.",
+      "fundamentacao_incorretas": {
+        "A": "Incorreta: o sentido denotativo seria o animal.",
+        "C": "Incorreta: a palavra tem valor semântico.",
+        "D": "Incorreta: a interpretação literal é incompatível.",
+        "E": "Incorreta: é substantivo, não pronome."
+      }
+    },
+    {
+      "tema": "Verbos: Particípios Abundantes",
+      "enunciado": "Assinale a alternativa em que o particípio está empregado corretamente de acordo com a norma padrão.",
+      "alternativas": {
+        "A": "O documento foi entregue pelo correio.",
+        "B": "O documento foi entregado pelo correio.",
+        "C": "Eu tinha entregue o documento ontem.",
+        "D": "O boleto foi pagado em dinheiro.",
+        "E": "Eu havia pago a conta."
+      },
+      "resposta_correta": "A",
+      "fundamentacao_correta": "A alternativa A está correta. Com os verbos SER/ESTAR, usa-se o particípio irregular 'entregue'. Com TER/HAVER, usa-se o regular 'entregado' (ou 'entregue', em alguns casos). O padrão rigoroso prefere 'foi entregue' e 'tinha entregado'.",
+      "fundamentacao_incorretas": {
+        "B": "Incorreta: 'entregado' não é a forma preferencial com o verbo SER.",
+        "C": "Incorreta: com TER, prefere-se 'entregado'.",
+        "D": "Incorreta: com SER, prefere-se o irregular 'pago'.",
+        "E": "Incorreta: com HAVER, prefere-se o regular 'pagado'."
+      }
+    },
+    {
+      "tema": "Concordância Nominal: Adjetivos Compostos",
+      "enunciado": "Na expressão 'camisas vermelho-sangue', o adjetivo composto permanece invariável. Isso ocorre porque:",
+      "alternativas": {
+        "A": "Trata-se de um superlativo absoluto sintético.",
+        "B": "O adjetivo é composto por um substantivo em sua estrutura.",
+        "C": "O substantivo 'camisas' está no singular.",
+        "D": "Há uma regra que impede a flexão de cores em geral.",
+        "E": "O adjetivo anteposto ao substantivo nunca varia."
+      },
+      "resposta_correta": "B",
+      "fundamentacao_correta": "A alternativa B está correta. A regra da concordância dos adjetivos compostos determina que apenas o último elemento varia, EXCETO se o segundo elemento for um substantivo (como 'sangue'), caso em que o adjetivo fica invariável.",
+      "fundamentacao_incorretas": {
+        "A": "Incorreta: não é superlativo.",
+        "C": "Incorreta: 'camisas' está no plural.",
+        "D": "Incorreta: há cores que variam.",
+        "E": "Incorreta: adjetivos compostos podem variar."
+      }
+    },
+    {
+      "tema": "Sintaxe: Funções da Palavra QUE",
+      "enunciado": "Em 'É necessário que todos estudem para a prova.', a palavra 'que' é:",
+      "alternativas": {
+        "A": "Pronome relativo.",
+        "B": "Conjunção integrante.",
+        "C": "Preposição acidental.",
+        "D": "Partícula expletiva.",
+        "E": "Advérbio de intensidade."
+      },
+      "resposta_correta": "B",
+      "fundamentacao_correta": "A alternativa B está correta. O 'que' introduz uma oração substantiva subjetiva ('que todos estudem para a prova'), que pode ser substituída por 'ISTO'. Portanto, é conjunção integrante.",
+      "fundamentacao_incorretas": {
+        "A": "Incorreta: não retoma antecedente.",
+        "C": "Incorreta: não é preposição.",
+        "D": "Incorreta: não pode ser retirado sem prejuízo.",
+        "E": "Incorreta: não intensifica."
+      }
+    },
+    {
+      "tema": "Regência Verbal: Chegar",
+      "enunciado": "Assinale a alternativa em que a regência do verbo 'chegar' está correta segundo a norma culta.",
+      "alternativas": {
+        "A": "Cheguei em Brasília ontem.",
+        "B": "Cheguei a Brasília ontem.",
+        "C": "Cheguei de Brasília ontem.",
+        "D": "Cheguei para Brasília ontem.",
+        "E": "Cheguei com Brasília ontem."
+      },
+      "resposta_correta": "B",
+      "fundamentacao_correta": "A alternativa B está correta. O verbo 'chegar' exige a preposição 'a' quando indica destino/lugar. A forma 'chegar em' é comum na fala, mas rejeitada pela norma culta.",
+      "fundamentacao_incorretas": {
+        "A": "Incorreta: 'chegar em' não é aceito pela norma padrão.",
+        "C": "Incorreta: 'de' indica origem.",
+        "D": "Incorreta: 'para' não é a preposição adequada.",
+        "E": "Incorreta: 'com' indica companhia."
+      }
+    },
+    {
+      "tema": "Colocação Pronominal: Próclise",
+      "enunciado": "Assinale a alternativa em que a próclise é obrigatória devido à presença de uma palavra atrativa.",
+      "alternativas": {
+        "A": "Me dá um copo de água.",
+        "B": "Não me disse a verdade.",
+        "C": "Empresta-me o lápis.",
+        "D": "Entregar-lhe-ei o documento.",
+        "E": "Levantei-me cedo."
+      },
+      "resposta_correta": "B",
+      "fundamentacao_correta": "A alternativa B está correta. A palavra negativa 'não' é atrativa e exige a próclise (pronome antes do verbo).",
+      "fundamentacao_incorretas": {
+        "A": "Incorreta: não se deve iniciar período com pronome oblíquo.",
+        "C": "Incorreta: não há palavra atrativa (ênclise facultativa).",
+        "D": "Incorreta: uso de mesóclise em verbo no futuro.",
+        "E": "Incorreta: não há palavra atrativa."
+      }
+    },
+    {
+      "tema": "Sintaxe: Oração Subordinada Adverbial Causal",
+      "enunciado": "Em “Como chovia intensamente, o desfile foi cancelado.”, a oração destacada expressa:",
+      "alternativas": {
+        "A": "Causa.",
+        "B": "Conformidade.",
+        "C": "Comparação.",
+        "D": "Concessão.",
+        "E": "Finalidade."
+      },
+      "resposta_correta": "A",
+      "fundamentacao_correta": "A alternativa A está correta. 'Como', no início da frase, introduz oração subordinada adverbial causal: a chuva é a causa do cancelamento.",
+      "fundamentacao_incorretas": {
+        "B": "Incorreta: conformidade seria 'conforme'.",
+        "C": "Incorreta: comparação seria 'tal como'.",
+        "D": "Incorreta: concessão seria 'embora'.",
+        "E": "Incorreta: finalidade seria 'para que'."
+      }
+    },
+    {
+      "tema": "Tipologia Textual: Injunção",
+      "enunciado": "Leia: “Retire o produto da embalagem, conecte o cabo à tomada e aguarde o sinal luminoso.” Predomina, nesse trecho, a tipologia:",
+      "alternativas": {
+        "A": "Narrativa.",
+        "B": "Injuntiva.",
+        "C": "Descritiva.",
+        "D": "Dissertativa.",
+        "E": "Argumentativa."
+      },
+      "resposta_correta": "B",
+      "fundamentacao_correta": "A alternativa B está correta. O trecho dá instruções sequenciais com verbos no imperativo, típico de manual ou tutorial: tipologia injuntiva/instrucional.",
+      "fundamentacao_incorretas": {
+        "A": "Incorreta: não há narração com personagens e enredo.",
+        "C": "Incorreta: não há descrição estática.",
+        "D": "Incorreta: não há exposição de ideias.",
+        "E": "Incorreta: não há argumentação."
+      }
+    },
+    {
+      "tema": "Coesão Textual: Termo Resumitivo",
+      "enunciado": "Em 'Leitura, escrita, cálculo, convivência social, tudo isso compõe a formação básica pretendida.', o termo 'tudo isso' exerce a função de:",
+      "alternativas": {
+        "A": "Antecipar os itens que serão listados depois.",
+        "B": "Resumir os termos anteriores 'leitura, escrita, cálculo, convivência social'.",
+        "C": "Indicar posse.",
+        "D": "Ser um termo expletivo.",
+        "E": "Expressar oposição."
+      },
+      "resposta_correta": "B",
+      "fundamentacao_correta": "A alternativa B está correta. 'Tudo isso' é um termo resumitivo que sintetiza a enumeração anterior e funciona como sujeito de 'compõe'. É um recurso coesivo de retomada.",
+      "fundamentacao_incorretas": {
+        "A": "Incorreta: os itens já foram listados antes.",
+        "C": "Incorreta: não indica posse.",
+        "D": "Incorreta: não é expletivo.",
+        "E": "Incorreta: não expressa oposição."
+      }
+    },
+    {
+      "tema": "Crase: Proibida antes de Palavra Masculina",
+      "enunciado": "Assinale a alternativa em que a crase é proibida.",
+      "alternativas": {
+        "A": "Entreguei o presente à Maria.",
+        "B": "Cheguei à casa de meus pais.",
+        "C": "Paguei o carro à vista.",
+        "D": "Entreguei o presente à ele.",
+        "E": "Virei à esquerda."
+      },
+      "resposta_correta": "D",
+      "fundamentacao_correta": "A alternativa D está correta. A crase é proibida antes de pronomes pessoais retos (ele, ela, nós, tu, vós, eles, elas). Não há artigo feminino para fundir com a preposição.",
+      "fundamentacao_incorretas": {
+        "A": "Incorreta: antes de nome próprio feminino, a crase é facultativa (ou obrigatória, a depender da tradição).",
+        "B": "Incorreta: 'casa' no sentido de lar não admite artigo, mas 'à casa de meus pais' é aceito por paralelismo.",
+        "C": "Incorreta: 'à vista' é locução adverbial feminina, a crase é obrigatória.",
+        "E": "Incorreta: 'à esquerda' é locução adverbial feminina."
+      }
+    },
+    {
+      "tema": "Concordância Verbal: Expressão Partitiva",
+      "enunciado": "Em 'A maioria dos entrevistados considerou que a medida era necessária.', a concordância verbal com a expressão partitiva 'a maioria de' é:",
+      "alternativas": {
+        "A": "Obrigatoriamente no singular.",
+        "B": "Obrigatoriamente no plural.",
+        "C": "Facultativa, podendo concordar com o núcleo 'maioria' ou com o determinante 'entrevistados'.",
+        "D": "Proibida no singular.",
+        "E": "Proibida no plural."
+      },
+      "resposta_correta": "C",
+      "fundamentacao_correta": "A alternativa C está correta. Com expressões partitivas (a maioria de, parte de, a minoria de) seguidas de determinante, o verbo pode concordar com o núcleo (singular) ou com o determinante (plural), conforme a ênfase.",
+      "fundamentacao_incorretas": {
+        "A": "Incorreta: não é obrigatório o singular.",
+        "B": "Incorreta: não é obrigatório o plural.",
+        "D": "Incorreta: o singular é permitido.",
+        "E": "Incorreta: o plural é permitido."
+      }
+    },
+    {
+      "tema": "Sintaxe: Sujeito Oracional",
+      "enunciado": "Em “É necessário que os alunos compreendam a importância da leitura.”, a oração destacada exerce função de:",
+      "alternativas": {
+        "A": "Objeto direto.",
+        "B": "Complemento nominal.",
+        "C": "Aposto.",
+        "D": "Sujeito da forma verbal 'É'.",
+        "E": "Predicativo do objeto."
+      },
+      "resposta_correta": "D",
+      "fundamentacao_correta": "A alternativa D está correta. A oração pode ser substituída por 'ISTO': 'É necessário isto'. Portanto, a oração é sujeito da forma verbal 'É' (sujeito oracional).",
+      "fundamentacao_incorretas": {
+        "A": "Incorreta: não há verbo transitivo direto.",
+        "B": "Incorreta: complemento nominal completa nome.",
+        "C": "Incorreta: aposto explica termo nominal.",
+        "E": "Incorreta: não há predicativo do objeto."
+      }
+    },
+    {
+      "tema": "Pontuação: Oração Adjetiva Explicativa",
+      "enunciado": "A vírgula, na frase 'Os servidores, que aderiram à greve, terão os dias descontados.', indica que a oração é:",
+      "alternativas": {
+        "A": "Restritiva, referindo-se apenas a alguns servidores.",
+        "B": "Explicativa, referindo-se a todos os servidores.",
+        "C": "Apositiva.",
+        "D": "Coordenada aditiva.",
+        "E": "Subordinada adverbial causal."
+      },
+      "resposta_correta": "B",
+      "fundamentacao_correta": "A alternativa B está correta. A presença das vírgulas indica que a oração adjetiva é explicativa, pressupondo que todos os servidores aderiram à greve.",
+      "fundamentacao_incorretas": {
+        "A": "Incorreta: sem as vírgulas seria restritiva.",
+        "C": "Incorreta: não é aposto.",
+        "D": "Incorreta: não é coordenada.",
+        "E": "Incorreta: não é adverbial."
+      }
+    },
+    {
+      "tema": "Verbos: Futuro do Subjuntivo",
+      "enunciado": "Assinale a alternativa em que o verbo está corretamente flexionado no futuro do subjuntivo.",
+      "alternativas": {
+        "A": "Quando eu ver o resultado, ficarei feliz.",
+        "B": "Se ele propor essa ideia, todos concordarão.",
+        "C": "Quando você vir para o Brasil, avise-me.",
+        "D": "Se eu puser a mão, você vai ver.",
+        "E": "Quando ele manter a palavra, cumprirei."
+      },
+      "resposta_correta": "D",
+      "fundamentacao_correta": "A alternativa D está correta. O futuro do subjuntivo do verbo 'pôr' é 'puser' (quando eu puser).",
+      "fundamentacao_incorretas": {
+        "A": "Incorreta: futuro do subjuntivo de 'ver' é 'vir' (quando eu vir).",
+        "B": "Incorreta: futuro do subjuntivo de 'propor' é 'propuser'.",
+        "C": "Incorreta: futuro do subjuntivo de 'vir' é 'vier' (quando você vier).",
+        "E": "Incorreta: futuro do subjuntivo de 'manter' é 'mantiver'."
+      }
+    },
+    {
+      "tema": "Redação Oficial: Fecho",
+      "enunciado": "Ao enviar um ofício a uma autoridade de hierarquia superior, como o Presidente da República, o fecho a ser utilizado é:",
+      "alternativas": {
+        "A": "Atenciosamente,",
+        "B": "Respeitosamente,",
+        "C": "Cordialmente,",
+        "D": "Abraços,",
+        "E": "Saudações,"
+      },
+      "resposta_correta": "B",
+      "fundamentacao_correta": "A alternativa B está correta. Para autoridades de hierarquia superior, incluindo o Presidente da República, usa-se 'Respeitosamente'. 'Atenciosamente' é para mesma hierarquia ou inferior.",
+      "fundamentacao_incorretas": {
+        "A": "Incorreta: para autoridades superiores, não se usa 'Atenciosamente'.",
+        "C": "Incorreta: 'Cordialmente' não é fecho previsto.",
+        "D": "Incorreta: informal.",
+        "E": "Incorreta: não é fecho oficial."
+      }
+    },
+    {
+      "tema": "Sintaxe: Oração Subordinada Adjetiva Explicativa",
+      "enunciado": "Em 'O projeto, que tramita há anos no Congresso, finalmente será votado.', a oração destacada é:",
+      "alternativas": {
+        "A": "Subordinada adverbial temporal.",
+        "B": "Subordinada substantiva objetiva direta.",
+        "C": "Coordenada assindética.",
+        "D": "Subordinada adjetiva explicativa.",
+        "E": "Subordinada adjetiva restritiva."
+      },
+      "resposta_correta": "D",
+      "fundamentacao_correta": "A alternativa D está correta. A oração é introduzida pelo pronome relativo 'que', retoma 'O projeto' e vem isolada por vírgulas. Portanto, é adjetiva explicativa.",
+      "fundamentacao_incorretas": {
+        "A": "Incorreta: não expressa tempo.",
+        "B": "Incorreta: não completa verbo.",
+        "C": "Incorreta: há subordinação.",
+        "E": "Incorreta: as vírgulas indicam explicativa."
+      }
+    },
+    {
+      "tema": "Concordância Verbal: Sujeito Composto Posposto",
+      "enunciado": "Em 'Chegou os alunos e o professor para a aula.', a concordância está:",
+      "alternativas": {
+        "A": "Incorreta, pois o verbo deveria ir para o plural obrigatoriamente.",
+        "B": "Correta, pois com sujeito composto posposto, pode-se concordar com o núcleo mais próximo.",
+        "C": "Incorreta, pois o verbo deveria ficar no singular sempre.",
+        "D": "Correta, mas apenas se o sujeito fosse anteposto.",
+        "E": "Incorreta, pois o sujeito é composto e o verbo deve ir para o plural."
+      },
+      "resposta_correta": "B",
+      "fundamentacao_correta": "A alternativa B está correta. Com sujeito composto posposto ao verbo, a concordância pode ser feita com o núcleo mais próximo (concordância atrativa) ou com os dois núcleos (concordância gramatical).",
+      "fundamentacao_incorretas": {
+        "A": "Incorreta: não é obrigatoriamente plural.",
+        "C": "Incorreta: pode ir para o plural.",
+        "D": "Incorreta: a regra é para sujeito posposto.",
+        "E": "Incorreta: ambas as formas são aceitas."
+      }
+    },
+    {
+      "tema": "Ortografia: Regras de Acentuação",
+      "enunciado": "Assinale a alternativa em que a palavra NÃO deve ser acentuada.",
+      "alternativas": {
+        "A": "juiz",
+        "B": "saúde",
+        "C": "país",
+        "D": "baiúca",
+        "E": "feiúra"
+      },
+      "resposta_correta": "A",
+      "fundamentacao_correta": "A alternativa A está correta. 'Juiz' não é acentuada, pois o 'i' não está sozinho na sílaba (é seguido de 'z' na mesma sílaba? Não, a regra diz que se acentua o 'i' ou 'u' tônico sozinho na sílaba ou seguido de 's'. Em 'juiz', o 'i' está na mesma sílaba que o 'z'? Não. A separação é ju-iz. O 'i' está sozinho? Sim. Mas é seguido de 'z'? Não. A regra do hiato exige que o 'i' ou 'u' esteja sozinho na sílaba ou seguido de 's'. 'Juiz' tem o 'i' na sílaba 'iz'. Portanto, não está sozinho nem seguido de 's'. Por isso não é acentuado.)",
+      "fundamentacao_incorretas": {
+        "B": "Incorreta: 'saúde' é acentuada (hiato com 'u' tônico sozinho).",
+        "C": "Incorreta: 'país' é acentuada (hiato com 'i' tônico sozinho).",
+        "D": "Incorreta: 'baiúca' não é acentuada (não é acentuada por ser precedida de ditongo, segundo a regra).",
+        "E": "Incorreta: 'feiúra' não é acentuada pela mesma regra."
+      }
+    },
+    {
+      "tema": "Sintaxe: Oração Subordinada Adverbial Concessiva",
+      "enunciado": "Em 'Embora tivesse poucos recursos, o pesquisador concluiu o experimento.', a conjunção 'Embora' introduz uma oração:",
+      "alternativas": {
+        "A": "Causal.",
+        "B": "Concessiva.",
+        "C": "Consecutiva.",
+        "D": "Comparativa.",
+        "E": "Final."
+      },
+      "resposta_correta": "B",
+      "fundamentacao_correta": "A alternativa B está correta. 'Embora' é conjunção subordinativa concessiva: admite um fato contrário à expectativa (poucos recursos) que não impede a realização da ação principal.",
+      "fundamentacao_incorretas": {
+        "A": "Incorreta: não há relação de causa.",
+        "C": "Incorreta: não expressa consequência.",
+        "D": "Incorreta: não há comparação.",
+        "E": "Incorreta: não expressa finalidade."
+      }
+    },
+    {
+      "tema": "Coerência Textual",
+      "enunciado": "Leia: “Diante do aumento das enchentes, a prefeitura adotou medidas emergenciais, como limpeza de bueiros e reforço de equipes. Portanto, decidiu aguardar sem prazo a conclusão de novos estudos antes de qualquer providência.” Há problema de coerência porque:",
+      "alternativas": {
+        "A": "A conjunção 'portanto' introduz uma conclusão incompatível com a adoção de medidas emergenciais.",
+        "B": "A expressão 'sem prazo' é sempre incoerente.",
+        "C": "Não há problema de coerência.",
+        "D": "O problema está na falta de vírgula.",
+        "E": "A incoerência decorre do uso de 'como'."
+      },
+      "resposta_correta": "A",
+      "fundamentacao_correta": "A alternativa A está correta. O trecho afirma que a prefeitura adotou medidas emergenciais e, em seguida, conclui que decidiu aguardar sem prazo. 'Portanto' deveria ligar ideias compatíveis; a conclusão contradiz a premissa.",
+      "fundamentacao_incorretas": {
+        "B": "Incorreta: 'sem prazo' não é inerentemente incoerente.",
+        "C": "Incorreta: há incoerência.",
+        "D": "Incorreta: o problema é semântico-argumentativo.",
+        "E": "Incorreta: 'como' está adequado para exemplificar."
+      }
+    },
+    {
+      "tema": "Crase: Facultativa antes de Nomes Próprios",
+      "enunciado": "Assinale a alternativa em que a crase é facultativa.",
+      "alternativas": {
+        "A": "Entreguei o livro à Maria.",
+        "B": "Cheguei à cidade de São Paulo.",
+        "C": "Vou à Bahia.",
+        "D": "Entreguei o presente à ele.",
+        "E": "Virei à esquerda."
+      },
+      "resposta_correta": "A",
+      "fundamentacao_correta": "A alternativa A está correta. Antes de nomes próprios femininos, a crase é facultativa (ou obrigatória, dependendo da tradição e da regência).",
+      "fundamentacao_incorretas": {
+        "B": "Incorreta: a crase é obrigatória antes de localidades determinadas (à cidade de São Paulo).",
+        "C": "Incorreta: 'Bahia' admite artigo, a crase é obrigatória.",
+        "D": "Incorreta: a crase é proibida antes de pronomes retos.",
+        "E": "Incorreta: a crase é obrigatória em locuções adverbiais femininas."
+      }
+    },
+    {
+      "tema": "Sintaxe: Oração Subordinada Adverbial Causal",
+      "enunciado": "Em 'Como chovia intensamente, o desfile foi cancelado.', a oração destacada expressa:",
+      "alternativas": {
+        "A": "Causa.",
+        "B": "Conformidade.",
+        "C": "Comparação.",
+        "D": "Concessão.",
+        "E": "Finalidade."
+      },
+      "resposta_correta": "A",
+      "fundamentacao_correta": "A alternativa A está correta. 'Como', no início da frase, introduz oração subordinada adverbial causal.",
+      "fundamentacao_incorretas": {
+        "B": "Incorreta: conformidade seria 'conforme'.",
+        "C": "Incorreta: comparação seria 'tal como'.",
+        "D": "Incorreta: concessão seria 'embora'.",
+        "E": "Incorreta: finalidade seria 'para que'."
+      }
+    },
+    {
+      "tema": "Redação Oficial: Vocativo",
+      "enunciado": "De acordo com o MRPR, o vocativo adequado para uma comunicação dirigida a um Ministro de Estado é:",
+      "alternativas": {
+        "A": "Excelentíssimo Senhor Ministro,",
+        "B": "Digníssimo Senhor Ministro,",
+        "C": "Senhor Ministro,",
+        "D": "Ilustríssimo Senhor Ministro,",
+        "E": "Prezado Senhor Ministro,"
+      },
+      "resposta_correta": "C",
+      "fundamentacao_correta": "A alternativa C está correta. Apenas os Chefes dos Poderes recebem o vocativo 'Excelentíssimo Senhor'. As demais autoridades recebem o vocativo 'Senhor' ou 'Senhora' seguido do cargo.",
+      "fundamentacao_incorretas": {
+        "A": "Incorreta: reservado a Chefes de Poder.",
+        "B": "Incorreta: abolido.",
+        "D": "Incorreta: não recomendado.",
+        "E": "Incorreta: usado para particulares."
+      }
+    },
+    {
+      "tema": "Sintaxe: Oração Subordinada Adjetiva Restritiva",
+      "enunciado": "Em 'Os servidores que aderiram à greve terão os dias descontados.', a oração destacada é:",
+      "alternativas": {
+        "A": "Explicativa.",
+        "B": "Restritiva.",
+        "C": "Apositiva.",
+        "D": "Coordenada aditiva.",
+        "E": "Subordinada adverbial causal."
+      },
+      "resposta_correta": "B",
+      "fundamentacao_correta": "A alternativa B está correta. Sem as vírgulas, a oração adjetiva é restritiva e limita o grupo apenas aos servidores que aderiram à greve.",
+      "fundamentacao_incorretas": {
+        "A": "Incorreta: sem vírgulas, não é explicativa.",
+        "C": "Incorreta: não é aposto.",
+        "D": "Incorreta: não é coordenada.",
+        "E": "Incorreta: não é adverbial."
+      }
+    },
+    {
+      "tema": "Concordância Verbal: Verbo Fazer",
+      "enunciado": "Em 'Faz dois anos que ele partiu.', o verbo 'fazer' está:",
+      "alternativas": {
+        "A": "No plural, concordando com 'dois anos'.",
+        "B": "No singular, pois é impessoal e indica tempo decorrido.",
+        "C": "No singular, pois concorda com 'ele'.",
+        "D": "No plural, pois é transitivo direto.",
+        "E": "No singular, pois é verbo de ligação."
+      },
+      "resposta_correta": "B",
+      "fundamentacao_correta": "A alternativa B está correta. O verbo 'fazer' indicando tempo decorrido é impessoal, não possui sujeito e permanece no singular.",
+      "fundamentacao_incorretas": {
+        "A": "Incorreta: não vai ao plural.",
+        "C": "Incorreta: não concorda com 'ele'.",
+        "D": "Incorreta: não é transitivo direto.",
+        "E": "Incorreta: não é verbo de ligação."
+      }
+    },
+    {
+      "tema": "Semântica: Ambiguidade Estrutural",
+      "enunciado": "A frase 'O professor viu o aluno entrando no auditório.' é ambígua porque:",
+      "alternativas": {
+        "A": "A palavra 'aluno' tem duplo sentido.",
+        "B": "A estrutura permite que 'entrando' se refira ao professor ou ao aluno.",
+        "C": "A palavra 'auditório' é polissêmica.",
+        "D": "O verbo 'viu' é homônimo.",
+        "E": "Há um erro de concordância."
+      },
+      "resposta_correta": "B",
+      "fundamentacao_correta": "A alternativa B está correta. A estrutura permite duas leituras: o professor viu o aluno enquanto o aluno entrava, ou o professor viu o aluno enquanto ele próprio, professor, entrava. É uma ambiguidade estrutural.",
+      "fundamentacao_incorretas": {
+        "A": "Incorreta: 'aluno' não tem duplo sentido.",
+        "C": "Incorreta: 'auditório' não é polissêmico.",
+        "D": "Incorreta: 'viu' não é homônimo.",
+        "E": "Incorreta: não há erro de concordância."
+      }
+    },
+    {
+      "tema": "Redação Oficial: Impessoalidade",
+      "enunciado": "Em um ofício, a expressão 'Tenho a honra de informar a Vossa Excelência...' fere qual atributo da redação oficial?",
+      "alternativas": {
+        "A": "Clareza",
+        "B": "Concisão",
+        "C": "Impessoalidade",
+        "D": "Formalidade",
+        "E": "Coesão"
+      },
+      "resposta_correta": "C",
+      "fundamentacao_correta": "A alternativa C está correta. A redação oficial deve ser impessoal. Expressões como 'Tenho a honra de' revelam impressões pessoais e devem ser evitadas em favor de formas diretas como 'Informo'.",
+      "fundamentacao_incorretas": {
+        "A": "Incorreta: a clareza não é o principal atributo afetado.",
+        "B": "Incorreta: a concisão não é o foco principal.",
+        "D": "Incorreta: a formalidade não é violada.",
+        "E": "Incorreta: a coesão não é o problema."
+      }
+    },
+    {
+      "tema": "Sintaxe: Oração Subordinada Substantiva Subjetiva",
+      "enunciado": "Em 'É importante que você estude para a prova.', a oração destacada é:",
+      "alternativas": {
+        "A": "Objetiva direta.",
+        "B": "Objetiva indireta.",
+        "C": "Subjetiva.",
+        "D": "Predicativa.",
+        "E": "Completiva nominal."
+      },
+      "resposta_correta": "C",
+      "fundamentacao_correta": "A alternativa C está correta. A oração pode ser substituída por 'ISTO': 'É importante isto'. Portanto, é sujeito da forma verbal 'É' (oração subordinada substantiva subjetiva).",
+      "fundamentacao_incorretas": {
+        "A": "Incorreta: não é objeto direto.",
+        "B": "Incorreta: não é objeto indireto.",
+        "D": "Incorreta: não é predicativo.",
+        "E": "Incorreta: não completa nome."
+      }
+    },
+    {
+      "tema": "Regência Verbal: Visar",
+      "enunciado": "Em 'A medida visa à proteção dos dados.', o verbo 'visar' está no sentido de:",
+      "alternativas": {
+        "A": "Mirar, apontar.",
+        "B": "Rubricar, assinar.",
+        "C": "Ter como objetivo, almejar.",
+        "D": "Ver, presenciar.",
+        "E": "Ajudar, prestar assistência."
+      },
+      "resposta_correta": "C",
+      "fundamentacao_correta": "A alternativa C está correta. 'Visar' com sentido de 'ter como objetivo' é transitivo indireto e exige a preposição 'a'. A crase em 'à proteção' é a fusão da preposição com o artigo.",
+      "fundamentacao_incorretas": {
+        "A": "Incorreta: com sentido de mirar, é transitivo direto.",
+        "B": "Incorreta: com sentido de rubricar, é transitivo direto.",
+        "D": "Incorreta: 'ver' é 'assistir'.",
+        "E": "Incorreta: 'ajudar' é 'assistir'."
+      }
+    },
+    {
+      "tema": "Ortografia: Uso de 'Mal' e 'Mau'",
+      "enunciado": "Assinale a alternativa que completa corretamente as lacunas: 'Ele foi um ____ candidato. O jantar foi ____ preparado.'",
+      "alternativas": {
+        "A": "mal / mau",
+        "B": "mau / mal",
+        "C": "mal / mal",
+        "D": "mau / mau",
+        "E": "mau / bem"
+      },
+      "resposta_correta": "B",
+      "fundamentacao_correta": "A alternativa B está correta. 'Mau' é adjetivo (oposto de bom). 'Mal' é advérbio (oposto de bem). Portanto, 'mau candidato' e 'mal preparado'.",
+      "fundamentacao_incorretas": {
+        "A": "Incorreta: 'mal candidato' está errado.",
+        "C": "Incorreta: 'mal candidato' está errado.",
+        "D": "Incorreta: 'mau preparado' está errado.",
+        "E": "Incorreta: 'bem' não preenche a lacuna corretamente."
+      }
+    },
+    {
+      "tema": "Redação Oficial: Fecho para Autoridade Superior",
+      "enunciado": "Um órgão público envia ofício ao Presidente da República. O fecho adequado é:",
+      "alternativas": {
+        "A": "Atenciosamente,",
+        "B": "Respeitosamente,",
+        "C": "Cordialmente,",
+        "D": "Abraços,",
+        "E": "Saudações,"
+      },
+      "resposta_correta": "B",
+      "fundamentacao_correta": "A alternativa B está correta. Para autoridades de hierarquia superior, incluindo o Presidente da República, usa-se 'Respeitosamente'.",
+      "fundamentacao_incorretas": {
+        "A": "Incorreta: para mesma hierarquia ou inferior.",
+        "C": "Incorreta: não é fecho oficial.",
+        "D": "Incorreta: informal.",
+        "E": "Incorreta: não é fecho oficial."
+      }
+    },
+    {
+      "tema": "Sintaxe: Oração Subordinada Adverbial Concessiva",
+      "enunciado": "Em 'Embora tivesse pouco dinheiro, ele viajou.', a oração destacada é:",
+      "alternativas": {
+        "A": "Causal.",
+        "B": "Concessiva.",
+        "C": "Condicional.",
+        "D": "Consecutiva.",
+        "E": "Comparativa."
+      },
+      "resposta_correta": "B",
+      "fundamentacao_correta": "A alternativa B está correta. 'Embora' introduz oração subordinada adverbial concessiva.",
+      "fundamentacao_incorretas": {
+        "A": "Incorreta: não é causa.",
+        "C": "Incorreta: não é condição.",
+        "D": "Incorreta: não é consequência.",
+        "E": "Incorreta: não é comparação."
+      }
+    },
+    {
+      "tema": "Tipologia Textual: Dissertação Argumentativa",
+      "enunciado": "O trecho 'O transporte público gratuito não deve ser tratado como despesa, mas como investimento. Ao reduzir o número de carros, o município melhora a qualidade do ar.' é predominantemente:",
+      "alternativas": {
+        "A": "Narrativo.",
+        "B": "Descritivo.",
+        "C": "Injuntivo.",
+        "D": "Dissertativo-argumentativo.",
+        "E": "Expositivo puro."
+      },
+      "resposta_correta": "D",
+      "fundamentacao_correta": "A alternativa D está correta. O autor defende uma tese (gratuidade como investimento) e apresenta argumentos para convencer o leitor.",
+      "fundamentacao_incorretas": {
+        "A": "Incorreta: não há narração.",
+        "B": "Incorreta: não há descrição.",
+        "C": "Incorreta: não há instruções.",
+        "E": "Incorreta: há posicionamento explícito."
+      }
+    },
+    {
+      "tema": "Sintaxe: Oração Subordinada Substantiva Objetiva Direta",
+      "enunciado": "Em 'O coordenador informou que a reunião seria adiada.', a oração 'que a reunião seria adiada' exerce função de:",
+      "alternativas": {
+        "A": "Sujeito.",
+        "B": "Objeto direto.",
+        "C": "Objeto indireto.",
+        "D": "Complemento nominal.",
+        "E": "Predicativo."
+      },
+      "resposta_correta": "B",
+      "fundamentacao_correta": "A alternativa B está correta. A oração pode ser substituída por 'ISTO': 'O coordenador informou isto'. Portanto, é objeto direto.",
+      "fundamentacao_incorretas": {
+        "A": "Incorreta: o sujeito é 'O coordenador'.",
+        "C": "Incorreta: não é objeto indireto.",
+        "D": "Incorreta: não completa nome.",
+        "E": "Incorreta: não é predicativo."
+      }
+    },
+    {
+      "tema": "Redação Oficial: Concordância com Pronomes de Tratamento",
+      "enunciado": "Em 'Vossa Excelência está atarefado com os preparativos.', o adjetivo 'atarefado' está corretamente flexionado porque:",
+      "alternativas": {
+        "A": "Concorda com o substantivo feminino 'Excelência'.",
+        "B": "Concorda com a terceira pessoa do singular.",
+        "C": "Concorda com o sexo do interlocutor (masculino).",
+        "D": "Concorda com o verbo 'está'.",
+        "E": "Deveria ser 'atarefada', pois 'Excelência' é feminino."
+      },
+      "resposta_correta": "C",
+      "fundamentacao_correta": "A alternativa C está correta. Os pronomes de tratamento concordam com a terceira pessoa, mas os adjetivos concordam com o sexo da pessoa a que se referem. Se o interlocutor é homem, 'atarefado' está adequado.",
+      "fundamentacao_incorretas": {
+        "A": "Incorreta: não concorda com 'Excelência'.",
+        "B": "Incorreta: a concordância verbal é na 3ª pessoa, mas o adjetivo concorda com o sexo.",
+        "D": "Incorreta: não concorda com o verbo.",
+        "E": "Incorreta: 'atarefada' seria se o interlocutor fosse mulher."
+      }
+    },
+    {
+      "tema": "Sintaxe: Oração Subordinada Adverbial Final",
+      "enunciado": "Em 'Estudo para que meu filho tenha uma vida melhor.', a oração destacada é:",
+      "alternativas": {
+        "A": "Causal.",
+        "B": "Concessiva.",
+        "C": "Final.",
+        "D": "Temporal.",
+        "E": "Condicional."
+      },
+      "resposta_correta": "C",
+      "fundamentacao_correta": "A alternativa C está correta. 'Para que' introduz oração subordinada adverbial final, indicando propósito.",
+      "fundamentacao_incorretas": {
+        "A": "Incorreta: não é causa.",
+        "B": "Incorreta: não é concessão.",
+        "D": "Incorreta: não é tempo.",
+        "E": "Incorreta: não é condição."
+      }
+    },
+    {
+      "tema": "Semântica: Polissemia",
+      "enunciado": "A palavra 'manga' em 'Comi uma manga.' e 'A manga da camisa rasgou.' é exemplo de:",
+      "alternativas": {
+        "A": "Homonímia.",
+        "B": "Paronímia.",
+        "C": "Polissemia.",
+        "D": "Sinonímia.",
+        "E": "Antonímia."
+      },
+      "resposta_correta": "C",
+      "fundamentacao_correta": "A alternativa C está correta. A mesma palavra ('manga') assume sentidos diferentes conforme o contexto (fruta e parte da roupa), o que caracteriza polissemia.",
+      "fundamentacao_incorretas": {
+        "A": "Incorreta: homônimos são palavras diferentes com mesma grafia/som.",
+        "B": "Incorreta: parônimos são palavras parecidas.",
+        "D": "Incorreta: não são sinônimos.",
+        "E": "Incorreta: não são antônimos."
+      }
+    },
+    {
+      "tema": "Concordância Verbal: Verbo Ser",
+      "enunciado": "Em 'Hoje são 10 de março.', o verbo 'ser' está no plural porque:",
+      "alternativas": {
+        "A": "Concorda com 'hoje'.",
+        "B": "Concorda com '10' (número).",
+        "C": "É impessoal.",
+        "D": "Concorda com 'março'.",
+        "E": "É verbo de ligação."
+      },
+      "resposta_correta": "B",
+      "fundamentacao_correta": "A alternativa B está correta. Na indicação de datas, o verbo 'ser' concorda com o numeral (10).",
+      "fundamentacao_incorretas": {
+        "A": "Incorreta: 'hoje' é advérbio.",
+        "C": "Incorreta: não é impessoal.",
+        "D": "Incorreta: não concorda com 'março'.",
+        "E": "Incorreta: é verbo de ligação, mas a concordância é com o numeral."
+      }
+    },
+    {
+      "tema": "Sintaxe: Oração Subordinada Adverbial Temporal",
+      "enunciado": "Em 'Quando cheguei, o cão ficou feliz.', a oração destacada é:",
+      "alternativas": {
+        "A": "Causal.",
+        "B": "Temporal.",
+        "C": "Concessiva.",
+        "D": "Condicional.",
+        "E": "Final."
+      },
+      "resposta_correta": "B",
+      "fundamentacao_correta": "A alternativa B está correta. 'Quando' introduz oração subordinada adverbial temporal.",
+      "fundamentacao_incorretas": {
+        "A": "Incorreta: não é causa.",
+        "C": "Incorreta: não é concessão.",
+        "D": "Incorreta: não é condição.",
+        "E": "Incorreta: não é finalidade."
+      }
+    },
+    {
+      "tema": "Sintaxe: Oração Subordinada Adverbial Condicional",
+      "enunciado": "Em 'Se eu pudesse, viajaria mais.', a oração destacada é:",
+      "alternativas": {
+        "A": "Causal.",
+        "B": "Concessiva.",
+        "C": "Condicional.",
+        "D": "Temporal.",
+        "E": "Comparativa."
+      },
+      "resposta_correta": "C",
+      "fundamentacao_correta": "A alternativa C está correta. 'Se' introduz oração subordinada adverbial condicional.",
+      "fundamentacao_incorretas": {
+        "A": "Incorreta: não é causa.",
+        "B": "Incorreta: não é concessão.",
+        "D": "Incorreta: não é tempo.",
+        "E": "Incorreta: não é comparação."
+      }
+    }
+  ]
+}
