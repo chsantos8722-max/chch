@@ -25,6 +25,9 @@ interface QuestionDao {
     @Query("SELECT * FROM questions WHERE disciplineId = :disciplineId ORDER BY RANDOM() LIMIT :limit")
     suspend fun getRandomQuestionsByDiscipline(disciplineId: String, limit: Int): List<QuestionEntity>
 
+    @Query("SELECT * FROM questions ORDER BY RANDOM() LIMIT :limit")
+    suspend fun getRandomQuestionsAllDisciplines(limit: Int): List<QuestionEntity>
+
     @Query("SELECT * FROM questions WHERE disciplineId = :disciplineId AND isInErrorNotebook = 1")
     fun getWrongQuestionsByDiscipline(disciplineId: String): Flow<List<QuestionEntity>>
 
@@ -77,8 +80,4 @@ interface QuestionDao {
 
     @Query("DELETE FROM questions WHERE questionId = :questionId")
     suspend fun deleteQuestionById(questionId: String)
-
-    @Query("DELETE FROM questions WHERE disciplineId = :disciplineId")
-    suspend fun deleteQuestionsByDiscipline(disciplineId: String)
 }
-

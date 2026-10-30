@@ -47,4 +47,9 @@ sealed class Screen {
         val masteredCount: Int,
         val remainingErrors: Int
     ) : Screen()
+    data class TimeAttack(
+        val disciplineId: String? = null,
+        val secondsPerQuestion: Int = 45,
+        val questionCount: Int = 15
+    ) : Screen()
 }

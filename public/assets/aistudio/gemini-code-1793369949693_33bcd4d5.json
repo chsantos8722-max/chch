@@ -1,0 +1,383 @@
+[
+  {
+    "assunto": "Crimes de Trânsito (Lei 9.503/1997 - CTB)",
+    "enunciado": "Tício, conduzindo seu veículo automotor, atropela e mata um pedestre que atravessava a via na faixa a ele destinada. No momento do acidente, Tício não estava embriagado, mas dirigia de forma imprudente. Nos termos do Código de Trânsito Brasileiro, a conduta de Tício:",
+    "alternativas": {
+      "A": "Configura homicídio culposo na direção de veículo automotor, com causa de aumento de pena de 1/3 à metade por ter ocorrido na faixa de pedestres.",
+      "B": "Configura homicídio doloso (dolo eventual), pois o CTB presume o dolo para acidentes ocorridos em faixa de pedestres.",
+      "C": "Configura homicídio culposo, qualificando o crime e tornando-o inafiançável na fase policial.",
+      "D": "Será punida com detenção, sem suspensão da CNH, uma vez que ele não estava embriagado.",
+      "E": "Configura lesão corporal seguida de morte, tipificada exclusivamente no Código Penal."
+    },
+    "gabarito": "A",
+    "fundamentacao_correta": "A alternativa A está correta. O art. 302, § 1º, inciso II, do CTB prevê expressamente uma causa de aumento de pena de 1/3 à metade se o homicídio culposo for praticado em faixa de pedestres ou na calçada.",
+    "fundamentacao_incorretas": {
+      "A": "Alternativa correta.",
+      "B": "Incorreta. O CTB não presume dolo eventual; a regra no trânsito é o crime culposo, salvo se houver demonstração clara de que o agente assumiu o risco de produzir o resultado.",
+      "C": "Incorreta. O atropelamento na faixa é causa de AUMENTO de pena, e não qualificadora. Além disso, admite fiança.",
+      "D": "Incorreta. O art. 302 comina cumulativamente a pena de detenção (2 a 4 anos) E a suspensão ou proibição de se obter a permissão ou a habilitação para dirigir veículo automotor.",
+      "E": "Incorreta. O CTB possui tipo penal próprio e específico para o homicídio culposo na direção de veículo automotor (art. 302), afastando o Código Penal pelo princípio da especialidade."
+    }
+  },
+  {
+    "assunto": "Lei de Drogas (Lei 11.343/2006)",
+    "enunciado": "Caio, empresário rico, nunca encostou em um grama de entorpecente, mas repassou 500 mil reais para financiar uma organização focada na compra internacional de cocaína. Caio responderá, segundo a Lei 11.343/2006, pelo crime de:",
+    "alternativas": {
+      "A": "Tráfico de drogas (art. 33) em coautoria.",
+      "B": "Associação para o tráfico (art. 35) majorada.",
+      "C": "Crime autônomo de financiamento do tráfico (art. 36).",
+      "D": "Lavagem de dinheiro, pois o financiamento do tráfico não tem tipificação autônoma.",
+      "E": "Tráfico de drogas (art. 33) com causa de aumento de pena pelo financiamento."
+    },
+    "gabarito": "C",
+    "fundamentacao_correta": "A alternativa C está correta. A Lei de Drogas prevê, no art. 36, o crime autônomo de 'Financiar ou custear a prática de qualquer dos crimes previstos nos arts. 33 e 34'. Se o agente APENAS financia (não pratica nenhum verbo do art. 33, como vender, transportar, guardar), ele responde pelo art. 36.",
+    "fundamentacao_incorretas": {
+      "A": "Incorreta. Ele não praticou nenhum verbo núcleo do tipo do art. 33.",
+      "B": "Incorreta. A associação exige vínculo estável entre duas ou mais pessoas; a conduta de Caio foca no custeio, que tem tipo penal próprio.",
+      "D": "Incorreta. Existe tipificação expressa no art. 36 da Lei de Drogas.",
+      "E": "Incorreta. PEGADINHA clássica! A causa de aumento do art. 40, VII (financiar o crime) só se aplica se o agente praticar o tráfico (art. 33) E TAMBÉM financiar o seu próprio tráfico. Se ele SÓ financia o tráfico de terceiros, responde pelo art. 36 autônomo."
+    }
+  },
+  {
+    "assunto": "Abuso de Autoridade (Lei 13.869/2019)",
+    "enunciado": "Um magistrado, ao receber o auto de prisão em flagrante de um suspeito de furto, constata que a prisão foi manifestamente ilegal por ausência de situação de flagrância. No entanto, por discordar das leis atuais, decide deliberadamente não relaxar a prisão. O magistrado:",
+    "alternativas": {
+      "A": "Cometeu infração disciplinar perante o CNJ, mas não crime, por ter imunidade jurisdicional.",
+      "B": "Cometeu o crime de prevaricação do Código Penal.",
+      "C": "Cometeu crime de abuso de autoridade tipificado como 'deixar de relaxar a prisão manifestamente ilegal'.",
+      "D": "Agiu no exercício regular de direito, uma vez que a conversão em preventiva sana a ilegalidade do flagrante.",
+      "E": "Não cometeu crime se o suspeito tiver antecedentes criminais."
+    },
+    "gabarito": "C",
+    "fundamentacao_correta": "A alternativa C está correta. O art. 9º, parágrafo único, inciso I, da Lei 13.869/2019 criminaliza expressamente a conduta da autoridade judiciária que, dentro de prazo razoável, deixa de relaxar a prisão manifestamente ilegal. A pena é de detenção, de 1 a 4 anos, e multa.",
+    "fundamentacao_incorretas": {
+      "A": "Incorreta. A independência funcional/imunidade não blinda o magistrado contra crimes dolosos descritos na Lei de Abuso de Autoridade.",
+      "B": "Incorreta. Há previsão na lei especial (Abuso de Autoridade), que afasta o tipo genérico da prevaricação (CP).",
+      "D": "Incorreta. A jurisprudência do STJ diz que a conversão em preventiva de um flagrante nulo não sana a ilegalidade inicial da captura, devendo a prisão ser relaxada.",
+      "E": "Incorreta. Antecedentes do réu não autorizam o juiz a manter uma prisão ilegal (sem requisitos legais)."
+    }
+  },
+  {
+    "assunto": "Abuso de Autoridade (Lei 13.869/2019)",
+    "enunciado": "Um Policial Rodoviário Federal, durante seu dia de folga e em veículo particular, é parado em uma blitz do DETRAN. Ao ser solicitado a realizar o teste do bafômetro, ele exibe sua funcional, exige ser liberado imediatamente e ameaça prender os agentes de trânsito, invocando sua condição de PRF. O policial:",
+    "alternativas": {
+      "A": "Não cometeu crime, pois detém porte funcional e prerrogativas 24 horas por dia.",
+      "B": "Cometeu o crime de abuso de autoridade conhecido como 'carteirada', exigindo privilégio indevido em razão do cargo.",
+      "C": "Cometeu o crime de usurpação de função pública.",
+      "D": "Responderá apenas administrativamente, já que estava de folga.",
+      "E": "Cometeu o crime de desacato, absorvendo qualquer abuso de autoridade."
+    },
+    "gabarito": "B",
+    "fundamentacao_correta": "A alternativa B está correta. A conduta se amolda ao Art. 33 da Lei 13.869/2019: 'Exigir informação ou cumprimento de obrigação, inclusive o dever de fazer ou de não fazer, sem expresso amparo legal', que no seu parágrafo único criminaliza a famosa 'carteirada': 'Incorre na mesma pena quem se utiliza de cargo ou função pública (...) para eximir-se de estrita obrigação legal ou para obter vantagem ou privilégio indevido'.",
+    "fundamentacao_incorretas": {
+      "A": "Incorreta. O cargo policial não confere salvo-conduto para cometer infrações de trânsito ou eximir-se da fiscalização legal.",
+      "C": "Incorreta. Ele é, de fato, policial, logo não usurpa função (o crime de usurpação é praticado por quem não tem o cargo).",
+      "D": "Incorreta. Os crimes de abuso de autoridade podem ser praticados mesmo estando o agente fora do horário de expediente (de folga), desde que invoque o cargo para a conduta.",
+      "E": "Incorreta. O uso abusivo da função para obter vantagem/privilégio tipifica a lei especial de Abuso de Autoridade."
+    }
+  },
+  {
+    "assunto": "Estatuto da Criança e do Adolescente (Lei 8.069/1990)",
+    "enunciado": "Um adolescente cumpria medida socioeducativa de prestação de serviços à comunidade por ato infracional análogo ao furto. Após faltar reiteradamente sem justificativa, o juiz decidiu aplicar a internação-sanção. De acordo com o ECA, essa internação-sanção por descumprimento de medida anterior terá o prazo máximo improrrogável de:",
+    "alternativas": {
+      "A": "45 dias.",
+      "B": "3 meses.",
+      "C": "6 meses.",
+      "D": "1 ano.",
+      "E": "3 anos."
+    },
+    "gabarito": "B",
+    "fundamentacao_correta": "A alternativa B está correta. O art. 122, inciso III e § 1º, do ECA estabelece que a internação aplicada por descumprimento reiterado e injustificável da medida anteriormente imposta (internação-sanção) não poderá ser superior a 3 (três) meses.",
+    "fundamentacao_incorretas": {
+      "A": "Incorreta. 45 dias é o prazo máximo da internação PROVISÓRIA (antes da sentença).",
+      "C": "Incorreta. A cada 6 meses, no máximo, a medida de internação comum deve ser reavaliada.",
+      "D": "Incorreta. 1 ano é o tempo de reavaliação de algumas medidas e não se confunde com o limite da internação-sanção.",
+      "E": "Incorreta. 3 anos é o prazo máximo de cumprimento da medida socioeducativa de internação em caráter DEFINITIVO, e não da internação-sanção (que é breve e disciplinar)."
+    }
+  },
+  {
+    "assunto": "Estatuto do Desarmamento (Lei 10.826/2003)",
+    "enunciado": "João, motorista de caminhão que realiza fretes interestaduais, foi flagrado pela PRF dormindo na cabine de seu caminhão no pátio de um posto de gasolina. Dentro do porta-luvas, havia um revólver calibre .38, de uso permitido, não registrado. Considerando a jurisprudência do STJ, João responderá pelo crime de:",
+    "alternativas": {
+      "A": "Posse irregular de arma de fogo de uso permitido, pois a boleia do caminhão é considerada sua residência itinerante.",
+      "B": "Porte ilegal de arma de fogo de uso permitido, pois a boleia do caminhão não se equipara a residência ou local de trabalho para fins do Estatuto.",
+      "C": "Posse irregular, pois o caminhão, como instrumento de trabalho, equipara-se a 'local de trabalho'.",
+      "D": "Fato atípico, diante da necessidade de autodefesa reconhecida aos caminhoneiros pela legislação vigente.",
+      "E": "Omissão de cautela na guarda de armamento."
+    },
+    "gabarito": "B",
+    "fundamentacao_correta": "A alternativa B está correta. O STJ possui entendimento firme de que a cabine de caminhão NÃO é extensão da residência do motorista, tampouco se enquadra no conceito de 'local de trabalho' constante no Estatuto (que exige que o agente seja titular ou responsável legal pelo estabelecimento). Portanto, a conduta caracteriza PORTE ilegal de arma de fogo (art. 14).",
+    "fundamentacao_incorretas": {
+      "A": "Incorreta. Jurisprudência do STJ afasta a tese de 'residência itinerante' para fins de afastar o crime de porte de arma.",
+      "C": "Incorreta. Local de trabalho, para o Estatuto, é sede de empresa/estabelecimento físico onde o agente é dono/gerente. Veículo automotor não se enquadra.",
+      "D": "Incorreta. Não existe atipicidade. Se não tem porte expedido pela Polícia Federal, é crime.",
+      "E": "Incorreta. Omissão de cautela é quando se deixa a arma de forma negligente ao alcance de criança/deficiente."
+    }
+  },
+  {
+    "assunto": "Crimes Hediondos (Lei 8.072/1990)",
+    "enunciado": "A Lei 13.964/2019 (Pacote Anticrime) alterou o rol dos crimes hediondos, inserindo e retirando modalidades de crimes patrimoniais violentos ou de perigo. Assinale a conduta patrimonial que é, atualmente, classificada como crime hediondo:",
+    "alternativas": {
+      "A": "Roubo circunstanciado pelo emprego de explosivo.",
+      "B": "Furto qualificado pelo emprego de chave falsa e escalada.",
+      "C": "Furto qualificado pelo emprego de explosivo ou de artefato análogo que cause perigo comum.",
+      "D": "Roubo circunstanciado pelo concurso de duas ou mais pessoas.",
+      "E": "Extorsão mediante sequestro apenas se resultar lesão corporal grave ou morte."
+    },
+    "gabarito": "C",
+    "fundamentacao_correta": "A alternativa C está correta. PEGADINHA fortíssima: O Pacote Anticrime tornou hediondo o FURTO qualificado pelo emprego de explosivo (art. 1º, inciso IX). Porém, incrivelmente, o ROUBO com emprego de explosivo NÃO consta no rol dos crimes hediondos. O legislador tornou o furto com explosivo hediondo, mas esqueceu do roubo com explosivo.",
+    "fundamentacao_incorretas": {
+      "A": "Incorreta. Roubo com emprego de explosivo (art. 157, § 2º-A, II) é crime com pena altíssima, mas NÃO ESTÁ no rol de crimes hediondos da Lei 8.072/90.",
+      "B": "Incorreta. Furto com chave falsa ou escalada é apenas qualificado, sem hediondez.",
+      "D": "Incorreta. Roubo em concurso de pessoas não é hediondo. (Hediondo é roubo com privação de liberdade, arma de fogo ou resultado lesão grave/morte).",
+      "E": "Incorreta. A extorsão mediante sequestro (art. 159, caput e parágrafos) é hedionda em QUALQUER de suas formas, mesmo na modalidade simples (sem lesão/morte)."
+    }
+  },
+  {
+    "assunto": "Lei de Tortura (Lei 9.455/1997)",
+    "enunciado": "A respeito da competência para julgamento dos crimes previstos na Lei de Tortura, é correto afirmar com base na Constituição e na jurisprudência dos Tribunais Superiores:",
+    "alternativas": {
+      "A": "A competência será sempre da Justiça Federal, em razão de tratados internacionais de direitos humanos.",
+      "B": "A competência será da Justiça Federal se o crime for praticado por Policial Rodoviário Federal no exercício da função.",
+      "C": "A competência originária será do Tribunal do Júri se a tortura resultar em morte da vítima, absorvendo-se o homicídio.",
+      "D": "A competência será sempre da Justiça Estadual, não havendo exceções.",
+      "E": "A competência será da Justiça Militar se o crime for cometido por Policial Militar em serviço, processado como crime estritamente militar."
+    },
+    "gabarito": "B",
+    "fundamentacao_correta": "A alternativa B está correta. O crime de tortura NÃO possui competência originária da Justiça Federal. A regra é a Justiça Estadual. Porém, atrai-se a competência da Justiça Federal, nos termos do art. 109, IV, da CF, quando a tortura for cometida por servidor público federal (ex: Policial Federal, PRF) ou contra bem, serviço ou interesse da União.",
+    "fundamentacao_incorretas": {
+      "A": "Incorreta. A regra é a Justiça Estadual. Apenas atrai a Justiça Federal nas hipóteses do art. 109 da CF.",
+      "C": "Incorreta. A tortura qualificada pela morte (art. 1º, § 3º) é crime preterdoloso ou com duplo dolo, mas NÃO é crime doloso contra a vida. É julgado por juiz singular, e não pelo Tribunal do Júri.",
+      "D": "Incorreta. Como visto, existem exceções que atraem a Justiça Federal ou Militar.",
+      "E": "Incorreta. Após a Lei 13.491/2017, o PM que comete tortura em serviço comete crime militar (doloso, extravagante), mas a Justiça Militar só julga se a vítima for militar ou civil em contexto restrito; se for tortura COMUM, vai para a auditoria, mas não é 'estritamente militar'."
+    }
+  },
+  {
+    "assunto": "Estatuto da Criança e do Adolescente (Lei 8.069/1990)",
+    "enunciado": "O dono de um hotel hospeda em um de seus quartos um adolescente de 16 anos, desacompanhado dos pais e sem qualquer autorização expressa dos responsáveis legais ou da autoridade judiciária. Nos termos do ECA, o dono do hotel:",
+    "alternativas": {
+      "A": "Não comete ilícito algum, pois adolescentes acima de 16 anos possuem capacidade para viajar sozinhos no território nacional.",
+      "B": "Comete infração administrativa, sujeita a multa e fechamento do estabelecimento em caso de reincidência.",
+      "C": "Comete o crime tipificado no art. 250 do ECA, sujeito a pena de detenção.",
+      "D": "Comete crime de sequestro e cárcere privado do Código Penal.",
+      "E": "Comete infração administrativa, mas ficará isento de multa se comprovar que o adolescente pagou as diárias antecipadamente."
+    },
+    "gabarito": "B",
+    "fundamentacao_correta": "A alternativa B está correta. O art. 250 do ECA prevê como INFRAÇÃO ADMINISTRATIVA a conduta de 'Hospedar criança ou adolescente desacompanhado dos pais ou responsável, ou sem autorização escrita desses ou da autoridade judiciária'. A pena é de multa, e em caso de reincidência, fechamento do estabelecimento por até 15 dias.",
+    "fundamentacao_incorretas": {
+      "A": "Incorreta. Há proibição expressa de hospedagem sem autorização de criança ou adolescente (qualquer pessoa menor de 18 anos).",
+      "C": "Incorreta. O art. 250 é infração ADMINISTRATIVA, não constitui crime (não prevê detenção/reclusão).",
+      "D": "Incorreta. Sequestro e cárcere privado exige o dolo de privar a liberdade, o que não ocorre na mera hospedagem comercial irregular.",
+      "E": "Incorreta. O pagamento não elide a infração gerada pela violação do dever de cuidado e proteção."
+    }
+  },
+  {
+    "assunto": "Lei de Lavagem de Dinheiro (Lei 9.613/1998)",
+    "enunciado": "A respeito do processamento e julgamento dos crimes de lavagem de capital, a Lei 9.613/1998 consagrou o princípio da autonomia. Isso significa que a denúncia por lavagem de dinheiro:",
+    "alternativas": {
+      "A": "Exige a condenação definitiva transitada em julgado pelo crime antecedente.",
+      "B": "Pode ser oferecida apenas se o autor da lavagem for a mesma pessoa que cometeu a infração penal antecedente.",
+      "C": "Independe do processo e julgamento das infrações penais antecedentes, bastando que existam indícios suficientes de sua ocorrência.",
+      "D": "Deve tramitar obrigatoriamente apensada aos autos do processo do crime antecedente, para evitar decisões contraditórias.",
+      "E": "Será arquivada se houver a extinção da punibilidade do crime antecedente por qualquer motivo."
+    },
+    "gabarito": "C",
+    "fundamentacao_correta": "A alternativa C está correta. O art. 2º, inciso II e § 1º, da Lei de Lavagem dispõe que o processo e julgamento da lavagem independem do processo e julgamento das infrações antecedentes, exigindo-se a denúncia apenas indícios suficientes da existência da infração antecedente.",
+    "fundamentacao_incorretas": {
+      "A": "Incorreta. A autonomia dispensa a condenação prévia. Bastam indícios da infração antecedente.",
+      "B": "Incorreta. A lavagem pode ser praticada por terceiros ('laranjas' ou lavadores profissionais) que não participaram do crime antecedente.",
+      "D": "Incorreta. A lei expressamente estabelece que são independentes, podendo tramitar em autos separados, inclusive em Varas diferentes dependendo da competência.",
+      "E": "Incorreta. O § 1º do art. 2º expressamente diz que a lavagem subsiste mesmo se o autor do crime antecedente for isento de pena ou extinta sua punibilidade."
+    }
+  },
+  {
+    "assunto": "Crimes de Trânsito (Lei 9.503/1997 - CTB)",
+    "enunciado": "Mévio é parado em uma blitz com fortes sinais de embriaguez, mas recusa-se a soprar o bafômetro (etilômetro) e a fornecer sangue para exame clínico. Nos termos do CTB (após o advento da Lei 12.760/2012) e da jurisprudência do STJ:",
+    "alternativas": {
+      "A": "Mévio não poderá ser preso em flagrante por crime, sofrendo apenas a multa administrativa da recusa, pois ninguém é obrigado a produzir provas contra si mesmo.",
+      "B": "A materialidade do crime de embriaguez ao volante só pode ser comprovada por bafômetro ou exame de sangue, tornando nula a prisão sem estes.",
+      "C": "A embriaguez poderá ser comprovada por prova testemunhal, vídeos, sinais clínicos ou qualquer outro meio de prova admitido em direito.",
+      "D": "O policial deverá obrigar Mévio a soprar o bafômetro usando força moderada, caracterizando desobediência a resistência.",
+      "E": "Mévio incorre no crime de fraude processual, acumulado com a infração de trânsito."
+    },
+    "gabarito": "C",
+    "fundamentacao_correta": "A alternativa C está correta. A Lei 12.760/2012 alterou o art. 306, § 2º, do CTB, estabelecendo expressamente que a verificação da alteração da capacidade psicomotora poderá ser obtida mediante teste de alcoolemia, exame clínico, perícia, vídeo, prova testemunhal ou outros meios de prova em direito admitidos. A recusa ao bafômetro não impede o flagrante se os policiais atestarem os sinais (hálito, fala alterada, andar cambaleante).",
+    "fundamentacao_incorretas": {
+      "A": "Incorreta. O princípio de não produzir prova contra si (nemo tenetur se detegere) garante o direito à recusa do teste, mas NÃO impede a configuração do crime por outros meios probatórios.",
+      "B": "Incorreta. A dependência exclusiva do bafômetro ocorria na vigência de redação antiga da lei (antes de 2012).",
+      "D": "Incorreta. Forçar o uso do bafômetro fere direitos fundamentais constitucionais e tipifica abuso de autoridade.",
+      "E": "Incorreta. A recusa do teste é o exercício de um direito (ou tipifica infração administrativa própria no art. 165-A), mas não fraude processual."
+    }
+  },
+  {
+    "assunto": "Crimes de Preconceito (Lei 7.716/1989)",
+    "enunciado": "Segundo o entendimento sumulado e de repercussão geral do Supremo Tribunal Federal (STF), a conduta de ofender a honra subjetiva de uma pessoa utilizando elementos referentes a raça, cor, etnia ou procedência nacional (Injúria Racial):",
+    "alternativas": {
+      "A": "Classifica-se como crime contra a honra do Código Penal, sujeito à prescrição em 8 anos.",
+      "B": "Equipara-se ao crime de racismo, sendo inafiançável e imprescritível.",
+      "C": "Permanece como crime afiançável na fase policial, mas não prescreve.",
+      "D": "Exige o trânsito em julgado para que o juiz considere o crime inafiançável.",
+      "E": "Deve ser processado mediante queixa-crime, por se tratar de ação penal privada."
+    },
+    "gabarito": "B",
+    "fundamentacao_correta": "A alternativa B está correta. O STF pacificou o entendimento de que a injúria racial (ofensa individualizada) é uma ESPÉCIE do gênero RACISMO, aplicando-se a ela as mesmas garantias constitucionais do racismo: INAFIANÇABILIDADE E IMPRESCRITIBILIDADE. Inclusive, a Lei 14.532/2023 retirou a injúria racial do CP e a inseriu no art. 2º-A da própria Lei de Racismo.",
+    "fundamentacao_incorretas": {
+      "A": "Incorreta. A injúria racial foi deslocada do CP para a Lei de Racismo (art. 2-A) e é imprescritível.",
+      "C": "Incorreta. A Constituição diz que o crime de racismo é inafiançável, logo, a injúria racial também não admite fiança em delegacia.",
+      "D": "Incorreta. A inafiançabilidade é regra de tratamento aplicável desde a prisão em flagrante.",
+      "E": "Incorreta. Com as mudanças da Lei 14.532/2023 (e entendimento prévio do STF), a ação penal nesses casos tornou-se PÚBLICA INCONDICIONADA."
+    }
+  },
+  {
+    "assunto": "Organizações Criminosas (Lei 12.850/2013)",
+    "enunciado": "A respeito da validade probatória e da força da palavra do réu colaborador, a Lei 12.850/2013 e o Pacote Anticrime estabelecem expressamente que nenhuma decisão condenatória poderá ser proferida:",
+    "alternativas": {
+      "A": "Sem que o colaborador abra mão de todos os seus bens em favor da União.",
+      "B": "Com fundamento apenas nas declarações de colaborador premiado.",
+      "C": "Antes do prazo probatório de 5 anos após a homologação do acordo.",
+      "D": "Se as provas indicadas pelo colaborador derivarem de interceptações telefônicas anteriores.",
+      "E": "Contra o chefe da organização, salvo se este confessar os crimes em audiência."
+    },
+    "gabarito": "B",
+    "fundamentacao_correta": "A alternativa B está correta. O art. 4º, § 16, da Lei 12.850/13 prevê a 'regra de corroboração': Nenhuma das seguintes medidas será decretada ou proferida COM FUNDAMENTO APENAS NAS DECLARAÇÕES DE COLABORADOR: I - medidas cautelares reais ou pessoais; II - recebimento de denúncia ou queixa-crime; III - sentença condenatória. A palavra do delator não basta, precisa de provas externas que confirmem o alegado.",
+    "fundamentacao_incorretas": {
+      "A": "Incorreta. A lei não exige o perdimento de todos os bens como requisito para a validade do depoimento.",
+      "C": "Incorreta. Não existe este prazo de 5 anos na lei.",
+      "D": "Incorreta. Provas derivadas de meios lícitos (como interceptações prévias) são perfeitamente válidas.",
+      "E": "Incorreta. O chefe pode ser condenado com base na delação se houver provas materiais e testemunhais que corroborem o depoimento do delator, sem necessidade de confissão do chefe."
+    }
+  },
+  {
+    "assunto": "Estatuto do Desarmamento (Lei 10.826/2003)",
+    "enunciado": "Se um indivíduo mantém em sua residência, de forma irregular (sem registro/vencido), uma arma de fogo de uso permitido perfeitamente funcional, porém desmuniciada, e não guarda nenhuma munição compatível na casa, o STJ e o STF entendem que essa conduta:",
+    "alternativas": {
+      "A": "É atípica (não é crime), pois arma sem munição não tem potencialidade lesiva (ausência de perigo concreto).",
+      "B": "Configura o crime de posse irregular de arma de fogo de uso permitido, sendo crime de perigo abstrato.",
+      "C": "Caracteriza apenas infração administrativa ambiental.",
+      "D": "Configura tentativa de posse irregular.",
+      "E": "Configura o crime de omissão de cautela."
+    },
+    "gabarito": "B",
+    "fundamentacao_correta": "A alternativa B está correta. A jurisprudência do STJ e STF é pacífica: os crimes de posse e porte de arma de fogo são delitos de PERIGO ABSTRATO. A arma estar desmuniciada (e mesmo sem munição por perto) é IRRELEVANTE para a configuração do crime, pois a mera conduta de possuir o armamento em desacordo legal ofende a incolumidade pública.",
+    "fundamentacao_incorretas": {
+      "A": "Incorreta. Os tribunais superiores rejeitam a tese de atipicidade por arma desmuniciada no Brasil. O crime é de perigo presumido/abstrato.",
+      "C": "Incorreta. É crime previsto no art. 12 da Lei 10.826/03.",
+      "D": "Incorreta. O crime consuma-se com a posse física ou disponibilidade do objeto na residência.",
+      "E": "Incorreta. Omissão de cautela é crime culposo por deixar a arma ao alcance de menores ou incapazes."
+    }
+  },
+  {
+    "assunto": "Lei Maria da Penha (Lei 11.340/2006)",
+    "enunciado": "A respeito do campo de aplicação da Lei Maria da Penha para a proteção de mulheres transexuais (pessoas designadas com o sexo masculino ao nascer, mas que se identificam e vivem socialmente como mulheres), a Sexta Turma do STJ firmou o entendimento de que:",
+    "alternativas": {
+      "A": "A Lei Maria da Penha protege apenas mulheres cisgênero, exigindo-se o critério biológico do sexo feminino.",
+      "B": "A Lei aplica-se às mulheres trans, desde que tenham realizado cirurgia de redesignação sexual e alterado o nome no registro civil.",
+      "C": "A Lei é aplicável a mulheres transexuais, uma vez que a lei é pautada no conceito de gênero, independentemente de critério biológico ou cirurgias.",
+      "D": "A Lei só pode ser aplicada a mulheres transexuais se a violência ocorrer estritamente em relações afetivas, não abrangendo violência familiar.",
+      "E": "A competência para julgar casos de violência contra trans será sempre do Tribunal do Júri."
+    },
+    "gabarito": "C",
+    "fundamentacao_correta": "A alternativa C está correta. Decisão recente e paradigmática da Sexta Turma do STJ (e chancelada por outros tribunais): O termo 'mulher' na Lei 11.340/06 abrange as mulheres transexuais, baseando-se no conceito de GÊNERO e identidade social, dispensando cirurgias de redesignação sexual ou alterações prévias no registro civil.",
+    "fundamentacao_incorretas": {
+      "A": "Incorreta. O critério puramente biológico foi superado pela jurisprudência focada na identidade de gênero.",
+      "B": "Incorreta. O STJ e o STF (no julgamento amplo sobre direitos trans) garantem o reconhecimento da identidade de gênero independentemente de intervenções cirúrgicas ou registro documental.",
+      "D": "Incorreta. Abala tanto as relações íntimas de afeto quanto a unidade doméstica e familiar.",
+      "E": "Incorreta. O Júri só julga crimes dolosos contra a vida. Outros crimes (lesão, ameaça) vão para o Juizado de Violência Doméstica (JVD)."
+    }
+  },
+  {
+    "assunto": "Estatuto do Desarmamento (Lei 10.826/2003)",
+    "enunciado": "Tício possui o registro regular de uma pistola 9mm em seu nome. Contudo, ele esquece de renovar o Certificado de Registro de Arma de Fogo (CRAF) no prazo legal e a autorização vence. Três meses depois, a polícia cumpre um mandado de busca na casa de Tício e encontra a arma. Segundo a jurisprudência do STJ, a posse de arma com o registro vencido configura:",
+    "alternativas": {
+      "A": "Crime de posse irregular de arma de fogo de uso permitido.",
+      "B": "Mera infração administrativa, acarretando apreensão e multa, mas não o crime do art. 12.",
+      "C": "Crime de posse ilegal de arma de fogo de uso restrito, por omissão do proprietário.",
+      "D": "Crime de contrabando.",
+      "E": "Crime de falsidade ideológica, por portar documento vencido."
+    },
+    "gabarito": "B",
+    "fundamentacao_correta": "A alternativa B está correta. A Terceira Seção do STJ pacificou o entendimento de que a conduta de manter arma de fogo de uso permitido com o REGISTRO VENCIDO dentro de casa (sendo o réu o real titular da arma comprada legalmente) NÃO configura o crime do art. 12 do Estatuto do Desarmamento. Trata-se de uma irregularidade administrativa, sujeita a multas e apreensão pela Polícia Federal.",
+    "fundamentacao_incorretas": {
+      "A": "Incorreta. Se a arma tivesse registro em nome de terceiro ou numeração raspada, seria crime. Estando em nome do possuidor, porém apenas vencido o papel, é infração administrativa.",
+      "C": "Incorreta. Pistola 9mm, após o Decreto de 2019/2023, sofreu alterações de classificação, mas o ponto nodal da decisão do STJ recai sobre o ato de deixar o registro vencer, que é administrativo.",
+      "D": "Incorreta. Contrabando exige importação/exportação proibida.",
+      "E": "Incorreta. Falsidade ideológica exige dolo de inserir dado falso em documento, e não o simples lapso de renovação."
+    }
+  },
+  {
+    "assunto": "Lei de Drogas (Lei 11.343/2006)",
+    "enunciado": "Mévio, primário, é preso em flagrante com 50 kg de maconha. Na audiência de custódia, o Delegado apresenta certidões provando que Mévio responde a dois outros Inquéritos Policiais e a uma Ação Penal em curso (sem condenação) por tráfico de drogas. O juiz deve decidir se reconhece o tráfico privilegiado (art. 33, § 4º). Conforme o Tema Repetitivo 1139 do STJ, esses inquéritos e ações em curso:",
+    "alternativas": {
+      "A": "Impedem obrigatoriamente a concessão do tráfico privilegiado, pois quebram o requisito dos bons antecedentes.",
+      "B": "Provam inequivocamente a dedicação a atividades criminosas, vedando a benesse legal de forma absoluta.",
+      "C": "Não constituem fundamento idôneo, POR SI SÓS, para afastar a incidência do tráfico privilegiado, pois viola a presunção de inocência.",
+      "D": "Só podem afastar o benefício se o Ministério Público provar que Mévio pertence à facção PCC ou Comando Vermelho.",
+      "E": "Desclassificam automaticamente o crime para associação ao tráfico (art. 35)."
+    },
+    "gabarito": "C",
+    "fundamentacao_correta": "A alternativa C está correta. O STJ (Tema 1139) fixou a tese de que inquéritos policiais e ações penais EM CURSO não podem ser utilizados, isoladamente, para afastar a causa de diminuição de pena do tráfico privilegiado (art. 33, § 4º), sob pena de violar a Súmula 444 do STJ e o Princípio da Presunção de Inocência. Precisaria haver outros elementos no próprio flagrante indicando dedicação ao crime.",
+    "fundamentacao_incorretas": {
+      "A": "Incorreta. Processos sem trânsito em julgado não geram maus antecedentes (Súmula 444, STJ).",
+      "B": "Incorreta. O STJ decidiu exatamente o oposto: sozinhos, não provam a dedicação.",
+      "D": "Incorreta. Pertencer a organização criminosa é outro requisito obstativo, mas os inquéritos não se atrelam só a facções.",
+      "E": "Incorreta. Associação para o tráfico exige prova cabal de estabilidade e vínculo associativo no processo de conhecimento, e não mera existência de inquéritos antigos."
+    }
+  },
+  {
+    "assunto": "Estatuto da Criança e do Adolescente (Lei 8.069/1990)",
+    "enunciado": "Um adolescente de 17 anos comete um ato infracional análogo ao homicídio qualificado. Ele foge e só é apreendido 3 anos depois, quando já possui 20 anos de idade. À luz das disposições do ECA, qual será a medida cabível pelo juiz da Infância e Juventude?",
+    "alternativas": {
+      "A": "Nenhuma. Como atingiu a maioridade penal (18 anos), o adolescente é imputável e será julgado pelo Código Penal por homicídio comum.",
+      "B": "O juiz aplicará as medidas socioeducativas previstas no ECA, pois a responsabilidade é aferida pela idade ao tempo do fato (Teoria da Atividade), sendo possível a execução da medida até os 21 anos de idade.",
+      "C": "Haverá a extinção da punibilidade automática, pois o ECA só se aplica a quem possui menos de 18 anos durante a execução da medida.",
+      "D": "Aplica-se a medida socioeducativa, mas a internação ficará limitada ao prazo de 1 ano, devido à maioridade já atingida.",
+      "E": "O processo é remetido à Justiça Estadual Comum (Vara Criminal), onde ele responderá pela metade da pena de um homicídio normal."
+    },
+    "gabarito": "B",
+    "fundamentacao_correta": "A alternativa B está correta. Aplica-se a Teoria da Atividade (a idade relevante é a da data do FATO, não do resultado ou da prisão - Súmula 108 STJ e art. 104, parágrafo único, ECA). O ECA dispõe expressamente que a lei se aplica, excepcionalmente, às pessoas entre 18 e 21 anos (art. 2º, p. único). Ele cumprirá a internação pelo ECA (máximo de 3 anos), desde que a liberação compulsória ocorra ao atingir 21 anos (art. 121, § 5º).",
+    "fundamentacao_incorretas": {
+      "A": "Incorreta. O Código Penal exige a maioridade na data da ação ou omissão. Ele era inimputável no dia do crime.",
+      "C": "Incorreta. A liberação compulsória (fim de tudo) ocorre aos 21 anos, não aos 18.",
+      "D": "Incorreta. A internação tem prazo máximo de 3 anos, o atingimento da maioridade (18 anos) no curso não reduz o tempo de sanção, apenas o limite teto de 21 anos de idade finaliza a medida.",
+      "E": "Incorreta. A Justiça Comum não tem competência para julgar atos infracionais cometidos por menores ao tempo do fato."
+    }
+  },
+  {
+    "assunto": "Interceptação Telefônica (Lei 9.296/1996)",
+    "enunciado": "A respeito da diferença entre Interceptação Telefônica, Escuta Telefônica e Gravação Clandestina, assinale a opção que indica qual delas NÃO exige autorização judicial, sendo lícita se utilizada para defesa própria em processo criminal:",
+    "alternativas": {
+      "A": "Interceptação Telefônica, em que um terceiro capta a conversa de duas pessoas sem o conhecimento de nenhuma delas.",
+      "B": "Gravação Telefônica (ou Clandestina), em que um dos próprios interlocutores grava a sua conversa com o outro, sem o conhecimento deste.",
+      "C": "Escuta Telefônica, em que um terceiro grava a conversa com a autorização de apenas um dos interlocutores.",
+      "D": "Captação Ambiental por terceiro em ambiente privado alheio.",
+      "E": "Infiltração Policial Virtual em aplicativo de mensagens cifradas."
+    },
+    "gabarito": "B",
+    "fundamentacao_correta": "A alternativa B está correta. A 'Gravação Telefônica' (um dos interlocutores gravando a própria conversa sem avisar o outro) não está sob o rigor da Lei 9.296/96 (que regula a interceptação por terceiros). O STF já pacificou que essa gravação por um dos participantes da conversa é lícita, podendo ser usada como prova (especialmente de defesa ou denúncia de crime), NÃO exigindo autorização judicial, desde que não haja sigilo legal específico sobre o tema.",
+    "fundamentacao_incorretas": {
+      "A": "Incorreta. A interceptação por terceiro exige estrita ordem do juiz (Art. 5º, XII, CF).",
+      "C": "Incorreta. A escuta telefônica (quando a polícia põe o grampo no telefone da vítima com a permissão dela para gravar o extorsionário) também depende de autorização judicial (jurisprudência majoritária para fins penais no Brasil, equiparando-se ao rigor processual).",
+      "D": "Incorreta. Captação ambiental por terceiro exige autorização do juiz (Art. 8-A da Lei 9.296/96).",
+      "E": "Incorreta. Infiltração virtual exige autorização judicial, conforme art. 190-A do ECA e 10-A da L.O.C."
+    }
+  },
+  {
+    "assunto": "Abuso de Autoridade (Lei 13.869/2019)",
+    "enunciado": "Após a aprovação da Lei de Abuso de Autoridade, o uso de algemas em operações policiais passou a ter regramento criminal atrelado à Súmula Vinculante 11 do STF. Quando um policial utiliza algemas em um preso manifestamente passivo, que não oferece resistência, não há perigo à integridade e não apresenta risco de fuga, ele comete:",
+    "alternativas": {
+      "A": "Crime de uso indevido de algemas, expressamente tipificado no art. 1º da Lei 13.869/2019.",
+      "B": "Apenas infração administrativa, já que o STF decidiu que Súmula Vinculante não pode criar crime.",
+      "C": "Crime de constrangimento ilegal do Código Penal, pois a lei de abuso revogou todos os excessos com algemas.",
+      "D": "Crime de abuso de autoridade tipificado como o ato de manter a pessoa investigada algemada, havendo o dolo de sujeitá-la a vexame ou constrangimento.",
+      "E": "Não comete crime, pois o uso de algemas é discricionário do policial, devendo apenas justificar por escrito."
+    },
+    "gabarito": "D",
+    "fundamentacao_correta": "A alternativa D está correta. A Súmula Vinculante 11 estabeleceu as regras de resistência, fundado receio de fuga ou perigo (PRR: Perigo, Resistência, Fuga). A Lei 13.869/2019 tipificou isso penalmente no art. 13: 'Constranger o preso ou detento, mediante violência, grave ameaça ou REDUÇÃO de sua capacidade de resistência, a: III - submeter-se a situação vexatória ou a constrangimento não autorizado'. O parágrafo único diz: 'Incorre na mesma pena quem mantém o preso algemado quando manifestamente não houver resistência ou risco de fuga'.",
+    "fundamentacao_incorretas": {
+      "A": "Incorreta. Não está no art. 1º, e sim no art. 13, p. único.",
+      "B": "Incorreta. A súmula não criou o crime, quem o criou foi o Poder Legislativo ao editar a Lei 13.869/2019 e prever o ato na esfera penal.",
+      "C": "Incorreta. Não revogou, pelo contrário, o Estatuto do Abuso criminalizou especificamente o ato (tipo especial afasta CP).",
+      "E": "Incorreta. A discricionariedade foi amplamente limitada pela SV 11 e criminalizada pela Lei de Abuso de Autoridade se não houver os pressupostos (PRR)."
+    }
+  }
+]

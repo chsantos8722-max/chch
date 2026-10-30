@@ -1,0 +1,382 @@
+[
+  {
+    "assunto": "Lei de Drogas (Lei 11.343/2006)",
+    "enunciado": "A Polícia Militar recebe uma denúncia anônima de que Caio está guardando grande quantidade de cocaína no interior de sua residência. Sem realizar investigações prévias, os policiais vão ao local, forçam a entrada sem mandado judicial, encontram a droga e prendem Caio em flagrante delito pelo crime permanente de tráfico (art. 33, caput). Segundo a atual e pacífica jurisprudência do STJ e do STF, essa prisão e as provas dela decorrentes são:",
+    "alternativas": {
+      "A": "Lícitas, pois o tráfico na modalidade 'guardar' ou 'ter em depósito' é crime permanente, o que autoriza a entrada na residência a qualquer momento, independentemente de mandado ou investigação prévia.",
+      "B": "Ilícitas, pois a denúncia anônima, desacompanhada de diligências preliminares que confirmem a fundada suspeita (justa causa), não autoriza o ingresso forçado em domicílio, tornando nulas as provas obtidas.",
+      "C": "Lícitas, desde que a quantidade de drogas apreendida seja superior a 1 kg, o que demonstra a alta lesividade da conduta e justifica a urgência da ação policial.",
+      "D": "Ilícitas, pois o ingresso em domicílio sem mandado judicial só é permitido durante o dia (entre 06h e 18h), mesmo em casos de flagrante delito.",
+      "E": "Lícitas, mas o Delegado deverá instaurar inquérito paralelo para apurar eventual abuso de autoridade por violação de domicílio."
+    },
+    "gabarito": "B",
+    "fundamentacao_correta": "A alternativa B está correta. Este é um dos temas mais cobrados atualmente. O STF e o STJ firmaram a tese de que a mera denúncia anônima, intuição policial ou fuga do suspeito para dentro de casa NÃO constituem 'fundadas razões' (justa causa) para o ingresso domiciliar sem mandado. A polícia deve realizar diligências investigativas prévias (campanas, fotos, oitivas) para justificar a urgência e a entrada sem mandado, mesmo em crimes permanentes como o tráfico. Sem isso, a prova é nula (Teoria dos Frutos da Árvore Envenenada).",
+    "fundamentacao_incorretas": {
+      "A": "Incorreta. Embora o crime seja permanente, o STF entende que a permanência, por si só, não autoriza a entrada arbitrária baseada apenas em denúncia anônima ou 'faro' policial.",
+      "C": "Incorreta. O resultado da busca (encontrar muita ou pouca droga) não valida a ilegalidade da entrada. A justa causa deve ser aferida ANTES da entrada (ex ante), e não pelo que foi encontrado depois (ex post).",
+      "D": "Incorreta. Em caso de VERDADEIRO flagrante delito (com justa causa prévia), o ingresso pode ocorrer a qualquer hora do dia ou da noite.",
+      "E": "Incorreta. Se a entrada foi baseada apenas em denúncia anônima sem diligência, a prova do tráfico é declarada ilícita e o réu é absolvido."
+    }
+  },
+  {
+    "assunto": "Estatuto do Desarmamento (Lei 10.826/2003)",
+    "enunciado": "Mévio subtrai de um quartel da Polícia Militar uma granada de fragmentação (artefato explosivo) e a guarda em sua residência. Dias depois, a polícia descobre e prende Mévio. Em relação ao Estatuto do Desarmamento e às disposições do Código Penal, assinale a opção correta.",
+    "alternativas": {
+      "A": "Mévio responderá por posse ilegal de arma de fogo de uso proibido (art. 16, § 2º), crime considerado hediondo.",
+      "B": "Mévio responderá por posse ilegal de artefato explosivo, que é equiparado a arma de uso restrito (art. 16, caput), não sendo considerado crime hediondo.",
+      "C": "Mévio responderá pelo crime de terrorismo, por envolver o furto de explosivo militar.",
+      "D": "Mévio responderá apenas pelo crime de furto qualificado, pois o porte/posse de explosivo é absorvido pelo furto.",
+      "E": "Mévio responderá por posse irregular de arma de fogo de uso permitido, pois explosivos não são armas de fogo, recebendo a pena mais branda do Estatuto."
+    },
+    "gabarito": "B",
+    "fundamentacao_correta": "A alternativa B está correta. O art. 16, inciso III, do Estatuto do Desarmamento equipara às penas da posse/porte de arma de uso RESTRITO a conduta de 'possuir, detiver, fabricar ou empregar artefato explosivo ou incendiário'. Como vimos, com o Pacote Anticrime, o caput do art. 16 (uso restrito/artefatos) DEIXOU de ser hediondo. Apenas o uso proibido (§ 2º) é hediondo.",
+    "fundamentacao_incorretas": {
+      "A": "Incorreta. Artefato explosivo é equiparado ao caput do art. 16 (uso restrito) e não ao § 2º (uso proibido), não sendo, portanto, hediondo.",
+      "C": "Incorreta. O crime de terrorismo (Lei 13.260/16) exige o dolo específico de provocar terror social ou generalizado por razões de xenofobia, discriminação, etc. A mera posse não configura terrorismo.",
+      "D": "Incorreta. Haverá concurso material entre o furto (se qualificado pelo emprego de explosivo é hediondo, mas se ele furtou O explosivo, é crime comum) e a posse ilegal do artefato (Estatuto do Desarmamento), pois tutelam bens jurídicos diferentes (patrimônio e incolumidade pública).",
+      "E": "Incorreta. A lei equipara expressamente o explosivo à arma de fogo de uso restrito."
+    }
+  },
+  {
+    "assunto": "Lei de Crimes Ambientais (Lei 9.605/1998)",
+    "enunciado": "A Lei 9.605/98 (Lei de Crimes Ambientais) prevê institutos despenalizadores, como a transação penal e a suspensão condicional do processo (sursis processual), mediante a aplicação subsidiária da Lei 9.099/95. No entanto, em matéria ambiental, para que haja a concessão do sursis processual, exige-se uma condição específica não prevista na lei geral. Qual é essa condição?",
+    "alternativas": {
+      "A": "A doação compulsória de cestas básicas para ONGs de proteção ambiental.",
+      "B": "A reparação prévia do dano ambiental (laudo de constatação de reparação), salvo impossibilidade de fazê-lo.",
+      "C": "A prestação de serviços à comunidade exclusivamente em parques nacionais ou áreas de preservação.",
+      "D": "A perda antecipada de todos os bens e veículos utilizados na infração.",
+      "E": "A confissão formal e por escrito da prática do crime ambiental."
+    },
+    "gabarito": "B",
+    "fundamentacao_correta": "A alternativa B está correta. O art. 28, inciso I, da Lei 9.605/98 condiciona expressamente a suspensão condicional do processo à prévia composição do dano ambiental, ou seja, o réu deve apresentar um laudo de reparação do dano, salvo se houver comprovada impossibilidade de fazê-lo.",
+    "fundamentacao_incorretas": {
+      "A": "Incorreta. Cestas básicas são criticadas na esfera penal comum e não constituem a condição específica e obrigatória (que é a reparação do dano).",
+      "C": "Incorreta. A prestação de serviços pode ocorrer em outras áreas, mas a condição sine qua non imposta pelo art. 28 é o laudo de reparação do dano.",
+      "D": "Incorreta. A perda de bens é um efeito genérico da condenação penal (ou da infração administrativa), não um requisito para a suspensão do processo (que não é condenação).",
+      "E": "Incorreta. O sursis processual não exige confissão de culpa. O Acordo de Não Persecução Penal (ANPP), criado posteriormente pelo Pacote Anticrime, sim, exige confissão, mas são institutos diferentes."
+    }
+  },
+  {
+    "assunto": "Lei Maria da Penha (Lei 11.340/2006)",
+    "enunciado": "A Lei 13.772/2018 incluiu no Código Penal o crime de registro não autorizado da intimidade sexual (art. 216-B), além de alterar a Lei Maria da Penha para prever expressamente uma nova modalidade de violação aos direitos da mulher. Segundo a alteração, a violação da intimidade da mulher configura modalidade de violência:",
+    "alternativas": {
+      "A": "Violência patrimonial, em razão dos lucros gerados com a exposição.",
+      "B": "Violência sexual.",
+      "C": "Violência psicológica.",
+      "D": "Violência moral.",
+      "E": "Violência institucional."
+    },
+    "gabarito": "C",
+    "fundamentacao_correta": "A alternativa C está correta. A referida lei alterou o art. 7º, inciso II, da Lei Maria da Penha para incluir, expressamente, a violação da intimidade como uma das formas de VIOLÊNCIA PSICOLÓGICA (qualquer conduta que cause dano emocional e diminuição da autoestima... mediante ameaça, constrangimento, humilhação, manipulação, isolamento, vigilância constante, perseguição contumaz, insulto, chantagem, violação de sua intimidade...).",
+    "fundamentacao_incorretas": {
+      "A": "Incorreta. A violência patrimonial envolve reter, subtrair ou destruir objetos, documentos e bens.",
+      "B": "Incorreta. Embora o vazamento de imagens íntimas envolva a sexualidade, a lei incluiu a violação da intimidade especificamente no rol da violência PSICOLÓGICA (por ofender o emocional e a autoestima). A violência sexual (inciso III) requer forçar a presenciar ou participar de relação sexual não desejada.",
+      "D": "Incorreta. Violência moral é tipificada como qualquer conduta que configure calúnia, difamação ou injúria. A violação da intimidade foi alocada na violência psicológica.",
+      "E": "Incorreta. Violência institucional ocorre no atendimento em órgãos públicos (delegacias, hospitais)."
+    }
+  },
+  {
+    "assunto": "Abuso de Autoridade (Lei 13.869/2019)",
+    "enunciado": "Durante as investigações de um crime de homicídio, o Delegado de Polícia exige que o suspeito, que invocou o direito ao silêncio, forneça os padrões de sua voz para a realização de perícia fonética, ameaçando indiciá-lo por desobediência. O suspeito recusa. A conduta do Delegado:",
+    "alternativas": {
+      "A": "É legal, pois o direito ao silêncio protege apenas contra respostas a perguntas, e não contra o fornecimento de padrões físicos (nemo tenetur se detegere não se aplica a características físicas em público).",
+      "B": "Configura o crime de constrangimento ilegal do Código Penal, por não haver violência física na ameaça.",
+      "C": "Configura o crime tipificado na Lei de Abuso de Autoridade de 'constranger o preso ou investigado, mediante violência, grave ameaça ou redução de sua capacidade de resistência, a produzir prova contra si mesmo'.",
+      "D": "Configura o crime de tortura, na modalidade de tortura-prova.",
+      "E": "É infração meramente administrativa, pois o padrão vocal é prova pericial irrecusável segundo o CPP."
+    },
+    "gabarito": "C",
+    "fundamentacao_correta": "A alternativa C está correta. A conduta se amolda ao Art. 13, inciso III, da Lei de Abuso de Autoridade: 'Constranger o preso ou o detento, mediante violência, grave ameaça ou redução de sua capacidade de resistência, a: III - produzir prova contra si mesmo ou contra terceiro'. Ninguém é obrigado a fornecer padrões vocais, grafotécnicos ou corporais ativos (princípio da não autoincriminação / nemo tenetur se detegere).",
+    "fundamentacao_incorretas": {
+      "A": "Incorreta. O direito de não produzir prova contra si mesmo abrange comportamentos ativos do réu (falar, escrever, soprar bafômetro, participar de reconstituição).",
+      "B": "Incorreta. Há lei especial aplicável (Estatuto do Abuso), afastando o CP.",
+      "D": "Incorreta. A tortura exige a causação de 'intenso sofrimento físico ou mental'. A mera ameaça de indiciamento não configura o suplício exigido pela Lei 9.455/97, mas sim grave ameaça (abuso).",
+      "E": "Incorreta. Não existe prova pericial irrecusável que dependa da ação ativa do investigado no CPP brasileiro."
+    }
+  },
+  {
+    "assunto": "Estatuto do Desarmamento (Lei 10.826/2003)",
+    "enunciado": "Caio foi condenado pelo crime de porte ilegal de arma de fogo de uso permitido (art. 14). Durante a fixação da pena, o juiz aplicou uma causa de aumento de pena prevista no Estatuto, elevando a pena em METADE, justificando que Caio era reincidente específico em crimes com arma. Segundo o Estatuto do Desarmamento, a causa de aumento de pena da METADE aplica-se quando o crime for praticado:",
+    "alternativas": {
+      "A": "Por integrante dos órgãos de segurança pública ou militar, ou se o agente for reincidente em crimes do Estatuto.",
+      "B": "Por qualquer pessoa que utilize a arma para garantir a execução de outro crime, independentemente de reincidência.",
+      "C": "Nas dependências de escola, estabelecimento de ensino ou de saúde, não importando a profissão do réu.",
+      "D": "Por pessoa reincidente específica no porte ou posse de armas, e apenas se a arma estiver com numeração raspada.",
+      "E": "A reincidência, por si só, é uma agravante genérica do CP, mas o Estatuto do Desarmamento não prevê o aumento da METADE para a reincidência específica nos seus crimes, mas sim para integrantes da segurança pública."
+    },
+    "gabarito": "A",
+    "fundamentacao_correta": "A alternativa A está correta. O art. 20 do Estatuto do Desarmamento, alterado pelo Pacote Anticrime (Lei 13.964/19), estipula que a pena será AUMENTADA DA METADE se o crime for praticado por integrante dos órgãos de segurança pública (art. 144 da CF), Forças Armadas, guardas municipais, agentes penitenciários, etc., OU SE O AGENTE FOR REINCIDENTE ESPECÍFICO em crimes dessa Lei.",
+    "fundamentacao_incorretas": {
+      "B": "Incorreta. Usar a arma para garantir outro crime configura concurso de crimes (ex: porte + ameaça, ou porte absorvido pelo roubo), mas não é a hipótese de aumento do art. 20.",
+      "C": "Incorreta. Diferente da Lei de Drogas (que aumenta a pena para tráfico em escolas/hospitais), o Estatuto do Desarmamento não traz essa causa de aumento territorial em seu art. 20.",
+      "D": "Incorreta. A reincidência específica aumenta a pena independente da arma estar raspada (o fato de estar raspada qualifica o crime para o art. 16, uso restrito).",
+      "E": "Incorreta. O Pacote Anticrime EXPRESSAMENTE incluiu o reincidente específico (nos crimes da Lei 10.826) na mesma causa de aumento (metade) que se aplica aos policiais."
+    }
+  },
+  {
+    "assunto": "Estatuto do Idoso (Lei 10.741/2003)",
+    "enunciado": "No sistema de proteção penal do idoso, a conduta de abandonar idoso em hospitais, casas de saúde, entidades de longa permanência, ou não prover suas necessidades básicas, quando obrigado por lei ou mandado, constitui o crime tipificado no art. 98. Caso desse abandono resulte lesão corporal de natureza grave ou morte:",
+    "alternativas": {
+      "A": "O agente responderá por homicídio ou lesão corporal culposa, absorvendo o crime do Estatuto do Idoso.",
+      "B": "O crime passará a ser julgado pelo Tribunal do Júri se houver resultado morte, pois presume-se o dolo direto.",
+      "C": "Trata-se de crime preterdoloso, cujas penas base do abandono são acrescidas (qualificadas) pela lesão grave ou morte, permanecendo a competência do juiz singular.",
+      "D": "A pena é dobrada por se tratar de crime contra ascendente.",
+      "E": "Aplica-se apenas multa civil à instituição asilar, pois o crime do art. 98 destina-se apenas a familiares."
+    },
+    "gabarito": "C",
+    "fundamentacao_correta": "A alternativa C está correta. Trata-se de crime qualificado pelo resultado (preterdoloso, ou seja, dolo no abandono e culpa no resultado). O § 1º e o § 2º do art. 98 do Estatuto do Idoso prevêem aumento de pena: se resulta lesão grave (reclusão de 1 a 3 anos) ou morte (reclusão de 4 a 12 anos). Por não haver dolo homicida, a competência é do juiz singular da Vara Criminal comum, e não do Tribunal do Júri.",
+    "fundamentacao_incorretas": {
+      "A": "Incorreta. A lei especial (Estatuto) possui tipo qualificado próprio, não se aplicando o Código Penal para o resultado agravador.",
+      "B": "Incorreta. Crime preterdoloso (morte decorrente de culpa na condução do abandono) NÃO vai a Júri, pois falta o animus necandi (dolo de matar).",
+      "D": "Incorreta. A agravante de crime contra ascendente (art. 61, II, 'e', do CP) atua na segunda fase da dosimetria, não substituindo a qualificadora do resultado morte/lesão no tipo penal específico.",
+      "E": "Incorreta. O tipo do art. 98 diz 'abandonar... OU não prover... quando obrigado por lei ou mandado'. Alcança tanto os familiares quanto os responsáveis legais de abrigos que assumam a posição de garantidor."
+    }
+  },
+  {
+    "assunto": "Lei de Organizações Criminosas (Lei 12.850/2013)",
+    "enunciado": "A respeito dos requisitos, deveres e sanções atrelados ao acordo de colaboração premiada, o agente (colaborador) que dolosamente imputar falsamente a prática de infração penal a pessoa que sabe ser inocente, ou revelar informações sobre a estrutura de organização criminosa que sabe inverídicas, cometerá:",
+    "alternativas": {
+      "A": "O crime de calúnia, previsto no Código Penal.",
+      "B": "O crime de falso testemunho, mas terá perdão judicial automático se retratar-se a tempo.",
+      "C": "Crime autônomo previsto na Lei de Organizações Criminosas, sujeito a pena de reclusão de 1 a 4 anos e multa.",
+      "D": "Mera quebra de contrato, acarretando a rescisão do acordo, sem tipificação penal específica para o ato na Lei de Organizações.",
+      "E": "O crime de denunciação caluniosa, afastando-se as regras da Lei 12.850/13 por princípio da especialidade do CP."
+    },
+    "gabarito": "C",
+    "fundamentacao_correta": "A alternativa C está correta. A Lei 12.850/2013 (Organização Criminosa) tipificou um crime autônomo e especial em seu Art. 19: 'Imputar falsamente, sob pretexto de colaboração com a Justiça, a prática de infração penal a pessoa que sabe ser inocente, ou revelar informações sobre a estrutura de organização criminosa que sabe inverídicas: Pena - reclusão, de 1 (um) a 4 (quatro) anos, e multa'.",
+    "fundamentacao_incorretas": {
+      "A": "Incorreta. A calúnia (CP) é afastada pelo princípio da especialidade, prevalecendo o crime da Lei 12.850.",
+      "B": "Incorreta. O colaborador não presta compromisso de dizer a verdade como 'testemunha' comum, mas sim nos termos do acordo. Além disso, a lei criou o tipo penal específico do art. 19, distinto do falso testemunho.",
+      "D": "Incorreta. A conduta é, sim, criminalizada de forma independente, além de acarretar a óbvia rescisão do acordo (perda dos prêmios).",
+      "E": "Incorreta. A denunciação caluniosa do CP exige a efetiva instauração de inquérito ou processo, mas o Art. 19 da Lei de ORCRIM pune a simples imputação falsa no âmbito da delação. A especialidade atrai a lei extravagante."
+    }
+  },
+  {
+    "assunto": "Estatuto da Criança e do Adolescente (Lei 8.069/1990)",
+    "enunciado": "A respeito do instituto da remissão (perdão) no processo de apuração de ato infracional atribuído a adolescente, considere as seguintes autoridades e momentos: I) Remissão concedida pelo Promotor de Justiça (Ministério Público) antes de iniciada a ação socioeducativa; II) Remissão concedida pelo Juiz da Infância e da Juventude, após o recebimento da representação. Sobre os efeitos e a natureza jurídica da remissão, assinale a opção correta.",
+    "alternativas": {
+      "A": "A remissão concedida pelo MP implica no reconhecimento obrigatório da culpa do adolescente pelo ato infracional.",
+      "B": "A remissão, tanto ministerial quanto judicial, não implica reconhecimento de responsabilidade nem prevalece para efeito de antecedentes infracionais.",
+      "C": "A remissão judicial suspende o processo, mas a ministerial extingue o processo sem resolução de mérito.",
+      "D": "A remissão, por ser instituto de perdão absoluto, não pode incluir a aplicação de nenhuma medida socioeducativa cumulada, nem mesmo advertência.",
+      "E": "O juiz é obrigado a homologar a remissão oferecida pelo MP, não havendo hipótese de discordância ou remessa aos órgãos superiores."
+    },
+    "gabarito": "B",
+    "fundamentacao_correta": "A alternativa B está correta. A regra matriz da remissão no ECA consta no art. 127: 'A remissão não implica reconhecimento de responsabilidade, nem prevalece para efeito de antecedentes, podendo incluir eventualmente a aplicação de qualquer das medidas previstas em lei, exceto a colocação em regime de semiliberdade e a internação'.",
+    "fundamentacao_incorretas": {
+      "A": "Incorreta. O ECA deixa claro que a aceitação do perdão (remissão) NÃO constitui confissão, antecedente ou reconhecimento de culpa (é uma forma de exclusão/suspensão do processo).",
+      "C": "Incorreta. A remissão concedida pelo MP (antes do processo) como regra geral EXCLUI o processo. A concedida pelo Juiz (após a representação do MP) SUSPENDE o processo (ou o extingue, dependendo do caso).",
+      "D": "Incorreta. A remissão PODE incluir medidas socioeducativas em meio aberto (advertência, prestação de serviços, liberdade assistida). As únicas medidas proibidas de acompanhar a remissão são a semiliberdade e a internação.",
+      "E": "Incorreta. Se o juiz discordar da remissão do MP, aplica-se o art. 181, § 2º (análogo ao antigo 28 do CPP): os autos sobem ao Procurador-Geral de Justiça para manter a remissão ou designar outro promotor para processar o menor."
+    }
+  },
+  {
+    "assunto": "Lei de Lavagem de Dinheiro (Lei 9.613/1998)",
+    "enunciado": "A respeito do crime de lavagem de capitais (art. 1º) e as figuras assemelhadas (art. 1º, § 1º e § 2º), o 'doleiro' que se dedica habitualmente a utilizar a própria estrutura da sua corretora de valores mobiliários não autorizada (operação clandestina de câmbio) para converter o dinheiro do tráfico de drogas em ativos estrangeiros limpos, sabendo da origem criminosa, incide em causa de aumento de pena. Segundo a referida lei, a pena será aumentada de 1/3 a 2/3 se o crime for cometido:",
+    "alternativas": {
+      "A": "Com emprego de arma de fogo ou grave ameaça.",
+      "B": "Através da utilização de criptomoedas ou moedas digitais virtuais não rastreáveis.",
+      "C": "Por intermédio de organização criminosa ou de forma reiterada.",
+      "D": "Por doleiro clandestino, com o envio físico de dólares em malas (evasão física).",
+      "E": "Com o envolvimento de funcionário público ou ex-servidores fazendários."
+    },
+    "gabarito": "C",
+    "fundamentacao_correta": "A alternativa C está correta. A causa de aumento de pena aplicável ao crime de lavagem de dinheiro encontra-se no art. 1º, § 4º, da Lei 9.613/98. A pena será aumentada de um terço a dois terços se os crimes forem cometidos DE FORMA REITERADA ou por intermédio de ORGANIZAÇÃO CRIMINOSA.",
+    "fundamentacao_incorretas": {
+      "A": "Incorreta. Armas e violência não são características do tipo de lavagem, sendo tratadas nos crimes antecedentes (como o roubo).",
+      "B": "Incorreta. O uso de criptomoedas e exchanges é uma modalidade altamente fiscalizada atualmente, mas não há causa de aumento legal específica para o uso de Bitcoin na Lei de Lavagem (ainda). O que aumenta a pena é a reiteração ou o elo com o crime organizado.",
+      "D": "Incorreta. O meio (câmbio, dólar, contas offshore) não gera aumento de pena por si só; gera a subsunção ao crime em si ou ao crime contra o sistema financeiro (Lei 7.492/86 - evasão de divisas).",
+      "E": "Incorreta. Não existe causa de aumento específica na Lei de Lavagem para funcionários públicos (o que difere da lei de Organização Criminosa, que tem aumento se houver participação de funcionário público)."
+    }
+  },
+  {
+    "assunto": "Crimes de Trânsito (Lei 9.503/1997 - CTB)",
+    "enunciado": "Tício empresta seu veículo automotor a seu amigo Mévio, sabendo que Mévio não possui Carteira Nacional de Habilitação (CNH). Mévio, com a cautela máxima, conduz o veículo pelas ruas do bairro até a padaria, sem cometer nenhuma imprudência, sem exceder o limite de velocidade e sem causar perigo a ninguém, sendo parado em uma blitz de rotina. Conforme a jurisprudência pacífica do STJ sobre os crimes de trânsito:",
+    "alternativas": {
+      "A": "Mévio (condutor não habilitado) comete crime de perigo abstrato, enquanto Tício (proprietário) não comete crime.",
+      "B": "Mévio não comete crime (apenas infração administrativa), mas Tício comete o crime do art. 310 do CTB por entregar o veículo a pessoa não habilitada.",
+      "C": "Ambos cometem os crimes previstos no CTB de perigo abstrato, respondendo o condutor e o proprietário criminalmente.",
+      "D": "Ambos serão punidos apenas administrativamente, pois não houve perigo de dano na conduta (crime de perigo concreto).",
+      "E": "Tício será punido apenas na esfera cível em caso de danos a terceiros."
+    },
+    "gabarito": "B",
+    "fundamentacao_correta": "A alternativa B está correta. Preste MUITA atenção à Súmula 720 do STF e ao entendimento do STJ (Tema 706): O crime do CONDUTOR sem CNH (art. 309, CTB) exige PERIGO CONCRETO (gerar perigo de dano, ex: zigue-zague). Como Mévio dirigiu normalmente, é fato atípico para ele (só multa do art. 162, I). Já o crime do PROPRIETÁRIO que entrega o veículo a inabilitado (art. 310) é de PERIGO ABSTRATO (consuma-se com o simples ato de entregar a chave, independente de como o inabilitado vai dirigir).",
+    "fundamentacao_incorretas": {
+      "A": "Incorreta. Inverteu a lógica jurisprudencial. O crime do motorista (art. 309) é de perigo concreto. O de quem empresta (art. 310) é abstrato.",
+      "C": "Incorreta. Mévio (condutor) não cometeu o crime porque não gerou perigo de dano comprovado (requisito objetivo do art. 309).",
+      "D": "Incorreta. Tício (quem emprestou) cometeu o crime, pois o art. 310 é perigo abstrato, não exigindo lesão ou direção perigosa posterior.",
+      "E": "Incorreta. Tício responde criminalmente, independentemente de haver acidentes."
+    }
+  },
+  {
+    "assunto": "Estatuto do Desarmamento (Lei 10.826/2003)",
+    "enunciado": "Mévio, atirador esportivo e colecionador de armas (CAC), compra uma máquina de recarga de munição e, sem autorização do Exército, passa a fabricar munições calibre 9mm em larga escala na garagem de sua casa, vendendo as caixas a criminosos locais. A conduta de Mévio, nos moldes do Estatuto do Desarmamento com as recentes alterações (Lei 13.964/19), classifica-se como:",
+    "alternativas": {
+      "A": "Posse irregular de munição de uso permitido, sendo as munições acessório, e não crime autônomo de comércio.",
+      "B": "Comércio ilegal de arma de fogo (art. 17), crime classificado como hediondo pela Lei 8.072/1990.",
+      "C": "Comércio ilegal (art. 17), porém não será hediondo, pois a hediondez exige a venda de armamento pesado, e não de insumos ou munição 9mm.",
+      "D": "Contrabando, em concurso material com associação criminosa.",
+      "E": "Tráfico internacional de armas, devido ao alto volume produzido e à natureza bélica do material."
+    },
+    "gabarito": "B",
+    "fundamentacao_correta": "A alternativa B está correta. O art. 17 do Estatuto pune quem adquire, aluga, recebe, transporta, oculta, tem em depósito, DESMONTA, MONTA, REMONTA, ADULTERA, VENDE OU FABRICA, no exercício de atividade comercial ou industrial, arma de fogo, acessório ou MUNIÇÃO. Sendo assim, fabricar para vender é Comércio Ilegal. Com a edição do Pacote Anticrime (13.964/19), TODO COMÉRCIO ILEGAL (art. 17) de armas/munições passou a ser CRIME HEDIONDO.",
+    "fundamentacao_incorretas": {
+      "A": "Incorreta. Ele não apenas possuía; ele montava, fabricava e vendia em caráter comercial/industrial.",
+      "C": "Incorreta. Não existe restrição quanto ao tipo de arma/munição vendida para a caracterização da hediondez no Comércio Ilegal (todo o art. 17 tornou-se hediondo).",
+      "D": "Incorreta. Não há importação ou exportação ilegal para caracterizar o contrabando.",
+      "E": "Incorreta. O art. 18 (Tráfico) requer importar, exportar ou favorecer a entrada/saída no território nacional. Ele fez mercado interno (comércio, art. 17)."
+    }
+  },
+  {
+    "assunto": "Lei Maria da Penha (Lei 11.340/2006)",
+    "enunciado": "A Lei 14.550/2023 alterou a Lei Maria da Penha para reforçar a autonomia das Medidas Protetivas de Urgência (MPU). A partir dessa modificação legislativa, qual a correta disposição acerca da concessão e vigência das referidas medidas?",
+    "alternativas": {
+      "A": "A MPU só pode ser concedida se houver boletim de ocorrência e, após instaurado, ficará atrelada ao inquérito, perdendo a validade se este for arquivado.",
+      "B": "As medidas protetivas de urgência serão concedidas independentemente da tipificação penal da violência, do ajuizamento de ação penal, e perdurarão enquanto persistir o risco.",
+      "C": "As MPU possuem natureza de tutela cautelar penal estrita, não sendo cabíveis em âmbito de Juizado Civil.",
+      "D": "O juiz só pode conceder as MPU após audiência de conciliação prévia entre as partes, salvo risco de morte.",
+      "E": "Se a vítima requerer medidas protetivas perante o delegado, o juiz tem 48 horas para ouvir o Ministério Público e a Defesa antes de decidir pela concessão ou indeferimento."
+    },
+    "gabarito": "B",
+    "fundamentacao_correta": "A alternativa B está correta. A Lei 14.550/2023 inseriu o § 5º e o § 6º no art. 19 da LMP, cristalizando de vez a natureza CÍVEL E AUTÔNOMA das medidas (pacificando a divergência STJ). O juiz as concede independentemente da tipificação penal, de inquérito ou da ação penal cível ou penal. E, muito importante (§ 6º), as medidas vigorarão ENQUANTO PERSISTIR O RISCO, vedada a sua revogação apenas porque o inquérito ou a ação criminal acabou ou foi arquivada.",
+    "fundamentacao_incorretas": {
+      "A": "Incorreta. A lei expressamente determinou que a MPU NÃO é acessória ao Inquérito ou Processo Penal (não cai se o processo for arquivado).",
+      "C": "Incorreta. São de natureza híbrida, com forte carga de tutela cível inibitória, sendo totalmente autônomas.",
+      "D": "Incorreta. A Lei Maria da Penha repudia conciliação e mediação compulsória para resolver o mérito da violência ou da proteção.",
+      "E": "Incorreta. A concessão ocorre 'in audita altera pars' (sem ouvir o agressor antes), devendo o juiz decidir em 48h, sendo descabido intimar defesa antes (art. 19, § 1º)."
+    }
+  },
+  {
+    "assunto": "Lei de Organizações Criminosas (Lei 12.850/2013)",
+    "enunciado": "A respeito do crime de Organização Criminosa, o Art. 2º da Lei 12.850/2013 estipula a pena base de reclusão (3 a 8 anos) e multa para quem promover, constituir, financiar ou integrar a organização. No entanto, o § 3º prevê uma causa de aumento de pena relacionada a chefias e lideranças. Sobre quem exerce o comando da organização criminosa, é correto afirmar que:",
+    "alternativas": {
+      "A": "Aplica-se uma causa de aumento de pena de um sexto a dois terços.",
+      "B": "O líder da facção recebe um aumento da pena na metade.",
+      "C": "A pena é agravada, de forma autônoma, configurando a liderança uma agravante genérica aplicável no cálculo base (Art. 62, I, CP), sem previsão própria na Lei 12.850.",
+      "D": "A pena aplicável a quem exerce o comando, individual ou coletivo da organização criminosa, é agravada, com a imposição da perda do poder familiar, independente de aumento de pena.",
+      "E": "A pena é AGRAVADA para quem exerce o comando, individual ou coletivo da organização criminosa, ainda que não pratique pessoalmente os atos de execução."
+    },
+    "gabarito": "E",
+    "fundamentacao_correta": "A alternativa E está correta. Cuidado com a palavra 'aumento de pena' em frações! O art. 2º, § 3º, da Lei 12.850/13 diz textualmente que 'A pena é AGRAVADA para quem exerce o comando, individual ou coletivo, da organização criminosa, ainda que não pratique pessoalmente atos de execução'. Trata-se, tecnicamente, de uma circunstância AGRAVANTE específica da lei penal extravagante (aplicada na 2ª fase da dosimetria) e não de uma causa de aumento de pena (aplicada na 3ª fase em frações).",
+    "fundamentacao_incorretas": {
+      "A": "Incorreta. Isso não é causa de aumento (majorante) sujeita a frações matemáticas (1/6 a 2/3), mas uma agravante.",
+      "B": "Incorreta. O aumento de 'até a metade' (frações) é previsto no § 2º (emprego de arma de fogo) ou no § 4º (envolvimento de crianças, etc).",
+      "C": "Incorreta. Há sim previsão própria e expressa no § 3º do Art. 2º da Lei de Organizações, o que atrai a aplicação especial e afasta a regra genérica do CP para não gerar bis in idem.",
+      "D": "Incorreta. A lei não impõe pena de perda de poder familiar automaticamente no caput para o líder (embora Possa existir no CP para crimes contra o filho)."
+    }
+  },
+  {
+    "assunto": "Crimes de Preconceito (Lei 7.716/1989)",
+    "enunciado": "A respeito dos efeitos da condenação previstos na Lei de Racismo (Lei 7.716/1989), além da pena privativa de liberdade, a legislação prevê consequências rigorosas para o agente público ou funcionário privado que comete o ilícito. Sobre esses efeitos secundários, assinale a opção correta.",
+    "alternativas": {
+      "A": "A condenação gera, de forma automática e independentemente de motivação na sentença, a perda do cargo ou função pública (se servidor) e a suspensão do funcionamento do estabelecimento (se empresa privada).",
+      "B": "A condenação gera a perda do cargo ou função pública, para servidor, e a suspensão do funcionamento do estabelecimento por até 3 meses, para empresas, MAS não são automáticos e dependem de motivação na sentença.",
+      "C": "O juiz só poderá decretar a perda do cargo público se o servidor tiver utilizado de suas atribuições funcionais para praticar o crime de racismo.",
+      "D": "Os efeitos da condenação pela prática de racismo são regidos inteiramente pelas regras gerais do Código Penal (Art. 92), não existindo previsão na Lei 7.716.",
+      "E": "O único efeito automático da condenação por racismo é a inabilitação para o exercício da função pública por 5 a 10 anos, não cabendo fechamento da empresa privada."
+    },
+    "gabarito": "B",
+    "fundamentacao_correta": "A alternativa B está correta. Os artigos 16 e 18 da Lei de Racismo (7.716/89) estipulam dois efeitos: a perda do cargo (para o servidor público) e a suspensão do funcionamento por até 3 meses (para estabelecimento particular). Contudo, o texto legal (Art. 18) deixa cristalino: 'Os efeitos da condenação previstos nos arts. 16 e 18 desta Lei NÃO SÃO AUTOMÁTICOS, devendo ser motivadamente declarados na sentença'.",
+    "fundamentacao_incorretas": {
+      "A": "Incorreta. Não são automáticos (diferente da Lei de Tortura, onde a perda do cargo é automática).",
+      "C": "Incorreta. A lei não exige essa conexão ('com o uso do cargo'). O servidor perde o cargo pelo fato de a condenação macular sua idoneidade.",
+      "D": "Incorreta. Há previsão expressa na Lei Especial de Racismo (arts. 16, 17 e 18).",
+      "E": "Incorreta. Como visto, prevê o fechamento de estabelecimentos privados por até 3 meses."
+    }
+  },
+  {
+    "assunto": "Lei de Drogas (Lei 11.343/2006)",
+    "enunciado": "Mévio prescreve uma receita médica contendo drogas (remédios controlados) a seu paciente Tício. Porém, Mévio atua apenas como nutricionista e não possui registro ou habilitação médica, falsificando carimbos para realizar a prescrição. A conduta de Mévio enquadra-se, em regra, na Lei de Drogas como:",
+    "alternativas": {
+      "A": "Crime de prescrever culposamente substância entorpecente (art. 38).",
+      "B": "Crime de tráfico de drogas, na modalidade prescrever (art. 33, caput).",
+      "C": "Exercício ilegal da medicina, absorvendo o crime da Lei de Drogas.",
+      "D": "O crime do art. 38 (prescrever ou ministrar, culposamente), aplicado com a causa de aumento de pena por ser profissional da saúde sem competência.",
+      "E": "Fato atípico perante a Lei de Drogas, pois a prescrição só configura crime se feita por médico regularmente inscrito."
+    },
+    "gabarito": "B",
+    "fundamentacao_correta": "A alternativa B está correta. O art. 33, caput, da Lei 11.343 prevê o verbo 'prescrever' de forma dolosa. Como ele não é profissional habilitado, a prescrição é feita sem autorização legal/regulamentar. É tráfico (dolo). O art. 38 (prescrever culposamente) pressupõe que o sujeito SEJA profissional habilitado (médico, dentista) e que, por negligência/imperícia (culpa), erre a dose ou a medicação.",
+    "fundamentacao_incorretas": {
+      "A": "Incorreta. O art. 38 exige conduta CULPOSA e agente com capacidade profissional legal para prescrever (crime próprio da área da saúde). O nutricionista falsificador atua com dolo.",
+      "C": "Incorreta. O art. 33 é muito mais grave (hediondo) e especial que o art. 282 do CP (exercício ilegal). Consunção atrai o delito mais amplo e danoso.",
+      "D": "Incorreta. Novamente, o art. 38 é crime culposo, ele agiu com dolo (tráfico no art. 33).",
+      "E": "Incorreta. Prescrever (receitar) indevidamente, com dolo, qualquer pessoa responde por tráfico (art. 33)."
+    }
+  },
+  {
+    "assunto": "Crimes Ambientais (Lei 9.605/1998)",
+    "enunciado": "O artigo 40 da Lei de Crimes Ambientais (Lei 9.605/98) tipifica o crime de 'Causar dano direto ou indireto às Unidades de Conservação e às áreas de que trata o art. 27 do Código Florestal'. De acordo com a jurisprudência dominante:",
+    "alternativas": {
+      "A": "É crime material que depende exclusivamente da comprovação de laudo pericial atestando o dano ambiental efetivo, não se admitindo prova testemunhal.",
+      "B": "Apenas as Unidades de Conservação de Proteção Integral (ex: Parques Nacionais) estão protegidas por este tipo penal, excluindo-se as Áreas de Proteção Ambiental (APAs).",
+      "C": "O crime de construir em área de proteção ambiental ou Unidade de Conservação é de natureza permanente, de modo que o flagrante perdura enquanto a obra não for desfeita.",
+      "D": "Se a área não estiver formalmente demarcada por decreto e placas indicativas do IBAMA, a conduta é atípica por erro sobre elemento normativo do tipo.",
+      "E": "A pena desse crime é agravada, de forma obrigatória, se a área afetada pertencer exclusivamente à zona rural de municípios nordestinos."
+    },
+    "gabarito": "C",
+    "fundamentacao_correta": "A alternativa C está correta. A jurisprudência do STJ é consolidada no sentido de que a conduta de construir/edificar de forma irregular em Unidades de Conservação ou Áreas de Preservação Permanente (APP) constitui CRIME PERMANENTE. Enquanto a obra lá estiver ou não for demolida (permanecendo a lesão e a obstrução do ecossistema), a consumação se protrai no tempo, permitindo, em tese, a prisão em flagrante a qualquer momento e impedindo o início do cômputo da prescrição.",
+    "fundamentacao_incorretas": {
+      "A": "Incorreta. Excepcionalmente, quando o laudo não puder ser realizado (vestígios desaparecerem), a prova do dano pode ser suprida por prova testemunhal ou fotos/vídeos (art. 167 do CPP).",
+      "B": "Incorreta. O art. 40 protege todas as UCs referenciadas na lei do SNUC (Lei 9.985/2000), o que engloba também as de Uso Sustentável, como as APAs (Áreas de Proteção Ambiental).",
+      "D": "Incorreta. A falta de placa não descriminaliza o dano. Áreas de Preservação Permanente (como margens de rios), por exemplo, são definidas por lei independentemente de decreto local.",
+      "E": "Incorreta. Não existe agravante baseada na região Nordeste."
+    }
+  },
+  {
+    "assunto": "Estatuto do Desarmamento (Lei 10.826/2003)",
+    "enunciado": "A Lei 13.964/2019 (Pacote Anticrime) modificou substancialmente as regras processuais e de execução penal. Em relação ao Estatuto do Desarmamento, especificamente sobre o instituto da prisão temporária (Lei 7.960/1989), assinale a afirmativa correta:",
+    "alternativas": {
+      "A": "O crime de disparo de arma de fogo (art. 15) passou a constar no rol dos crimes que admitem a prisão temporária.",
+      "B": "Apenas o crime de porte de arma de fogo de uso proibido (art. 16, § 2º) admite prisão temporária, pelo prazo de 30 dias (prorrogável), em razão de sua natureza hedionda.",
+      "C": "O crime de posse ou porte ilegal de arma de fogo de uso restrito, comércio ilegal e o tráfico de armas foram expressamente incluídos no rol da Lei de Prisão Temporária pelo Pacote Anticrime.",
+      "D": "Nenhum crime da Lei 10.826/2003 admite prisão temporária, visto que as armas em si são apreendidas no inquérito, bastando a prisão preventiva.",
+      "E": "O comércio ilegal de armas admite prisão temporária pelo prazo curto de 5 dias, prorrogável por mais 5, por não integrar o rol de crimes hediondos."
+    },
+    "gabarito": "C",
+    "fundamentacao_correta": "A alternativa C está correta. O Pacote Anticrime ampliou as hipóteses de Prisão Temporária na Lei 7.960/89. Inseriu expressamente em seu art. 1º, inciso III, as alíneas 'o' e 'p', passando a ADMITIR a decretação de prisão temporária (durante o inquérito) para os crimes previstos no Estatuto do Desarmamento: Posse ou porte ilegal de arma de fogo de uso RESTRITO (art. 16), comércio ilegal de armas (art. 17), tráfico internacional de arma de fogo (art. 18).",
+    "fundamentacao_incorretas": {
+      "A": "Incorreta. O crime de disparo de arma de fogo (art. 15) NÃO consta no rol permissivo da Lei de Prisão Temporária.",
+      "B": "Incorreta. A prisão temporária passou a caber também para o uso restrito (art. 16 caput), que não é mais hediondo, mas foi mantido no rol da temporária com prazo de 5 + 5 dias.",
+      "D": "Incorreta. O inciso III, alíneas 'o' e 'p' desmentem a alternativa.",
+      "E": "Incorreta. Comércio ilegal de armas e tráfico (arts. 17 e 18) SÃO crimes hediondos, portanto, o prazo da Prisão Temporária para eles não é de 5 dias, mas sim de 30 DIAS prorrogável por mais 30 (art. 2º, § 4º da Lei de Crimes Hediondos)."
+    }
+  },
+  {
+    "assunto": "Estatuto do Idoso (Lei 10.741/2003)",
+    "enunciado": "Mévio, advogado aproveitador, utilizando de ardil, convence o senhor José, idoso de 70 anos em pleno gozo de suas faculdades mentais, a lhe outorgar uma procuração com amplos poderes para gerir sua conta bancária. De posse da procuração, Mévio saca e desvia R$ 20.000,00 da aposentadoria do idoso. Mévio foi denunciado pelo crime previsto no Art. 102 do Estatuto ('Apropriar-se de ou desviar bens, proventos, pensão ou qualquer outro rendimento do idoso'). A defesa alega atipicidade, pois houve mandato legal consentido (procuração). O juiz deve:",
+    "alternativas": {
+      "A": "Absolver o réu, pois a procuração em cartório torna a conduta do desvio fato atípico no âmbito penal, cabendo apenas ação cível para perdas e danos.",
+      "B": "Condenar o réu, pois o fato de possuir procuração assinada pelo idoso NÃO afasta a tipicidade penal; a apropriação/desvio dos rendimentos consuma o crime.",
+      "C": "Desclassificar a conduta para estelionato (art. 171, CP), pois o crime do art. 102 do Estatuto não admite o uso de fraude.",
+      "D": "Absolver o réu, aplicando o princípio da intervenção mínima do Direito Penal em relações de Direito Privado.",
+      "E": "Condenar o réu, mas reduzir a pena pela metade, visto que o idoso contribuiu de forma culposa para o resultado ao assinar o documento."
+    },
+    "gabarito": "B",
+    "fundamentacao_correta": "A alternativa B está correta. A jurisprudência consolidada do STJ firma entendimento de que a existência de procuração, curatela ou qualquer outro mandato legal outorgado pelo idoso não serve de salvo-conduto e NÃO afasta o crime do art. 102 da Lei 10.741/03. A procuração dá o poder de REPRESENTAR e GERIR no interesse do idoso. O desvio ou apropriação em proveito próprio consuma perfeitamente a conduta tipificada no Estatuto.",
+    "fundamentacao_incorretas": {
+      "A": "Incorreta. A procuração não exime de responsabilidade penal por desvio (crime comum envolvendo idosos).",
+      "C": "Incorreta. O art. 102 do Estatuto do Idoso atua por força do princípio da especialidade. O dolo de se apropriar/desviar dos rendimentos de um idoso (reclusão de 1 a 4 anos) atrai o Estatuto e afasta o CP (seja apropriação indébita comum ou estelionato).",
+      "D": "Incorreta. A tutela do patrimônio dos hipervulneráveis (idosos) atrai obrigatoriamente o direito penal.",
+      "E": "Incorreta. O comportamento do idoso (confiança) é da natureza do próprio crime, não servindo como atenuante de culpa."
+    }
+  },
+  {
+    "assunto": "Lei de Tortura (Lei 9.455/1997)",
+    "enunciado": "A Lei de Tortura, por ser equiparada a crime hediondo, prevê que a pena para este crime deve ser cumprida em um regime específico no início da execução. A Lei 9.455/97 estabelece no seu texto (art. 1º, § 7º) que o condenado iniciará o cumprimento da pena em regime: ",
+    "alternativas": {
+      "A": "Inicialmente aberto, cabendo ao juiz estipular a necessidade do fechado na sentença.",
+      "B": "Inicialmente fechado, regra que o STF decidiu ser plenamente constitucional e aplicável de forma compulsória (obrigatória) aos réus de tortura.",
+      "C": "Obrigatoriamente fechado, MAS o STF declarou inconstitucional a obrigatoriedade absoluta do regime inicial fechado, devendo o juiz analisar as regras do art. 33 do CP caso a caso.",
+      "D": "Inicialmente semiaberto, considerando que a lei nunca impôs o regime fechado.",
+      "E": "Integralmente fechado, vedada qualquer progressão de regime prisional até o final da pena."
+    },
+    "gabarito": "C",
+    "fundamentacao_correta": "A alternativa C está correta. CUIDADO com esse ponto! A Lei de Tortura DIZ no texto frio (art. 1º, § 7º) que 'O condenado por crime previsto nesta Lei, salvo a hipótese do § 2º (omissão), iniciará o cumprimento da pena em REGIME FECHADO'. NO ENTANTO, o Plenário do STF (no HC 111.840 e julgamentos recentes em controle de constitucionalidade, RE 1.038.925) declarou a INCONSTITUCIONALIDADE dessa exigência apriorística. O juiz deve verificar, de forma fundamentada e individualizada, o regime cabível (art. 33, CP), não podendo colocar o preso no fechado apenas pela gravidade abstrata do crime.",
+    "fundamentacao_incorretas": {
+      "A": "Incorreta. O texto da lei não diz aberto, e o juiz deve sim fundamentar caso precise do fechado, mas a regra do texto é (inconstitucionalmente) o fechado.",
+      "B": "Incorreta. O STF declarou que fixar compulsoriamente o regime inicial fechado (para tortura ou tráfico ou hediondos) sem analisar as circunstâncias (Súmula 718/719 STF) fere o princípio da individualização da pena.",
+      "D": "Incorreta. A lei fala no fechado (embora mitigada pelo STF).",
+      "E": "Incorreta. O regime 'integralmente' fechado foi declarado inconstitucional em 2006 (Lei dos crimes hediondos), garantindo-se sempre a progressão."
+    }
+  }
+]

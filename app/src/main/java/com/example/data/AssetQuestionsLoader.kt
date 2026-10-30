@@ -11,13 +11,55 @@ import java.io.BufferedReader
 import java.io.InputStreamReader
 
 /**
- * Carregador modular de questões a partir das pastas de cada disciplina em assets.
- * Permite que novos arquivos JSON adicionados nas pastas das disciplinas sejam
- * automaticamente reconhecidos e incorporados às fases do aplicativo.
+ * Carregador modular e de alta performance de questões a partir das pastas de cada disciplina em assets.
+ * Utiliza regex pré-compiladas, assinaturas de cache de arquivos e leitura otimizada de streams.
  */
 object AssetQuestionsLoader {
 
     private const val TAG = "AssetQuestionsLoader"
+    private val DEFAULT_LETTERS = listOf("A", "B", "C", "D", "E")
+    private val ALTERNATIVE_PREFIX_REGEX = Regex("""^([A-Ea-e])[\)\.\-:\s]+(.*)$""")
+
+    /**
+     * Resolve a pasta física em assets para uma disciplina.
+     */
+    fun getTargetFolder(context: Context, disciplineId: String): String? {
+        val assetManager = context.assets
+        val folderCandidates = listOf(
+            disciplineId,
+            disciplineId.replace("lingua_", ""),
+            disciplineId.replace("direito_", "")
+        )
+
+        for (folder in folderCandidates) {
+            try {
+                val files = assetManager.list(folder)
+                if (!files.isNullOrEmpty()) {
+                    return folder
+                }
+            } catch (_: Exception) {}
+        }
+        return null
+    }
+
+    /**
+     * Gera uma assinatura leve baseada nos nomes dos arquivos de questões da pasta da disciplina.
+     * Usada para verificar instantaneamente se algum novo arquivo JSON foi adicionado sem precisar lê-los.
+     */
+    fun getFolderSignature(context: Context, disciplineId: String): String {
+        val targetFolder = getTargetFolder(context, disciplineId) ?: return ""
+        return try {
+            val fileList = context.assets.list(targetFolder) ?: return ""
+            fileList.filter { it.endsWith(".json", ignoreCase = true) && !it.startsWith("modelo_", ignoreCase = true) }
+                .sorted()
+                .joinToString(";") { fileName ->
+                    val len = try { context.assets.open("$targetFolder/$fileName").use { it.available() } } catch (_: Exception) { 0 }
+                    "$fileName:$len"
+                }
+        } catch (_: Exception) {
+            ""
+        }
+    }
 
     /**
      * Carrega todas as questões presentes em qualquer arquivo .json da pasta da disciplina.
@@ -28,26 +70,7 @@ object AssetQuestionsLoader {
     ): List<QuestionEntity> {
         val result = mutableListOf<QuestionEntity>()
         val assetManager = context.assets
-
-        // Mapeamento e aliases de pastas
-        val folderCandidates = listOf(
-            disciplineId,
-            if (disciplineId == "lingua_portuguesa") "portugues" else disciplineId.replace("lingua_", ""),
-            disciplineId.replace("direito_", "")
-        )
-
-        var targetFolder: String? = null
-        for (folder in folderCandidates) {
-            try {
-                val files = assetManager.list(folder)
-                if (!files.isNullOrEmpty()) {
-                    targetFolder = folder
-                    break
-                }
-            } catch (_: Exception) {}
-        }
-
-        if (targetFolder == null) return emptyList()
+        val targetFolder = getTargetFolder(context, disciplineId) ?: return emptyList()
 
         try {
             val fileList = assetManager.list(targetFolder) ?: return emptyList()
@@ -58,7 +81,7 @@ object AssetQuestionsLoader {
                     val filePath = "$targetFolder/$fileName"
                     try {
                         val jsonString = assetManager.open(filePath).use { stream ->
-                            BufferedReader(InputStreamReader(stream)).readText()
+                            BufferedReader(InputStreamReader(stream, Charsets.UTF_8), 8192).readText()
                         }
                         val questions = parseQuestionsJson(jsonString, disciplineId, targetFolder, questionCounter)
                         result.addAll(questions)
@@ -147,8 +170,6 @@ object AssetQuestionsLoader {
             return emptyList()
         }
 
-        val defaultLetters = listOf("A", "B", "C", "D", "E")
-
         for (obj in allObjects) {
             val statement = obj.optString("enunciado")
                 .ifBlank { obj.optString("pergunta") }
@@ -160,14 +181,13 @@ object AssetQuestionsLoader {
             val rawId = obj.opt("id")?.toString() ?: "$counter"
             val qId = "${disciplineId}_asset_${rawId}_$counter"
 
-            // Alternativas: suporta tanto JSONObject {"A": "...", "B": "..."} quanto JSONArray ["A) ...", "B) ..."]
             val alternativesList = mutableListOf<Alternative>()
 
             if (obj.has("alternativas")) {
                 val altRaw = obj.get("alternativas")
                 when (altRaw) {
                     is JSONObject -> {
-                        for (l in defaultLetters) {
+                        for (l in DEFAULT_LETTERS) {
                             val altText = altRaw.optString(l).ifBlank { altRaw.optString(l.lowercase(), "") }.trim()
                             if (altText.isNotBlank()) {
                                 alternativesList.add(Alternative(l, altText))
@@ -176,31 +196,16 @@ object AssetQuestionsLoader {
                     }
                     is JSONArray -> {
                         for (idx in 0 until altRaw.length()) {
-                            val item = altRaw.opt(idx)
-                            if (item is JSONObject) {
-                                val letter = item.optString("letra")
-                                    .ifBlank { item.optString("letter") }
-                                    .ifBlank { defaultLetters.getOrElse(idx) { ('A' + idx).toString() } }
-                                    .uppercase()
-                                val altText = item.optString("texto")
-                                    .ifBlank { item.optString("text") }
-                                    .ifBlank { item.optString("descricao") }
-                                    .trim()
-                                if (altText.isNotBlank()) {
-                                    alternativesList.add(Alternative(letter, altText))
-                                }
-                            } else {
-                                val rawText = altRaw.optString(idx, "").trim()
-                                if (rawText.isNotBlank()) {
-                                    val match = Regex("""^([A-Ea-e])[\)\.\-:\s]+(.*)$""").find(rawText)
-                                    if (match != null) {
-                                        val letter = match.groupValues[1].uppercase()
-                                        val textOnly = match.groupValues[2].trim()
-                                        alternativesList.add(Alternative(letter, textOnly.ifBlank { rawText }))
-                                    } else {
-                                        val assignedLetter = defaultLetters.getOrElse(idx) { ('A' + idx).toString() }
-                                        alternativesList.add(Alternative(assignedLetter, rawText))
-                                    }
+                            val rawText = altRaw.optString(idx, "").trim()
+                            if (rawText.isNotBlank()) {
+                                val match = ALTERNATIVE_PREFIX_REGEX.find(rawText)
+                                if (match != null) {
+                                    val letter = match.groupValues[1].uppercase()
+                                    val textOnly = match.groupValues[2].trim()
+                                    alternativesList.add(Alternative(letter, textOnly.ifBlank { rawText }))
+                                } else {
+                                    val assignedLetter = DEFAULT_LETTERS.getOrElse(idx) { ('A' + idx).toString() }
+                                    alternativesList.add(Alternative(assignedLetter, rawText))
                                 }
                             }
                         }
@@ -215,15 +220,15 @@ object AssetQuestionsLoader {
                 alternativesList.add(Alternative("D", "Opção D"))
             }
 
-            // Gabarito correto: suporta inteiro 0..4 (índice 0 = A) ou letra "A", "B", "C"...
+            // Gabarito correto
             val correct = when {
                 obj.has("respostaCorreta") && obj.optInt("respostaCorreta", -1) in 0..4 -> {
                     val idx = obj.optInt("respostaCorreta")
-                    defaultLetters.getOrElse(idx) { "A" }
+                    DEFAULT_LETTERS.getOrElse(idx) { "A" }
                 }
                 obj.has("resposta_correta") && obj.optInt("resposta_correta", -1) in 0..4 && obj.optString("resposta_correta").all { it.isDigit() } -> {
                     val idx = obj.optInt("resposta_correta")
-                    defaultLetters.getOrElse(idx) { "A" }
+                    DEFAULT_LETTERS.getOrElse(idx) { "A" }
                 }
                 else -> {
                     val rawStr = obj.optString("resposta")
@@ -235,14 +240,14 @@ object AssetQuestionsLoader {
             }
 
             val legalBasis = obj.optString("fundamentacao_correta")
-                .ifBlank { obj.optString("explicacao_correta") }
                 .ifBlank { obj.optString("fundamentacaoCerta") }
                 .ifBlank { obj.optString("explicacao") }
                 .ifBlank { obj.optString("comentario") }
                 .ifBlank { "Fundamentação técnica e jurídica oficial da banca examinadora." }
 
-            val tema = obj.optString("tema")
-                .ifBlank { obj.optString("topico") }
+            val tema = obj.optString("topico")
+                .ifBlank { obj.optString("assunto") }
+                .ifBlank { obj.optString("tema") }
                 .ifBlank { "Conhecimentos Específicos" }
             val legalArticle = if (tema.isNotBlank()) "Tópico: $tema" else "Carreiras Policiais"
 
@@ -251,7 +256,6 @@ object AssetQuestionsLoader {
             val wrongRaw = when {
                 obj.has("fundamentacao_erradas") -> obj.get("fundamentacao_erradas")
                 obj.has("fundamentacao_incorretas") -> obj.get("fundamentacao_incorretas")
-                obj.has("explicacoes_incorretas") -> obj.get("explicacoes_incorretas")
                 obj.has("fundamentacaoIncorretas") -> obj.get("fundamentacaoIncorretas")
                 else -> null
             }
@@ -264,7 +268,7 @@ object AssetQuestionsLoader {
             } else if (obj.has("fundamentacaoErrada")) {
                 val erradaText = obj.optString("fundamentacaoErrada", "").trim()
                 if (erradaText.isNotBlank()) {
-                    defaultLetters.filter { it != correct }.forEach { l ->
+                    DEFAULT_LETTERS.filter { it != correct }.forEach { l ->
                         wrongReasons[l] = erradaText
                     }
                 }

@@ -34,6 +34,7 @@ import androidx.compose.material.icons.automirrored.filled.MenuBook
 import androidx.compose.material.icons.filled.AutoAwesome
 import androidx.compose.material.icons.filled.Bookmark
 import androidx.compose.material.icons.filled.Cancel
+import androidx.compose.material.icons.filled.Check
 import androidx.compose.material.icons.filled.CheckCircle
 import androidx.compose.material.icons.filled.Clear
 import androidx.compose.material.icons.filled.Close
@@ -115,6 +116,7 @@ fun CadernoDeErrosScreen(
     onClearAll: () -> Unit,
     onStartFlashcards: () -> Unit,
     onBackToHome: () -> Unit,
+    onToggleResolveMistake: (CadernoDeErros) -> Unit = {},
     modifier: Modifier = Modifier
 ) {
     BackHandler {
@@ -354,6 +356,9 @@ fun CadernoDeErrosScreen(
                         isDarkMode = isDarkMode,
                         onDeleteClick = {
                             itemToDelete = mistakeItem
+                        },
+                        onToggleResolveClick = {
+                            onToggleResolveMistake(mistakeItem)
                         },
                         onOpenDetailModal = {
                             selectedItemForDetailModal = mistakeItem
@@ -797,6 +802,7 @@ private fun CadernoErroCard(
     disciplineTitle: String,
     isDarkMode: Boolean,
     onDeleteClick: () -> Unit,
+    onToggleResolveClick: (CadernoDeErros) -> Unit,
     onOpenDetailModal: () -> Unit
 ) {
     var isExpanded by rememberSaveable { mutableStateOf(false) }
@@ -854,16 +860,28 @@ private fun CadernoErroCard(
 
                     Surface(
                         shape = RoundedCornerShape(6.dp),
-                        color = if (item.isResolved) PoliceSuccess.copy(alpha = 0.18f) else PoliceError.copy(alpha = 0.18f)
+                        color = if (item.isResolved) PoliceSuccess.copy(alpha = 0.18f) else PoliceError.copy(alpha = 0.18f),
+                        modifier = Modifier.clickable { onToggleResolveClick(item) }
                     ) {
-                        Text(
-                            text = if (item.isResolved) "Revisado" else "Pendente",
-                            style = MaterialTheme.typography.labelSmall.copy(
-                                fontWeight = FontWeight.Bold,
-                                color = if (item.isResolved) PoliceSuccess else PoliceError
-                            ),
-                            modifier = Modifier.padding(horizontal = 6.dp, vertical = 4.dp)
-                        )
+                        Row(
+                            verticalAlignment = Alignment.CenterVertically,
+                            horizontalArrangement = Arrangement.spacedBy(4.dp),
+                            modifier = Modifier.padding(horizontal = 8.dp, vertical = 4.dp)
+                        ) {
+                            Icon(
+                                imageVector = if (item.isResolved) Icons.Default.CheckCircle else Icons.Default.Warning,
+                                contentDescription = null,
+                                tint = if (item.isResolved) PoliceSuccess else PoliceError,
+                                modifier = Modifier.size(12.dp)
+                            )
+                            Text(
+                                text = if (item.isResolved) "Superada" else "Pendente",
+                                style = MaterialTheme.typography.labelSmall.copy(
+                                    fontWeight = FontWeight.Bold,
+                                    color = if (item.isResolved) PoliceSuccess else PoliceError
+                                )
+                            )
+                        }
                     }
                 }
 
@@ -987,6 +1005,33 @@ private fun CadernoErroCard(
                             fontWeight = FontWeight.Bold,
                             color = if (isExpanded) Color.Black else Color.White
                         )
+                    )
+                }
+
+                // Botão de Marcar como Superada / Pendente
+                OutlinedButton(
+                    onClick = { onToggleResolveClick(item) },
+                    shape = RoundedCornerShape(10.dp),
+                    colors = ButtonDefaults.outlinedButtonColors(
+                        contentColor = if (item.isResolved) PoliceSuccess else PoliceGold
+                    ),
+                    border = BorderStroke(
+                        1.dp,
+                        if (item.isResolved) PoliceSuccess.copy(alpha = 0.7f) else PoliceGold.copy(alpha = 0.7f)
+                    ),
+                    modifier = Modifier.testTag("toggle_resolve_${item.id}"),
+                    contentPadding = PaddingValues(horizontal = 10.dp, vertical = 8.dp)
+                ) {
+                    Icon(
+                        imageVector = if (item.isResolved) Icons.Default.CheckCircle else Icons.Default.Check,
+                        contentDescription = null,
+                        tint = if (item.isResolved) PoliceSuccess else PoliceGold,
+                        modifier = Modifier.size(16.dp)
+                    )
+                    Spacer(modifier = Modifier.width(4.dp))
+                    Text(
+                        text = if (item.isResolved) "Superada" else "Superar",
+                        style = MaterialTheme.typography.labelSmall.copy(fontWeight = FontWeight.Bold)
                     )
                 }
 

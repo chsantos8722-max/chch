@@ -1,0 +1,477 @@
+[
+  {
+    "assunto": "Estatuto da Criança e do Adolescente (Lei 8.069/1990)",
+    "enunciado": "Tício, proprietário de um bar, vende uma garrafa de cerveja a um jovem de 17 anos. A Polícia Militar flagra a ação. Nos termos do ECA e da jurisprudência consolidada, a conduta de Tício:",
+    "alternativas": {
+      "A": "Configura mera infração administrativa sujeita a multa e interdição do bar.",
+      "B": "É crime previsto expressamente no ECA (Art. 243), punido com detenção de 2 a 4 anos e multa.",
+      "C": "Configura contravenção penal (LCP), pois cerveja não é considerada droga ilícita.",
+      "D": "É atípica, pois o jovem já possuía 17 anos e discernimento para o consumo.",
+      "E": "Configura o crime de corrupção de menores em concurso com infração de trânsito."
+    },
+    "gabarito": "B",
+    "fundamentacao_correta": "A alternativa B está correta. A Lei 13.106/2015 alterou o art. 243 do ECA para tipificar expressamente como crime a conduta de 'Vender, fornecer, servir, ministrar ou entregar, ainda que gratuitamente, de qualquer forma, a criança ou a adolescente, bebida alcoólica'. A pena é de detenção de 2 a 4 anos, e multa.",
+    "fundamentacao_incorretas": {
+      "A": "Incorreta. Além das sanções administrativas aplicáveis ao estabelecimento, a conduta possui tipificação criminal autônoma.",
+      "C": "Incorreta. Antes de 2015, havia discussão sobre ser contravenção, mas a Lei 13.106/15 transformou expressamente em crime do ECA.",
+      "D": "Incorreta. A lei protege qualquer pessoa menor de 18 anos, independentemente do nível de maturidade aparente.",
+      "E": "Incorreta. Existe tipo penal específico (art. 243), afastando a incidência subsidiária da corrupção de menores para este ato isolado."
+    }
+  },
+  {
+    "assunto": "Crimes de Trânsito (Lei 9.503/1997 - CTB)",
+    "enunciado": "Mévio, conduzindo seu veículo a 120 km/h em uma via cujo limite era de 60 km/h, perde o controle e atinge um pedestre, causando-lhe lesões corporais culposas. A vítima, após ser socorrida, afirma na delegacia que não deseja processar Mévio. O Delegado, então:",
+    "alternativas": {
+      "A": "Deve arquivar o caso, pois o crime de lesão corporal no trânsito é sempre de ação penal condicionada à representação.",
+      "B": "Deve instaurar o inquérito independentemente da vontade da vítima, pois a ação penal se torna pública incondicionada devido ao excesso de velocidade superior a 50 km/h do limite da via.",
+      "C": "Pode prosseguir com o inquérito apenas se a vítima for menor de idade.",
+      "D": "Deve aplicar apenas infrações administrativas, pois não houve morte.",
+      "E": "Deve exigir que a vítima assine um termo de renúncia perante o juiz."
+    },
+    "gabarito": "B",
+    "fundamentacao_correta": "A alternativa B está correta. O art. 291, § 1º, do CTB estabelece que a lesão corporal culposa de trânsito (normalmente condicionada à representação) passa a ser de Ação Penal Pública INCONDICIONADA se o agente estiver: I - embriagado; II - participando de racha; ou III - transitando em velocidade superior a 50 km/h em relação ao limite máximo da via.",
+    "fundamentacao_incorretas": {
+      "A": "Incorreta. A regra geral é condicionada (art. 88 da Lei 9.099), mas a velocidade excessiva ativa a exceção do incondicionado.",
+      "C": "Incorreta. A idade da vítima não é o fator que altera a natureza da ação neste dispositivo, mas sim a conduta gravíssima do motorista.",
+      "D": "Incorreta. A lesão corporal é crime (art. 303 do CTB).",
+      "E": "Incorreta. Como a ação é incondicionada, a vontade da vítima (renúncia ou representação) é juridicamente irrelevante."
+    }
+  },
+  {
+    "assunto": "Abuso de Autoridade (Lei 13.869/2019)",
+    "enunciado": "Durante uma prisão em flagrante, o Policial Civil exige que o preso, já dominado, desarmado e sem oferecer qualquer resistência ou risco de fuga, permaneça algemado com as mãos para trás por horas, expondo-o aos vizinhos. Nos termos da Lei 13.869/2019, o uso abusivo de algemas:",
+    "alternativas": {
+      "A": "É infração puramente disciplinar e não constitui crime.",
+      "B": "Constitui crime autônomo tipificado no art. 13 da Lei de Abuso de Autoridade (manter o preso algemado quando manifestamente não houver resistência a prisão, ameaça de fuga ou perigo).",
+      "C": "Configura crime de tortura, devido à dor nos pulsos.",
+      "D": "É conduta atípica se o crime cometido pelo preso for hediondo.",
+      "E": "Encontra amparo legal no poder discricionário da autoridade policial."
+    },
+    "gabarito": "B",
+    "fundamentacao_correta": "A alternativa B está correta. A Lei 13.869/2019 criminalizou a violação da Súmula Vinculante 11. O art. 13, parágrafo único, prevê expressamente: 'Incorre na mesma pena quem mantém o preso, detento ou investigado algemado quando manifestamente não houver resistência a prisão, indício de fuga ou de perigo à integridade física própria ou alheia'.",
+    "fundamentacao_incorretas": {
+      "A": "Incorreta. A lei transformou o excesso com algemas em crime de abuso de autoridade.",
+      "C": "Incorreta. A tortura exige dolo específico de causar 'intenso' sofrimento físico ou mental como castigo. O uso de algemas desnecessário amolda-se perfeitamente ao tipo especial de abuso.",
+      "D": "Incorreta. A hediondez do crime antecedente não autoriza o abuso durante a custódia se não houver resistência, fuga ou perigo.",
+      "E": "Incorreta. A discricionariedade foi limitada pela Súmula Vinculante 11 e criminalizada pela LAA."
+    }
+  },
+  {
+    "assunto": "Crimes Hediondos (Lei 8.072/1990)",
+    "enunciado": "Após as alterações da Lei 13.964/2019 (Pacote Anticrime), o rol dos crimes hediondos sofreu modificações. Assinale a alternativa que descreve um crime que PASSOU a ser considerado hediondo com a nova legislação:",
+    "alternativas": {
+      "A": "Furto qualificado pelo emprego de explosivo ou de artefato análogo que cause perigo comum.",
+      "B": "Roubo circunstanciado pelo emprego de arma branca.",
+      "C": "Homicídio simples em qualquer hipótese.",
+      "D": "Posse ou porte de arma de fogo de uso restrito.",
+      "E": "Associação criminosa não armada."
+    },
+    "gabarito": "A",
+    "fundamentacao_correta": "A alternativa A está correta. O Pacote Anticrime (Lei 13.964/19) incluiu expressamente no rol taxativo dos crimes hediondos o furto qualificado pelo emprego de explosivo ou de artefato análogo (art. 1º, inciso IX, da Lei 8.072/90). Curiosamente, o roubo com explosivo não foi incluído.",
+    "fundamentacao_incorretas": {
+      "B": "Incorreta. O roubo com arma branca teve sua majorante restaurada no CP, mas NÃO foi classificado como crime hediondo (apenas arma de fogo o é).",
+      "C": "Incorreta. O homicídio simples só é hediondo quando praticado em atividade típica de grupo de extermínio.",
+      "D": "Incorreta. O Pacote Anticrime RETIROU a arma de uso restrito do rol de hediondos, mantendo apenas a de uso PROIBIDO.",
+      "E": "Incorreta. Associação criminosa comum (art 288 CP) não é crime hediondo."
+    }
+  },
+  {
+    "assunto": "Lei Maria da Penha (Lei 11.340/2006)",
+    "enunciado": "No julgamento de um caso de violência doméstica e familiar contra a mulher, o juiz, ao proferir a sentença condenatória por crime de lesão corporal (art. 129, § 13º, CP), decide substituir a pena de detenção. Segundo a Lei Maria da Penha (art. 17), é VEDADA a:",
+    "alternativas": {
+      "A": "Aplicação de penas de suspensão de direitos políticos.",
+      "B": "Aplicação de penas de prestação de serviços à comunidade.",
+      "C": "Aplicação de penas de cesta básica ou outras de prestação pecuniária, bem como a substituição de pena que implique o pagamento isolado de multa.",
+      "D": "Decretação do uso de tornozeleira eletrônica como medida substitutiva.",
+      "E": "Frequência obrigatória do agressor em programas de reeducação."
+    },
+    "gabarito": "C",
+    "fundamentacao_correta": "A alternativa C está correta. O art. 17 da Lei 11.340/06 traz vedação expressa para evitar a banalização da violência: 'É vedada a aplicação, nos casos de violência doméstica e familiar contra a mulher, de penas de cesta básica ou outras de prestação pecuniária, bem como a substituição de pena que implique o pagamento isolado de multa'.",
+    "fundamentacao_incorretas": {
+      "A": "Incorreta. A suspensão dos direitos políticos decorre automaticamente de qualquer condenação criminal transitada em julgado (art. 15, III, CF).",
+      "B": "Incorreta. A prestação de serviços à comunidade é uma alternativa lícita se a pena for superior a 6 meses, desde que não haja violência (o que não é o caso da lesão, que por ter violência afasta o art. 44 do CP por completo).",
+      "D": "Incorreta. A monitoração eletrônica é amplamente incentivada para garantir o distanciamento.",
+      "E": "Incorreta. O comparecimento a programas de recuperação é, na verdade, uma medida expressamente incentivada pela Lei Maria da Penha."
+    }
+  },
+  {
+    "assunto": "Estatuto do Desarmamento (Lei 10.826/2003)",
+    "enunciado": "Um homem é abordado na via pública portando no bolso, isoladamente, 2 (duas) munições calibre 9mm (uso restrito). Ele não possui nenhuma arma de fogo e afirma ser chaveiro de enfeite, embora a munição estivesse íntegra. A defesa pede a atipicidade por insignificância. O STJ:",
+    "alternativas": {
+      "A": "Concederá a insignificância, pois a ausência da arma torna qualquer munição, independente do calibre, incapaz de lesar a incolumidade pública.",
+      "B": "Negará a insignificância, pois a jurisprudência majoritária NÃO admite a aplicação do princípio da insignificância quando a apreensão envolver munição de uso RESTRITO ou PROIBIDO, mesmo em ínfima quantidade e sem arma.",
+      "C": "Concederá a atipicidade por se tratar de crime impossível.",
+      "D": "Negará a insignificância, pois o Estatuto do Desarmamento veda absolutamente o princípio para toda e qualquer munição.",
+      "E": "Concederá o benefício, mas aplicará multa administrativa."
+    },
+    "gabarito": "B",
+    "fundamentacao_correta": "A alternativa B está correta. O STF e o STJ admitem excepcionalmente a insignificância para apreensão de ínfima quantidade de munição sem a arma, DESDE QUE a munição seja de uso PERMITIDO. Sendo a munição de uso RESTRITO (como a 9mm no contexto de provas antigas ou fuzis) ou PROIBIDO, a periculosidade social da conduta é considerada alta e incompatível com o princípio da bagatela.",
+    "fundamentacao_incorretas": {
+      "A": "Incorreta. O calibre restrito afasta a tese da insignificância por elevar a reprovabilidade material da conduta.",
+      "C": "Incorreta. A munição íntegra não configura crime impossível (ineficácia absoluta).",
+      "D": "Incorreta. A jurisprudência admite a insignificância para calibres de uso *permitido* em ínfima quantidade.",
+      "E": "Incorreta. O fato mantém-se como crime de porte de munição de uso restrito (art. 16)."
+    }
+  },
+  {
+    "assunto": "Lei de Tortura (Lei 9.455/1997)",
+    "enunciado": "Um Policial Civil é condenado com trânsito em julgado pelo crime de tortura-castigo contra um preso. O Juiz da causa, na sentença, não redigiu nenhuma linha sobre a perda do cargo do policial, aplicando apenas a pena de prisão. Nos termos da Lei 9.455/97 e jurisprudência:",
+    "alternativas": {
+      "A": "O policial não perderá o cargo, pois a perda de função exige fundamentação expressa na sentença, conforme a regra do Código Penal.",
+      "B": "O policial perderá o cargo, pois a perda do cargo, função ou emprego público, bem como a interdição para seu exercício pelo dobro do prazo da pena, são EFEITOS AUTOMÁTICOS da condenação por tortura.",
+      "C": "A perda do cargo será decidida em Processo Administrativo Disciplinar (PAD) autônomo, não possuindo o juiz criminal poder para decretá-la.",
+      "D": "O policial será transferido para serviços administrativos pelo dobro do prazo da pena.",
+      "E": "A perda do cargo é automática apenas se a tortura resultar em morte."
+    },
+    "gabarito": "B",
+    "fundamentacao_correta": "A alternativa B está correta. Divergindo da regra geral do Código Penal (art. 92, parágrafo único), a Lei de Tortura (art. 1º, § 5º) estabelece que a perda do cargo/função e a interdição para seu exercício pelo dobro do prazo da pena aplicada são EFEITOS AUTOMÁTICOS DA CONDENAÇÃO, não necessitando de declaração motivada ou expressa do juiz na sentença para que ocorram.",
+    "fundamentacao_incorretas": {
+      "A": "Incorreta. A fundamentação expressa é exigida no CP e na Lei de Abuso de Autoridade, mas não na Lei de Tortura.",
+      "C": "Incorreta. É efeito penal direto decorrente do trânsito em julgado.",
+      "D": "Incorreta. A sanção é a perda (demissão judicial) e interdição do exercício, não realocação.",
+      "E": "Incorreta. Qualquer condenação por tortura gera a perda automática."
+    }
+  },
+  {
+    "assunto": "Lei de Drogas (Lei 11.343/2006)",
+    "enunciado": "Mévio, réu primário, de bons antecedentes e sem vínculo com facções, é condenado pelo tráfico de 100 gramas de cocaína, recebendo o benefício do Tráfico Privilegiado (art. 33, § 4º). Sobre a natureza hedionda desse crime, o STF e a Lei de Execução Penal estipulam que:",
+    "alternativas": {
+      "A": "O tráfico privilegiado mantém a natureza hedionda, vedando-se a progressão de regime.",
+      "B": "O tráfico privilegiado é crime equiparado a hediondo, mas permite indulto.",
+      "C": "O tráfico privilegiado NÃO é considerado crime hediondo ou equiparado, permitindo progressão de regime mais branda e a concessão de livramento condicional.",
+      "D": "A hediondez do tráfico depende da quantidade apreendida, cabendo ao juiz decidir.",
+      "E": "O tráfico privilegiado só perde a hediondez se a droga for a maconha."
+    },
+    "gabarito": "C",
+    "fundamentacao_correta": "A alternativa C está correta. Decisão do STF posteriormente positivada pelo Pacote Anticrime na Lei de Execução Penal (art. 112, § 5º): O tráfico privilegiado previsto no art. 33, § 4º, da Lei de Drogas NÃO É CRIME HEDIONDO NEM EQUIPARADO. Com isso, o réu não sofre as vedações do crime hediondo, podendo ter livramento condicional comum, progressão com 16% (se primário comum) e recebimento de indultos.",
+    "fundamentacao_incorretas": {
+      "A": "Incorreta. Ele perdeu a natureza hedionda.",
+      "B": "Incorreta. Crimes hediondos e equiparados não admitem indulto (Constituição), mas como o privilegiado deixou de ser hediondo, ele agora admite.",
+      "D": "Incorreta. A classificação de hediondez decorre da lei (se incidiu o §4º, afasta-se a hediondez).",
+      "E": "Incorreta. A natureza da substância não interfere na descaracterização da hediondez do privilégio."
+    }
+  },
+  {
+    "assunto": "Lei de Lavagem de Dinheiro (Lei 9.613/1998)",
+    "enunciado": "Caio foi denunciado por lavagem de dinheiro, pois comprou um iate ocultando valores que obteve cometendo o crime de corrupção passiva. Durante o processo da lavagem, o crime antecedente (corrupção passiva) tem sua punibilidade extinta pela prescrição. O processo pela lavagem de dinheiro:",
+    "alternativas": {
+      "A": "Deverá ser trancado, pois o crime acessório segue a sorte do principal.",
+      "B": "Prosseguirá normalmente, pois a Lei de Lavagem consagra a AUTONOMIA DO CRIME, não sendo afetada pela isenção de pena ou extinção da punibilidade da infração antecedente.",
+      "C": "Prosseguirá apenas se o Ministério Público provar um segundo crime antecedente válido.",
+      "D": "Será anulado, mas os bens permanecerão sequestrados.",
+      "E": "Deverá ser suspenso até que o STF decida sobre a prescrição originária."
+    },
+    "gabarito": "B",
+    "fundamentacao_correta": "A alternativa B está correta. A Lei 9.613/98 adotou o princípio da autonomia procedimental e material (Art. 2º, § 1º): O processo por lavagem independe do processo da infração penal antecedente, mesmo que o autor desta seja isento de pena ou tenha sua punibilidade extinta (como na prescrição). Bastam os indícios da infração antecedente.",
+    "fundamentacao_incorretas": {
+      "A": "Incorreta. Lavagem de Dinheiro é crime autônomo e não acessório dependente material.",
+      "C": "Incorreta. O crime prescrito ainda 'existiu' nos fatos e produziu dinheiro sujo, o que é suficiente para configurar a lavagem desse dinheiro.",
+      "D": "Incorreta. O processo segue até a sentença (condenação ou absolvição) de forma válida.",
+      "E": "Incorreta. Não há prejudicialidade obrigatória que force a suspensão."
+    }
+  },
+  {
+    "assunto": "Lei de Organizações Criminosas (Lei 12.850/2013)",
+    "enunciado": "Para que um grupo seja formalmente tipificado como 'Organização Criminosa' segundo a Lei 12.850/2013, devem ser preenchidos requisitos estritos e objetivos previstos no seu Artigo 1º, § 1º. Qual alternativa preenche EXATAMENTE esses requisitos legais?",
+    "alternativas": {
+      "A": "Associação de 3 ou mais pessoas, para o fim de cometer crimes hediondos.",
+      "B": "Associação de 4 ou mais pessoas, estruturalmente ordenada, caracterizada pela divisão de tarefas, para obter vantagem mediante prática de infrações cujas penas máximas sejam superiores a 4 anos ou sejam transnacionais.",
+      "C": "Associação armada de qualquer número de pessoas para obter lucro.",
+      "D": "Associação de 5 pessoas de forma eventual para fraudar o sistema financeiro, com crimes cujas penas somem 8 anos.",
+      "E": "União de 4 pessoas exclusivamente para a prática de contravenções penais transnacionais."
+    },
+    "gabarito": "B",
+    "fundamentacao_correta": "A alternativa B está correta. Esta é a transcrição literal e exata do conceito jurídico da lei (Art. 1º, §1º). Exige-se: Mínimo de 4 pessoas; estabilidade e permanência (estruturalmente ordenada); divisão de tarefas; objetivo de obter vantagem; e o alvo devem ser infrações penais com PENA MÁXIMA SUPERIOR A 4 ANOS (ou de caráter transnacional).",
+    "fundamentacao_incorretas": {
+      "A": "Incorreta. A Associação Criminosa comum (Art 288 CP) exige 3 pessoas. A Organização exige 4 ou mais.",
+      "C": "Incorreta. A lei exige número mínimo de 4 integrantes e requisitos organizacionais.",
+      "D": "Incorreta. Exige-se vínculo permanente (estruturalmente ordenada), e não eventual (que seria mero concurso de agentes).",
+      "E": "Incorreta. Contravenção penal, via de regra, possui penas brandas (inferiores a 4 anos), a menos que seja especificamente de caráter transnacional, mas o tipo abarca 'infrações penais' dentro da régua de 4 anos ou transnacionais, sendo a redação B mais exata à lei."
+    }
+  },
+  {
+    "assunto": "Lei de Interceptação Telefônica (Lei 9.296/1996)",
+    "enunciado": "Um inquérito apura o crime de desacato (Art. 331, CP), cuja pena máxima é de 2 anos de detenção. O Promotor requer a quebra do sigilo telefônico (extratos de ligações) e a interceptação das comunicações telefônicas (gravação de áudio) dos suspeitos. Conforme a Lei 9.296/96, o juiz deve:",
+    "alternativas": {
+      "A": "Deferir ambos os pedidos, pois o limite de pena não existe na lei processual.",
+      "B": "Indeferir ambos os pedidos, pois o desacato é infração de menor potencial ofensivo.",
+      "C": "Deferir a quebra de sigilo de dados telefônicos (extratos), mas INDEFERIR a interceptação telefônica (grampo de áudio), pois a lei proíbe interceptar fala quando o crime for punido, no máximo, com pena de detenção.",
+      "D": "Deferir apenas a interceptação de áudio para provar a voz da ofensa, negando o extrato.",
+      "E": "Remeter os autos à Justiça Militar."
+    },
+    "gabarito": "C",
+    "fundamentacao_correta": "A alternativa C está correta. O Art. 2º, inciso III, da Lei 9.296/96 dispõe que NÃO será admitida a interceptação de comunicações telefônicas (ouvir o conteúdo) quando o fato investigado constituir infração penal punida, NO MÁXIMO, com pena de DETENÇÃO. Contudo, essa vedação aplica-se à escuta da *conversa*. A simples 'quebra do sigilo de dados telefônicos' (extrato da conta, para saber quem ligou e a que horas) não se submete a essa lei, sendo regida pela CF e permitida mediante ordem judicial mesmo para crimes de detenção.",
+    "fundamentacao_incorretas": {
+      "A": "Incorreta. Existe vedação legal expressa para a escuta de áudio em crimes punidos com detenção.",
+      "B": "Incorreta. Extratos de bilhetagem/dados podem ser solicitados em crimes de menor potencial se o juiz julgar fundamentado e proporcional.",
+      "D": "Incorreta. A interceptação de áudio é justamente o que a lei veda neste caso.",
+      "E": "Incorreta. O crime investigado no exemplo é civil, não atraindo a JME aprioristicamente."
+    }
+  },
+  {
+    "assunto": "Estatuto do Idoso (Lei 10.741/2003)",
+    "enunciado": "José, ao presenciar um idoso de 70 anos sofrendo xingamentos em um mercado por causa de sua idade, constata que um crime previsto no Estatuto do Idoso foi cometido. Sobre a regra processual instituída pela Lei 10.741/2003 para a persecução penal desses delitos, os crimes previstos neste Estatuto são:",
+    "alternativas": {
+      "A": "De ação penal pública condicionada à representação do ofendido, para preservar o desejo do idoso.",
+      "B": "De ação penal privada subsidiária.",
+      "C": "De Ação Penal Pública Incondicionada, independentemente de representação.",
+      "D": "De ação penal pública incondicionada apenas se a vítima tiver mais de 80 anos.",
+      "E": "Subordinados à requisição do Ministério dos Direitos Humanos."
+    },
+    "gabarito": "C",
+    "fundamentacao_correta": "A alternativa C está correta. A regra é taxativa no art. 95 do Estatuto do Idoso: 'Os crimes definidos nesta Lei são de Ação Penal Pública Incondicionada'. Isso significa que o Ministério Público tem o dever de atuar e denunciar independentemente da vontade, representação ou concordância do idoso vítima, blindando o hipervulnerável de pressões familiares para 'perdoar' o ofensor.",
+    "fundamentacao_incorretas": {
+      "A": "Incorreta. É incondicionada, como dita a lei.",
+      "B": "Incorreta. Ação penal originariamente estatal (pública).",
+      "D": "Incorreta. A idade não diferencia a regra da ação; basta ter 60 anos ou mais (idoso) para que os crimes da lei específica sejam incondicionados.",
+      "E": "Incorreta. Nenhuma requisição política é necessária."
+    }
+  },
+  {
+    "assunto": "Lei de Crimes Ambientais (Lei 9.605/1998)",
+    "enunciado": "A Polícia Federal apreende um lote de animais silvestres, entre eles cobras exóticas vivas (peçonhentas) e dezenas de aves canoras presas em pequenas gaiolas. Conforme o Art. 25 da Lei de Crimes Ambientais, o destino imediato e prioritário DESSES ANIMAIS apreendidos vivos será:",
+    "alternativas": {
+      "A": "A doação para creches, hospitais ou entidades beneficentes para leilão.",
+      "B": "O sacrifício imediato para evitar a disseminação de doenças aviárias.",
+      "C": "A libertação no seu habitat natural, após laudo técnico, ou a entrega a jardins zoológicos, fundações ou entidades assemelhadas para guarda e cuidado sob a responsabilidade de técnicos habilitados.",
+      "D": "A venda em praça pública com valores revertidos para o fundo do Ibama.",
+      "E": "A devolução ao infrator que deverá firmar termo de fiel depositário vitalício."
+    },
+    "gabarito": "C",
+    "fundamentacao_correta": "A alternativa C está correta. O Art. 25, § 1º, da Lei 9.605/98 determina exatamente essa destinação prioritária para proteger a vida e a integridade da fauna apreendida: 'Os animais serão prioritariamente libertados em seu habitat ou, sendo tal medida inviável ou não recomendável por questões sanitárias, entregues a jardins zoológicos, fundações ou entidades assemelhadas, para guarda e cuidados sob a responsabilidade de técnicos habilitados'.",
+    "fundamentacao_incorretas": {
+      "A": "Incorreta. A doação para creches, hospitais e entidades penais/beneficentes é o destino de PRODUTOS PERECÍVEIS E MADEIRAS (art. 25, §2º), e não de animais vivos.",
+      "B": "Incorreta. O sacrifício é evitado ao extremo, salvo constatação técnica de doença fatal incurável ou ameaça biológica irreversível.",
+      "D": "Incorreta. Não existe leilão de espécimes da fauna silvestre na lei.",
+      "E": "Incorreta. O infrator não é premiado com a guarda do bem que ele subtraía da natureza."
+    }
+  },
+  {
+    "assunto": "Lei de Preconceito e Racismo (Lei 7.716/1989)",
+    "enunciado": "De acordo com o julgamento da ADO 26 pelo Plenário do STF, as práticas de homofobia e transfobia foram enquadradas criminalmente no Brasil. O STF fundamentou que essas condutas se subsumem aos delitos da Lei 7.716/1989 até que o Congresso edite lei específica. Naquele julgado, o STF cravou que essa criminalização da homofobia:",
+    "alternativas": {
+      "A": "É absoluta, proibindo inclusive líderes religiosos de proferirem textos bíblicos que condenem atos homossexuais em seus templos.",
+      "B": "Não restringe ou limita o exercício da liberdade religiosa e de pregação em templos, desde que tais manifestações não configurem discurso de ódio (incitação à discriminação, à hostilidade ou à violência contra pessoas em razão de sua orientação sexual).",
+      "C": "Aplica-se exclusivamente às ofensas virtuais proferidas na internet (cyberbullying), deixando o preconceito físico impune.",
+      "D": "Reduz as penas da Lei de Racismo pela metade nos casos de homofobia, por ser analogia.",
+      "E": "Exige autorização prévia de comissões de direitos humanos para instauração de inquérito."
+    },
+    "gabarito": "B",
+    "fundamentacao_correta": "A alternativa B está correta. Uma tese importantíssima do STF na ADO 26: A Corte equiparou a homofobia/transfobia ao racismo (espécie de racismo social), MAS criou uma salvaguarda para a Liberdade Religiosa. A repressão penal não alcança nem restringe o direito de pregar dogmas e crenças, em templos ou livros, que considerem relações homoafetivas como 'pecado'. O que é crime e proibido é o DISCURSO DE ÓDIO (Hate Speech) - incitar a violência, segregação, ódio, ou hostilidade direta contra a integridade dessas pessoas. Manifestar crença pacífica não é crime.",
+    "fundamentacao_incorretas": {
+      "A": "Incorreta. A leitura e pregação pacífica de dogmas religiosos são protegidas constitucionalmente.",
+      "C": "Incorreta. Aplica-se a qualquer esfera: física, verbal, restrição de acesso a comércios (art. 5º da lei) ou virtual.",
+      "D": "Incorreta. O STF aplicou as penas exatas e integrais da Lei 7.716/89.",
+      "E": "Incorreta. É ação penal pública incondicionada promovida pelo MP."
+    }
+  },
+  {
+    "assunto": "Crimes de Trânsito (Lei 9.503/1997 - CTB)",
+    "enunciado": "Tício é flagrado conduzindo seu veículo em zigue-zague evidente. Abordado pelos policiais, ele apresenta hálito etílico, fala arrastada e olhos vermelhos, porém recusa-se categoricamente a realizar o teste do etilômetro (bafômetro) e o exame de sangue. Diante da recusa de Tício, a comprovação da materialidade do crime de embriaguez ao volante (art. 306):",
+    "alternativas": {
+      "A": "É impossível, resultando apenas na lavratura de multa administrativa por recusa, não sendo possível prisão em flagrante.",
+      "B": "Poderá ser feita por qualquer outro meio de prova em direito admitido (como vídeos, depoimento dos policiais atestando os sinais notórios de embriaguez), sendo perfeitamente válida a prisão em flagrante e a condenação.",
+      "C": "Exigirá que o delegado obtenha um mandado judicial para coleta compulsória de sangue, sob pena de nulidade.",
+      "D": "Presume-se de forma absoluta perante a lei, condenando-o com base exclusiva na recusa.",
+      "E": "Só pode ser substituída por perícia toxicológica do IML em fio de cabelo."
+    },
+    "gabarito": "B",
+    "fundamentacao_correta": "A alternativa B está correta. A Lei 12.760/2012 mudou o CTB (§ 2º do art. 306). Agora, o crime de embriaguez ao volante não depende exclusivamente de bafômetro ou exame de sangue. Se o motorista se recusa, a materialidade PODE E DEVE ser atestada pelos policiais através da CONSTATAÇÃO DOS SINAIS DE ALTERAÇÃO (hálito, andar cambaleante, agressividade), que constará em termo próprio, e também por provas testemunhais ou vídeos. Isso é suficiente para o flagrante, para a denúncia e para a condenação.",
+    "fundamentacao_incorretas": {
+      "A": "Incorreta. O direito de não produzir prova contra si (recusa do teste) não paralisa a produção de provas testemunhais ou visuais pelos agentes estatais.",
+      "C": "Incorreta. Não existe coleta compulsória de sangue à força (fere a dignidade e não auto-incriminação).",
+      "D": "Incorreta. A recusa gera multa administrativa absoluta (art. 165-A), mas no Crime (art 306), o MP não pode se basear SÓ na recusa; deve juntar o 'termo de constatação de sinais' atestado pelos guardas.",
+      "E": "Incorreta. Exame de cabelo é exigido administrativamente para renovação de CNH de categorias maiores, não aplicável para o flagrante instantâneo do art 306."
+    }
+  },
+  {
+    "assunto": "Estatuto da Criança e do Adolescente (Lei 8.069/1990)",
+    "enunciado": "A conduta de corromper ou facilitar a corrupção de menores (art. 244-B) configura-se quando o adulto pratica o crime junto ou induz o menor. A respeito desse crime, a Súmula 500 do STJ consagrou tratar-se de crime formal. Em termos práticos, se o adolescente infrator já possuir um extenso histórico criminal na Vara da Infância antes do contato com o réu adulto:",
+    "alternativas": {
+      "A": "O adulto será absolvido, pois não é possível 'corromper quem já é corrompido'.",
+      "B": "O adulto será condenado, pois o crime é formal e independe de prova da efetiva ou inédita corrupção moral do menor, tutelando-se o desenvolvimento do jovem que não pode ser estimulado a continuar no crime.",
+      "C": "O crime é reclassificado para aliciamento material.",
+      "D": "A pena do adulto será reduzida por não ser ele o 'iniciador' do menor no mundo do crime.",
+      "E": "Haverá crime apenas se o delito praticado for hediondo, aplicando-se causa de aumento."
+    },
+    "gabarito": "B",
+    "fundamentacao_correta": "A alternativa B está correta. A Súmula 500 do STJ foi editada justamente para acabar com a tese de defesa de que 'o menor já era bandido e já estava corrompido'. O STJ entende que a norma visa evitar não apenas a INICIAÇÃO da criança no crime, mas também a sua PERMANÊNCIA/MANUTENÇÃO na criminalidade. Portanto, o simples ato de um adulto convidar um menor (ainda que altamente perigoso) para cometer um assalto consuma o crime do art. 244-B de forma formal e independente de avaliação de caráter pregresso.",
+    "fundamentacao_incorretas": {
+      "A": "Incorreta. É a exata tese derrubada pela Súmula 500.",
+      "C": "Incorreta. O enquadramento permanece inalterado: corrupção de menores.",
+      "D": "Incorreta. A pena não sofre atenuante legal por esse motivo.",
+      "E": "Incorreta. O crime base da corrupção existe para qualquer infração penal. O crime hediondo gera a CAUSA DE AUMENTO de 1/3 (art 244-B, §2º), mas não é o requisito primário do crime."
+    }
+  },
+  {
+    "assunto": "Lei de Abuso de Autoridade (Lei 13.869/2019)",
+    "enunciado": "O Art. 1º, § 2º da LAA estabelece a exclusão do chamado 'Crime de Hermenêutica'. Na prática processual, isso significa que:",
+    "alternativas": {
+      "A": "A divergência na interpretação de lei ou na avaliação de fatos e provas não configura abuso de autoridade.",
+      "B": "Juízes e Promotores têm imunidade diplomática e nunca podem ser investigados por abuso de autoridade.",
+      "C": "Somente os atos de prisão em flagrante estão resguardados pela exclusão de ilicitude.",
+      "D": "A autoridade que discordar da Constituição deve ser julgada apenas pelo Senado Federal.",
+      "E": "O erro de interpretação da lei é punível com multa civil e suspensão administrativa."
+    },
+    "gabarito": "A",
+    "fundamentacao_correta": "A alternativa A está correta. A salvaguarda do Art. 1º, § 2º (A divergência na interpretação de lei ou na avaliação de fatos e provas não configura abuso de autoridade) blinda a independência funcional da autoridade policial ou judiciária que, ao analisar um caso concreto de forma fundamentada e honesta (sem dolo de prejudicar/beneficiar), enxerga uma tipificação ou decisão diferente da instância superior. O erro intelectual razoável ou a tese jurídica minoritária não constituem o crime de abuso.",
+    "fundamentacao_incorretas": {
+      "B": "Incorreta. Eles respondem sim pela Lei de Abuso se houver DOLO ESPECÍFICO (fazer algo flagrantemente ilegal para ferrar alguém, ex: prender alguém que a lei diz claramente que não pode).",
+      "C": "Incorreta. O artigo blinda decisões, despachos, arquivamentos, denúncias e avaliações gerais.",
+      "D": "Incorreta. O STF julga os foros maiores, instâncias comuns julgam juízes e promotores nas regras do CPP.",
+      "E": "Incorreta. A divergência de hermenêutica NÃO é punida de nenhuma forma sob a ótica penal de abuso (por ser ausente de dolo do art 1º, §1º)."
+    }
+  },
+  {
+    "assunto": "Lei de Crimes Hediondos (Lei 8.072/1990)",
+    "enunciado": "A respeito dos prazos de Prisão Temporária (Lei 7.960/89) quando o crime objeto da investigação for classificado como HEDIONDO ou EQUIPARADO (ex: Tráfico, Tortura), o prazo legal determinado no § 4º do art. 2º da Lei 8.072/1990 é de:",
+    "alternativas": {
+      "A": "5 dias, prorrogável por mais 5 dias em caso de extrema e comprovada necessidade.",
+      "B": "15 dias ininterruptos, sem possibilidade de renovação.",
+      "C": "30 dias, prorrogável por igual período (mais 30 dias) em caso de extrema e comprovada necessidade.",
+      "D": "90 dias prorrogáveis, tal qual os inquéritos da Polícia Federal.",
+      "E": "Não há limite, perdurando a temporária até o fim da investigação policial, quando deve ser convertida em preventiva."
+    },
+    "gabarito": "C",
+    "fundamentacao_correta": "A alternativa C está correta. Regra processual gravíssima e muito cobrada: A prisão temporária (fase de inquérito) de um crime 'comum' (roubo normal, estupro antigo, furto) tem prazo de 5 + 5 dias. NO ENTANTO, o art. 2º, § 4º, da Lei de Crimes Hediondos diz que, se o crime for hediondo, a Prisão Temporária terá o prazo alargado para 30 (TRINTA) DIAS, prorrogável por igual período em caso de extrema necessidade (totalizando até 60 dias).",
+    "fundamentacao_incorretas": {
+      "A": "Incorreta. 5 + 5 dias é a regra da Lei 7.960/89 para crimes comuns que não são hediondos.",
+      "B": "Incorreta. O prazo não é 15 (prazo de 15+15 é o da interceptação telefônica).",
+      "D": "Incorreta. Não há temporária de 90 dias.",
+      "E": "Incorreta. A prisão temporária possui sempre prazo fatal. Se não houver prorrogação ou preventiva no último dia, o diretor do presídio deve soltar o preso imediatamente, sob pena de cometer crime de abuso."
+    }
+  },
+  {
+    "assunto": "Lei Maria da Penha (Lei 11.340/2006)",
+    "enunciado": "A vítima de violência doméstica comparece à Delegacia de Polícia e requer urgência na proteção (Medidas Protetivas de Urgência - MPU). O Delegado toma o termo. Conforme a Lei Maria da Penha, como deve se dar a tramitação e concessão das MPU em relação ao Boletim de Ocorrência e Inquérito?",
+    "alternativas": {
+      "A": "O Delegado é obrigado a colher o exame de corpo de delito no IML antes de repassar o pedido ao juiz, que as concederá dentro de 5 dias.",
+      "B": "A concessão das MPU exige a abertura formal de um Inquérito Policial ou de uma Ação Penal cível prévia.",
+      "C": "As MPU independem de tipificação penal, registro de Boletim de Ocorrência e Inquérito Policial, vigorando liminarmente apenas com base na avaliação do risco narrada pela vítima.",
+      "D": "Se a vítima não representar criminalmente contra o agressor no prazo de 30 dias, as MPU perdem a validade automaticamente.",
+      "E": "A mulher só poderá requisitar a MPU se estiver acompanhada por advogado público (Defensoria) na hora do depoimento."
+    },
+    "gabarito": "C",
+    "fundamentacao_correta": "A alternativa C está correta. A alteração trazida pela Lei 14.550/2023 inseriu os §§ 4º, 5º e 6º no art. 19, cristalizando que as Medidas Protetivas SÃO AUTÔNOMAS. Elas INDEPENDEM de Boletim de Ocorrência (embora o normal seja fazer), de Inquérito Policial, de tipificação exata e de ação cível ou penal em curso. Elas serão concedidas apenas com base na narrativa da mulher avaliando o perigo e vigoram ENQUANTO PERSISTIR O RISCO.",
+    "fundamentacao_incorretas": {
+      "A": "Incorreta. O delegado remete em 48 horas (e o juiz decide em 48h), sem exigir o IML como pré-requisito limitador.",
+      "B": "Incorreta. Como exposto, não precisam de Inquérito para sobreviver.",
+      "D": "Incorreta. A lei expressamente disse que o arquivamento do Inquérito ou o fato de ela não representar não extinguem sozinhos a MPU, que possui viés cautelar e cível independente.",
+      "E": "Incorreta. A mulher tem garantido o acesso e presença do Defensor (art. 27/28), mas sua ausência no balcão da urgência noturna não impede de forma alguma o registro e o andamento da protetiva."
+    }
+  },
+  {
+    "assunto": "Estatuto do Desarmamento (Lei 10.826/2003)",
+    "enunciado": "Diante das sucessivas normas de anistia (Abolitio Criminis) estabelecidas em 2004, prorrogadas ao longo dos anos para o Estatuto do Desarmamento, e a permissão permanente da entrega voluntária da arma de fogo pelo cidadão à Polícia Federal (art. 32), qual é a situação jurídica atual de um cidadão flagrado em sua casa com arma não registrada?",
+    "alternativas": {
+      "A": "O crime de posse irregular de arma de fogo é permanentemente atípico, pois a Campanha de Entrega Voluntária não possui prazo final no Brasil.",
+      "B": "Se o cidadão for flagrado pela polícia com a arma irregular em sua casa durante uma busca, ele NÃO se beneficia da atipicidade/extinção de punibilidade do art. 32, respondendo pelo crime, pois a devolução da arma exige 'espontaneidade' e iniciativa prévia do portador, e não o encontro furtivo por policiais.",
+      "C": "Responderá apenas por infração administrativa e entrega forçada do bem ao exército.",
+      "D": "O porte em via pública também é beneficiado pela anistia eterna.",
+      "E": "O cidadão é obrigado, no ato do flagrante, a assinar termo de repasse do armamento, ficando isento da prisão em flagrante delito."
+    },
+    "gabarito": "B",
+    "fundamentacao_correta": "A alternativa B está correta. A *abolitio criminis* temporária genérica, que tornava a posse atípica sem ele precisar fazer nada, acabou por volta de 2008/2009. Hoje, o art. 32 do Estatuto prevê a causa geradora de atipicidade/extinção pela ENTREGA VOLUNTÁRIA E ESPONTÂNEA. O sujeito precisa tomar a iniciativa de imprimir a guia e levar a arma à PF para não ser processado. Se a Polícia for na casa dele com mandado de busca (ou atender a ocorrência) e 'achar' a arma irregular escondida no guarda-roupas, ele está PRESO em flagrante. Não dá para alegar que 'ia entregar amanhã' depois que a polícia acha a arma.",
+    "fundamentacao_incorretas": {
+      "A": "Incorreta. A *abolitio criminis* geral venceu, hoje exige-se o ato *ativo* da entrega espontânea.",
+      "C": "Incorreta. É crime de Posse Ilegal de arma (Art. 12 ou 16) com prisão em flagrante real.",
+      "D": "Incorreta. O Porte (na rua) NUNCA foi beneficiado pela atipicidade das campanhas.",
+      "E": "Incorreta. Como não houve espontaneidade, o flagrante criminal não é afastado, sofrendo ele toda a persecução penal."
+    }
+  },
+  {
+    "assunto": "Lei de Tortura (Lei 9.455/1997)",
+    "enunciado": "A conduta tipificada como tortura na modalidade omissiva (tortura-omissão) - Art. 1º, § 2º: 'Aquele que se omite em face dessas condutas, quando tinha o dever de evitá-las ou apurá-las' - apresenta uma peculiaridade em relação aos demais crimes da Lei 9.455/97. Sobre a sua pena e classificação, a tortura-omissão:",
+    "alternativas": {
+      "A": "É equiparada a crime hediondo, atraindo a progressão de regime de 40%.",
+      "B": "Tem a mesma pena de reclusão da tortura por ação (2 a 8 anos).",
+      "C": "É punida com pena de DETENÇÃO (de 1 a 4 anos) e NÃO É considerada crime equiparado a hediondo (STJ e doutrina majoritária), recebendo, portanto, regras de execução e progressão penais mais brandas (crimes comuns).",
+      "D": "Impede a aplicação de fiança e liberdade provisória por expressa determinação constitucional (art. 5, XLIII), mantendo as regras hediondas.",
+      "E": "Só pune os agentes públicos da polícia; civis não podem cometer a omissão."
+    },
+    "gabarito": "C",
+    "fundamentacao_correta": "A alternativa C está correta. A Tortura-Omissão (Diferente da tortura do caput e parágrafo 1º) é considerada, técnica e legalmente, a conduta menos gravosa da lei de tortura, sendo o ÚNICO tipo punido com pena de DETENÇÃO. A doutrina amplamente majoritária e os tribunais (e as regras implícitas da LEP) pacificaram que a tortura-omissão (por ser detenção) NÃO POSSUI A NATUREZA HEDIONDA OU EQUIPARADA. Logo, quem responde por ela não se submete às porcentagens hediondas da Execução Penal, tendo progressão comum.",
+    "fundamentacao_incorretas": {
+      "A": "Incorreta. A tortura ativa é hedionda. A omissiva não é equiparada.",
+      "B": "Incorreta. A tortura por ação (caput) tem pena de Reclusão. A omissão tem Detenção (1 a 4 anos).",
+      "D": "Incorreta. Por não carregar o manto hediondo da ação do núcleo, essas vedações (já mitigadas pelo STF mesmo na hedionda no tocante à liberdade provisória) não prosperam dogmaticamente da mesma forma na omissão pura.",
+      "E": "Incorreta. Qualquer pessoa que tenha a 'posição de garantidor' civil (ex: um médico da clínica que vê tortura, um pai que se omite em casa perante a agressão brutal ao filho) deve e pode responder pela omissão."
+    }
+  },
+  {
+    "assunto": "Lei de Drogas (Lei 11.343/2006)",
+    "enunciado": "A Súmula 607 do STJ trata da majorante (causa de aumento de pena) do Tráfico Transnacional (Art. 40, inciso I). Imagine um homem flagrado no aeroporto de São Paulo despachando malas lotadas de cocaína num voo com destino a Paris. A polícia o prende antes mesmo da mala entrar no avião. A defesa alega tráfico interno privilegiado simples, já que a droga não saiu do Brasil. O STJ determina que:",
+    "alternativas": {
+      "A": "O crime é de tráfico internacional, pois a majorante configura-se com a prova da destinação internacional das drogas, AINDA QUE NÃO CONSUMADA A TRANSPOSIÇÃO DE FRONTEIRAS.",
+      "B": "A tese defensiva está correta; a tentativa de transposição configura apenas tráfico interno com aumento da pena-base.",
+      "C": "O autor responderá por crime autônomo de contrabando.",
+      "D": "Se a droga estivesse num navio na área do porto, não incidiria, pois exige-se via aérea.",
+      "E": "A pena é dobrada por atrair a competência da Interpol e da Justiça Federal no Estado de São Paulo."
+    },
+    "gabarito": "A",
+    "fundamentacao_correta": "A alternativa A está correta. A Súmula 607 é objetiva: O aumento de pena do tráfico internacional incide pelo simples fato de se PROVAR A INTENÇÃO E A DESTINAÇÃO da droga (via passagens aéreas, endereços na mala, trocas de mensagem) para fora do país. Não é necessário que o traficante consiga cruzar o oceano ou a fronteira terrestre para caracterizar a transnacionalidade da operação.",
+    "fundamentacao_incorretas": {
+      "B": "Incorreta. Não existe a necessidade de se efetivar a saída (o iter criminis internacional independe da linha de fronteira para a majorante).",
+      "C": "Incorreta. Tráfico é regulado pela Lei 11.343 (Especialidade) e não pelo CP (Contrabando).",
+      "D": "Incorreta. Vale para vias marítimas, rodoviárias (Foz do Iguaçu) ou aéreas.",
+      "E": "Incorreta. A competência, de fato, é da Justiça Federal, mas a pena não é 'dobrada', e sim aumentada na terceira fase de um sexto a dois terços (art. 40)."
+    }
+  },
+  {
+    "assunto": "Lei de Lavagem de Dinheiro (Lei 9.613/1998)",
+    "enunciado": "No crime de Lavagem de Dinheiro, a doutrina divide a execução do crime nas fases de Colocação, Dissimulação e Integração. A figura da AUTOLAVAGEM (quando a mesma pessoa que roubou/desviou os recursos pratica a operação de esconder e maquiar o dinheiro) possui relevância no Brasil. A jurisprudência pátria assentou que a autolavagem:",
+    "alternativas": {
+      "A": "É conduta impunível (post factum impunível), absorvida pelo crime patrimonial anterior.",
+      "B": "É atípica, exigindo a figura do terceiro 'doleiro' ou laranja para consumar a lavagem.",
+      "C": "É considerada causa de diminuição da pena, pois o agente usou apenas seu próprio capital criminal.",
+      "D": "É perfeitamente punível e caracteriza o crime de lavagem de capitais em concurso material com a infração penal antecedente (ex: roubo e lavagem), ofendendo novo bem jurídico (a ordem econômica e administração da justiça).",
+      "E": "Isenta o agente do crime antecedente, passando a responder apenas pelo art. 1º da Lei 9.613."
+    },
+    "gabarito": "D",
+    "fundamentacao_correta": "A alternativa D está correta. Tese exaustivamente confirmada pelo STF (Mensalão/Lava Jato): O indivíduo que comete o crime antecedente (Ex: peculato) e, depois, realiza manobras sofisticadas de engenharia financeira/laranjas/offshores para lavar 'o seu próprio lucro', pratica NOVA infração (autolavagem). Ele não ofende mais apenas o patrimônio público, ofende a ordem econômica e oculta rastros do Estado. Responde, portanto, por Peculato + Lavagem em concurso material.",
+    "fundamentacao_incorretas": {
+      "A": "Incorreta. Como exposto, a tese de exaurimento/pós-fato impunível foi derrubada nas instâncias superiores.",
+      "B": "Incorreta. Não exige terceira pessoa para fechar o tipo base da dissimulação.",
+      "C": "Incorreta. A lei não tem atenuantes para 'lavar seu próprio lucro'.",
+      "E": "Incorreta. Ele responde pela soma das penas de ambas as infrações cometidas."
+    }
+  },
+  {
+    "assunto": "Organizações Criminosas (Lei 12.850/2013)",
+    "enunciado": "A respeito do procedimento de 'Infiltração Virtual', inovação inserida pelo Pacote Anticrime, o art. 10-A da L.O.C. autorizou que agentes de polícia se infiltrem na rede mundial de computadores disfarçados. Qual limite de prazo a lei instituiu expressamente e obrigatoriamente para a autorização judicial máxima, somadas as prorrogações cabíveis, de uma Infiltração Virtual?",
+    "alternativas": {
+      "A": "Não há limite na lei, dependendo da decisão do juiz de piso renovar eternamente.",
+      "B": "O prazo máximo e inflexível de 6 (seis) meses improrrogáveis.",
+      "C": "15 dias, prorrogáveis por mais 15 dias.",
+      "D": "O juiz autorizará por até 6 meses, podendo ser renovada por iguais períodos desde que comprovada a necessidade, COM LIMITE MÁXIMO absoluto de 720 (setecentos e vinte) dias.",
+      "E": "5 anos, alinhando-se ao prazo de prescrição de crimes virtuais."
+    },
+    "gabarito": "D",
+    "fundamentacao_correta": "A alternativa D está correta. A Infiltração Policial Virtual possui limite cravado no art. 10-A, § 1º, da Lei 12.850/13. Diferente da interceptação telefônica tradicional (que pode durar anos a fio), a Infiltração na internet tem bloco de autorização inicial de ATÉ 6 MESES. As prorrogações são possíveis por necessidade provada (blocos de 6), CONTUDO, a lei previu o teto final: 'até o limite máximo de 720 (setecentos e vinte) dias'. O policial virtual tem cerca de 2 anos para colher e encerrar a capa.",
+    "fundamentacao_incorretas": {
+      "A": "Incorreta. Como visto, o texto legal (diferente da interceptação telefônica) previu, sim, um teto em dias.",
+      "B": "Incorreta. Prorrogações são legalmente admitidas, dada a demora em conquistar a confiança dos criminosos nos fóruns cifrados.",
+      "C": "Incorreta. Esse (15+15) é o prazo da Interceptação Telefônica tradicional ou captação ambiental (Lei 9296).",
+      "E": "Incorreta. O limite é 720 dias."
+    }
+  },
+  {
+    "assunto": "Interceptação Telefônica (Lei 9.296/1996)",
+    "enunciado": "Durante uma investigação disciplinar, a Corregedoria de um órgão público solicita acesso aos áudios gravados e interceptados, licitamente (com autorização de um Juiz Criminal), contra um servidor em um processo penal por corrupção. A Corregedoria deseja usar esses áudios para embasar a DEMISSÃO (Processo Administrativo Disciplinar - PAD) do funcionário, gerando o fenômeno da 'Prova Emprestada'. Segundo a jurisprudência das Cortes Superiores:",
+    "alternativas": {
+      "A": "A prova emprestada da interceptação telefônica é ilícita para processos administrativos, visto que o grampo ofende a intimidade e a CF só autoriza para investigação criminal e instrução processual penal.",
+      "B": "É LÍCITA a utilização da prova emprestada em PAD, DESDE QUE a interceptação tenha sido originalmente decretada por juiz competente no processo penal com base nas normas legais, haja autorização judicial para o empréstimo, e seja garantido o contraditório na esfera administrativa.",
+      "C": "É lícita independentemente de autorização do juiz da vara criminal, pois documentos entre órgãos públicos trafegam livremente.",
+      "D": "A prova será lícita apenas se o processo penal já tiver transitado em julgado com a condenação do servidor, evitando julgamentos conflituosos.",
+      "E": "O uso de provas de áudio exige ratificação pericial pela Polícia Federal, não se aplicando às corregedorias estaduais."
+    },
+    "gabarito": "B",
+    "fundamentacao_correta": "A alternativa B está correta. A tese é firme no STF (Inq 2725 e outros) e STJ. O art. 5º, XII, da CF diz 'para fins de investigação criminal ou instrução processual penal'. Contudo, se a prova JÁ FOI licitamente e constitucionalmente produzida no juízo criminal (porque havia crime e mandado), ela ingressou licitamente no sistema. Assim, o próprio juiz do crime que detém o sigilo, ao ser provocado, PODE autorizar o envio das cópias desses áudios para a Corregedoria processar a demissão do réu em processo civil/administrativo (observado a defesa lá). O 'empréstimo' não quebra a ordem constitucional porque o grampo ocorreu por fins criminais corretos.",
+    "fundamentacao_incorretas": {
+      "A": "Incorreta. A vedação existe para DECRETAR UM GRAMPO DIRETAMENTE PARA O PAD (um PAD nunca pode pedir grampo inicial). O 'empréstimo' da vara criminal é válido.",
+      "C": "Incorreta. O juiz que detém o sigilo do processo criminal (e as mídias) é O ÚNICO que pode autorizar o compartilhamento (autorização de quebra de sigilo por declínio de instância).",
+      "D": "Incorreta. A prova pode ser compartilhada e analisada durante as apurações, havendo inclusive casos de absolvição penal e demissão cível, dada a independência mitigada das instâncias.",
+      "E": "Incorreta. Aplicável a todos os órgãos de fiscalização do Estado que respeitem o devido processo."
+    }
+  }
+]

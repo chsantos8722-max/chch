@@ -1,0 +1,477 @@
+[
+  {
+    "assunto": "Lei de Drogas (Lei 11.343/2006)",
+    "enunciado": "Durante o cumprimento de um mandado de busca e apreensão, a polícia encontra na residência de Tício 500 gramas de cocaína, balança de precisão e anotações do tráfico. Tício é réu primário, possui bons antecedentes e não há provas de que integre facção criminosa. No entanto, é flagrado utilizando uma balança e cadernos de contabilidade, evidenciando o comércio habitual. O Ministério Público nega o tráfico privilegiado alegando 'dedicação a atividades criminosas'. Segundo o STJ:",
+    "alternativas": {
+      "A": "A apreensão de balança de precisão e cadernos de contabilidade, por si sós, não afastam o tráfico privilegiado, pois são inerentes ao próprio crime de tráfico.",
+      "B": "A apreensão de instrumentos típicos do narcotráfico (balança, cadernos de contabilidade com histórico de vendas) constitui elemento idôneo para demonstrar a dedicação a atividades criminosas, afastando a aplicação do tráfico privilegiado (art. 33, §4º).",
+      "C": "O tráfico privilegiado só é afastado se houver condenação criminal prévia transitada em julgado (reincidência).",
+      "D": "Tício terá direito ao privilégio, pois a quantidade de 500 gramas é considerada irrisória pelos Tribunais Superiores.",
+      "E": "O juiz deverá desclassificar o crime para uso pessoal (art. 28), já que não houve flagrante da venda em si."
+    },
+    "gabarito": "B",
+    "fundamentacao_correta": "A alternativa B está correta. A jurisprudência do STJ é firme no sentido de que a apreensão de apetrechos típicos da comercialização reiterada de drogas (como balança de precisão, vasto material de embalagem, e cadernos de anotações com histórico de dívidas e clientes) demonstra que o agente se dedica de forma habitual à traficância, o que afasta o requisito legal da 'não dedicação a atividades criminosas' exigido para o tráfico privilegiado (art. 33, § 4º).",
+    "fundamentacao_incorretas": {
+      "A": "Incorreta. O STJ entende que a contabilidade e a estrutura indicam habitualidade, o que obsta o benefício que foi desenhado para o 'traficante eventual/marinheiro de primeira viagem'.",
+      "C": "Incorreta. A dedicação a atividades criminosas pode ser provada no próprio flagrante (pelos objetos apreendidos), independentemente de o réu ser primário e não ter antecedentes.",
+      "D": "Incorreta. 500 gramas de cocaína é quantidade elevadíssima, capaz de produzir milhares de porções, não sendo irrisória.",
+      "E": "Incorreta. A presença de balança e contabilidade evidencia dolo de tráfico (art. 33), afastando o uso próprio."
+    }
+  },
+  {
+    "assunto": "Estatuto do Desarmamento (Lei 10.826/2003)",
+    "enunciado": "Mévio subtrai para si um revólver calibre .38 pertencente à Polícia Civil, que possuía o brasão do Estado gravado em sua estrutura. Ele é flagrado semanas depois portando a arma em via pública. O Ministério Público denuncia Mévio pelo porte de arma de fogo. Considerando a existência do brasão público, Mévio responderá por:",
+    "alternativas": {
+      "A": "Porte ilegal de arma de fogo de uso restrito, pois armas com brasão estatal são equiparadas a restritas, independentemente do calibre.",
+      "B": "Porte ilegal de arma de fogo de uso permitido, visto que o calibre .38 é permitido e o brasão, por si só, não altera a classificação balística da arma na lei vigente.",
+      "C": "Porte ilegal de arma de fogo de uso proibido (crime hediondo).",
+      "D": "Peculato-desvio, absorvendo-se o porte de arma.",
+      "E": "Porte ilegal de arma de fogo com a causa de aumento de pena da metade (art. 20), por portar arma do Estado."
+    },
+    "gabarito": "B",
+    "fundamentacao_correta": "A alternativa B está correta. A jurisprudência do STJ (AgRg no HC 734.257/RJ) pacificou que o simples fato de a arma de fogo ostentar o brasão de uma força de segurança pública (ex: Polícia Civil ou Militar) NÃO a transforma em arma de uso restrito, se o seu calibre nominal for de uso permitido (como o .38 SPL). Mévio responderá pelo crime do art. 14 (Porte de uso permitido), em concurso com o crime patrimonial (furto ou receptação) cometido anteriormente.",
+    "fundamentacao_incorretas": {
+      "A": "Incorreta. Como explicado, o brasão não muda a classificação do calibre da arma perante o Decreto de Armas.",
+      "C": "Incorreta. Arma de uso proibido envolve artefatos dissimulados ou químicos/explosivos fora de convenção.",
+      "D": "Incorreta. Peculato exige que o autor seja funcionário público e tenha a posse do bem em razão do cargo. Mévio é particular que subtraiu a arma (furto).",
+      "E": "Incorreta. A majorante do art. 20 pune o policial/militar que comete o crime, e não o civil que furta a arma deles."
+    }
+  },
+  {
+    "assunto": "Lei de Abuso de Autoridade (Lei 13.869/2019)",
+    "enunciado": "Durante uma manifestação pacífica, um Policial Militar, visando impedir que um cidadão filme a abordagem policial com seu aparelho celular, arranca o telefone da mão do indivíduo e apaga as gravações, sob o pretexto de 'proteger o sigilo da operação policial ostensiva'. À luz da Lei de Abuso de Autoridade (Lei 13.869/2019):",
+    "alternativas": {
+      "A": "O policial agiu em estrito cumprimento do dever legal, pois filmar agentes do Estado em serviço sem autorização configura crime de violação de sigilo.",
+      "B": "O policial não comete crime, pois a lei de abuso só pune o ato de impedir a gravação se esta for feita por profissional de imprensa.",
+      "C": "A conduta configura infração administrativa, mas é atípica na esfera penal.",
+      "D": "A conduta configura o crime previsto na LAA de 'impedir, sem justa causa, a entrevista pessoal e reservada do preso', mediante interpretação extensiva.",
+      "E": "A conduta não possui um tipo penal autônomo e específico na Lei 13.869/2019 voltado para a 'filmagem', mas a ação arbitrária de tomar e apagar o celular configura, em tese, crime de constrangimento ilegal e dano/supressão de documento ou prova, além de ferir o direito fundamental de registro do cidadão em locais públicos."
+    },
+    "gabarito": "E",
+    "fundamentacao_correta": "A alternativa E está correta. PEGADINHA ESTRUTURAL! Durante a tramitação no Congresso, a Lei de Abuso de Autoridade PREVIA um artigo que criminalizava exatamente o ato de 'impedir ou tentar impedir, mediante violência ou grave ameaça, o registro fotográfico ou cinematográfico de fatos ocorridos em locais públicos'. CONTUDO, este artigo foi VETADO pelo Presidente da República e o veto foi mantido. Portanto, NÃO EXISTE na Lei de Abuso de Autoridade um tipo específico para 'impedir filmagem'. A conduta do policial, no entanto, é ilegal e atrai crimes do Código Penal (Constrangimento ilegal - art. 146, Supressão de documento - art. 305, ou até Dano - art. 163).",
+    "fundamentacao_incorretas": {
+      "A": "Incorreta. Filmar a ação policial em via pública é um direito constitucional garantido (liberdade de informação e fiscalização do poder público).",
+      "B": "Incorreta. Qualquer cidadão pode registrar fatos públicos. O erro da B é assumir que há crime específico na LAA.",
+      "C": "Incorreta. A conduta atrai tipos penais do Código Penal.",
+      "D": "Incorreta. O art. 20 (impedir entrevista) refere-se ao contato do preso com seu ADVOGADO, não a filmagens."
+    }
+  },
+  {
+    "assunto": "Lei Maria da Penha (Lei 11.340/2006)",
+    "enunciado": "Joana, vítima de violência doméstica, solicita Medidas Protetivas de Urgência (MPU) contra seu ex-marido. Após a concessão da medida de afastamento do lar, o ex-marido descumpre a ordem e tenta invadir a casa. Joana liga para o número 180 (Central de Atendimento à Mulher) para reportar o descumprimento. Nos termos da Lei 11.340/06, o Poder Público, para monitorar a fiscalização e a segurança das mulheres com MPU, deve priorizar qual providência tecnológica instituída pelas atualizações da lei?",
+    "alternativas": {
+      "A": "A inserção compulsória de microchip rastreador subcutâneo no agressor.",
+      "B": "O registro em banco de dados mantido pelo Conselho Nacional de Justiça, assegurado o acesso à polícia, ao Ministério Público e ao juiz, das medidas concedidas, e o fomento ao uso de dispositivos móveis de segurança (botão de pânico/tornozeleira).",
+      "C": "A confiscação definitiva e imediata do telefone celular do agressor.",
+      "D": "A interceptação telefônica automática do agressor, dispensada a ordem judicial prévia.",
+      "E": "O bloqueio imediato do CPF do agressor nos sistemas de trânsito e passaporte."
+    },
+    "gabarito": "B",
+    "fundamentacao_correta": "A alternativa B está correta. A Lei Maria da Penha foi modernizada (Lei 13.827/2019) criando o art. 38-A, que exige o registro das MPU em banco de dados mantido e regulamentado pelo CNJ (Conselho Nacional de Justiça), garantindo que a Polícia Militar ou Civil na ponta da linha tenha acesso instantâneo para saber se o agressor está ou não sob ordem de distanciamento, facilitando a prisão em flagrante pelo art. 24-A. Além disso, fomenta-se o monitoramento eletrônico (tornozeleiras e botão do pânico).",
+    "fundamentacao_incorretas": {
+      "A": "Incorreta. Procedimento invasivo e inconstitucional (fere a dignidade humana no âmbito da mutilação/implante).",
+      "C": "Incorreta. A lei não prevê confisco telefônico genérico, mas pode ordenar a proibição de contato.",
+      "D": "Incorreta. A interceptação sempre exige ordem judicial específica e atrelada a crime punido com reclusão.",
+      "E": "Incorreta. Tais restrições civis genéricas dependem de ações específicas (execuções) e não são efeitos diretos das MPU padrão."
+    }
+  },
+  {
+    "assunto": "Lei de Tortura (Lei 9.455/1997)",
+    "enunciado": "Mévio, policial civil, prende Tício em flagrante. Durante o trajeto até a delegacia, Mévio algema Tício de forma excessivamente apertada e liga o aquecedor da viatura no máximo durante um dia de 40 graus, deixando o preso no compartimento fechado para 'aprender a respeitar a polícia' (sem intenção de obter confissão, apenas para castigar). Tício sofre queimaduras de primeiro grau e intenso sofrimento físico. A conduta de Mévio se amolda à:",
+    "alternativas": {
+      "A": "Tortura-Prova, pois a ação visa submeter o detido ao controle estatal.",
+      "B": "Maus-tratos do Código Penal, pois o policial detém o direito de guarda provisória.",
+      "C": "Tortura-Castigo (Art. 1º, inciso II, da Lei 9.455/97), por submeter pessoa sob sua guarda, poder ou autoridade a intenso sofrimento físico ou mental, como forma de aplicar castigo pessoal.",
+      "D": "Crime de abuso de autoridade por sujeitar o preso a situação vexatória, afastada a tortura por falta de dolo de lesionar.",
+      "E": "Lesão corporal culposa, pois o aquecimento da viatura é fator mecânico do veículo."
+    },
+    "gabarito": "C",
+    "fundamentacao_correta": "A alternativa C está correta. A conduta preenche todos os requisitos da Tortura-Castigo (art. 1º, II). Sujeito ativo que detém GUARDA, PODER ou AUTORIDADE (o policial com o preso). Conduta: submeter a INTENSO sofrimento físico (aquecedor no máximo em dia escaldante causando queimaduras). Finalidade: aplicar CASTIGO pessoal ('para aprender a respeitar').",
+    "fundamentacao_incorretas": {
+      "A": "Incorreta. A Tortura-Prova (inciso I, 'a') exige a finalidade de obter informação, declaração ou confissão. O policial não queria arrancar uma fala, apenas punir.",
+      "B": "Incorreta. Maus-tratos (art. 136 CP) ocorre em contexto de abuso dos meios de educação/correção. Se há 'intenso sofrimento', a conduta qualifica-se como tortura pelo princípio da especialidade.",
+      "D": "Incorreta. O Abuso de Autoridade (vexame/uso de algemas) fica absorvido pela gravidade do crime de Tortura quando o dolo avança para a inflição deliberada de suplício (castigo físico severo).",
+      "E": "Incorreta. Houve dolo direto na conduta (ligou de propósito para castigar)."
+    }
+  },
+  {
+    "assunto": "Estatuto da Criança e do Adolescente (Lei 8.069/1990)",
+    "enunciado": "A Lei 14.344/2022 (Lei Henry Borel) trouxe severas inovações no ECA para o combate à violência contra crianças e adolescentes. Dentre as alterações, um crime omissivo específico foi inserido no ECA (art. 244-B, § 1º) visando punir quem tem o dever de comunicar violências aos órgãos competentes. Deixar de comunicar à autoridade pública a prática de violência, de tratamento cruel ou degradante ou de formas violentas de educação, correção ou disciplina contra criança ou adolescente (quando tiver o dever legal ou familiar de fazê-lo) constitui:",
+    "alternativas": {
+      "A": "Crime de Omissão de Socorro Agravado, punido com reclusão.",
+      "B": "Infração administrativa, sujeita a multa cível revertida ao Fundo dos Direitos da Criança.",
+      "C": "Crime omissivo previsto no ECA, punido com pena de detenção de 6 (seis) meses a 3 (três) anos, com aumento de pena se da omissão resultar lesão grave ou morte.",
+      "D": "Crime hediondo na modalidade omissiva imprópria.",
+      "E": "Fato atípico se o omissor for ascendente (pai/mãe) do agressor, por direito ao silêncio familiar."
+    },
+    "gabarito": "C",
+    "fundamentacao_correta": "A alternativa C está correta. A Lei Henry Borel inovou ao tipificar a OMISSÃO DE COMUNICAÇÃO (Art. 26 da Lei 14.344/22 incluiu no ECA). Se a mãe, professor, ou médico sabe que a criança sofre espancamentos crônicos (como foi o caso do menino Henry Borel) e NÃO COMUNICA as autoridades (Conselho Tutelar, Polícia), comete crime punido com DETENÇÃO de 6 meses a 3 anos. Se dessa omissão (silêncio) resultar lesão grave, a pena aumenta de metade; se resultar morte, a pena é triplicada.",
+    "fundamentacao_incorretas": {
+      "A": "Incorreta. A pena não é de reclusão (é detenção) e possui nome jurídico autônomo (Deixar de comunicar...).",
+      "B": "Incorreta. Antes havia apenas infração administrativa no ECA para médicos/professores, hoje existe CRIME aplicável a quem tem o dever legal ou relação de poder.",
+      "D": "Incorreta. O crime omissivo da comunicação não é classificado como hediondo.",
+      "E": "Incorreta. O dever de proteger o vulnerável suprime a omissão em prol de parente agressor. A mãe/pai responde criminalmente."
+    }
+  },
+  {
+    "assunto": "Crimes Hediondos (Lei 8.072/1990)",
+    "enunciado": "Considerando o rol taxativo de Crimes Hediondos (Art. 1º da Lei 8.072/90), assinale a alternativa que elenca um crime que É classificado pela lei como hediondo na sua modalidade TENTADA:",
+    "alternativas": {
+      "A": "Lesão Corporal de natureza gravíssima contra Policial Rodoviário Federal no exercício da função.",
+      "B": "Epidemia com resultado morte.",
+      "C": "Homicídio Qualificado (Ex: praticado por motivo fútil).",
+      "D": "Latrocínio quando o agente subtrai o bem, mas a vítima não sofre qualquer lesão ou morte por erro de pontaria.",
+      "E": "Associação criminosa armada."
+    },
+    "gabarito": "C",
+    "fundamentacao_correta": "A alternativa C está correta. A Lei 8.072/90 diz expressamente no art. 1º que os crimes ali previstos são hediondos 'CONSUMADOS OU TENTADOS'. O Homicídio Qualificado (art. 121, §2º) admite tentativa (Tentativa de Homicídio Qualificado é crime hediondo). ATENÇÃO AOS OUTROS: A epidemia só é hedionda se houver RESULTADO morte consumado. A lesão gravíssima não se admite na forma tentada para fins hediondos lógicos (tentar lesionar alguém gravissimamente e não conseguir recai em vias de fato, lesão simples consumada, ou tentativa de homicídio, e não em 'tentativa de lesão gravíssima hedionda').",
+    "fundamentacao_incorretas": {
+      "A": "Incorreta. A hediondez exige o RESULTADO lesão gravíssima/morte.",
+      "B": "Incorreta. A Epidemia (art. 267) só consta no rol dos hediondos 'quando o fato resulta MORTE' (§ 1º). Exige o resultado consumado.",
+      "D": "Incorreta. Latrocínio exige a morte consumada para sua classificação principal. Se a morte é tentada e a subtração consumada/tentada, STF/STJ classificam como tentativa de latrocínio (que também é hedionda), mas a redação da 'D' indica que a vítima não sofreu *nada* (sequer risco vital comprovado) o que pende para roubo majorado consumado.",
+      "E": "Incorreta. Associação criminosa (art 288 CP) não está no rol."
+    }
+  },
+  {
+    "assunto": "Crimes de Trânsito (Lei 9.503/1997 - CTB)",
+    "enunciado": "A Lei 13.546/2017 trouxe mudanças para impedir que motoristas embriagados causassem mortes e saíssem impunes com penas restritivas de direitos. Se um motorista condenado por Homicídio Culposo no Trânsito sob a influência de álcool (Art. 302, § 3º - pena de 5 a 8 anos de reclusão) comparecer à audiência de instrução, qual benefício processual ou penal lhes está expressamente VEDADO pelo CTB (Art. 312-A)?",
+    "alternativas": {
+      "A": "É vedada a suspensão da CNH, sendo aplicável apenas o recolhimento do veículo.",
+      "B": "É vedada a aplicação da substituição da pena privativa de liberdade por penas restritivas de direitos (Art. 44 do CP).",
+      "C": "É vedado o livramento condicional se não houver reparação de danos civis.",
+      "D": "É vedada a progressão para o regime semiaberto.",
+      "E": "É vedado o recurso em liberdade."
+    },
+    "gabarito": "B",
+    "fundamentacao_correta": "A alternativa B está correta. O art. 312-A do CTB determina categoricamente: 'Para os crimes relacionados nos arts. 302, § 3º, e 303, § 2º (homicídio culposo embriagado e lesão culposa grave/gravíssima embriagado), NÃO SE APLICA a substituição de pena privativa de liberdade por pena restritiva de direitos'. O motorista cumprirá a pena de cadeia (reclusão) e não pode trocar por serviços à comunidade ou pagamento de cestas básicas.",
+    "fundamentacao_incorretas": {
+      "A": "Incorreta. A suspensão da CNH é pena acessória obrigatória que SERÁ aplicada cumulativamente.",
+      "C": "Incorreta. A lei não exige reparação cível como requisito expresso e exclusivo impeditivo de livramento neste crime específico.",
+      "D": "Incorreta. O réu terá direito a progressão normal de regime prevista na Lei de Execução Penal.",
+      "E": "Incorreta. O direito de recorrer em liberdade submete-se às regras do art. 312 do CPP (preventiva). Não há prisão automática sem fundamentos no CTB."
+    }
+  },
+  {
+    "assunto": "Lei de Organizações Criminosas (Lei 12.850/2013)",
+    "enunciado": "Sobre as regras do Acordo de Colaboração Premiada delineadas após o Pacote Anticrime (Lei 13.964/2019), o Ministério Público, ao negociar com o réu delator, possui obrigações processuais rígidas sobre o uso das provas em caso de arquivamento da negociação. Se as negociações fracassarem e o acordo NÃO FOR CELEBRADO ou NÃO FOR HOMOLOGADO, a lei determina que:",
+    "alternativas": {
+      "A": "O Ministério Público poderá utilizar as informações prestadas pelo colaborador para instruir denúncia contra ele, desde que pautadas em provas indiciárias prévias.",
+      "B": "As informações e provas trazidas pelo delator na negociação fracassada devem ser destruídas, não podendo o Ministério Público ou a Polícia Federal delas se utilizar para qualquer fim, seja contra o próprio delator ou contra terceiros citados.",
+      "C": "As provas poderão ser usadas contra terceiros, mas não contra o colaborador.",
+      "D": "As tratativas serão encaminhadas ao juiz que poderá forçar a homologação por interesse público.",
+      "E": "As provas autoincriminatórias serão usadas como confissão simples com atenuante na pena do colaborador no processo normal."
+    },
+    "gabarito": "B",
+    "fundamentacao_correta": "A alternativa B está correta. A Lei 12.850/13, no art. 3º-B, § 6º, inserido pelo Pacote Anticrime, dispõe claramente a regra do sigilo e proibição de uso da negociação morta: 'Em caso de não celebração do acordo por iniciativa do Ministério Público ou do delegado de polícia, o colaborador não poderá ser responsabilizado pelas informações prestadas (...) As INFORMAÇÕES e PROVAS apresentadas pelo colaborador NÃO PODERÃO SER UTILIZADAS PARA QUALQUER FIM, seja contra o próprio colaborador, seja contra terceiros'. Tudo o que foi dito na mesa de negociação vira fumaça jurídica.",
+    "fundamentacao_incorretas": {
+      "A": "Incorreta. É vedado o uso contra o colaborador (vedação à autoincriminação sem prêmio).",
+      "C": "Incorreta. A vedação legal (art 3-B, §6º) foi expressa: não pode usar para 'qualquer fim', nem mesmo contra terceiros citados. O MP deve apagar o que ouviu e buscar as provas por outras vias lícitas independentes.",
+      "D": "Incorreta. O juiz não participa e não pode obrigar o MP a assinar acordo (o Ministério Público é titular da ação).",
+      "E": "Incorreta. Não configura confissão válida no processo, pois proferida sob a expectativa de um contrato de prêmios que não se concretizou."
+    }
+  },
+  {
+    "assunto": "Estatuto do Idoso (Lei 10.741/2003)",
+    "enunciado": "Mévio (filho) submete seu pai, de 81 anos e portador de demência leve, a condições de risco. Mévio deixa o pai trancado em casa sem comida ou assistência o dia todo enquanto trabalha. Em um desses dias, o idoso tenta sair pela janela e quebra a perna (lesão corporal de natureza grave). O Ministério Público denuncia Mévio pelo crime de expor a perigo a integridade e saúde do idoso (Art. 99 do Estatuto). Sabendo que o crime base (sem qualificadora) tem pena de 2 meses a 1 ano, como fica a tipificação do fato e o processo com a ocorrência da lesão grave?",
+    "alternativas": {
+      "A": "Mévio responde pelo Art. 99, mas, devido à lesão corporal de natureza grave, o crime passa à forma qualificada, com pena de reclusão de 1 a 4 anos, afastando a competência do Juizado Especial Criminal (JECRIM).",
+      "B": "A lesão grave atrai a competência do Tribunal do Júri por colocar a vida em perigo.",
+      "C": "Mévio responderá por lesão corporal grave (CP), absorvendo o crime de maus-tratos do Estatuto.",
+      "D": "O crime é de omissão de socorro, com a pena triplicada devido ao grau de parentesco.",
+      "E": "O fato é atípico, pois Mévio agiu sob estado de necessidade ao precisar sair para trabalhar para garantir o sustento da família."
+    },
+    "gabarito": "A",
+    "fundamentacao_correta": "A alternativa A está correta. O Art. 99 do Estatuto do Idoso (Expor a perigo... sujeitando a condições desumanas ou privando de alimentos/cuidados) possui formas QUALIFICADAS pelo resultado (preterdolo). § 1º: 'Se do fato resulta lesão corporal de natureza grave: pena - RECLUSÃO, de 1 (um) a 4 (quatro) anos'. Como a pena máxima pulou para 4 anos de reclusão, o crime EXTRAPOLA o teto da Lei 9.099 (JECRIM, que só julga até 2 anos). O processo correrá na Vara Criminal Comum, sem direito à transação penal.",
+    "fundamentacao_incorretas": {
+      "B": "Incorreta. O Júri julga exclusivamente crimes DOLOSOS CONTRA A VIDA (homicídio, instigação ao suicídio, aborto, infanticídio).",
+      "C": "Incorreta. O princípio da especialidade exige a aplicação do Estatuto do Idoso, que já previu o resultado agravador no seu próprio tipo penal (art. 99, § 1º).",
+      "D": "Incorreta. A omissão de socorro (art 97) ocorre quando há perigo iminente na rua e a pessoa se omite. Aqui, Mévio era o garante legal (filho/cuidador) e privou o pai de cuidados básicos no lar, enquadrando-se em maus-tratos (art 99).",
+      "E": "Incorreta. O abandono de vulnerável por trabalho não é aceito como estado de necessidade, dada a exigência de acionamento do poder público/assistência social para suprir a guarda."
+    }
+  },
+  {
+    "assunto": "Lei de Lavagem de Dinheiro (Lei 9.613/1998)",
+    "enunciado": "A Lei 9.613/98 (Lei de Lavagem) possui um dispositivo rigoroso quanto à concessão de liberdade aos denunciados por lavar capitais. O Artigo 3º, que proibia a concessão de liberdade provisória com ou sem fiança aos crimes de lavagem, sofreu escrutínio constitucional. Sobre a liberdade provisória na Lavagem de Dinheiro, a atual jurisprudência e doutrina determinam:",
+    "alternativas": {
+      "A": "O crime de lavagem de dinheiro é inafiançável na fase policial e judicial, de modo absoluto, por equiparação constitucional ao tráfico.",
+      "B": "O Supremo Tribunal Federal e as reformas legislativas revogaram e declararam inconstitucional a vedação absoluta de liberdade provisória imposta pela Lei, passando o crime de lavagem a admitir liberdade provisória (com ou sem fiança), dependendo dos requisitos do art. 312 do CPP (prisão preventiva).",
+      "C": "É permitida a liberdade provisória apenas se o crime antecedente não for hediondo.",
+      "D": "A liberdade provisória na lavagem de dinheiro só pode ser concedida após o repatriamento (devolução) dos valores depositados no exterior.",
+      "E": "A fiança pode ser concedida exclusivamente pelo Delegado de Polícia se o valor lavado for inferior a 10 salários mínimos."
+    },
+    "gabarito": "B",
+    "fundamentacao_correta": "A alternativa B está correta. A antiga redação do art. 3º da Lei de Lavagem (que vedava a liberdade provisória e a fiança) foi suprimida pela Lei 12.683/2012 e a matéria foi pacificada pelo STF (que já havia derrubado as vedações automáticas na Lei de Drogas e Hediondos). Hoje, NÃO EXISTE vedação automática de liberdade para o lavador de dinheiro. Se o réu for primário, tiver residência e não houver risco de fuga ou destruição de provas (requisitos do art. 312 do CPP da Preventiva), o juiz PODE E DEVE conceder a liberdade provisória (com ou sem fiança).",
+    "fundamentacao_incorretas": {
+      "A": "Incorreta. Lavagem não é crime hediondo nem equiparado (os equiparados são Tráfico, Tortura e Terrorismo - 3T).",
+      "C": "Incorreta. A natureza do crime antecedente não trava o direito processual à cautelar na lavagem.",
+      "D": "Incorreta. O repatriamento é requisito para prêmios da delação (redução de pena), não para soltura provisória do réu comum presumidamente inocente.",
+      "E": "Incorreta. A pena de lavagem é de 3 a 10 anos. O delegado só arbitra fiança para crimes com pena máxima de até 4 anos."
+    }
+  },
+  {
+    "assunto": "Estatuto do Desarmamento (Lei 10.826/2003)",
+    "enunciado": "Mévio, colecionador de armas de fogo (CAC), adquire em Miami (EUA) 5 miras a laser de alta precisão e 10 silenciadores de última geração (Acessórios classificados como de uso RESTRITO pelas Forças Armadas Brasileiras). Mévio coloca os itens na mala e ingressa no Brasil de avião sem declará-los à Receita Federal e sem pedir autorização ao Exército, visando acoplá-los em seu acervo no Brasil. Flagrado pela Polícia Federal no aeroporto, Mévio responderá por:",
+    "alternativas": {
+      "A": "Contrabando (art. 334-A do CP), em razão da importação de mercadoria proibida.",
+      "B": "Tráfico Internacional de Arma de Fogo (art. 18 da Lei 10.826/03), crime que abarca expressamente a importação ilegal de arma, munição OU ACESSÓRIO.",
+      "C": "Posse de Acessório de Uso Restrito (art. 16, caput), visto que a arma não foi encontrada.",
+      "D": "Mera infração aduaneira (descaminho), sujeita a perdimento dos bens e multa, caso o valor dos bens não ultrapasse a cota de isenção de U$ 1.000.",
+      "E": "Fato atípico, pois silenciadores são classificados como insumos e não armas de fogo."
+    },
+    "gabarito": "B",
+    "fundamentacao_correta": "A alternativa B está correta. A tipificação é implacável. O Art. 18 do Estatuto do Desarmamento estabelece o crime: 'Importar, exportar ou favorecer a entrada ou saída do território nacional, a qualquer título, de arma de fogo, ACESSÓRIO ou MUNIÇÃO, sem autorização da autoridade competente'. A importação de 'silenciadores e miras de uso restrito' sem autorização configura TRÁFICO INTERNACIONAL DE ARMA. Em razão do Princípio da Especialidade, afasta-se o crime comum de Contrabando do CP. Além disso, pelo Pacote Anticrime, esse crime é HEDIONDO.",
+    "fundamentacao_incorretas": {
+      "A": "Incorreta. Contrabando é crime comum subsidiário. Havendo lei especial (Estatuto do Desarmamento, art 18), incide nela.",
+      "C": "Incorreta. O art. 16 pune a posse INTERNA (dentro do Brasil). O ato de CRUZA A FRONTEIRA/Mala aeroporto caracteriza a IMPORTAÇÃO (Art 18 - Tráfico), muito mais severo (8 a 16 anos).",
+      "D": "Incorreta. O princípio da insignificância (descaminho/cota) não se aplica a objetos bélicos controlados, dada a gravidade à segurança nacional.",
+      "E": "Incorreta. Silenciador e mira restrita são ACESSÓRIOS tipificados taxativamente na lei penal das armas."
+    }
+  },
+  {
+    "assunto": "Lei de Interceptação Telefônica (Lei 9.296/1996)",
+    "enunciado": "A respeito do acesso a aparelhos de telefone celular apreendidos validamente (mediante prisão em flagrante na rua) pelas autoridades policiais. O policial prende o assaltante e apreende o smartphone do criminoso. Com base na jurisprudência do STJ e STF (Tema 977), para que a polícia possa acessar os DADOS, MENSAGENS DE WHATSAPP E FOTOS ARMAZENADAS naquele aparelho celular:",
+    "alternativas": {
+      "A": "É desnecessária a autorização judicial, pois a apreensão lícita em flagrante retira a proteção constitucional de intimidade do objeto apreendido.",
+      "B": "É imprescindível a prévia AUTORIZAÇÃO JUDICIAL (mandado de quebra de sigilo de dados telemáticos), sendo nula a prova obtida mediante devassa direta do aparelho pelos policiais sem o crivo do juiz.",
+      "C": "Basta a autorização expressa do Delegado de Polícia no bojo do inquérito, através de ofício ao setor de perícias (Instituto de Criminalística).",
+      "D": "O acesso é lícito apenas se for para identificar comparsas foragidos (estado de necessidade investigativo).",
+      "E": "A prova será lícita, mas o policial responderá administrativamente por quebra de protocolo."
+    },
+    "gabarito": "B",
+    "fundamentacao_correta": "A alternativa B está correta. Jurisprudência pacífica do Superior Tribunal de Justiça (STJ) e do STF (Tema 977 de Repercussão Geral): O acesso aos dados e mensagens de celular apreendido, MESMO EM SITUAÇÃO DE PRISÃO EM FLAGRANTE, *depende de prévia autorização judicial* (Quebra de Sigilo de Dados Telemáticos). A intimidade e o sigilo das comunicações (art. 5º, X e XII da CF) não caem automaticamente pelo fato do aparelho estar nas mãos da polícia. Se o policial fuçar o Whatsapp sem a ordem do juiz, a prova será declarada NULA e ILÍCITA.",
+    "fundamentacao_incorretas": {
+      "A": "Incorreta. A apreensão garante o recolhimento físico da prova (o objeto), mas não autoriza a violação lógica/virtual dos arquivos íntimos.",
+      "C": "Incorreta. Delegado não possui cláusula de reserva de jurisdição para quebrar sigilos constitucionais. Ele deve REQUERER a ordem ao Juiz criminal.",
+      "D": "Incorreta. Não existe a excludente de 'estado de necessidade investigativo' para suprir mandato judicial em apreensões comuns de rua.",
+      "E": "Incorreta. A consequência primária é a NULIDADE ABSOLUTA da prova (e contaminação das provas derivadas) no processo penal do réu."
+    }
+  },
+  {
+    "assunto": "Lei de Drogas (Lei 11.343/2006)",
+    "enunciado": "Mévio, médico psiquiatra regularmente registrado no CRM, mas movido pelo intuito de lucrar R$ 5.000,00 por semana, prescreve dolosamente dezenas de receitas de medicamentos de tarja preta (psicotrópicos controlados que causam dependência) para pacientes fantasmas e revendedores, sabendo que as substâncias não possuem indicação clínica para aquelas pessoas e vão alimentar o vício recreativo. Na Lei de Drogas, Mévio responderá por:",
+    "alternativas": {
+      "A": "Exercício irregular da medicina (Código Penal).",
+      "B": "Tráfico de Drogas (art. 33, caput), que inclui o núcleo verbal 'PRESCREVER', sujeitando-o às penas normais do tráfico e hediondez.",
+      "C": "Crime do art. 38 (Prescrever culposamente substância entorpecente), com pena branda de detenção de 6 meses a 2 anos, por possuir diploma médico.",
+      "D": "Fato atípico perante a Lei de Drogas, pois o medicamento tem registro na ANVISA, cabendo apenas cassação do CRM.",
+      "E": "Associação criminosa com os pacientes recebedores."
+    },
+    "gabarito": "B",
+    "fundamentacao_correta": "A alternativa B está correta. A redação do crime central do Tráfico de Drogas (art. 33, caput) é riquíssima e de ação múltipla (tem 18 verbos). Entre eles, está o verbo: PRESCREVER drogas sem autorização ou em desacordo com determinação legal ou regulamentar. Quando o médico receita a droga com DOLO de alimentar vícios ilegais ou tráfico, agindo à margem da ética e da necessidade médica, ele pratica TRÁFICO DE DROGAS (pena 5 a 15 anos). O crime do art. 38 (prescrever com pena leve) só se aplica quando o médico prescreve a mais por ERRO (CULPA, negligência ou imperícia), mas Mévio agiu dolosamente.",
+    "fundamentacao_incorretas": {
+      "A": "Incorreta. Ele tem CRM (é médico), logo não está exercendo ilegalmente. O dolo dele é de fomentar entorpecente proibido (Drogas).",
+      "C": "Incorreta. O art. 38 é estritamente CULPOSO (quando o médico não tem intenção de vender, mas apenas erra a dose no receituário ou confunde a medicação).",
+      "D": "Incorreta. Substâncias de tarja preta contidas nas listas da Portaria 344/ANVISA (F1, F2) são consideradas 'drogas' pela lei penal se repassadas fora da indicação legal/regulamentar.",
+      "E": "Incorreta. Associação exige estabilidade e permanência; o foco aqui é a tipificação da conduta principal de receitar."
+    }
+  },
+  {
+    "assunto": "Estatuto da Criança e do Adolescente (Lei 8.069/1990)",
+    "enunciado": "A respeito das penas e sanções no ECA para crimes praticados por adultos contra crianças. Tício é condenado por produzir cenas de pornografia infantil (art. 240 do ECA). Além da pena de reclusão de 4 a 8 anos e multa, o art. 241-G da lei estipula expressamente um efeito secundário/pena acessória que atinge certas restrições comportamentais e sociais do condenado. Trata-se da:",
+    "alternativas": {
+      "A": "Castração química compulsória durante a execução da pena.",
+      "B": "Inabilitação, ainda que temporária, para o exercício de cargo, função ou emprego público, bem como de mandato eletivo, sem necessidade de fundamentação.",
+      "C": "Incapacidade para o exercício do poder familiar, guarda, tutela ou curatela, E a inabilitação para o exercício de atividade, cargo ou função pública (ou privada) que implique CONTATO HABITUAL COM CRIANÇAS E ADOLESCENTES.",
+      "D": "Proibição de adotar crianças no exterior.",
+      "E": "Obrigação de usar tornozeleira eletrônica perpetuamente."
+    },
+    "gabarito": "C",
+    "fundamentacao_correta": "A alternativa C está correta. Uma inclusão formidável no ECA para afastar o lobo do galinheiro. O art. 241-G (inserido para crimes sexuais/pornografia do Estatuto) diz que a condenação implicará na incapacidade para o poder familiar, guarda ou tutela, e na INABILITAÇÃO para atividade, emprego ou cargo que implique CONTATO HABITUAL COM CRIANÇA OU ADOLESCENTE. Ex: se um professor, pediatra ou motorista de van escolar for condenado por pornografia infantil, ele estará permanentemente inabilitado (proibido) de exercer profissões que coloquem crianças à sua mercê.",
+    "fundamentacao_incorretas": {
+      "A": "Incorreta. O Brasil não admite sanções físicas, corporais ou mutilação química sem consentimento médico alheio à pena (CF/88 veda penas cruéis).",
+      "B": "Incorreta. A inabilitação aqui é FOCADA e específica para cargos/funções *que tenham contato com crianças*.",
+      "D": "Incorreta. O efeito abarca restrições laborais e poder familiar diretos em território nacional que espraiam para adoções, mas a alternativa C traz o texto exato e completo.",
+      "E": "Incorreta. O Brasil veda penas de caráter perpétuo."
+    }
+  },
+  {
+    "assunto": "Lei de Crimes Ambientais (Lei 9.605/1998)",
+    "enunciado": "O Art. 29 da Lei 9.605/1998 pune com detenção de 6 meses a 1 ano aquele que 'matar, perseguir, caçar, apanhar, utilizar espécimes da fauna silvestre, nativos ou em rota migratória, sem a devida permissão'. O § 4º do referido artigo estipula CAUSAS DE AUMENTO DE PENA (da metade). Assinale a alternativa que elenca corretamente uma dessas circunstâncias que geram o aumento penal no crime de caça:",
+    "alternativas": {
+      "A": "Se o crime é praticado com uso de facões (arma branca).",
+      "B": "Se a caça é realizada em área de reserva legal urbana privada.",
+      "C": "Se o crime é praticado DURANTE A NOITE, com abuso de licença, dentro de unidade de conservação ou com o emprego de métodos cruéis (ex: armadilhas e venenos que propiciem destruição em massa).",
+      "D": "Se o crime for cometido para saciar a fome do agente.",
+      "E": "Se o animal abatido for de grande porte, como capivaras ou jacarés."
+    },
+    "gabarito": "C",
+    "fundamentacao_correta": "A alternativa C está correta. A letra da lei (Art. 29, § 4º) lista taxativamente as majorantes (metade da pena) para a caça ilegal. Aumenta-se a pena se o crime é cometido: I - contra espécie rara ou ameaçada de extinção; II - em período de defeso (procriação); III - DURANTE A NOITE (aproveitando-se da vulnerabilidade da fauna); IV - com ABUSO DE LICENÇA (o caçador esportivo que extrapola o limite autorizado); V - em UNIDADE DE CONSERVAÇÃO; VI - com uso de MÉTODOS CRUÉIS ou que provoquem destruição em massa (veneno, explosivo, arapucas contundentes).",
+    "fundamentacao_incorretas": {
+      "A": "Incorreta. A lei foca em armadilhas cruéis e meios de destruição em massa (redes, armadilhas pesadas, fogo).",
+      "B": "Incorreta. A proteção de aumento é para Unidades de Conservação Federais/Estaduais (SNUC).",
+      "D": "Incorreta. Saciar a fome é causa de EXCLUSÃO DA ILICITUDE (Art. 37, I - Estado de Necessidade da caça). Isenta de crime, não aumenta a pena.",
+      "E": "Incorreta. O tamanho do animal é irrelevante; importa a espécie estar em extinção."
+    }
+  },
+  {
+    "assunto": "Estatuto do Idoso (Lei 10.741/2003)",
+    "enunciado": "Considerando as diretrizes de atendimento preferencial previstas no Estatuto do Idoso, a lei estabelece não apenas o trâmite acelerado para julgamentos, mas impõe sanções a quem frustrar o direito material. No caso de Mévio, idoso de 65 anos de idade, que não possui condições de se sustentar (comprovadamente miserável) e seus filhos não possuem renda, qual direito assegurado constitucionalmente ganha regulamentação expressa no Estatuto e, se negado, enseja responsabilização estatal e mandado de segurança?",
+    "alternativas": {
+      "A": "A concessão imediata de aposentadoria rural e urbana híbrida no valor de 2 salários mínimos.",
+      "B": "O Benefício de Prestação Continuada (BPC), correspondente a 1 (um) salário mínimo mensal, aos idosos a partir de 65 (sessenta e cinco) anos que não possuam meios para prover sua subsistência ou tê-la provida por sua família.",
+      "C": "O direito a um carro popular subsidiado integralmente com isenção total de IPI/ICMS aos 60 anos.",
+      "D": "O recebimento antecipado do seguro DPVAT em caso de falecimento de parentes.",
+      "E": "O acesso a asilos estatais, ficando o poder público eximido de pagar valores em dinheiro à família do idoso."
+    },
+    "gabarito": "B",
+    "fundamentacao_correta": "A alternativa B está correta. A LOAS (Lei Orgânica da Assistência Social) e o Estatuto do Idoso (Art. 34) materializaram o preceito constitucional do Art. 203, V, da CF. É assegurado o Benefício de Prestação Continuada (BPC) no valor de UM SALÁRIO MÍNIMO mensal à pessoa idosa com SESSENTA E CINCO (65) ANOS OU MAIS, desde que comprove hipossuficiência (que a família ganha frações ínfimas per capita e não pode sustentá-lo). Se o INSS negar indevidamente, o MP ou a Defensoria entram com ação para impor a concessão do direito básico alimentar.",
+    "fundamentacao_incorretas": {
+      "A": "Incorreta. Não é 2 salários e não é uma 'aposentadoria' (benefício previdenciário exige contribuição). O BPC é um benefício de ASSISTÊNCIA SOCIAL (não exige contribuição prévia).",
+      "C": "Incorreta. Isenção de veículos atende a regramentos de pessoas com deficiência severa (PCD/Táxi), e não apenas ao recorte de 60 anos base do Estatuto.",
+      "D": "Incorreta. O DPVAT segue rito civil securitário da Susep sem antecipação exclusiva por idade, mas por gravidade do acidente.",
+      "E": "Incorreta. A institucionalização (asilo) é a ÚLTIMA medida. O Estatuto prioriza a permanência do idoso na família e a concessão da renda (BPC) é justamente para viabilizar que ele coma e viva no lar."
+    }
+  },
+  {
+    "assunto": "Lei de Crimes Ambientais (Lei 9.605/1998)",
+    "enunciado": "O Artigo 32 da Lei de Crimes Ambientais tipifica os maus-tratos. No entanto, o § 1º do mesmo artigo estipula a figura equiparada ('Incorre nas mesmas penas quem...'). Qual das condutas abaixo é textualmente equiparada e punida com as mesmas sanções de maus-tratos pelo Art. 32 da Lei 9.605/98?",
+    "alternativas": {
+      "A": "Quem abandona cachorros na via pública, e apenas eles.",
+      "B": "Quem transporta rebanhos em caminhões sem ar condicionado.",
+      "C": "Quem realiza EXPERIÊNCIA DOLOROSA OU CRUEL em animal vivo, ainda que para fins didáticos ou científicos, QUANDO EXISTIREM RECURSOS ALTERNATIVOS.",
+      "D": "Quem sacrifica bovinos sem utilizar pistola pneumática insensibilizadora, punindo o açougueiro diretamente.",
+      "E": "Quem expõe animais exóticos em circos sem registro internacional de procedência (CITES)."
+    },
+    "gabarito": "C",
+    "fundamentacao_correta": "A alternativa C está correta. A letra expressa do Art. 32, § 1º, da Lei 9.605/98 combate os abusos no mundo acadêmico e em laboratórios clandestinos (vivissecção inútil): 'Incorre nas mesmas penas quem realiza EXPERIÊNCIA DOLOROSA ou cruel em animal vivo, ainda que para fins didáticos ou científicos, QUANDO EXISTIREM RECURSOS ALTERNATIVOS' (ex: fazer o teste em simuladores digitais ou pele sintética, mas o pesquisador opta por cortar o coelho vivo atoa). Essa prática se equipara criminalmente ao espancamento na rua.",
+    "fundamentacao_incorretas": {
+      "A": "Incorreta. Abandonar cão é maus-tratos base, mas a lei de equiparação literal foca muito explicitamente nas experiências cruéis.",
+      "B": "Incorreta. As regulamentações de GTA para bois são sanitárias/agropecuárias. Causar maus-tratos no transporte pune a ação descuidada com calor extremo (Art 32 base), mas não é o texto do §1º.",
+      "D": "Incorreta. Regulamentos do Ministério da Agricultura ditam a regra do abate; a infração atrai sanções, mas a literalidade do §1º cobrada nas provas refere-se a experiências biológicas/científicas cruéis.",
+      "E": "Incorreta. Exposição em circo de fauna exótica ilegal atrai crimes de comércio e introdução, não recaindo na descrição técnica requerida da equiparação de testes cruéis."
+    }
+  },
+  {
+    "assunto": "Lei de Abuso de Autoridade (Lei 13.869/2019)",
+    "enunciado": "A respeito do crime previsto no Art. 19 da LAA: 'Impedir ou retardar, injustificadamente, o envio de pleito de preso à autoridade judiciária competente para a apreciação da legalidade de sua prisão ou das circunstâncias de sua custódia'. Trata-se do clássico ato do policial/agente carcerário que pega a carta (ou pedido de soltura) do preso ao juiz e 'engaveta' de propósito. O parágrafo único deste artigo pune quem, no mesmo contexto, não emite um documento vital no momento da prisão. Qual documento é esse?",
+    "alternativas": {
+      "A": "A Carteira de Trabalho para garantir auxílio-reclusão.",
+      "B": "A Nota de Culpa, no prazo de 24 horas, que deve conter o motivo da prisão, o nome do condutor e o nome das testemunhas.",
+      "C": "A declaração de hipossuficiência para o Defensor Público atuar.",
+      "D": "A guia de exame toxicológico.",
+      "E": "O habeas corpus preventivo preenchido."
+    },
+    "gabarito": "B",
+    "fundamentacao_correta": "A alternativa B está correta. O Parágrafo Único do art. 19 preenche a omissão da Constituição e do CPP. A CF garante o direito à Nota de Culpa (para que o preso não desapareça na prisão sem saber porque está preso e por quem foi preso). A Lei de Abuso diz: 'Incorre na mesma pena o magistrado, a autoridade policial ou o agente que deixa de entregar ao preso, em ATÉ 24 (VINTE E QUATRO) HORAS, A NOTA DE CULPA, assinada pela autoridade, com o MOTIVO DA PRISÃO E OS NOMES DO CONDUTOR E DAS TESTEMUNHAS'. Não entregar isso no prazo (dolosamente, para prejudicá-lo) é crime.",
+    "fundamentacao_incorretas": {
+      "A": "Incorreta. INSS cuida dos papéis do auxílio.",
+      "C": "Incorreta. Hipossuficiência declara-se em juízo depois. A Nota de Culpa é urgente no balcão da delegacia para a custódia.",
+      "D": "Incorreta. Guia de IML é requisição da autoridade (obrigatória), mas o Art. 19, p. único cravou a tutela criminal na Nota de Culpa.",
+      "E": "Incorreta. HC é remédio constitucional postulado pela defesa e advogados; não é documento da autoridade policial."
+    }
+  },
+  {
+    "assunto": "Estatuto do Desarmamento (Lei 10.826/2003)",
+    "enunciado": "A conduta de disparar arma de fogo em via pública (Art. 15 da L. 10.826/03) possui uma ressalva expressa na própria redação do artigo legal para aplicar o Princípio da Subsidiariedade, de modo a evitar punições duplas caso o atirador possuísse uma finalidade maior (crime-fim). Assinale qual cenário abaixo o crime de Disparo é AFASTADO (absorvido) para dar lugar a outro crime pretendido:",
+    "alternativas": {
+      "A": "Tício atira para o alto em uma rua deserta, durante a madrugada, comemorando um aniversário, não havendo dolo de matar ninguém.",
+      "B": "Mévio, inconformado com a traição, atira cinco vezes contra seu vizinho (com dolo de matar), porém, por ser péssimo de mira, erra todos os tiros e o vizinho sai ileso da via pública.",
+      "C": "Caio dispara a esmo para testar a arma na fazenda isolada de um amigo.",
+      "D": "João efetua disparos não habitados, mas se descobre que a arma tinha numeração raspada.",
+      "E": "Joaquim dá tiros na frente de uma praça vazia para afastar cães errantes."
+    },
+    "gabarito": "B",
+    "fundamentacao_correta": "A alternativa B está correta. O art. 15 tem a famosa cláusula de reserva: 'Disparar arma... DESDE QUE ESSA CONDUTA NÃO TENHA COMO FINALIDADE A PRÁTICA DE OUTRO CRIME'. No caso 'B', Mévio atirou com a *finalidade de matar* (Dolo de Homicídio). O fato de ele ter errado a mira (crime tentado incruento/branco) e não causado lesão NÃO tira dele o enquadramento na Tentativa de Homicídio. O disparo (crime-meio de perigo) fica TOTALMENTE ABSORVIDO pelo crime fim pretendido (Tentativa de Homicídio, crime de dano contra a vida protegido). Ele não responde pelo disparo autônomo e será julgado pelo Tribunal do Júri pela intenção original (animus necandi).",
+    "fundamentacao_incorretas": {
+      "A": "Incorreta. Não tinha finalidade de praticar crime mais grave. O atirar para cima na rua (perigo abstrato) consuma exatamente o art 15 e ele será punido com 2 a 4 anos.",
+      "C": "Incorreta. Dependendo da adjacência e habitação da fazenda, responderá pelo art. 15, não havendo consunção com outro crime fim (apenas testou irresponsavelmente).",
+      "D": "Incorreta. Ter arma com numeração raspada gera concurso material entre o Porte de Uso Restrito Equiparado (art. 16, §1º) e o Disparo (art 15) efetuado a esmo.",
+      "E": "Incorreta. Mero espanto sem incidência de Estado de Necessidade evidente consolida o disparo ilícito (art 15)."
+    }
+  },
+  {
+    "assunto": "Crimes Hediondos (Lei 8.072/1990)",
+    "enunciado": "A respeito do instituto do Indulto (perdão presidencial coletivo e extintivo das penas imposto por decreto no final do ano), a Constituição Federal e a Lei de Crimes Hediondos (Art. 2º, I) estabelecem proibições taxativas de benefícios aos réus de tais crimes violentos. Contudo, em 2024, houve intensos debates sobre os crimes hediondos admitirem certos indultos especiais. Conforme o arcabouço normativo do STF e as Súmulas vigentes:",
+    "alternativas": {
+      "A": "Os crimes hediondos, a prática de tortura, o tráfico ilícito de entorpecentes e o terrorismo são insuscetíveis de anistia, graça e indulto. A vedação é constitucional e absoluta, não cabendo decreto presidencial extinguir penas hediondas.",
+      "B": "O presidente pode indultar crimes hediondos se o réu tiver doenças terminais graves (indulto humanitário) devido aos princípios máximos da dignidade da pessoa humana que flexibilizam a norma.",
+      "C": "Crimes de tráfico e tortura admitem o indulto, sendo vedado apenas o indulto para crimes de sangue (Homicídio).",
+      "D": "O indulto para crimes hediondos é proibido apenas se o réu for reincidente.",
+      "E": "A vedação constitucional (Art. 5º, XLIII) abrangeu textualmente e expressamente a proibição do Indulto, revogando o poder do Presidente para todos os crimes de reclusão."
+    },
+    "gabarito": "A",
+    "fundamentacao_correta": "A alternativa A está correta. Essa é uma armadilha dogmática forte! A Constituição Federal (Art. 5, XLIII) veda expressamente a GRAÇA e a ANISTIA aos crimes Hediondos (e 3T). O texto constitucional 'esqueceu' de escrever a palavra Indulto. PORÉM, o legislador ordinário (Lei 8.072/90) CONSERTOU a omissão e previu no art. 2º, I: 'Os crimes hediondos, a tortura, tráfico e terrorismo são insuscetíveis de: anistia, graça e INDULTO'. O STF possui jurisprudência firmada em plenário e Súmula Vinculante referendando que INDULTO é modalidade coletiva de Graça e, portanto, a lei ordinária agiu constitucionalmente ao vedá-lo. O Presidente da República é PROIBIDO, em caráter absoluto, de colocar criminosos hediondos, traficantes e torturadores (como Mulas do PCC ou latrocidas) no Decreto de Indulto Natalino ou Humanitário. (Não confunda com indulto humanitário para presos de crimes comuns - que é válido).",
+    "fundamentacao_incorretas": {
+      "B": "Incorreta. O STF já derrubou decretos que tentaram estender indulto humanitário a crimes hediondos por expressa vedação normativa inafastável.",
+      "C": "Incorreta. Tráfico, Tortura e Terrorismo compõem os Equiparados, possuindo todas as vedações amarradas em conjunto com os Hediondos.",
+      "D": "Incorreta. Primário ou reincidente, a natureza hedionda do crime barra a benesse presidencial despenalizadora.",
+      "E": "Incorreta. A CF não listou a palavra indulto, foi a lei infraconstitucional (8.072) que o vedou com chancela suprema, e não abrange crimes comuns de reclusão (roubo comum de rua sem morte admite indulto)."
+    }
+  },
+  {
+    "assunto": "Lei de Interceptação Telefônica (Lei 9.296/1996)",
+    "enunciado": "A respeito do crime de invasão do sigilo telefônico com escopo de investigação civil e os direitos das empresas. O Delegado, apurando infração penal com pena de detenção (ex: crime contra honra difamação), pede a interceptação de comunicações da rede telemática (Whatsapp) e telefônicas entre a empresa e os diretores. O juiz defere, baseando-se no fato de envolver ofensa ao Estado (Governador difamado). Segundo a Lei 9.296:",
+    "alternativas": {
+      "A": "A decisão é lícita por haver autoridade envolvida e a ofensa atingir moral administrativa.",
+      "B": "A decisão é NULA DE PLENO DIREITO, pois a vedação do Art. 2º (não admitida interceptação se o fato investigado constituir infração penal punida com DETENÇÃO) é cláusula instransponível. O Governador ofendido não torna a calúnia ou difamação num crime punido com reclusão para forçar a quebra.",
+      "C": "A quebra pode ser mantida sob segredo extremo, anulando os áudios, mas aproveitando relatórios secundários.",
+      "D": "A empresa perderá o direito de sigilo pela teoria das Pessoas Jurídicas abertas.",
+      "E": "O Ministério Público é obrigado a suprir a decisão ordenando à Tim/Vivo direto."
+    },
+    "gabarito": "B",
+    "fundamentacao_correta": "A alternativa B está correta. A Interceptação Telefônica (grampo de áudio ou escuta telemática de conversas - Lei 9.296) constitui uma prova EXTREMA e SUBSIDIÁRIA, devassando totalmente a CF. Para que o juiz possa deferir, o crime apurado em inquérito/processo TEM QUE SER PUNIDO COM RECLUSÃO (e não detenção). A Calúnia/Difamação/Ameaça possui pena de detenção. A qualidade da vítima (Governador, Juiz, Cidadão) ou a publicidade do fato NÃO ELEVAM a pena desses crimes para o patamar de Reclusão. O Grampo nestes crimes é manifestamente ilegal e as provas daí extraídas nulas e ilícitas.",
+    "fundamentacao_incorretas": {
+      "A": "Incorreta. Autoridades públicas que sofrem ofensa gozam das varas criminais e agravantes (se em função pública 1/3 aumento), mas a pena base é detenção, barrando o grampo telefônico vocal.",
+      "C": "Incorreta. Teoria dos frutos da árvore envenenada: o grampo foi ilegal, tudo que dele deriva e relatórios atrelados serão nulos processualmente no feito.",
+      "D": "Incorreta. A CF garante o sigilo das comunicações das pessoas físicas (diretores) e jurídicas.",
+      "E": "Incorreta. O MP não detém cláusula de reserva jurisdicional para despachar pedidos de quebra de sigilo constitucionais direto à operadora; exige sempre juiz (LCP/CF)."
+    }
+  },
+  {
+    "assunto": "Estatuto da Criança e do Adolescente (Lei 8.069/1990)",
+    "enunciado": "A fim de garantir a eficácia protetiva, o Estatuto criminalizou certas condutas procedimentais da adoção. Tício, querendo ser pai rapidamente, negocia a compra de um recém-nascido (paga as despesas hospitalares e aluguel de 9 meses da mãe biológica Mévia) e, após o parto, registra a criança recém-nascida diretamente em seu próprio nome no cartório como se fosse o pai biológico, driblando a longa fila do cadastro da Vara de Infância e Juventude. Segundo o CP (Art 242) e o ECA (Art 238 - Prometer entregar filho mediante paga ou recompensa), a conduta popularmente conhecida como 'Adoção à Brasileira':",
+    "alternativas": {
+      "A": "Configura o crime do Art. 242 do Código Penal (Registrar filho de outrem como próprio) que possui forte conexão protetiva ao sistema do ECA, podendo, no entanto, haver o perdão judicial pelo 'motivo de reconhecida nobreza' (vínculo afetivo provado sem intuito lucrativo).",
+      "B": "É crime hediondo tipificado no Estatuto (tráfico de recém nascidos internacional), pois pagou aluguel.",
+      "C": "Configura apenas infração administrativa de fraude a registros civis pela omissão de identidade biológica.",
+      "D": "Tício responderá por estelionato e falsificação documental simples.",
+      "E": "A mãe Mévia não comete nenhum ilícito, sendo ela vulnerável, restando todo o crime sobre Tício, autor registral do fato."
+    },
+    "gabarito": "A",
+    "fundamentacao_correta": "A alternativa A está correta. A famigerada 'Adoção à Brasileira' (ir no cartório e registrar bebê filho da vizinha como se sua mulher tivesse parido para pular o juiz) tipifica o CRIME DO ART. 242 DO CP (Registrar como seu o filho de outrem). A pena do crime é alta (2 a 6 anos reclusão). CONTUDO, o Parágrafo Único do Art 242 diz: 'Se o crime é praticado por MOTIVO DE RECONHECIDA NOBREZA (Ex: casal quer salvar a criança da fome e a criam com profundo afeto e sustento legítimo sem vendê-la à prostituição ou comércio): pena de detenção (1 a 2 anos), PODENDO O JUIZ DEIXAR DE APLICAR A PENA (Perdão Judicial)'. Os tribunais frequentemente dão perdão e deixam a criança com a família (Teoria da Paternidade Sócio-Afetiva) após rigoroso laudo.",
+    "fundamentacao_incorretas": {
+      "B": "Incorreta. Tráfico de crianças exige tirar do país (art. 239 do ECA) ou exploração gravíssima, e não é a subsunção da mera fraude para ser pai socioafetivo ilícito internamente.",
+      "C": "Incorreta. Existe tipificação criminal cabal no Título de Crimes Contra a Família do Código Penal.",
+      "D": "Incorreta. O art. 242 do CP (falsidade estado civil/registro filho) atrai a conduta pelo princípio da especialidade, afastando documentos gerais e estelionato.",
+      "E": "Incorreta. A mãe que promete ou entrega filho de forma mercenária ou irregular visando paga responde pelo art. 238 do ECA (Prometer/Entregar) se houver recompensa, e em coautoria no CP se instigadora."
+    }
+  },
+  {
+    "assunto": "Lei Maria da Penha (Lei 11.340/2006)",
+    "enunciado": "Após sofrer ameaças do marido, Maria procura a Delegacia Especializada no interior do Estado. O município não possui comarca própria e o fórum mais próximo fica a 3 horas de distância com estradas alagadas, e Maria está sendo procurada com uma faca pelo marido. Com base nas inovações de proteção do Art. 12-C da Lei 11.340/2006, o Delegado de Polícia local:",
+    "alternativas": {
+      "A": "Deve alojar Maria na delegacia por 48 horas e encaminhar requerimento ao juiz vizinho para afastar o agressor.",
+      "B": "Por estar no interior, não poderá afastar o agressor (pois ofende a propriedade do marido), devendo o flagrante depender da consumação da lesão.",
+      "C": "Pode, e deve, determinar, DE OFÍCIO, o imediato AFASTAMENTO DO LAR, DO DOMICÍLIO OU DO LOCAL DE CONVIVÊNCIA do agressor perigoso, uma vez que, estando em risco atual ou iminente a vida, o MUNICÍPIO NÃO É SEDE DE COMARCA. (comunicando ao juiz posteriormente).",
+      "D": "Só poderá afastar o marido do lar se estiver acompanhado de um oficial de justiça civil assinado eletronicamente.",
+      "E": "Deverá pagar passagem de ônibus para a vítima fugir do estado até o juiz apreciar a liminar restritiva."
+    },
+    "gabarito": "C",
+    "fundamentacao_correta": "A alternativa C está correta. Medida importantíssima cobrada e revolucionária (Lei 13.827/19 - Art 12-C): A fim de impedir feminicídios em cidades remotas enquanto o pedido subia para a mesa do juiz na capital, a lei conferiu o poder de CAUTELAR EMERGENCIA para AFASTAR O AGRESSOR DO LAR diretamente. A Ordem (quem afasta) é rigorosa: I - O JUIZ (Regra Geral); II - O DELEGADO de polícia, QUANDO O MUNICÍPIO NÃO FOR SEDE DE COMARCA; III - O POLICIAL MILITAR da viatura, quando o município não for comarca e não tiver delegado disponível de plantão no instante na delegacia. O afastamento é feito na marra (armado/coercitivamente). Logo após, o juiz deve ser comunicado em até 24h para ratificar/manter o ato.",
+    "fundamentacao_incorretas": {
+      "A": "Incorreta. A delegacia não é abrigo seguro permanente e o agressor é quem deve sair da casa (ônus) no afastamento emergencial.",
+      "B": "Incorreta. A vida (integridade) sobressaiu ao direito de propriedade ou ir e vir (cautelar cível repressiva).",
+      "D": "Incorreta. O Delegado não precisa de oficial de justiça. Ele despacha e seus agentes investigativos cumprem ostensivamente de imediato na rua.",
+      "E": "Incorreta. O Estado tem Casas Abrigo em sigilo para último recurso, mas o art 12-C manda o próprio agressor 'vazar' da casa sumariamente pela polícia."
+    }
+  },
+  {
+    "assunto": "Lei de Crimes Ambientais (Lei 9.605/1998)",
+    "enunciado": "O Artigo 29 da Lei de Crimes Ambientais (que proíbe caçar ou utilizar fauna silvestre nativa) é extremamente abrangente. A doutrina e as portarias do IBAMA trazem luz sobre condutas que atraem o tipo penal pela irregularidade em comércios ilícitos. Das alternativas, qual delas NÃO configura infração perante o Art. 29 da Lei Ambiental (sendo excludente de infração administrativa ou resguardada e liberada nacionalmente):",
+    "alternativas": {
+      "A": "Vender espécimes de tartarugas ou jabutis e iguanas nas feiras livres clandestinas por encomenda.",
+      "B": "A criação e guarda em cativeiro domiciliar com autorização devida do SisPass (Passeriformes) por parte de criadores legalizados ou quando o animal se enquadra exclusivamente em classificação biológica de FAUNA DOMÉSTICA/DOMESTICADA EXÓTICA como os cães, bovinos, canários belgas (que nascem em cativeiro milenar sem tutela do Ibama).",
+      "C": "Modificar fisicamente ou causar lesões a micos-leões na mata de parques florestais ou mantê-los trancados (maus tratos base e apreensão).",
+      "D": "Exportar e retirar dos mares peruanos e trazer no carro (transnacionalmente) um papagaio da floresta peruana, pois são da mesma bacia endêmica do Brasil (Art 29, §1º).",
+      "E": "Matar peixe pirarucu silvestre sem obedecer período de piracema, mesmo que não os coma."
+    },
+    "gabarito": "B",
+    "fundamentacao_correta": "A alternativa B está correta. Uma pegadinha biológica do Ibama cobrada nos concursos. A Lei de Crimes Ambientais (Art. 29) protege exclusivamente espécimes da 'FAUNA SILVESTRE, NATIVOS OU EM ROTA MIGRATÓRIA'. A 'Fauna Doméstica' tradicional (cachorro, gato, porco, cavalo, boi, canários-belgas, galinhas, periquitos australianos e calopsitas - domesticados pela humanidade nos séculos, ou exóticos rústicos sem impacto) NÃO sofrem incidência de crime de 'guarda em cativeiro' ou 'caça' de animal protegido (Art 29), podendo você possuí-los no seu sítio livremente sem licença do IBAMA. (Mas ATENÇÃO: se você os BATER ou os MALTRATAR covardemente, você atrai OUTRO artigo, que é o Art 32 - Maus-tratos a *quaisquer* animais silvestres, DOMÉSTICOS ou domesticados, nativos ou exóticos). Para guarda livre em gaiola/canil civil, a fauna estritamente domesticada/autorizada e criadores (Sispass) amparam a atipicidade e não causam crime de caça ilegal.",
+    "fundamentacao_incorretas": {
+      "A": "Incorreta. Tartarugas e iguanas do Cerrado e Amazônia são silvestres nativos e sua posse sem GTA e IBAMA dá prisão (Art 29, III - comercializar/guardar).",
+      "C": "Incorreta. Mico-leão é hipervulnerável e de extremo crime.",
+      "D": "Incorreta. O Art. 29 pune espécimes advindas de criadouros não autorizados ou espécies originárias de outros países que venham pela via proibida (crime e introdução predatória exótica, art 31).",
+      "E": "Incorreta. Matar e pescar peixes em rios obedece ao art. 34 (Pesca), e sua caça desregrada sem subsistência é delito pesqueiro (se piracema, causa aumento)."
+    }
+  }
+]

@@ -20,12 +20,14 @@ import com.example.model.Regra70Calculator
 import com.example.model.Regra70DominioStats
 import com.example.model.Screen
 import com.example.model.StatusRegra70
+import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.Job
 import kotlinx.coroutines.delay
 import kotlinx.coroutines.flow.MutableStateFlow
 import kotlinx.coroutines.flow.StateFlow
 import kotlinx.coroutines.flow.asStateFlow
 import kotlinx.coroutines.flow.collectLatest
+import kotlinx.coroutines.flow.combine
 import kotlinx.coroutines.flow.update
 import kotlinx.coroutines.launch
 
@@ -56,7 +58,8 @@ data class QuizUiState(
     val isLoading: Boolean = false,
     val isDarkMode: Boolean = true,
     val checkInState: com.example.model.DailyCheckInState = com.example.model.DailyCheckInState(),
-    val checkInMessage: String? = null
+    val checkInMessage: String? = null,
+    val cachedEditalProgresso: EditalProgressoCompleto? = null
 ) {
     val currentQuestion: QuestionEntity?
         get() = currentQuestions.getOrNull(currentQuestionIndex)
@@ -65,7 +68,7 @@ data class QuizUiState(
         get() = wrongQuestions.getOrNull(currentWrongQuestionIndex)
 
     val editalProgresso: EditalProgressoCompleto
-        get() = PatenteProgressoCalculator.calcular(
+        get() = cachedEditalProgresso ?: PatenteProgressoCalculator.calcular(
             allPhases = allPhases,
             disciplines = disciplines,
             progressRecords = progressRecords,
@@ -90,49 +93,55 @@ class QuizViewModel(
     private var phasesJob: Job? = null
 
     init {
-        // Collect check-in state
+        // Collect check-in state (recalcula patente apenas se XP ou streak mudarem)
         checkInManager?.let { manager ->
             viewModelScope.launch {
                 manager.checkInState.collectLatest { checkIn ->
-                    _uiState.update { it.copy(checkInState = checkIn) }
+                    _uiState.update { current ->
+                        val xpOrStreakChanged = current.checkInState.totalPatenteXp != checkIn.totalPatenteXp ||
+                                current.checkInState.consecutiveDays != checkIn.consecutiveDays
+
+                        val newProgresso = if (xpOrStreakChanged || current.cachedEditalProgresso == null) {
+                            PatenteProgressoCalculator.calcular(
+                                allPhases = current.allPhases,
+                                disciplines = current.disciplines,
+                                progressRecords = current.progressRecords,
+                                extraPatenteXp = checkIn.totalPatenteXp,
+                                streakDays = checkIn.consecutiveDays
+                            )
+                        } else {
+                            current.cachedEditalProgresso
+                        }
+                        current.copy(
+                            checkInState = checkIn,
+                            cachedEditalProgresso = newProgresso
+                        )
+                    }
                 }
             }
         }
 
-        // Ensure database is seeded with Futuro Policial exam data
-        viewModelScope.launch {
+        // Ensure database is seeded with Futuro Policial exam data in background
+        viewModelScope.launch(Dispatchers.IO) {
             repository.ensureSeeded()
         }
 
-        // Helper para recalcular o aproveitamento por matéria e a Regra dos 70%
-        // sempre que disciplinas, fases ou histórico de progresso forem alterados
-        // Collect disciplines from Room
-        viewModelScope.launch {
-            repository.getAllDisciplines().collectLatest { disciplinesList ->
-                _uiState.update { current ->
-                    val updatedStats = current.editalStats.copy(
-                        totalDisciplines = disciplinesList.size
+        // Combina disciplinas, fases e histórico de progresso em um fluxo unificado e de alto desempenho
+        // Evita recomposições redundantes e executa cálculos pesados no Dispatchers.Default
+        viewModelScope.launch(Dispatchers.Default) {
+            combine(
+                repository.getAllDisciplines(),
+                repository.getAllPhases(),
+                repository.getAllProgressRecords()
+            ) { disciplinesList, allPhasesList, records ->
+                Triple(disciplinesList, allPhasesList, records)
+            }.collectLatest { (disciplinesList, allPhasesList, records) ->
+                val orderedDisciplines = disciplinesList.sortedWith(
+                    compareBy(
+                        { if (it.disciplineId == "lingua_portuguesa") 0 else 1 },
+                        { it.displayOrder }
                     )
-                    val r70 = Regra70Calculator.calculate(disciplinesList, current.allPhases)
-                    val materiasMap = recomputeMateriasAproveitamento(
-                        disciplines = disciplinesList,
-                        phases = current.allPhases,
-                        records = current.progressRecords
-                    )
-                    current.copy(
-                        disciplines = disciplinesList,
-                        editalStats = updatedStats,
-                        regra70Stats = r70,
-                        materiasAproveitamento = materiasMap,
-                        selectedMateriaAproveitamento = current.selectedDiscipline?.let { materiasMap[it.disciplineId] }
-                    )
-                }
-            }
-        }
-
-        // Collect all phases to track general Futuro Policial progression
-        viewModelScope.launch {
-            repository.getAllPhases().collectLatest { allPhasesList ->
+                )
                 val total = allPhasesList.size
                 val completed = allPhasesList.count { it.completed }
                 val unlocked = allPhasesList.count { it.isUnlocked }
@@ -144,28 +153,41 @@ class QuizViewModel(
                     phaseList.isNotEmpty() && phaseList.all { it.completed }
                 }
 
+                val stats = EditalProgressStats(
+                    totalPhases = total,
+                    completedPhases = completed,
+                    unlockedPhases = unlocked,
+                    progressFraction = fraction,
+                    percentage = percent,
+                    totalDisciplines = orderedDisciplines.size,
+                    masteredDisciplines = masteredDisciplines
+                )
+
+                val r70 = Regra70Calculator.calculate(orderedDisciplines, allPhasesList)
+                val materiasMap = recomputeMateriasAproveitamento(
+                    disciplines = orderedDisciplines,
+                    phases = allPhasesList,
+                    records = records
+                )
+                val currentCheckIn = _uiState.value.checkInState
+                val newProgresso = PatenteProgressoCalculator.calcular(
+                    allPhases = allPhasesList,
+                    disciplines = orderedDisciplines,
+                    progressRecords = records,
+                    extraPatenteXp = currentCheckIn.totalPatenteXp,
+                    streakDays = currentCheckIn.consecutiveDays
+                )
+
                 _uiState.update { current ->
-                    val stats = EditalProgressStats(
-                        totalPhases = total,
-                        completedPhases = completed,
-                        unlockedPhases = unlocked,
-                        progressFraction = fraction,
-                        percentage = percent,
-                        totalDisciplines = current.disciplines.size,
-                        masteredDisciplines = masteredDisciplines
-                    )
-                    val r70 = Regra70Calculator.calculate(current.disciplines, allPhasesList)
-                    val materiasMap = recomputeMateriasAproveitamento(
-                        disciplines = current.disciplines,
-                        phases = allPhasesList,
-                        records = current.progressRecords
-                    )
                     current.copy(
+                        disciplines = orderedDisciplines,
                         allPhases = allPhasesList,
+                        progressRecords = records,
                         editalStats = stats,
                         regra70Stats = r70,
                         materiasAproveitamento = materiasMap,
-                        selectedMateriaAproveitamento = current.selectedDiscipline?.let { materiasMap[it.disciplineId] }
+                        selectedMateriaAproveitamento = current.selectedDiscipline?.let { materiasMap[it.disciplineId] },
+                        cachedEditalProgresso = newProgresso
                     )
                 }
             }
@@ -185,24 +207,6 @@ class QuizViewModel(
                     it.copy(
                         cadernoDeErrosList = list,
                         wrongQuestionsCount = maxOf(it.wrongQuestionsCount, list.size)
-                    )
-                }
-            }
-        }
-
-        // Collect progress records for phase completion timestamps
-        viewModelScope.launch {
-            repository.getAllProgressRecords().collectLatest { records ->
-                _uiState.update { current ->
-                    val materiasMap = recomputeMateriasAproveitamento(
-                        disciplines = current.disciplines,
-                        phases = current.allPhases,
-                        records = records
-                    )
-                    current.copy(
-                        progressRecords = records,
-                        materiasAproveitamento = materiasMap,
-                        selectedMateriaAproveitamento = current.selectedDiscipline?.let { materiasMap[it.disciplineId] }
                     )
                 }
             }
@@ -604,6 +608,18 @@ class QuizViewModel(
         _uiState.update { it.copy(screen = Screen.CadernoDeErros) }
     }
 
+    fun openTimeAttack(disciplineId: String? = null, secondsPerQuestion: Int = 45, questionCount: Int = 15) {
+        _uiState.update {
+            it.copy(
+                screen = Screen.TimeAttack(
+                    disciplineId = disciplineId,
+                    secondsPerQuestion = secondsPerQuestion,
+                    questionCount = questionCount
+                )
+            )
+        }
+    }
+
     fun openVadeMecum(page: Int = 1) {
         _uiState.update { it.copy(screen = Screen.VadeMecum(initialPage = page)) }
     }
@@ -617,6 +633,12 @@ class QuizViewModel(
     fun clearAllCadernoDeErros() {
         viewModelScope.launch {
             repository.clearAllCadernoDeErros()
+        }
+    }
+
+    fun toggleMistakeResolved(item: CadernoDeErros) {
+        viewModelScope.launch {
+            repository.toggleMistakeResolved(item)
         }
     }
 

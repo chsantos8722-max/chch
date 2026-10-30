@@ -1,0 +1,382 @@
+[
+  {
+    "assunto": "Lei de Drogas (Lei 11.343/2006)",
+    "enunciado": "Mévio atua como 'mula' do tráfico e embarca em um ônibus de transporte público municipal interestadual carregando 2 kg de maconha em sua mochila, com a finalidade exclusiva de entregar a droga a um receptador em outra cidade. Ele se senta e viaja calado, sem oferecer a droga a nenhum passageiro. A Polícia Rodoviária Federal intercepta o ônibus e prende Mévio em flagrante. Segundo o entendimento pacificado do STJ, a causa de aumento de pena por tráfico cometido em 'transporte público coletivo' (art. 40, III, da Lei de Drogas):",
+    "alternativas": {
+      "A": "Incidirá automaticamente, pois o crime de tráfico consumou-se no interior do veículo de transporte coletivo, colocando os demais passageiros em risco abstrato.",
+      "B": "Não incidirá, pois a jurisprudência exige que o agente tenha, obrigatoriamente, comercializado ou oferecido a droga aos passageiros daquele transporte público para que incida a majorante.",
+      "C": "Incidirá, pois a lei penal é objetiva: se a droga foi transportada em veículo coletivo, o aumento de 1/6 a 2/3 é imperativo.",
+      "D": "Não incidirá, pois Mévio não é o dono da droga, atuando apenas como mula.",
+      "E": "Incidirá apenas se o ônibus for de linha internacional, caracterizando transnacionalidade conjunta."
+    },
+    "gabarito": "B",
+    "fundamentacao_correta": "A alternativa B está correta. Jurisprudência consolidadíssima do STJ: a majorante do tráfico em transporte público coletivo (art. 40, III) NÃO se aplica ao traficante que apenas se utiliza do ônibus como meio de locomoção ('mula') para levar a droga de uma cidade à outra, sem intenção de comercializá-la no interior do veículo. O aumento de pena visa punir quem usa a aglomeração do transporte para *difundir* (vender/oferecer) a droga entre os passageiros.",
+    "fundamentacao_incorretas": {
+      "A": "Incorreta. Como visto, o simples uso do ônibus como transporte não gera o aumento.",
+      "C": "Incorreta. A interpretação do STJ é teleológica (busca a finalidade da norma) e não meramente objetiva/literal neste ponto.",
+      "D": "Incorreta. O fato de ser 'mula' não o isenta do tráfico, mas a majorante do ônibus cai pela ausência de oferta no local.",
+      "E": "Incorreta. A incidência (quando ocorre venda) vale para qualquer transporte público (municipal, intermunicipal, etc)."
+    }
+  },
+  {
+    "assunto": "Crimes de Trânsito (Lei 9.503/1997 - CTB)",
+    "enunciado": "Tício colide culposamente com outro veículo no cruzamento, gerando apenas danos materiais (sem vítimas lesionadas). Assustado e com medo de perder a carteira de habilitação, Tício foge do local do acidente antes da chegada da polícia. O Ministério Público denuncia Tício pelo crime do art. 305 do CTB (Afastar-se o condutor do veículo do local do acidente, para fugir à responsabilidade penal ou civil). A defesa de Tício alega a inconstitucionalidade do crime, pois ofende a garantia de não produzir prova contra si mesmo. Segundo o Plenário do STF:",
+    "alternativas": {
+      "A": "A tese da defesa é procedente; o art. 305 foi declarado inconstitucional pelo STF por ferir o princípio *nemo tenetur se detegere*.",
+      "B": "O crime é inconstitucional apenas no que tange à fuga para evitar 'responsabilidade penal', restando válida a fuga cível.",
+      "C": "A tese da defesa é improcedente. O STF declarou a plena constitucionalidade do art. 305 do CTB, entendendo que a permanência no local do acidente não se confunde com confissão ou produção de prova contra si mesmo.",
+      "D": "O STF entendeu que o crime só se consuma se houver vítimas mortas no local.",
+      "E": "O crime existe, mas é absorvido pelas infrações do DETRAN (bis in idem)."
+    },
+    "gabarito": "C",
+    "fundamentacao_correta": "A alternativa C está correta. Em julgamento de repercussão geral (Tema 907), o Supremo Tribunal Federal (STF) DECRETOU A CONSTITUCIONALIDADE do art. 305 do CTB. O Supremo decidiu que a garantia de não produzir prova contra si mesmo não abrange o direito de fugir furtivamente do local do acidente. Permanecer no local para identificação (o que é exigido pelo Estado de Direito) não significa confessar a culpa, logo, o crime de 'fuga à responsabilidade' é plenamente válido.",
+    "fundamentacao_incorretas": {
+      "A": "Incorreta. O STF decidiu pela CONSTITUCIONALIDADE do crime (derrubando o antigo entendimento de alguns Tribunais de Justiça estaduais que absolviam réus).",
+      "B": "Incorreta. O artigo foi validado de forma integral (responsabilidade cível e penal).",
+      "D": "Incorreta. O art. 305 abarca até acidentes apenas com danos materiais. Se houvesse vítima ferida e ele fugisse, ele cometeria omissão de socorro (art 304) ou lesão com aumento de pena.",
+      "E": "Incorreta. As infrações administrativas concorrem com o crime, não o absorvendo."
+    }
+  },
+  {
+    "assunto": "Lei de Abuso de Autoridade (Lei 13.869/2019)",
+    "enunciado": "Um Delegado de Polícia, ao receber um preso capturado em flagrante por roubo pela Polícia Militar na madrugada, lavra o auto de prisão. Contudo, intencionalmente e sem nenhuma justificativa válida, ele deixa de comunicar a prisão em flagrante ao juiz competente no prazo legal de 24 horas, enviando a comunicação apenas 4 dias depois. Sob a ótica da Lei de Abuso de Autoridade, o Delegado:",
+    "alternativas": {
+      "A": "Cometeu infração disciplinar leve, pois o atraso burocrático não afeta a esfera penal.",
+      "B": "Cometeu o crime de prevaricação, tipificado no Código Penal.",
+      "C": "Cometeu o crime autônomo tipificado no art. 12 da Lei 13.869/2019 ('Deixar injustificadamente de comunicar prisão em flagrante à autoridade judiciária no prazo legal').",
+      "D": "Não cometeu crime, pois o prazo de 24h é prazo impróprio do CPP e não gera nulidade ou crime.",
+      "E": "Cometeu crime de constrangimento ilegal, apenas se o preso for comprovadamente inocente depois."
+    },
+    "gabarito": "C",
+    "fundamentacao_correta": "A alternativa C está correta. A Lei 13.869/2019 tipificou EXPRESSAMENTE essa falha no Art. 12: 'Deixar injustificadamente de comunicar prisão em flagrante à autoridade judiciária no prazo legal: Pena - detenção, de 6 (seis) meses a 2 (dois) anos, e multa'. O controle judicial da prisão (audiência de custódia e comunicação em 24h) é direito fundamental do preso, e a omissão dolosa dolosa e injustificada dessa comunicação tipifica abuso de autoridade.",
+    "fundamentacao_incorretas": {
+      "A": "Incorreta. Há previsão de CRIME na lei de Abuso.",
+      "B": "Incorreta. Aplica-se o princípio da especialidade. A lei de Abuso de Autoridade criou o tipo específico, afastando a prevaricação comum do CP.",
+      "D": "Incorreta. O prazo de 24h para a comunicação do flagrante (art. 306, §1º, CPP) é rigoroso, ensejando relaxamento de prisão se excedido e crime de abuso se houver dolo do agente (art. 12 da LAA).",
+      "E": "Incorreta. A lei pune a não comunicação independentemente da culpa ou inocência de quem está preso, pois a avaliação da prisão é competência do juiz."
+    }
+  },
+  {
+    "assunto": "Estatuto do Desarmamento (Lei 10.826/2003)",
+    "enunciado": "A respeito dos Guardas Municipais e o porte de arma de fogo de uso permitido, o Plenário do Supremo Tribunal Federal (ADI 5948 e ADI 5538) debruçou-se sobre os incisos III e IV do art. 6º do Estatuto do Desarmamento, que restringiam o porte das GMs com base na quantidade de habitantes dos municípios. O STF fixou a tese de que:",
+    "alternativas": {
+      "A": "Apenas Guardas Municipais de municípios com mais de 500 mil habitantes podem portar armas fora de serviço.",
+      "B": "A restrição populacional é constitucional, cabendo ao município provar a necessidade de segurança.",
+      "C": "É inconstitucional a restrição do porte de arma de fogo aos integrantes de guardas municipais com base na quantidade de habitantes. Todos os GMs do Brasil têm direito ao porte em serviço e nas horas de folga.",
+      "D": "O porte é permitido a todos os GMs apenas em serviço; nas horas de folga, o porte é terminantemente proibido.",
+      "E": "As Guardas Municipais devem ser desarmadas, pois a segurança pública armada é exclusividade das Polícias Civil e Militar."
+    },
+    "gabarito": "C",
+    "fundamentacao_correta": "A alternativa C está correta. Decisão crucial do STF: foram declarados inconstitucionais os dispositivos do Estatuto do Desarmamento que limitavam o porte das Guardas Municipais pelo número de habitantes (ex: só cidades com mais de 50 mil ou 500 mil). O STF determinou que a GCM integra o sistema de segurança pública (SUSP) e seus agentes sofrem riscos idênticos, independentemente do tamanho da cidade. Logo, TODOS os Guardas Municipais possuem porte de arma (em serviço e fora de serviço).",
+    "fundamentacao_incorretas": {
+      "A": "Incorreta. O critério numérico foi banido.",
+      "B": "Incorreta. A restrição foi declarada INCONSTITUCIONAL (feria a isonomia).",
+      "D": "Incorreta. O porte estende-se fora de serviço (folga) para a proteção do agente estatal.",
+      "E": "Incorreta. As Guardas Municipais exercem atividade policial de segurança pública nos limites de sua competência municipal, sendo lícito o armamento."
+    }
+  },
+  {
+    "assunto": "Lei de Tortura (Lei 9.455/1997)",
+    "enunciado": "A respeito das penas e da competência para o julgamento dos crimes de tortura, imagine que um agente penitenciário federal torture um detento na Penitenciária Federal para aplicar-lhe castigo (tortura-castigo). O Ministério Público oferece denúncia. O Juiz Federal, ao proferir a sentença condenatória transitada em julgado:",
+    "alternativas": {
+      "A": "Deverá decretar, como efeito automático da condenação, a perda do cargo público e a interdição para seu exercício pelo dobro do prazo da pena aplicada.",
+      "B": "Poderá decretar a perda do cargo, MAS o fará apenas se houver pedido expresso do MP na denúncia e se fundamentar tal necessidade na sentença.",
+      "C": "Não tem competência para decretar a perda do cargo, cabendo tal ato exclusivamente a um Processo Administrativo Disciplinar (PAD).",
+      "D": "Deverá aplicar o perdão judicial se o agente confessar espontaneamente a tortura.",
+      "E": "Deverá enviar os autos para a Justiça Comum Estadual, pois o crime de tortura é, por Constituição, de competência estadual."
+    },
+    "gabarito": "A",
+    "fundamentacao_correta": "A alternativa A está correta. Duas regras de ouro aqui: 1) Sendo o agente federal (e em repartição federal), a competência é mesmo da Justiça Federal (art 109 da CF). 2) Na Lei de Tortura (art. 1º, § 5º), DIFERENTE do Código Penal e da Lei de Abuso de Autoridade, a perda do cargo público e a interdição para o exercício por dobro do prazo da pena SÃO EFEITOS AUTOMÁTICOS DA CONDENAÇÃO (jurisprudência pacífica do STJ), não necessitando de fundamentação específica na sentença pelo juiz, decorrendo logicamente do trânsito em julgado.",
+    "fundamentacao_incorretas": {
+      "B": "Incorreta. A motivação expressa e a falta de automatismo valem para o CP (art. 92) e Abuso de Autoridade (art. 4º). Na Lei de Tortura, a perda é *automática*.",
+      "C": "Incorreta. O juiz criminal tem, por lei, o poder-dever de aplicar os efeitos extrapenais (como a perda do cargo).",
+      "D": "Incorreta. Não existe previsão de perdão judicial para a tortura.",
+      "E": "Incorreta. A regra é estadual, mas atrai-se a Justiça Federal quando praticada por funcionário público federal (agente penitenciário federal) em função federal (art. 109, CF)."
+    }
+  },
+  {
+    "assunto": "Estatuto da Criança e do Adolescente (Lei 8.069/1990)",
+    "enunciado": "A respeito dos crimes de abuso sexual e corrupção no ECA, o art. 244-B tipifica a Corrupção de Menores ('Corromper ou facilitar a corrupção de menor de 18 anos, com ele praticando infração penal ou induzindo-o a praticá-la'). O STJ editou a Súmula 500 para pacificar o entendimento material do crime. De acordo com essa Súmula, é correto afirmar:",
+    "alternativas": {
+      "A": "O crime é de natureza MATERIAL, exigindo laudo psicológico ou prova testemunhal de que o adolescente foi moralmente corrompido pelo adulto.",
+      "B": "O crime é de natureza FORMAL, independendo da prova da efetiva corrupção do menor, sendo irrelevante se o adolescente já possuía antecedentes infracionais.",
+      "C": "O crime só se configura se o adolescente for menor de 14 anos.",
+      "D": "O crime será atípico caso a Defesa do adulto comprove que partiu do próprio adolescente o convite para a prática do furto.",
+      "E": "O crime de corrupção de menores é absorvido pelo crime patrimonial (ex: roubo), pois serve de crime-meio."
+    },
+    "gabarito": "B",
+    "fundamentacao_correta": "A alternativa B está correta. A Súmula 500 do STJ é de leitura obrigatória: 'A configuração do crime do art. 244-B do ECA independe da prova da efetiva corrupção do menor, por se tratar de delito FORMAL'. O simples fato de o adulto praticar um crime NA COMPANHIA do adolescente (ou induzi-lo) já consuma a corrupção, mesmo que o menor já seja 'corrompido' ou 'experiente' no mundo do crime.",
+    "fundamentacao_incorretas": {
+      "A": "Incorreta. Como visto, o STJ rechaçou a tese de crime material. Não se exige prova de que ele ficou 'mais corrupto'.",
+      "C": "Incorreta. A lei abrange qualquer menor de 18 (dezoito) anos.",
+      "D": "Incorreta. A alegação de que o menor teve a ideia ('já era bandido') foi expressamente derrubada pelo STJ na fixação do crime formal para proteger a juventude e não incentivar o uso deles em comparsarias.",
+      "E": "Incorreta. Há CONCURSO FORMAL de crimes (o roubo + a corrupção de menores), e não consunção/absorção. O bem jurídico do roubo (patrimônio) é diferente do bem jurídico do ECA (moral e formação do jovem)."
+    }
+  },
+  {
+    "assunto": "Crimes de Trânsito (Lei 9.503/1997 - CTB)",
+    "enunciado": "Diante das constantes alterações do CTB, os crimes de trânsito praticados sob a influência de álcool (embriaguez) receberam modalidades qualificadas. Em caso de Homicídio Culposo (art. 302) onde o laudo atesta que o motorista causador estava embriagado (§ 3º), a pena prevista é de reclusão de 5 a 8 anos. Qual a implicação disso nas regras processuais da audiência de custódia e inquérito?",
+    "alternativas": {
+      "A": "O crime tornou-se doloso, e a fiança deverá ser estipulada pelo Delegado de Polícia no valor mínimo de 10 salários.",
+      "B": "O crime continua sendo culposo, no entanto, por prever pena máxima de 8 anos (superior a 4), o Delegado de Polícia não poderá arbitrar fiança, devendo o preso aguardar a audiência de custódia perante o juiz.",
+      "C": "Sendo a pena base inicial de 5 anos, atrai-se a competência do Tribunal do Júri.",
+      "D": "O motorista flagrado embriagado receberá o perdão judicial automaticamente por força de legislação supletiva.",
+      "E": "O crime de homicídio absorve a embriaguez, restabelecendo-se a pena de detenção de 2 a 4 anos."
+    },
+    "gabarito": "B",
+    "fundamentacao_correta": "A alternativa B está correta. O art. 322 do Código de Processo Penal estabelece que o Delegado de Polícia só pode conceder fiança nos casos de infração cuja PENA MÁXIMA NÃO SEJA SUPERIOR A 4 (quatro) ANOS. Como o homicídio culposo QUALIFICADO pela embriaguez (art. 302, § 3º) possui pena MÁXIMA de 8 anos de RECLUSÃO, o Delegado não pode arbitrar fiança, devendo recolher o suspeito à prisão e encaminhá-lo ao Juiz na audiência de custódia (único que poderá arbitrar fiança nesse caso).",
+    "fundamentacao_incorretas": {
+      "A": "Incorreta. O legislador apenas criou uma qualificadora dentro do tipo culposo (para agravar a pena base). Ele não o transformou em doloso.",
+      "C": "Incorreta. Sendo crime culposo (mesmo que com pena altíssima de reclusão), ele é julgado pelo Juiz Singular da Vara Criminal (o Júri só julga crimes dolosos).",
+      "D": "Incorreta. Não tem perdão judicial automático (exige luto terrível familiar da vítima ser parente, etc).",
+      "E": "Incorreta. O homicídio, de fato, absorve a embriaguez, mas a pena não desce; pelo contrário, o crime assume a pena unificada e pesada do §3º (5 a 8 anos de reclusão)."
+    }
+  },
+  {
+    "assunto": "Estatuto do Idoso (Lei 10.741/2003)",
+    "enunciado": "A respeito dos crimes de omissão previstos no Estatuto do Idoso (Art. 97), o tipo prevê sanções para quem 'Deixar de prestar assistência ao idoso, quando possível fazê-lo sem risco pessoal, em situação de iminente perigo... ou não pedir, nesses casos, o socorro de autoridade pública'. Considere que Caio se omita diante de um idoso em perigo, e da omissão resulte a MORTE do idoso. Perante o Estatuto do Idoso, a pena de Caio será:",
+    "alternativas": {
+      "A": "Aumentada da METADE.",
+      "B": "Aumentada do TRIPLO.",
+      "C": "Multiplicada por dez.",
+      "D": "Absorvida pelo crime de homicídio culposo.",
+      "E": "A mesma da omissão simples, visto que Caio não causou o perigo ativamente."
+    },
+    "gabarito": "B",
+    "fundamentacao_correta": "A alternativa B está correta. A letra da lei do art. 97 do Estatuto do Idoso é rigorosa e peculiar em relação à causa de aumento da omissão de socorro. O seu parágrafo único diz: 'A pena é AUMENTADA DE METADE, se da omissão resulta lesão corporal de natureza grave, e MULTIPLICADA PELO TRIPLO, se resulta a morte'. Lembrete: Na omissão de socorro comum do CP (art. 135) a pena dobra em caso de morte. No Idoso, ela TRIPLiCA.",
+    "fundamentacao_incorretas": {
+      "A": "Incorreta. A metade aplica-se caso o resultado seja apenas Lesão Corporal Grave.",
+      "C": "Incorreta. Não existe esse multiplicador na lei.",
+      "D": "Incorreta. Sendo um crime omissivo puro (Caio não foi o gerador do risco originário, só passou na rua e não ajudou), o resultado morte atrai o tipo qualificado/agravado do próprio Estatuto do Idoso, não transmutando em homicídio (salvo se ele fosse o garantidor/médico do idoso).",
+      "E": "Incorreta. O resultado agravador é cobrado na lei."
+    }
+  },
+  {
+    "assunto": "Lei Maria da Penha (Lei 11.340/2006)",
+    "enunciado": "Nos processos de violência doméstica, é muito comum que o casal reate o relacionamento afetivo antes de o processo criminal chegar à sentença, buscando a defesa ou a própria vítima retirar a denúncia para arquivar o caso. Conforme entendimento vinculante do STF e Súmulas do STJ, é correto afirmar sobre a Ação Penal no crime de lesão corporal (leve ou grave) e no crime de ameaça:",
+    "alternativas": {
+      "A": "Ambos os crimes (lesão corporal e ameaça) exigem representação da ofendida, podendo ela retirar a queixa perante o juiz.",
+      "B": "A lesão corporal contra a mulher é de ação penal pública INCONDICIONADA; o crime de ameaça contra a mulher é de ação penal pública CONDICIONADA à representação.",
+      "C": "A lesão corporal leve requer representação da vítima; já a lesão grave é de ação incondicionada.",
+      "D": "Ambos os crimes são de ação penal pública incondicionada por força do Art. 41 da Lei Maria da Penha.",
+      "E": "A mulher não pode retirar a queixa na ameaça após o registro do Boletim de Ocorrência na delegacia."
+    },
+    "gabarito": "B",
+    "fundamentacao_correta": "A alternativa B está correta. Matéria cobrada exaustivamente! Para o crime de LESÃO CORPORAL (mesmo que leve ou contravenção de vias de fato), a ação é Pública INCONDICIONADA (ADI 4424/STF e Súmula 542/STJ). A mulher não pode 'retirar a queixa', e o MP atua mesmo contra a vontade dela. Já para o crime de AMEAÇA (art. 147 do CP), a ação continua sendo Pública CONDICIONADA, e a mulher pode sim retratar-se da representação (retirar), desde que o faça ANTES do recebimento da denúncia, em audiência específica perante o JUIZ, ouvindo o MP (art. 16 da LMP).",
+    "fundamentacao_incorretas": {
+      "A": "Incorreta. Lesão corporal nunca permite 'retirar a queixa' (incondicionada).",
+      "C": "Incorreta. Qualquer lesão na LMP é incondicionada.",
+      "D": "Incorreta. O art 41 apenas afasta a Lei 9099. A ameaça continua sendo condicionada (o que é condicionado permanece assim, salvo lesões).",
+      "E": "Incorreta. O art. 16 garante que ela PODE retratar-se (desistir do processo na ameaça), mas exige rito formal: ela não desiste no balcão da delegacia, só pode desistir perante o juiz, em audiência, antes de o juiz receber a denúncia."
+    }
+  },
+  {
+    "assunto": "Lei de Lavagem de Dinheiro (Lei 9.613/1998)",
+    "enunciado": "A respeito do crime antecedente exigido na estrutura da Lei de Lavagem de Dinheiro, a legislação brasileira passou por três gerações. Atualmente (após a Lei 12.683/2012), para que alguém seja condenado por lavagem de dinheiro, o dinheiro 'sujo' deve ser produto ou proveito de:",
+    "alternativas": {
+      "A": "Qualquer infração penal, englobando tanto crimes de qualquer gravidade quanto contravenções penais (como jogo do bicho).",
+      "B": "Apenas crimes cujo rol seja estritamente focado em corrupção, tráfico e terrorismo.",
+      "C": "Crimes com pena máxima superior a 4 anos.",
+      "D": "Crimes exclusivamente federais e transnacionais.",
+      "E": "Qualquer crime (Art. 1º do CP), sendo vedada, porém, a lavagem oriunda de Contravenção Penal."
+    },
+    "gabarito": "A",
+    "fundamentacao_correta": "A alternativa A está correta. A Lei 12.683/2012 apagou o antigo rol taxativo de crimes da Lei de Lavagem e inaugurou a 3ª Geração. Hoje, o art. 1º pune a ocultação/dissimulação de valores provenientes, direta ou indiretamente, de 'INFRAÇÃO PENAL'. O termo 'infração penal' é o gênero que abrange as duas espécies do ordenamento: CRIMES e CONTRAVENÇÕES PENAIS. Ou seja, pode haver lavagem de dinheiro vindo do Jogo do Bicho (contravenção).",
+    "fundamentacao_incorretas": {
+      "B": "Incorreta. Esse era o rol antigo (1ª e 2ª geração, antes de 2012).",
+      "C": "Incorreta. Não existe limitação de pena. Se for dinheiro provindo de furto simples, cabe lavagem.",
+      "D": "Incorreta. Crimes estaduais comuns geram perfeitamente processos de lavagem estadual.",
+      "E": "Incorreta. A contravenção penal também serve como delito antecedente para lavar dinheiro (especialmente jogo do bicho e máquinas caça-níqueis)."
+    }
+  },
+  {
+    "assunto": "Lei de Crimes Ambientais (Lei 9.605/1998)",
+    "enunciado": "Mévio, produtor rural, apara sistematicamente e arranca dezenas de galhos de árvores nativas de proteção na sua propriedade (sem cortar as árvores inteiras na base, mas danificando-as seriamente). Além disso, ele picha um monumento natural de rocha localizado dentro do seu município. A Lei de Crimes Ambientais prevê modalidades dolosas e culposas. Sobre o crime de pichação (art. 65), a referida lei:",
+    "alternativas": {
+      "A": "Não prevê o crime culposo de pichação em nenhuma hipótese, sendo sempre doloso.",
+      "B": "O grafite e a pichação são sinônimos perante a lei penal.",
+      "C": "Pune apenas o pichador se o monumento for protegido ou tombado (crime de dano).",
+      "D": "Possui expressa previsão do crime culposo se a destruição de plantas ornamentais/monumentos ou pichação for feita por negligência/imperícia, mas descriminalizou expressamente o GRAFITE autorizado.",
+      "E": "Prevê que pichações que tragam mensagens de cunho político sejam imunes em época de eleição."
+    },
+    "gabarito": "D",
+    "fundamentacao_correta": "A alternativa D está correta. A Lei 9.605/98 traz uma grande especificidade nos crimes contra o ordenamento urbano e patrimônio cultural. O Art. 65 (Pichar) e o Art. 49 (destruir ou danificar plantas de logradouros) possuem previsão de crime CULPOSO (quando o dano ou pichação/borrão ocorre por acidente/negligência). Além disso, o § 2º do art. 65 descriminalizou, de fato, a prática do grafite se este for realizado para valorizar o patrimônio, desde que consentido pelo proprietário/órgão.",
+    "fundamentacao_incorretas": {
+      "A": "Incorreta. Os crimes dos arts. 49 (plantas e enfeites em área urbana) e 65 (pichar) admitem a modalidade culposa sim (arts 49, parágrafo único e 65, §1º).",
+      "B": "Incorreta. A lei fez questão de separar (Pichação = Crime) / (Grafite com consentimento = não é crime).",
+      "C": "Incorreta. A pichação em edificação urbana qualquer (muro do vizinho comum) já é crime ambiental.",
+      "E": "Incorreta. Não existe anistia para vandalismo político na lei ambiental."
+    }
+  },
+  {
+    "assunto": "Estatuto do Desarmamento (Lei 10.826/2003)",
+    "enunciado": "A respeito do crime de Posse Irregular de Arma de Fogo de Uso Permitido (art. 12), o texto legal afirma que a conduta é crime quando praticada no interior da residência ou 'dependência desta' (ex: quintal, varanda). Para os indivíduos que possuem estabelecimento comercial, o art. 12 assegura que portar a arma de uso permitido DENTRO do local de trabalho NÃO É PORTE ILEGAL, caracterizando-se apenas POSSE. Porém, para que essa benesse ocorra e a conduta seja enquadrada no crime mais leve de Posse (ou lícita, se registrada), exige-se que o indivíduo seja:",
+    "alternativas": {
+      "A": "O dono do estabelecimento (titular) ou o responsável legal pela empresa.",
+      "B": "Qualquer funcionário ou zelador que exerça guarda sobre o local durante o expediente noturno.",
+      "C": "Apenas os funcionários que detiverem curso de vigilante em dia na PF.",
+      "D": "O cliente do estabelecimento no momento em que se defende de um roubo.",
+      "E": "A regra de trabalho abrange apenas fazendas, não abarcando empresas urbanas (lojas e padarias)."
+    },
+    "gabarito": "A",
+    "fundamentacao_correta": "A alternativa A está correta. A letra estrita do Art. 12 do Estatuto do Desarmamento pontua: '... no interior de sua residência ou dependência desta, OU, AINDA NO SEU LOCAL DE TRABALHO, *desde que seja o titular ou o responsável legal pelo estabelecimento ou empresa*'. Ou seja, se o dono da padaria guarda o 38 na gaveta, ele tem 'posse' de arma (crime mais leve se estiver ilegal, ou lícito se tiver registro). Se o padeiro (mero funcionário não responsável legal pela loja) for flagrado com a arma na loja, o padeiro comete 'PORTE' Ilegal de arma (art. 14, inafiançável na delegacia e mais grave).",
+    "fundamentacao_incorretas": {
+      "B": "Incorreta. Funcionários sem vínculo de responsabilidade legal de chefia societária/gerência geral (titulares) perdem a benesse da 'posse'.",
+      "C": "Incorreta. Vigilantes privados amparam-se na posse da empresa de segurança pela qual são contratados e sob porte funcional no horário de serviço; a regra do 12 se refere à posse civil por particulares na firma.",
+      "D": "Incorreta. Cliente tem que ter porte de arma válido, senão comete o crime do art. 14 (nas ruas e lojas).",
+      "E": "Incorreta. Vale para qualquer empresa, barracão, loja."
+    }
+  },
+  {
+    "assunto": "Estatuto do Idoso (Lei 10.741/2003)",
+    "enunciado": "Mévio comete o crime de expor a perigo a integridade física de pessoa idosa submetendo-a a condições desumanas ou degradantes, ou privando-a de alimentos e cuidados (art. 99 do Estatuto do Idoso). Ao julgar o caso, o juiz verifica que, por causa dessas privações, a pessoa idosa sofreu lesão corporal GRAVE. Qual é o reflexo disso no processo e na pena do réu?",
+    "alternativas": {
+      "A": "Mévio responderá por lesão corporal grave (CP), que absorve o crime do Estatuto do Idoso.",
+      "B": "O juiz aplicará as penas previstas no Estatuto com a majorante do triplo da pena base.",
+      "C": "A lesão corporal grave é uma qualificadora expressa do crime do art. 99 (reclusão de 1 a 4 anos), atraindo a competência e julgamento no rito do Estatuto e afastando a Lei dos Juizados.",
+      "D": "O crime passará a ser julgado no Tribunal do Júri se houver dolo eventual na lesão.",
+      "E": "Mévio sofrerá apenas uma multa civil se pagar as despesas hospitalares do idoso."
+    },
+    "gabarito": "C",
+    "fundamentacao_correta": "A alternativa C está correta. O art. 99 ('Expor a perigo...') é um tipo de 'Maus Tratos contra idosos'. A lei previu as formas QUALIFICADAS. No § 1º: 'Se do fato resulta lesão corporal de natureza grave: pena - reclusão de 1 (um) a 4 (quatro) anos'. No § 2º: 'Se resulta a morte: reclusão de 4 a 12 anos'. Trata-se de crime qualificado pelo resultado. Como a pena máxima vai a 4 anos, a transação penal e os benefícios despenalizadores da 9.099 vão embora, mas a ação tramita na vara criminal comum com a pena específica e alta do Estatuto.",
+    "fundamentacao_incorretas": {
+      "A": "Incorreta. A lei do Estatuto é especial e o tipo (art 99) já possui a forma qualificada pela lesão grave no seu próprio corpo (princípio da especialidade afasta o CP).",
+      "B": "Incorreta. O triplo e a metade são causas de aumento para a Omissão de Socorro (art. 97). O art. 99 tem nova margem penal de anos estipulada em texto (qualificadora).",
+      "D": "Incorreta. Lesão corporal, mesmo grave/dolosa, não vai a Júri (salvo se houver morte dolosa).",
+      "E": "Incorreta. É crime de ação incondicionada e alto rigor penal (reclusão)."
+    }
+  },
+  {
+    "assunto": "Lei de Crimes Preconceito e Racismo (Lei 7.716/1989)",
+    "enunciado": "A Constituição Federal define que o racismo é crime inafiançável e imprescritível, e a jurisprudência do STF equiparou a ofensa homofóbica/transfóbica à injúria racial e ao racismo, estendendo as mesmas severidades constitucionais (ADO 26). Em relação à progressão de regime penal, livramento condicional e perdão presidencial, o crime de racismo (Lei 7.716/89) é:",
+    "alternativas": {
+      "A": "Equiparado a crime hediondo para fins de progressão de regime (exigindo cumprimento de no mínimo 40%).",
+      "B": "Insuscetível de graça e anistia por expressa determinação da Constituição Federal ao lado do tráfico e tortura.",
+      "C": "Inafiançável e imprescritível, sujeito à pena de reclusão (CF, art. 5, XLII). Contudo, o racismo NÃO é classificado como hediondo (ou equiparado), logo não sofre as vedações de livramento, progressão dura e anistia aplicáveis àqueles (art. 5, XLIII).",
+      "D": "Submisso ao cumprimento integral no regime fechado.",
+      "E": "Crime de responsabilidade subsidiária se o ofensor se retratar antes da sentença."
+    },
+    "gabarito": "C",
+    "fundamentacao_correta": "A alternativa C está correta. Fique atento aos 'Três Ts' da Constituição (art. 5º, XLIII): Tráfico, Tortura e Terrorismo são INAFIANÇÁVEIS, INSUSCETÍVEIS DE GRAÇA E ANISTIA e equiparam-se a HEDIONDOS (com prazos longos para progredir e vedações ao livramento dependendo da reincidência). O RACISMO e AÇÃO DE GRUPOS ARMADOS (art 5º, XLII e XLIV), por sua vez, são INAFIANÇÁVEIS e IMPRESCRITÍVEIS! Mas o racismo NÃO É crime hediondo. Ou seja, ele aceita anistia, indulto e graça (se o presidente der), e sua progressão de regime prisional obedece à regra dos crimes 'comuns' violentos ou não, do artigo 112 da LEP (16% a 30%), e não a dureza dos 40% a 70% dos hediondos.",
+    "fundamentacao_incorretas": {
+      "A": "Incorreta. Como exposto, Racismo não integra o rol da Lei 8.072/90 (Hediondos) nem o mandamento constitucional do XLIII.",
+      "B": "Incorreta. A constituição baniu graça/anistia para TTT (Tráfico, Terror, Tortura) e Hediondos, mas NÃO as baniu para o Racismo.",
+      "D": "Incorreta. Nenhuma pena no Brasil é integralmente fechada (inconstitucional desde 2006).",
+      "E": "Incorreta. Retratação não apaga o crime de racismo materializado."
+    }
+  },
+  {
+    "assunto": "Estatuto da Criança e do Adolescente (Lei 8.069/1990)",
+    "enunciado": "A respeito do crime de oferecer, transmitir, compartilhar ou acessar conteúdo pornográfico de crianças (arts. 240 a 241-B), com as alterações recentes inseridas em 2022 pela Lei Henry Borel e similares, as causas de aumento de pena da pedofilia receberam endurecimento. A pena aumenta de 1/3 (um terço) à metade, se o crime for cometido:",
+    "alternativas": {
+      "A": "Contra criança na primeira infância (menores de 6 anos).",
+      "B": "Por ascendente, padrasto/madrasta, tio, companheiro, curador, ou pessoa que, por qualquer motivo, exerça autoridade ou tenha a vítima sob seus cuidados.",
+      "C": "Exclusivamente por padres ou líderes religiosos que detém ascendência moral.",
+      "D": "Apenas se o material produzido for distribuído na Dark Web (internet profunda).",
+      "E": "Apenas se a vítima possuir deficiência mental irreversível, dobrando a pena nos demais casos."
+    },
+    "gabarito": "B",
+    "fundamentacao_correta": "A alternativa B está correta. As disposições finais dos crimes contra a dignidade sexual no ECA (Art. 241-E) impõem causa de aumento gravosa. A pena é aumentada de 1/3 (um terço) à metade se o crime for cometido por 'ascendente, padrasto, madrasta, irmão, enteado, cônjuge, companheiro, tutor, curador, preceptor, empregador da vítima, ou por quem, a qualquer outro título, tenha autoridade sobre ela ou a tenha sob seus cuidados'. O abuso intrafamiliar ou de confiança é brutalmente repreendido por destruir o desenvolvimento do menor que deveria ser protegido por esses agentes.",
+    "fundamentacao_incorretas": {
+      "A": "Incorreta. A idade da criança pode gerar estupro de vulnerável do CP e concursos, mas a majorante do 241-E do ECA é focada na CONDIÇÃO DO AUTOR DO CRIME (confiança/autoridade).",
+      "C": "Incorreta. Líderes religiosos entram na alínea 'título de autoridade', mas a lei abrange amplamente pais, tios, padrastos e patrões.",
+      "D": "Incorreta. O compartilhamento em qualquer rede atrai os núcleos dos arts. 241.",
+      "E": "Incorreta. Deficiência é vulnerabilidade inerente, mas a causa específica foca nos agressores de confiança."
+    }
+  },
+  {
+    "assunto": "Interceptação Telefônica (Lei 9.296/1996)",
+    "enunciado": "Um crime de Ameaça (art. 147 do CP), cuja pena é de detenção (1 a 6 meses), ocorreu durante a madrugada por meio de ligações anônimas. Para descobrir a autoria (saber quem ligou), a Polícia Civil solicita, com ordem judicial, apenas a QUEBRA DO SIGILO TELEFÔNICO (relação dos números chamadores/extratos de bilhetagem). O advogado do réu diz que o juiz não poderia ter quebrado o sigilo, pois a Lei de Interceptação diz que não se admite grampo se o crime for punido com 'detenção'. Perante o STF/STJ:",
+    "alternativas": {
+      "A": "A tese da defesa é acolhida; a quebra dos extratos e dados enquadra-se nas restrições da Lei 9.296/96 (crimes de reclusão apenas).",
+      "B": "A tese da defesa é improcedente. A Lei 9.296/96 veda a INTERCEPTAÇÃO TELEFÔNICA (ouvir as conversas ao vivo) em crimes de detenção. A QUEBRA DE SIGILO DE DADOS (quem ligou, hora, extrato de bilhetagem) NÃO se submete à Lei 9.296, sendo permitida em crimes de detenção se houver ordem judicial, por ferir o sigilo de dados (art. 5, XII) de forma menos gravosa.",
+      "C": "A tese é acolhida, pois qualquer dado telefônico exige crime com pena superior a 4 anos.",
+      "D": "A tese é improcedente porque a lei permite ouvir a conversa de crime de ameaça se for caso de violência doméstica.",
+      "E": "O juiz só autoriza quebra de dados (registros) na esfera cível."
+    },
+    "gabarito": "B",
+    "fundamentacao_correta": "A alternativa B está correta. Diferenciação clássica de jurisprudência! INTERCEPTAR TELEFONE (grampear/escutar o conteúdo da fala) é regido pela Lei 9.296/96, que no art. 2º, III, VEDA a medida se o crime for apenado com DETENÇÃO. Já a QUEBRA DO SIGILO DE DADOS TELEFÔNICOS (pedir à TIM/VIVO o extrato de horários, ligações feitas e torre de celular) rege-se apenas pelo princípio da reserva de jurisdição da CF/88. O juiz pode dar ordem para a operadora mandar os EXTRATOS BÁSICOS (sem áudio/conteúdo) mesmo em crimes menores (ameaça), pois a restrição da Lei 9.296 não se aplica a 'dados', apenas a 'comunicação (fala)'.",
+    "fundamentacao_incorretas": {
+      "A": "Incorreta. Como exposto, obter metadados (bilhetagem/dados mortos) exige mandado do juiz, mas não esbarra no veto dos crimes de detenção impostos ao grampo vocal.",
+      "C": "Incorreta. Pena de 4 anos é exigência legal para captação AMBIENTAL, não para dados telefônicos (conta, número e hora).",
+      "D": "Incorreta. Interceptar áudio (fala) de ameaça (art 147 - pena detenção) é PROIBIDO, mesmo em Maria da Penha.",
+      "E": "Incorreta. O juiz criminal atua fartamente nesses pedidos no inquérito."
+    }
+  },
+  {
+    "assunto": "Lei de Drogas (Lei 11.343/2006)",
+    "enunciado": "A respeito do crime de Tráfico de Maquinário (Art. 34: Fabricar, possuir, ter em depósito ou fornecer maquinário, aparelho, instrumento, para a fabricação/produção de drogas), a polícia flagra Tício vendendo 'bongs' e sedas personalizadas, além de dichavadores e balanças de precisão. O crime do art. 34:",
+    "alternativas": {
+      "A": "Consuma-se com a venda de sedas e dichavadores (acessórios de consumo de maconha).",
+      "B": "Consuma-se com a posse da balança de precisão se ele for pego traficando ativamente as drogas juntos (absorvido o tráfico).",
+      "C": "O crime é autônomo (não exige que a pessoa seja flagrada com drogas na mão), punindo os 'aparelhos e instrumentos DESTINADOS À FABRICAÇÃO, PREPARAÇÃO, PRODUÇÃO' de drogas, sendo a balança para pesar venda ou dichavador/seda de uso ferramentas não suficientes (atipicidade) para sustentar sozinhas o art. 34.",
+      "D": "O art. 34 foi extinto e englobado pelo crime comum do artigo 33.",
+      "E": "Pune apenas laboratórios internacionais de drogas com reclusão superior a 15 anos."
+    },
+    "gabarito": "C",
+    "fundamentacao_correta": "A alternativa C está correta. A jurisprudência atesta que os itens apreendidos devem ser, por sua natureza e contexto probatório, especificamente voltados para a PREPARAÇÃO, FABRICAÇÃO E PRODUÇÃO de entorpecentes em caráter industrial ou laboratorial (prensas hidráulicas de grande porte, estufas complexas, galões químicos de acetona, formas de tijolos). Itens banais como 'seda', dichavador de maconha para o uso, e uma simples balança digital pequena não amoldam o tipo de maquinário do art. 34, nem configuram crime sozinhos sem a droga.",
+    "fundamentacao_incorretas": {
+      "A": "Incorreta. Vender seda (papel de enrolar tabaco ou maconha) e bong é legal e lícito (as HeadShops funcionam licitamente no Brasil). São itens para consumo, não maquinário de fabricação da droga.",
+      "B": "Incorreta. Se o traficante tem a balança e a droga fracionada, ele responde APENAS pelo Tráfico de Drogas (art. 33), e a balança é só a prova do comércio (princípio da consunção). O art. 34 só se destaca para laboratórios pesados.",
+      "D": "Incorreta. O art. 34 continua vigente com pena de reclusão de 3 a 10 anos.",
+      "E": "Incorreta. Laboratórios rústicos locais também atraem o crime."
+    }
+  },
+  {
+    "assunto": "Abuso de Autoridade (Lei 13.869/2019)",
+    "enunciado": "A respeito do crime previsto no Art. 38 do Estatuto do Abuso ('Antecipar o responsável pelas investigações, por meio de comunicação, inclusive rede social, a atribuição de culpa, antes de concluídas as apurações e formalizada a acusação'). Um Delegado de Polícia, ao fim de uma entrevista coletiva informando sobre a prisão em flagrante de um assaltante notório com farta prova visual, expressa sua crença técnica, narrando o flagrante. Segundo a salvaguarda do próprio Estatuto do Abuso (§ 2º):",
+    "alternativas": {
+      "A": "Qualquer entrevista concedida por policial fardado incorre no crime do art. 38.",
+      "B": "A lei proibiu integralmente as Secretarias de Segurança Pública de publicar release ou notícias em redes sociais contendo iniciais dos detidos.",
+      "C": "As manifestações realizadas no regular exercício do direito de informação (imprensa/sociedade) não constituem o crime, desde que haja fundamentação e não se promova o juízo de culpa antecipado como verdade inquestionável pré-sentença.",
+      "D": "A polícia só poderá divulgar a operação 30 dias após o trânsito em julgado nos tribunais superiores.",
+      "E": "O delegado comete abuso de autoridade por dar entrevista, devendo remeter as dúvidas exclusivamente ao fórum processual, sendo vedado porta-voz."
+    },
+    "gabarito": "C",
+    "fundamentacao_correta": "A alternativa C está correta. A LAA, para evitar a 'lei da mordaça' que impediria a polícia de prestar contas à sociedade na TV, inseriu exceções e salvaguardas (Art. 1º, § 2º). A Polícia pode e deve exercer o direito de informar a população sobre as operações que estão ocorrendo e os flagrantes. O crime do Art. 38 só se consuma se o Delegado, no Inquérito inicial, for para a rede social e CRAVAR, de forma dolosa (para humilhar e destruir a reputação), a culpa taxativa e injuriante do suspeito antes mesmo de o MP e o juiz acusarem, sentenciando-o na mídia sem o cuidado da presunção.",
+    "fundamentacao_incorretas": {
+      "A": "Incorreta. A lei não impede entrevistas informativas ou narrativa de fatos capturados (que atestam materialidade visível).",
+      "B": "Incorreta. Publicar iniciais ou fatos despersonalizados não afeta a culpa nominal, informando a sociedade adequadamente.",
+      "D": "Incorreta. A sociedade tem direito à segurança da informação de fatos atuais em andamento, garantindo transparência dos atos públicos da polícia judiciária.",
+      "E": "Incorreta. O STF já decidiu que as instituições persecutórias podem esclarecer a imprensa com fatos, resguardados o sigilo legal quando decretado."
+    }
+  },
+  {
+    "assunto": "Crimes de Trânsito (Lei 9.503/1997 - CTB)",
+    "enunciado": "Mévio, habilitado apenas na categoria B, adquire uma motocicleta de 50 cilindradas (Ciclomotor / Cinquentinha) e passa a dirigi-la pelas vias públicas. Ao atravessar o semáforo em alta velocidade, gera perigo de colisão concreta com pedestres que atravessavam a faixa. Autuado, Mévio:",
+    "alternativas": {
+      "A": "Não comete crime (apenas infração), pois a 'cinquentinha' não é considerada veículo automotor pelo CTB.",
+      "B": "Não comete crime, eis que possuía CNH categoria B, o que supre autorização legal inferior.",
+      "C": "Comete o crime de trânsito de dirigir veículo automotor sem habilitação gerando perigo de dano (Art. 309).",
+      "D": "Responde por tentativa de lesão corporal (CP).",
+      "E": "Comete o crime do art. 310, que pune o proprietário, mas isenta o motorista."
+    },
+    "gabarito": "C",
+    "fundamentacao_correta": "A alternativa C está correta. Jurisprudência do STJ: Para fins penais (e administrativos), os CICLOMOTORES ('cinquentinhas') SÃO veículos automotores equiparados às motocicletas de combustão. Exigem Autorização para Conduzir Ciclomotor (ACC) ou CNH Categoria 'A'. A CNH 'B' (carro) não serve para moto ou ciclomotor. Mévio, ao dirigi-la gerando perigo concreto (alta velocidade cortando faixa de pedestre), consuma perfeitamente o CRIME do Art. 309 do CTB (Dirigir sem habilitação, ou de categoria diferente, gerando perigo de dano - detenção de 6 meses a 1 ano).",
+    "fundamentacao_incorretas": {
+      "A": "Incorreta. São veículos automotores de propulsão e sujeitos ao CTB e emplacamento obrigatório.",
+      "B": "Incorreta. As categorias são específicas. A 'B' (4 rodas) nunca supre a 'A' (2 rodas).",
+      "D": "Incorreta. Para lesão tentada necessitaria de dolo provado (querer machucar e errar), e o CTB atrai por especialidade as culpas.",
+      "E": "Incorreta. Ele era o motorista (logo incide no art. 309, do Condutor). O 310 pune a pessoa que dá a chave (se fosse um terceiro)."
+    }
+  },
+  {
+    "assunto": "Estatuto do Desarmamento (Lei 10.826/2003)",
+    "enunciado": "Após a edição do Pacote Anticrime, as regras e prazos para as condenações por crimes hediondos tornaram-se gravosas. Se Mévio, réu primário e com bons antecedentes (jamais sofreu condenação antes), é condenado à pena de 4 anos e 6 meses de reclusão pelo crime de posse ilegal de arma de fogo de uso PROIBIDO (granada militar de alto poder explosivo) mantida escondida sob sua cama, as regras carcerárias exigirão o cumprimento mínimo de qual fração de pena para ele progredir para o regime semiaberto?",
+    "alternativas": {
+      "A": "16% da pena por ser crime comum no atual rol do STF.",
+      "B": "2/5 (dois quintos) da pena.",
+      "C": "40% (quarenta por cento) da pena, índice exigido para o réu primário em crime hediondo sem resultado morte.",
+      "D": "50% (cinquenta por cento) da pena, pois envolve arma de fogo restrita e proibida.",
+      "E": "60% da pena."
+    },
+    "gabarito": "C",
+    "fundamentacao_correta": "A alternativa C está correta. O crime de Posse/Porte de arma de uso PROIBIDO (Art. 16, § 2º) é expressamente crime HEDIONDO (L. 8.072). As novas tabelas do Pacote Anticrime (Art. 112 da LEP - Execução Penal) abandonaram os antigos '2/5' e '3/5'. Hoje as frações são em PORCENTAGEM. Para o réu PRIMÁRIO condenado por crime HEDIONDO em que NÃO HOUVE morte, a lei exige o cumprimento mínimo de 40% (QUARENTA POR CENTO) da pena para progressão (o que em matemática é igual a 2/5, mas a redação exigida pelas bancas literais da lei pós-anticrime abandonou o 2/5 para estipular a grade de % progressivo: 16, 20, 25, 30, 40, 50, 60 e 70%). *A banca Cebraspe exige que o candidato assinale o texto da nova tabela (40%).*",
+    "fundamentacao_incorretas": {
+      "A": "Incorreta. O crime (uso proibido) é HEDIONDO. 16% é para crime comum sem violência.",
+      "B": "Incorreta. Embora a conta matemática resulte no mesmo (2/5 = 40%), o pacote anticrime revogou a redação do texto dos quintos, trazendo a tabela percentual para o art. 112 da LEP.",
+      "D": "Incorreta. 50% exige o hediondo com resultado morte (réu primário), ou para os chefes de milícia armada, ou para portador de armas sem ser hediondo se houver crime com resultado, as tabelas divergem (ex: reincidente no comércio de armas).",
+      "E": "Incorreta. 60% exige que ele seja REINCIDENTE específico (ou reincidente em hediondos no geral)."
+    }
+  }
+]

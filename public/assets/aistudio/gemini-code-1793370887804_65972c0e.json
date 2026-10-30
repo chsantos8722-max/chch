@@ -1,0 +1,382 @@
+[
+  {
+    "assunto": "Organizações Criminosas (Lei 12.850/2013)",
+    "enunciado": "A respeito do instituto da Colaboração Premiada na investigação de organizações criminosas, firmou-se intenso debate sobre quem tem legitimidade para realizar as negociações do acordo com o delator. De acordo com a Lei 12.850/13 e a pacífica decisão do Supremo Tribunal Federal (ADI 5508):",
+    "alternativas": {
+      "A": "Apenas o Ministério Público possui titularidade para propor e firmar o acordo de colaboração premiada, sendo vedada a atuação da autoridade policial.",
+      "B": "O Delegado de Polícia pode propor e firmar o acordo de colaboração premiada exclusivamente na fase do inquérito policial, devendo o juiz ouvir o Ministério Público antes de decidir sobre a homologação.",
+      "C": "O Delegado de Polícia pode firmar o acordo em qualquer fase (inquérito ou ação penal), sem necessidade de anuência do MP.",
+      "D": "O acordo só pode ser entabulado e assinado pelo juiz, agindo de ofício para buscar a verdade real.",
+      "E": "A colaboração premiada só tem validade se assinada conjuntamente pelo Delegado, Juiz e Promotor no mesmo ato."
+    },
+    "gabarito": "B",
+    "fundamentacao_correta": "A alternativa B está correta. A Lei 12.850 (art. 4º, §§ 2º e 6º) concede ao Delegado de Polícia legitimidade para negociar e assinar acordos de colaboração premiada DURANTE a fase de inquérito policial. O STF, na ADI 5508, declarou esses dispositivos constitucionais, refutando a tese do MP de que seria exclusividade ministerial. Contudo, antes de o juiz homologar o acordo feito pela polícia, o MP deve ser intimado para se manifestar (dar seu parecer).",
+    "fundamentacao_incorretas": {
+      "A": "Incorreta. A polícia possui legitimidade, conforme decidido pelo STF e expresso na lei.",
+      "C": "Incorreta. Na fase de AÇÃO PENAL (processo já iniciado), apenas o Ministério Público pode firmar o acordo (art. 4º, §2º). O delegado só atua no acordo na fase de INQUÉRITO.",
+      "D": "Incorreta. O juiz é expressamente PROIBIDO de participar das negociações do acordo (art. 4º, § 6º).",
+      "E": "Incorreta. Não existe exigência de assinatura tripla conjunta."
+    }
+  },
+  {
+    "assunto": "Estatuto do Desarmamento (Lei 10.826/2003)",
+    "enunciado": "Durante o cumprimento de um mandado de busca e apreensão na casa de Mévio, os policiais não encontram nenhuma arma de fogo. Contudo, encontram no guarda-roupas um colete balístico (colete à prova de balas) de uso restrito das forças armadas, sem nota fiscal e sem autorização do Exército Brasileiro. Diante da legislação extravagante, a posse isolada de colete balístico de uso restrito:",
+    "alternativas": {
+      "A": "Configura crime de posse ilegal de arma de fogo de uso restrito, pois o colete é considerado acessório de arma pelo Estatuto.",
+      "B": "Configura o crime autônomo de omissão de cautela (art. 13).",
+      "C": "Configura fato atípico no Estatuto do Desarmamento, pois o colete balístico é equipamento de proteção individual e não constitui 'arma, acessório ou munição', podendo o réu responder apenas por contrabando se comprovada a origem estrangeira.",
+      "D": "Configura contravenção penal de uso de uniforme ou equipamento militar (Art. 46, LCP).",
+      "E": "Configura crime hediondo, por atentar frontalmente contra a segurança do Estado."
+    },
+    "gabarito": "C",
+    "fundamentacao_correta": "A alternativa C está correta. A Terceira Seção do STJ (EREsp 1.936.903) pacificou que o COLETE BALÍSTICO não se enquadra no conceito de 'arma de fogo', 'acessório' (que se acopla à arma) ou 'munição'. Portanto, sua posse ou porte não tipifica nenhum dos crimes da Lei 10.826/03. Trata-se de equipamento de proteção. A conduta não atrai o Estatuto do Desarmamento, podendo configurar apenas o crime de Contrabando (art. 334-A do CP) caso a importação irregular fique comprovada.",
+    "fundamentacao_incorretas": {
+      "A": "Incorreta. Acessórios bélicos são itens acoplados ao armamento (miras laser, silenciadores, lunetas). O colete é vestido, não é acessório de arma.",
+      "B": "Incorreta. A omissão de cautela recai sobre o descuido na guarda de arma de fogo e munição perante menores/deficientes.",
+      "D": "Incorreta. O colete é proteção, e não estritamente um uniforme exclusivo e identificador da tropa.",
+      "E": "Incorreta. Sendo fato atípico perante o Estatuto, não há o que se falar em hediondez."
+    }
+  },
+  {
+    "assunto": "Lei de Drogas (Lei 11.343/2006)",
+    "enunciado": "Tício decide traficar cocaína no coreto da praça central da cidade. A referida praça fica a exatos 50 metros da entrada principal de uma Escola de Ensino Fundamental. Tício é preso em flagrante vendendo drogas no local em um domingo (feriado prolongado), ocasião em que a escola estava totalmente fechada, vazia e trancada a cadeado. Segundo o STJ, a causa de aumento de pena por tráfico nas imediações de escola (art. 40, III):",
+    "alternativas": {
+      "A": "Não incidirá, pois a lei exige perigo concreto, qual seja, a efetiva exposição dos estudantes à droga.",
+      "B": "Não incidirá, pois no momento do flagrante (domingo de feriado), o bem jurídico tutelado (estudantes/escola em funcionamento) não estava sob risco.",
+      "C": "Incidirá, pois a causa de aumento de pena é de natureza OBJETIVA, aplicando-se independentemente do dia, horário de funcionamento ou presença de alunos no estabelecimento de ensino.",
+      "D": "Incidirá com pena reduzida pela metade, devido à baixa circulação de pessoas no final de semana.",
+      "E": "Não incidirá na praça, pois as 'imediações' só englobam a área contígua (calçada e muros) do estabelecimento."
+    },
+    "gabarito": "C",
+    "fundamentacao_correta": "A alternativa C está correta. A jurisprudência do STJ é consolidada no sentido de que a majorante do art. 40, inciso III, da Lei de Drogas (tráfico cometido nas imediações de estabelecimentos de ensino, hospitais, prisões) tem NATUREZA OBJETIVA. Basta que o tráfico seja flagrado na vizinhança/raio de proximidade da escola. É irrelevante se o fato ocorreu de madrugada, no domingo, nas férias ou se a escola estava fechada, pois a mera consolidação de um ponto de drogas ali já cria risco permanente ao local.",
+    "fundamentacao_incorretas": {
+      "A": "Incorreta. Não se exige que o traficante aborde um aluno. O crime de tráfico já é de perigo abstrato, e a majorante segue a mesma lógica local.",
+      "B": "Incorreta. O STJ não exige o funcionamento em tempo real do estabelecimento no momento da prisão.",
+      "D": "Incorreta. Não há previsão de redução de pena por horário/dia para as majorantes.",
+      "E": "Incorreta. 'Imediações' abarca quarteirões próximos (praças em frente, raio de centenas de metros onde os alunos transitam)."
+    }
+  },
+  {
+    "assunto": "Lei de Lavagem de Dinheiro (Lei 9.613/1998)",
+    "enunciado": "Mévio, chefe de uma organização criminosa de contrabando, comprou uma luxuosa mansão de R$ 5 milhões integralmente com os lucros de suas atividades ilícitas. Mévio mora nessa mansão com sua esposa e três filhos menores, sendo este o seu único imóvel. Após ser condenado por Lavagem de Capitais (art. 1º), o juiz determina o perdimento (confisco) do imóvel em favor da União. A defesa recorre alegando a impenhorabilidade do bem de família (Lei 8.009/90). Segundo o STJ:",
+    "alternativas": {
+      "A": "A mansão não poderá ser confiscada, pois a proteção ao Bem de Família é direito humano fundamental e absoluto perante o Estado.",
+      "B": "O imóvel será confiscado, pois a proteção legal do bem de família NÃO resguarda imóveis adquiridos com o produto ou proveito de atividades criminosas (Lavagem de Dinheiro).",
+      "C": "O imóvel só poderá ser confiscado se houver pagamento de indenização prévia à família (mulher e filhos) pela expropriação.",
+      "D": "A proteção do bem de família só seria afastada se o crime praticado fosse hediondo, o que não abrange a lavagem de dinheiro.",
+      "E": "O juiz só pode decretar o confisco de 50% do imóvel, preservando a meação da esposa e o direito de moradia dos menores."
+    },
+    "gabarito": "B",
+    "fundamentacao_correta": "A alternativa B está correta. A Lei 8.009/90 (impenhorabilidade do bem de família) protege bens lícitos de dívidas civis. A jurisprudência uníssona do STJ estabelece que não há proteção do bem de família quando o imóvel é comprovadamente proveito/produto de crime. O Código Penal (art. 91) e a Lei de Lavagem (art. 7º) autorizam o perdimento irrestrito e integral dos bens adquiridos com capital sujo (mesmo que habitem filhos ou cônjuges no local). O Estado não tutela o patrimônio constituído a partir de crimes.",
+    "fundamentacao_incorretas": {
+      "A": "Incorreta. A proteção ao bem de família não é absoluta e cede perante a origem ilícita dos fundos que o adquiriram.",
+      "C": "Incorreta. O Estado não indeniza familiares pela perda de um bem comprado com dinheiro sujo (expropriação sancionatória).",
+      "D": "Incorreta. O perdimento incide sobre o produto/proveito de QUALQUER infração penal, não apenas de crimes hediondos.",
+      "E": "Incorreta. Não existe meação sobre lucro de crime. O patrimônio ilícito não integra legitimamente a comunhão de bens do casal, sendo confiscado na sua totalidade (100%)."
+    }
+  },
+  {
+    "assunto": "Crimes de Trânsito (Lei 9.503/1997 - CTB)",
+    "enunciado": "Um pai, em ato de descuido extremo e imprudência ao dar ré na garagem de sua casa para sair para o trabalho, atropela e mata culposamente seu filho de 3 anos de idade, sofrendo abalo psicológico gravíssimo pela perda da criança. O Ministério Público oferece a denúncia pelo crime do art. 302 do CTB (homicídio culposo de trânsito). O juiz, na sentença, reconhece as consequências devastadoras para o autor e extingue a punibilidade com base no Perdão Judicial (Art. 121, § 5º, do CP). O Ministério Público recorre. Segundo o STJ:",
+    "alternativas": {
+      "A": "O recurso do MP tem provimento, pois o Perdão Judicial é um instituto exclusivo do Código Penal e não se aplica aos crimes previstos no Código de Trânsito Brasileiro por falta de previsão expressa.",
+      "B": "A decisão do juiz é válida. É perfeitamente aplicável aos crimes de homicídio e lesão corporal culposa do CTB o Perdão Judicial previsto no Código Penal, quando o agente for atingido de forma tão grave pelas consequências da infração que a sanção penal torne-se desnecessária.",
+      "C": "O juiz só poderia aplicar o perdão judicial se as penas do CTB fossem reduzidas para permitir fiança, por ser legislação especial.",
+      "D": "A decisão é ilegal, pois nos crimes de trânsito com morte prevalece o interesse público sobre o sofrimento familiar do autor.",
+      "E": "A decisão do juiz é válida, mas ele deve converter a pena em multa compensatória destinada ao Estado."
+    },
+    "gabarito": "B",
+    "fundamentacao_correta": "A alternativa B está correta. A jurisprudência consolidada do Superior Tribunal de Justiça (STJ) garante a aplicação subsidiária do Perdão Judicial do Código Penal (art. 121, § 5º e art. 129, § 8º) aos crimes culposos de trânsito (arts. 302 e 303 do CTB). Embora o CTB não traga a figura do perdão judicial explicitamente, aplica-se o CP supletivamente para evitar grave injustiça, sendo extinta a punibilidade do réu cujo sofrimento pela morte de pessoa tão próxima e amada (filho) já seja punição maior que qualquer prisão.",
+    "fundamentacao_incorretas": {
+      "A": "Incorreta. O STJ permite a aplicação subsidiária das normas gerais do CP ao CTB neste caso.",
+      "C": "Incorreta. O perdão atua como causa extintiva de punibilidade, dispensando qualquer relação com fiança (que atua na prisão cautelar).",
+      "D": "Incorreta. A lei humaniza o direito penal: se a sanção não tem mais finalidade preventiva ou retributiva plausível diante do luto devastador, o Estado cede (perdão).",
+      "E": "Incorreta. O Perdão Judicial acarreta a isenção/extinção total da pena. A sentença tem natureza declaratória de extinção da punibilidade (Súmula 18 STJ), não gerando condenação em multas ou antecedentes."
+    }
+  },
+  {
+    "assunto": "Lei de Tortura (Lei 9.455/1997) vs Crimes Militares",
+    "enunciado": "Um Policial Militar de Pernambuco, no interior do batalhão e durante o seu horário de expediente, tortura fisicamente um cidadão civil para que ele confesse a localização de armas furtadas. A Lei 13.491/2017 alterou profundamente o Código Penal Militar. Sob esse novo prisma legal, de quem é a competência e qual a classificação deste crime?",
+    "alternativas": {
+      "A": "Crime comum, de competência da Vara Criminal (Justiça Estadual Comum), pois a tortura não possui previsão idêntica no CPM.",
+      "B": "Crime doloso contra a vida, remetido ao Tribunal do Júri se a tortura gerar risco de morte.",
+      "C": "Crime Militar (crime militar por extensão/extravagante), atraindo a competência da Justiça Militar Estadual (Auditoria Militar), pois cometido por militar em serviço, num lugar sujeito a administração militar.",
+      "D": "Crime de competência da Justiça Federal, em obediência às convenções internacionais sobre direitos humanos.",
+      "E": "Fato atípico perante o CPM, devendo o militar responder apenas na esfera administrativa e ser demitido."
+    },
+    "gabarito": "C",
+    "fundamentacao_correta": "A alternativa C está correta. A Lei 13.491/2017 alterou o art. 9º, inciso II, do Código Penal Militar (CPM) e criou os chamados 'Crimes Militares por Extensão'. Se um PM, de serviço (ou em local sujeito à administração militar), praticar UM CRIME PREVISTO EM LEI EXTRAVAGANTE (como Tortura, Abuso de Autoridade, Maria da Penha), esse crime PASSOU A SER CRIME MILITAR. Como a vítima não foi morta por dolo (única exceção que mandaria o PM para o Júri comum), a competência é integral da Justiça Militar Estadual.",
+    "fundamentacao_incorretas": {
+      "A": "Incorreta. Antes de 2017 (e da nova Lei) a tortura praticada por PM ia para a Justiça Comum. Hoje, tornou-se crime militar por extensão.",
+      "B": "Incorreta. Se ele tivesse DOLO DE MATAR (homicídio contra civil), aí sim iria para o Júri. A tortura sem dolo de morte fica na Vara Militar.",
+      "D": "Incorreta. Policial Militar estadual, vítima estadual, local estadual, atrai Justiça Militar Estadual, e não a Federal (que cuida de Forças Armadas).",
+      "E": "Incorreta. É crime grave e severo, mas processado perante as varas militares."
+    }
+  },
+  {
+    "assunto": "Estatuto da Criança e do Adolescente (Lei 8.069/1990)",
+    "enunciado": "Mévio é comerciante de pirotecnia. Visando faturar na festa de São João, ele vende, diretamente a um menino de 10 anos de idade, uma caixa de pequenos 'estalinhos' e 'chuvinhas' (fogos de artifício classificados como Classe A, pelo seu baixíssimo potencial ofensivo, sem estopim ou grande pólvora). O Ministério Público denuncia Mévio pelo crime de vender fogos de artifício a criança (art. 244 do ECA). O juiz deverá:",
+    "alternativas": {
+      "A": "Condenar Mévio, pois o ECA criminaliza, de forma absoluta, a venda de qualquer material pirotécnico ou explosivo a menores de idade.",
+      "B": "Condenar Mévio pelo crime do ECA e também pelo crime hediondo de comércio ilegal de explosivos.",
+      "C": "Absolver Mévio por atipicidade penal, pois o próprio art. 244 do ECA traz ressalva expressa, isentando da criminalização os fogos de artifício que, pelo seu reduzido potencial, sejam incapazes de provocar dano físico (Classe A).",
+      "D": "Desclassificar para o crime de corrupção de menores, em concurso formal com lesão corporal tentada.",
+      "E": "Absolver Mévio, pois a venda a crianças maiores de 8 anos independe de licença especial."
+    },
+    "gabarito": "C",
+    "fundamentacao_correta": "A alternativa C está correta. A redação do art. 244 do ECA é clara e tem uma 'pegadinha' legal no seu próprio corpo: 'Vender, fornecer... arma, munição ou explosivo a criança ou adolescente. Pena - reclusão 3 a 6 anos'. Contudo, o crime do artigo no mesmo tipo diz: 'Vender... FOGOS DE ARTIFÍCIO, *EXCETO AQUELES QUE PELO SEU REDUZIDO POTENCIAL SEJAM INCAPAZES DE PROVOCAR QUALQUER DANO FÍSICO EM CASO DE UTILIZAÇÃO INADEQUADA*'. Ou seja, estalinhos e chuvinhas não tipificam o crime.",
+    "fundamentacao_incorretas": {
+      "A": "Incorreta. A lei excetua no próprio texto os itens incapazes de causar dano físico em uso inadequado (pequenos e inofensivos).",
+      "B": "Incorreta. A venda de bomba caseira/explosivo militar atrairia crimes severos, mas estalinho é liberado no varejo geral para todas as idades.",
+      "D": "Incorreta. Não existe dolo de lesionar (lesão tentada) nem indução a ato delituoso para gerar corrupção de menores.",
+      "E": "Incorreta. A idade da criança (10 ou 8 anos) não muda o fato. O que afasta o crime é a CLASSIFICAÇÃO do produto (reduzido potencial de dano)."
+    }
+  },
+  {
+    "assunto": "Lei de Abuso de Autoridade (Lei 13.869/2019)",
+    "enunciado": "O Art. 20 da Lei 13.869/19 tipifica a conduta de impedir o encontro e a entrevista entre o preso e o seu advogado. Assinale a alternativa que traz uma EXCEÇÃO na qual a entrevista poderá ser negada, não configurando crime de Abuso de Autoridade:",
+    "alternativas": {
+      "A": "Quando o preso for flagrado em rebelião na penitenciária.",
+      "B": "Quando o advogado não apresentar procuração outorgada nos autos, independentemente do consentimento verbal do preso.",
+      "C": "A recusa de entrevista NUNCA possui exceção; impedir o contato entre preso e advogado é sempre crime de abuso, pois não há ressalvas legais no art. 20.",
+      "D": "Quando o preso for mantido em regime disciplinar diferenciado (RDD), no qual o contato com a defesa técnica é suspenso por até 360 dias.",
+      "E": "Quando o juiz fundamentar a vedação da entrevista por se tratar de crime de terrorismo, visando proteger o andamento das investigações iniciais."
+    },
+    "gabarito": "C",
+    "fundamentacao_correta": "A alternativa C está correta. ATENÇÃO extrema a esse dispositivo! O art. 20 (impedir, sem justa causa, a entrevista pessoal e reservada do preso com seu advogado) e seu Parágrafo Único dizem: 'Incorre na mesma pena quem impede o preso, o réu solto ou o investigado de entrevistar-se pessoal e reservadamente com seu advogado ou defensor, por prazo razoável, ANTES de audiência, *NÃO SENDO OPONÍVEL A VEDAÇÃO EM NENHUMA HIPÓTESE*'. A lei é drástica: garantir a ampla defesa é regra de ouro sem exceções legislativas de impedimento absoluto.",
+    "fundamentacao_incorretas": {
+      "A": "Incorreta. Questões de segurança suspendem temporariamente a visita familiar e impõem protocolos de entrada, mas a entrevista com a defesa, reestabelecida a ordem mínima ou acautelando-se o local (parlatório), não sofre vedação legal absoluta.",
+      "B": "Incorreta. O preso e o réu têm direito de receber advogado mesmo sem procuração nos autos ainda, caso estejam constituindo a defesa.",
+      "D": "Incorreta. A LEP proíbe visita ÍNTIMA no RDD, mas garante, com vidros e telefone (parlatório), o amplo direito de entrevista com o advogado.",
+      "E": "Incorreta. O juiz não pode decretar incomunicabilidade com o advogado de forma legal e constitucional (a Constituição até veda incomunicabilidade total mesmo em Estado de Defesa)."
+    }
+  },
+  {
+    "assunto": "Estatuto do Idoso (Lei 10.741/2003)",
+    "enunciado": "Diante de um idoso (70 anos) perambulando gravemente ferido pelas ruas e em visível confusão mental em decorrência do trauma físico sofrido, João, transeunte (desconhecido da vítima), passa reto e, podendo fazê-lo sem risco pessoal, não chama o SAMU ou a Polícia, e também não presta socorro direto. O idoso vem a falecer por falta de atendimento no local. Sobre a tipificação da conduta de João:",
+    "alternativas": {
+      "A": "João responderá apenas por omissão de socorro comum do Código Penal (art. 135), pois o Estatuto do Idoso só pune parentes.",
+      "B": "João responderá por homicídio doloso na modalidade omissão imprópria (garantidor), pois todo cidadão é garantidor da vida do idoso.",
+      "C": "João responderá pelo crime do Estatuto do Idoso de Omissão de Socorro (art. 97), que possui forma qualificada com causa de aumento da metade, pelo resultado morte.",
+      "D": "João responderá pelo crime do Estatuto do Idoso agravado pelo triplo da pena, devido ao abandono de vulnerável.",
+      "E": "Fato atípico, pois o Estatuto do Idoso não abriga o tipo penal de omissão de socorro para terceiros (civis aleatórios)."
+    },
+    "gabarito": "C",
+    "fundamentacao_correta": "A alternativa C está correta. A Lei 10.741/03 (Estatuto) prevê em seu art. 97 o crime ESPECIAL de Omissão de Socorro contra Idoso: 'Deixar de prestar assistência ao idoso, quando possível fazê-lo sem risco pessoal, em situação de iminente perigo, ou recusar, retardar ou dificultar sua assistência à saúde, SEM JUSTA CAUSA, ou não pedir, nesses casos, o socorro de autoridade pública'. Qualquer pessoa ('deixar' / crime comum) que cruza com a situação responde pelo Estatuto e não pelo CP. O Parágrafo único prevê o AUMENTO DE METADE da pena se da omissão resulta lesão grave, e o TRIPLO se resulta MORTE.",
+    "fundamentacao_incorretas": {
+      "A": "Incorreta. Há tipificação no Estatuto do Idoso que atrai a especialidade. O sujeito ativo do art. 97 é qualquer pessoa do povo.",
+      "B": "Incorreta. Um transeunte desconhecido NÃO é garantidor legal da vida da vítima (art. 13, § 2º, do CP exige lei obrigando guarda, assunção de risco ou responsabilidade contratual/policial).",
+      "D": "Incorreta. A pena é AUMENTADA AO TRIPLO (causa de aumento na terceira fase), e não agravada; e o enquadramento é o art 97 (omissão de socorro), não abandono.",
+      "E": "Incorreta. Como visto, abriga e pune severamente."
+    }
+  },
+  {
+    "assunto": "Lei de Interceptação Telefônica (Lei 9.296/1996)",
+    "enunciado": "A respeito do prazo legal estabelecido para a captação ambiental (escuta por escutas plantadas/microfones ou vídeos sub-reptícios) instituída pelo Pacote Anticrime na Lei 9.296/96, a captação ambiental de sinais acústicos ou ópticos não excederá, em regra, ao prazo de:",
+    "alternativas": {
+      "A": "15 (quinze) dias, admitindo sucessivas renovações desde que comprovada a indispensabilidade, sem limite máximo total absoluto.",
+      "B": "15 (quinze) dias, prorrogável por decisão judicial por iguais períodos, SE COMPROVADA A INDISPENSABILIDADE, não podendo, em regra, exceder a 360 (trezentos e sessenta) dias contínuos.",
+      "C": "30 (trinta) dias ininterruptos, sem possibilidade de renovação.",
+      "D": "6 (seis) meses, podendo ser renovada até o prazo de 720 dias, seguindo o padrão da infiltração policial.",
+      "E": "90 (noventa) dias para crimes hediondos, prorrogável por mais 90 dias, findo o qual os equipamentos devem ser removidos."
+    },
+    "gabarito": "A",
+    "fundamentacao_correta": "A alternativa A está correta. A letra seca da Lei (Art. 8º-A, § 3º) dita: 'A captação ambiental não poderá exceder o prazo de 15 (quinze) dias, prorrogável por decisão judicial por iguais períodos, se comprovada a indispensabilidade do meio de prova e quando presente atividade criminal permanente, habitual ou continuada'. ATENÇÃO: diferente da Infiltração Policial (que a Lei OrCrim crava limite final de 720 dias), a captação ambiental, assim como a interceptação telefônica clássica, pode ter prorrogações SUCESSIVAS sem limite total predeterminado no texto legal, bastando o juiz fundamentar a urgência/utilidade.",
+    "fundamentacao_incorretas": {
+      "B": "Incorreta. Não existe a limitação fatal de 360 dias no texto da lei de interceptações para a captação.",
+      "C": "Incorreta. A regra primária é de 15 dias e ELA ADMITE prorrogação.",
+      "D": "Incorreta. Confundiu com os prazos e limites previstos para INFILTRAÇÃO (Lei 12.850).",
+      "E": "Incorreta. Misturou com os prazos aplicados genericamente em Inquéritos de Presos ou interceptações estrangeiras fictícias."
+    }
+  },
+  {
+    "assunto": "Crimes de Preconceito (Lei 7.716/1989)",
+    "enunciado": "Mévio, durante uma discussão de trânsito acalorada, chama o outro motorista de 'macumbeiro adorador do diabo' no intuito evidente de rebaixar a fé e a identidade candomblecista da vítima perante os presentes no local. Levando em conta as alterações trazidas pela Lei 14.532/2023 à Lei de Racismo e ao Código Penal, Mévio cometeu:",
+    "alternativas": {
+      "A": "O crime de injúria racial (art. 2º-A da Lei 7.716/89), que agora abarca expressamente qualquer ofensa por motivo de religião, equiparada ao racismo (inafiançável e imprescritível).",
+      "B": "O crime de injúria preconceituosa (art. 140, § 3º, do Código Penal), pois a ofensa por motivo de RELIGIÃO continuou tipificada no Código Penal (não migrou para a Lei 7.716/89), embora tenha recebido novas regras.",
+      "C": "A contravenção penal de intolerância religiosa, sujeita a Termo Circunstanciado de Ocorrência.",
+      "D": "O crime de vilipêndio a culto, previsto nos crimes contra o sentimento religioso, com pena de multa.",
+      "E": "Um fato atípico perante as leis de preconceito, eis que a discussão de trânsito (retorsão imediata) afasta o dolo racial/religioso."
+    },
+    "gabarito": "B",
+    "fundamentacao_correta": "A alternativa B está correta. PRESTE MUITA ATENÇÃO NESSE PONTO: A Lei 14.532/2023 criou o crime de 'Injúria Racial' no art. 2º-A da Lei de Racismo (7.716/89) PARA 'RAÇA, COR, ETNIA OU PROCEDÊNCIA NACIONAL', equiparando-as ao crime de racismo integral. NO ENTANTO, o legislador deixou as injúrias relacionadas à RELIGIÃO, bem como a condição de pessoa idosa e com deficiência, NO CÓDIGO PENAL (art. 140, § 3º: Injuriar alguém ofendendo-lhe a dignidade... utilização de elementos referentes a RELIGIÃO ou à condição de PESSOA IDOSA ou com DEFICIÊNCIA: Pena - 1 a 3 anos e multa). A injúria religiosa, portanto, não é tipificada como racismo no art. 2-A.",
+    "fundamentacao_incorretas": {
+      "A": "Incorreta. A lei expressamente MANTENVE a Religião, o Idoso e o Deficiente no Código Penal, e puxou apenas Raça, Cor, Etnia e Procedência Nacional para a Lei de Racismo.",
+      "C": "Incorreta. É CRIME de injúria preconceituosa, com pena de reclusão de 1 a 3 anos no CP.",
+      "D": "Incorreta. Vilipendiar culto (art. 208, CP) é impedir a cerimônia, quebrar os objetos sacros. Xingar o motorista é injúria.",
+      "E": "Incorreta. A ofensa no trânsito usando preceitos raciais/religiosos não perde o dolo da discriminação e ofensa à honra só pela raiva passageira do trânsito."
+    }
+  },
+  {
+    "assunto": "Estatuto da Criança e do Adolescente (Lei 8.069/1990)",
+    "enunciado": "O Art. 244-B tipifica o crime de Corrupção de Menores ('Corromper ou facilitar a corrupção de menor de 18 anos, com ele praticando infração penal ou induzindo-o a praticá-la'). Trata-se de crime formal e materialmente ligado ao adulto coautor. Contudo, há uma causa de aumento de pena (aumento de um terço) taxativamente prevista na lei no § 2º. Esse aumento ocorre caso a infração penal praticada em conjunto seja:",
+    "alternativas": {
+      "A": "Praticada mediante grave ameaça a pessoa.",
+      "B": "Classificada como crime contra o patrimônio (ex: furto).",
+      "C": "Um crime de tráfico de drogas, em razão da nocividade abstrata.",
+      "D": "Praticada contra idosos ou gestantes.",
+      "E": "Um crime de ação múltipla ou crime hediondo, ou se incluída no rol dos crimes inafiançáveis."
+    },
+    "gabarito": "E",
+    "fundamentacao_correta": "A alternativa E está correta. A letra estrita da Lei 8.069/90, no art. 244-B, § 2º, diz: 'A pena é aumentada de um terço no caso de a infração cometida ou induzida estar incluída no rol do art. 1º da Lei nº 8.072/1990 (CRIMES HEDIONDOS)'. Se o adulto chama o adolescente para cometer um latrocínio ou um furto qualificado com explosivo (hediondos), ele responde pela corrupção de menor com AUMENTO de 1/3 na pena deste crime.",
+    "fundamentacao_incorretas": {
+      "A": "Incorreta. Grave ameaça (um roubo comum com simulacro, por ex) é grave, mas não atrai o aumento de 1/3 do Estatuto se o crime (roubo comum) não for qualificado/hediondo.",
+      "B": "Incorreta. Furtar um chiclete não atrai o aumento, deve ser hediondo.",
+      "C": "Incorreta. Tráfico é equiparado a hediondo (embora atraído para a lógica), mas a redação exige atenção (se envolver adolescente no tráfico de drogas, o CP afasta a corrupção do 244-B e aplica, pelo princípio da especialidade, a CAUSA DE AUMENTO do art. 40, VI da própria Lei de Drogas - envolver menor no tráfico gera aumento na lei 11.343 e NÃO concurso material com o ECA).",
+      "D": "Incorreta. Não existe previsão de aumento de pena do 244-B ligado às vítimas da infração coautoral."
+    }
+  },
+  {
+    "assunto": "Estatuto da Criança e do Adolescente (Lei 8.069/1990) e Escolas",
+    "enunciado": "A direção de uma escola estadual de ensino médio, desconfiada de que alguns alunos vendem entorpecentes, determina que coordenadores realizem rotineiramente 'buscas corporais' nos adolescentes (revista em mochilas e nos bolsos) nas dependências escolares. Algumas drogas são encontradas e a Polícia é chamada. A Defensoria Pública alega ilicitude e constrangimento aos alunos. Segundo entendimento judicial consolidado e aplicável às diretrizes do ECA:",
+    "alternativas": {
+      "A": "A busca pessoal por funcionários da escola é amplamente lícita e validada como dever de vigilância in loco, produzindo prova lícita independente da polícia.",
+      "B": "Diretores e professores NÃO têm poder de polícia, configurando-se as buscas generalizadas uma violação ao ECA (direito de imagem, respeito e preservação da intimidade), tornando-se as drogas provas ilícitas ou nulas por abuso.",
+      "C": "A escola deve instaurar processo administrativo sumaríssimo para validar as revistas corporais, ouvindo os pais previamente.",
+      "D": "A Polícia Militar deverá delegar poderes aos diretores para evitar traumas com viaturas nas escolas.",
+      "E": "É crime hediondo tipificado no Estatuto promover revista em menores de idade em qualquer hipótese."
+    },
+    "gabarito": "B",
+    "fundamentacao_correta": "A alternativa B está correta. A jurisprudência, amparada pelo próprio ECA (art. 17 - direito ao respeito e à inviolabilidade física e moral) e pelo CPP (art. 244), entende que DIRIGENTES E PROFESSORES NÃO possuem poder de polícia. Eles não podem realizar 'batidas policiais' (buscas pessoais) em alunos e mochilas com base em meras desconfianças generalizadas, constrangendo-os. Caso haja forte e justificada suspeita de crime grave/armas, devem acionar as Forças de Segurança (Polícia), únicas detentoras da prerrogativa da busca pessoal e patrimonial de viés persecutório/repressivo no Estado de Direito. Provas obtidas por abuso de diretores são declaradas nulas e o funcionário pode responder civil/penalmente por constrangimento ilegal (art. 232 do ECA).",
+    "fundamentacao_incorretas": {
+      "A": "Incorreta. Vigilância educacional não se equipara ao 'search and seizure' coercitivo da polícia criminal.",
+      "C": "Incorreta. Um processo administrativo da escola não confere poder de polícia repressiva penal aos professores.",
+      "D": "Incorreta. O poder de polícia e da força legítima estatal é indelegável a particulares.",
+      "E": "Incorreta. O crime de submeter criança a vexame (art. 232 do ECA) tem pena de detenção (6 meses a 2 anos), não sendo, jamais, hediondo."
+    }
+  },
+  {
+    "assunto": "Lei Maria da Penha (Lei 11.340/2006)",
+    "enunciado": "A respeito do registro da ocorrência e atendimento policial a vítimas de violência doméstica, a Lei Maria da Penha (art. 18, inciso IV, modificado por legislações recentes focadas na letalidade) determina que, constatada a prática de violência doméstica contra a mulher, a autoridade policial deve consultar os sistemas e oficiar os órgãos para suspender imediatamente autorizações de armas do agressor. Nos termos literais, a apreensão da arma de fogo de propriedade do agressor deve ser:",
+    "alternativas": {
+      "A": "Decretada e cumprida pelo Juiz em até 48 horas.",
+      "B": "Determinada IMEDIATAMENTE pela autoridade policial (Delegado), independente de mandado judicial ou ordem do juiz, se a arma constar registrada no sistema e a vida da ofendida estiver em perigo eminente.",
+      "C": "Realizada pelo Delegado em 24h, mas a arma será devolvida em 30 dias se o juiz não homologar.",
+      "D": "Realizada apenas se o agressor for servidor militar ou policial, pois a lei foca nas mortes institucionais.",
+      "E": "Substituída por fiança e suspensão civil, pois o direito à posse regular afasta o confisco antes da sentença."
+    },
+    "gabarito": "B",
+    "fundamentacao_correta": "A alternativa B está correta. Trata-se de uma das mudanças mais efetivas da legislação. O art. 12, inciso VI-A e art. 18, I, dizem que a autoridade policial, no momento de colher as provas, verificará a posse/porte de armas. O Delegado de Polícia, ao registrar a ocorrência, possui atribuição/dever legal de APREENDER IMEDIATAMENTE a arma de fogo sob a posse do agressor. Ele não precisa esperar um mandado do juiz. Trata-se de apreensão administrativa e criminal vinculada à ocorrência do crime no lar e risco da vida da mulher.",
+    "fundamentacao_incorretas": {
+      "A": "Incorreta. O juiz atua depois, aplicando as cautelares sobre licenças, mas a APREENSÃO FÍSICA rápida deve ser feita de ofício pela Polícia logo após o BO (Art. 12, VI-A).",
+      "C": "Incorreta. A devolução não é automática e fica atrelada ao inquérito/processo (instrumento que gerou ameaça indireta/risco).",
+      "D": "Incorreta. Aplica-se a qualquer civil, caçador, CAC ou servidor público com posse de arma. Se policial/militar, a corregedoria deve ser notificada para acautelar a funcional.",
+      "E": "Incorreta. A vida da vítima sobrepõe-se absolutamente ao direito de posse civil/administrativa de armamento bélico."
+    }
+  },
+  {
+    "assunto": "Abuso de Autoridade (Lei 13.869/2019)",
+    "enunciado": "O Art. 30 da Lei 13.869/2019 criminalizou a conduta processual de 'Dar início ou proceder à persecução penal, civil ou administrativa sem justa causa fundamentada ou contra quem sabe inocente'. Considere que um promotor de justiça ofereça denúncia penal contra Mévio, com a única intenção de agradar um grupo político rival de Mévio. Mévio é um empresário idôneo e não existem provas. Nos termos do Código Penal (art. 339) e do Estatuto de Abuso de Autoridade, o promotor:",
+    "alternativas": {
+      "A": "Cometeu apenas infração disciplinar perante o Conselho Nacional do MP.",
+      "B": "Cometeu o crime de Abuso de Autoridade (art. 30 da Lei 13.869/19), o qual afasta, pelo princípio da especialidade penal em crimes funcionais próprios, o crime de Denunciação Caluniosa do Código Penal.",
+      "C": "Cometeu o crime de denunciação caluniosa do Código Penal (art. 339), não havendo atração da lei de abuso de autoridade.",
+      "D": "Não comete crime algum, dado que promotores de justiça possuem a prerrogativa (imunidade material) inviolável para as opiniões em peças processuais.",
+      "E": "Comete crime de peculato-desvio, por gastar a máquina pública com denúncias levianas."
+    },
+    "gabarito": "B",
+    "fundamentacao_correta": "A alternativa B está correta. Essa relação causa muita dúvida: O particular/civil que vai na delegacia e inventa um crime contra quem sabe inocente comete Denunciação Caluniosa (Art. 339, CP). Contudo, se QUEM FAZ ISSO (quem move a máquina) É O MEMBRO DO ESTADO (autoridade estatal, delegado que instaura IP vazio sabendo ser contra inocente, ou MP que oferece denúncia), aplica-se a lei ESPECIAL. Ele comete o Abuso de Autoridade do Art. 30 da Lei 13.869/2019. (A lei especial prepondera e qualifica o agente).",
+    "fundamentacao_incorretas": {
+      "A": "Incorreta. O abuso de poder ministerial na persecução é crime autônomo punido com detenção de 1 a 4 anos.",
+      "C": "Incorreta. Como visto, autoridades públicas no exercício da persecução respondem pela lei especial de abuso.",
+      "D": "Incorreta. A imunidade protege as palavras e teses jurídicas razoáveis (livre convencimento e liberdade funcional); jamais dá guarida à persecução criminosa dolosa e falsa contra inocentes (crime).",
+      "E": "Incorreta. Peculato exige a apropriação/desvio de dinheiro, valor ou bem móvel (patrimônio material do Estado)."
+    }
+  },
+  {
+    "assunto": "Estatuto do Desarmamento (Lei 10.826/2003)",
+    "enunciado": "Diante das sucessivas leis e decretos no Brasil, armas de ar comprimido, gás, por ação de mola (Airsoft, chumbinho, paintball) geram muita dúvida jurídica. Mévio, com 25 anos, é flagrado caminhando no centro da cidade, com uma pistola de airsoft (réplica idêntica a uma Glock 9mm real) destampada (sem a ponta laranja), assustando populares. Mévio responderá criminalmente pelo Estatuto do Desarmamento?",
+    "alternativas": {
+      "A": "Sim, responderá por porte ilegal de arma de uso permitido (art. 14).",
+      "B": "Sim, responderá por porte ilegal de arma de uso restrito, pois réplicas de fuzis e pistolas reais atraem as penas do uso restrito.",
+      "C": "Não responderá por crime do Estatuto do Desarmamento, eis que armas de ar comprimido/pressão não utilizam combustão de pólvora (não são armas de fogo). Poderá responder por contravenção penal de tumulto ou outras infrações.",
+      "D": "Sim, responderá por crime equiparado se a arma não tiver a ponteira laranja/vermelha, como determinam as portarias do COLOG/Exército.",
+      "E": "Não, pois transportar armas de paintball ou airsoft é garantido constitucionalmente, imune a apreensões policiais civis."
+    },
+    "gabarito": "C",
+    "fundamentacao_correta": "A alternativa C está correta. Arma de pressão, de gás (CO2), airsoft ou chumbinho NÃO É ARMA DE FOGO. A lei penal não admite analogia in malam partem (para prejudicar). Portanto, portar Airsoft (mesmo sem a ponta laranja exigida por normas administrativas do Exército) não constitui crime de porte ilegal (arts 14 ou 16) da Lei 10.826/03. Poderá gerar a apreensão administrativa do bem e atrair outras infrações cíveis/contravencionais se gerar pânico, mas crime de arma não é.",
+    "fundamentacao_incorretas": {
+      "A": "Incorreta. O tipo exige ARMA DE FOGO (explosão/pólvora e câmara).",
+      "B": "Incorreta. O Estatuto chegou a criminalizar o porte de 'simulacro' no passado, mas essa figura foi vetada. Hoje não é crime do Estatuto portar simulacro (salvo se usar para roubar, aí é roubo).",
+      "D": "Incorreta. A falta de ponteira laranja fere o regulamento do COLOG (R105 e anexos), que determina APREENSÃO do bem. A portaria militar NÃO PODE CRIAR CRIME que a lei (Estatuto) não previu.",
+      "E": "Incorreta. A arma sem identificação colorida pode ser legitimamente apreendida pela polícia para evitar tragédias (já que parece real)."
+    }
+  },
+  {
+    "assunto": "Lei de Crimes Ambientais (Lei 9.605/1998)",
+    "enunciado": "A Lei 9.605/98 inovou e criminalizou (art. 65) de forma distinta e autônoma a ofensa visual a patrimônios alheios, o que difere dos crimes de dano do Código Penal. Na referida lei, a conduta de grafitar o muro de uma escola com tintas, após prévia autorização da diretoria da escola, classifica-se perante o ordenamento jurídico como:",
+    "alternativas": {
+      "A": "Fato atípico (não é crime), pois o art. 65 descriminaliza expressamente o GRAFITE quando tiver o objetivo de valorizar o patrimônio, com consentimento do proprietário.",
+      "B": "Crime ambiental qualificado, pois o muro pertence a um prédio público (escola).",
+      "C": "Crime de dano ao patrimônio público do Código Penal.",
+      "D": "Infração administrativa com pena de detenção e reparação ambiental na secretaria de cultura.",
+      "E": "Crime de pichação (art. 65), pois a lei ambiental brasileira unifica e pune grafite e pichação sob a mesma ótica, não reconhecendo diferenças estéticas."
+    },
+    "gabarito": "A",
+    "fundamentacao_correta": "A alternativa A está correta. A Lei 12.408/2011 alterou expressamente o artigo 65 da Lei de Crimes Ambientais, que passou a trazer nos seus parágrafos que 'NÃO CONSTITUI CRIME' a prática de grafite realizada com o objetivo de valorizar o patrimônio público ou privado, DESDE QUE HOUVER CONSENTIMENTO de seus proprietários ou, quando for espaço público, do órgão competente e das normas locais.",
+    "fundamentacao_incorretas": {
+      "B": "Incorreta. Se não tem autorização, pichar bem público é crime, mas se tem a autorização e é arte (grafite), foi descriminalizado.",
+      "C": "Incorreta. O consentimento do titular afasta a lesão ao bem patrimonial ou paisagístico, sendo a conduta atípica (exercício regular de direito com autorização).",
+      "D": "Incorreta. É uma prática cultural incentivada, não gerando infrações quando o grafite ocorre com as autorizações governamentais e civis exigidas.",
+      "E": "Incorreta. Pichação (vandalismo cru) é crime (3 meses a 1 ano). Grafite, se autorizado, foi isentado de punição (atipicidade declarada) pelo §2º do art. 65."
+    }
+  },
+  {
+    "assunto": "Lei Maria da Penha (Lei 11.340/2006)",
+    "enunciado": "Mévio ameaça de morte (art. 147, CP) a sua esposa e agride com um soco no rosto o filho de sua esposa (seu enteado de 17 anos) durante a mesma briga doméstica. Para definir a competência dos julgamentos (onde e quem vai processar Mévio), de acordo com a jurisprudência das Câmaras Criminais e Turmas de STJ:",
+    "alternativas": {
+      "A": "Ambos os crimes serão julgados na Vara de Violência Doméstica (JVD), pois a lei abrange filhos e homens agredidos por atração.",
+      "B": "A ameaça contra a esposa será julgada na Vara de Violência Doméstica (JVD), enquanto a lesão corporal contra o enteado adolescente irá para o Juizado Especial Criminal comum, pois a Lei Maria da Penha tutela exclusivamente as VÍTIMAS DO SEXO FEMININO.",
+      "C": "O crime contra o enteado atrai a competência do Tribunal do Júri pela violência física perpetrada.",
+      "D": "O caso todo desce para o Juizado Especial Criminal, pois as penas somadas não ultrapassam 2 anos.",
+      "E": "A competência de toda a causa é da Vara da Infância e da Juventude, pois a idade da vítima mais nova suplanta os demais fóruns criminais."
+    },
+    "gabarito": "B",
+    "fundamentacao_correta": "A alternativa B está correta. A jurisprudência consolidada sobre o art. 5º da Lei Maria da Penha fixou que a aplicação da referida lei, com o deslocamento para o JVD (Juizado Especial de Violência Doméstica) e proibição do rito da Lei 9.099 (JECRIM), exige que a VÍTIMA SEJA DO SEXO FEMININO. Se o marido bate no filho homem, genro ou sogro homem dentro de casa, os homens NÃO atraem os rigores e a competência da Vara Maria da Penha, seguindo seus crimes para a vara criminal comum (ou JECRIM, dependendo da pena, como a lesão leve).",
+    "fundamentacao_incorretas": {
+      "A": "Incorreta. A Vara Maria da Penha não detém competência universal só pela casa. A vítima precisa ser MULHER.",
+      "C": "Incorreta. Só vai a júri se houver crime doloso contra a vida (homicídio, induzimento a suicídio, aborto, infanticídio). Um soco (lesão leve) não vai a júri.",
+      "D": "Incorreta. O art. 41 da LMP veda a Lei dos juizados nos crimes contra a MULHER (a esposa vai para o JVD).",
+      "E": "Incorreta. A vara criminal julga infrações cometidas por adultos contra crianças/adolescentes (A Vara da Infância julga quando o menor é o INFRATOR - art 148 do ECA)."
+    }
+  },
+  {
+    "assunto": "Estatuto do Idoso (Lei 10.741/2003)",
+    "enunciado": "A respeito do sistema de proteção jurisdicional instituído pela Lei 10.741/2003 (Estatuto do Idoso), as penas dos crimes previstos no diploma extravagante oscilam e a forma processual se adapta. Assinale a opção correta acerca do trâmite nas Varas e Juizados:",
+    "alternativas": {
+      "A": "Aplica-se o procedimento sumaríssimo da Lei dos Juizados Especiais Criminais (Lei 9.099/1995) aos crimes previstos no Estatuto do Idoso cuja pena MÁXIMA não ultrapasse 4 (quatro) anos, MAS sendo exigido o inquérito policial clássico.",
+      "B": "Aplica-se o rito do Júri aos crimes de furto se houver agravante etária contra vítimas acima de 70 anos.",
+      "C": "O STF decidiu, na ADI 3096, que a ampliação trazida pelo Estatuto do Idoso do teto da pena (até 4 anos) para a Lei 9099 limita-se APENAS à aplicação do rito sumaríssimo (tramitação rápida e audiência una), NÃO se estendendo os benefícios despenalizadores, como transação penal e composição cível, que continuam exigindo o limite do CP (máxima de 2 anos).",
+      "D": "O Estatuto do Idoso, por ser de proteção máxima, afastou inteiramente a lei dos juizados para todos os seus crimes, sem exceção.",
+      "E": "Os crimes cuja pena máxima ultrapassem os 2 anos devem obrigatoriamente ir para o rito ordinário nas varas federais."
+    },
+    "gabarito": "C",
+    "fundamentacao_correta": "A alternativa C está correta. Esse é o 'calcanhar de Aquiles' dos concursos! O art. 94 do Estatuto do Idoso gerou grande confusão ao mandar aplicar a Lei 9.099 aos crimes do estatuto com pena máxima de até 4 ANOS (no resto do Brasil, o JECRIM só abarca máxima até 2 anos). O STF (ADI 3096) interpretou e limitou a regra: o limite de 4 anos abarca apenas a celeridade procedimental (rito mais rápido de intimações e atos concentrados). Contudo, os benefícios (transação penal e acordo cível de danos) só podem ser concedidos nos crimes que respeitarem o teto dos 2 anos. Um crime do idoso com pena de 3 anos tramita rápido, mas não ganha benefício da 9099.",
+    "fundamentacao_incorretas": {
+      "A": "Incorreta. A regra sumaríssima (lavratura de Termo Circunstanciado) pode ocorrer perfeitamente. Contudo, o erro está na afirmação de que não exige mais nada e ganha os benefícios.",
+      "B": "Incorreta. O rito do Júri é reservado exclusivamente a crimes dolosos contra a vida (homicídio, etc). Furto, nem com vítimas de 100 anos, vai a júri.",
+      "D": "Incorreta. Há previsão expressa no art. 94 atraindo o rito da Lei 9.099.",
+      "E": "Incorreta. Justiça Estadual julga os casos (a menos que seja União ofendida - INSS, etc)."
+    }
+  },
+  {
+    "assunto": "Lei de Lavagem de Dinheiro (Lei 9.613/1998)",
+    "enunciado": "Mévio oculta o dinheiro oriundo do tráfico por meio da compra de imóveis laranjas na sua cidade, e logo depois dissimula mais recursos comprando cabeças de gado ilícitas para sua fazenda. Considerando as regras de ação penal vigentes para os crimes de Lavagem de Dinheiro:",
+    "alternativas": {
+      "A": "Os crimes previstos nesta Lei são de ação penal pública condicionada à representação do COAF.",
+      "B": "Os crimes previstos nesta Lei são de ação penal pública condicionada à requisição do Ministro da Justiça, pois afetam a economia do Estado.",
+      "C": "A ação penal para o crime de lavagem pode ser privada subsidiária da pública, desde que envolva tráfico.",
+      "D": "Os crimes previstos na Lei de Lavagem são exclusivamente de Ação Penal Pública INCONDICIONADA.",
+      "E": "A denúncia deverá ser aditada sempre com anuência do Ministério da Economia, antes do recebimento da exordial."
+    },
+    "gabarito": "D",
+    "fundamentacao_correta": "A alternativa D está correta. A literalidade do Art. 2º da Lei 9.613/1998 é enfática e direta: 'Os crimes previstos nesta Lei processam-se independentemente do processo e julgamento das infrações antecedentes, e SÃO DE AÇÃO PENAL PÚBLICA INCONDICIONADA'. O Ministério Público oferece a denúncia sem depender de representação, autorização de Ministro, de vítimas civis ou de órgãos como o COAF ou Receita.",
+    "fundamentacao_incorretas": {
+      "A": "Incorreta. O Conselho de Controle de Atividades Financeiras (COAF) não tem poder/ônus processual de representar penalmente para início da ação; ele gera os Relatórios de Inteligência Financeira (RIF) para o MP.",
+      "B": "Incorreta. A requisição do MJ (art. 7º do CP) serve para casos de extraterritorialidade e não como regra processual basilar para a Lavagem de Dinheiro interna.",
+      "C": "Incorreta. A ação privada subsidiária é direito processual garantido constitucionalmente em todos os crimes públicos se o MP se mantiver inerte (não oferecer denúncia, não arquivar e não baixar em diligência no prazo), mas a LEI classifica o tipo criminal primariamente como Incondicionado.",
+      "E": "Incorreta. Nenhuma vinculação ao poder executivo central (Ministério da Economia) amarra a persecução do promotor."
+    }
+  }
+]

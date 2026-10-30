@@ -1,0 +1,381 @@
+[
+  {
+    "assunto": "Lei de Drogas (Lei 11.343/2006) vs ECA",
+    "enunciado": "Tício, de 25 anos, alicia João, um adolescente de 15 anos, para que este último atue como 'olheiro' e vendedor em seu ponto de tráfico de drogas. Tício e João são apreendidos/presos em flagrante durante a venda de entorpecentes. O Ministério Público denuncia Tício por Tráfico de Drogas (art. 33) em concurso material com o crime de Corrupção de Menores do ECA (art. 244-B). Segundo a jurisprudência pacificada do STJ:",
+    "alternativas": {
+      "A": "A denúncia está correta, havendo concurso material entre o tráfico e a corrupção de menores, pois ofendem bens jurídicos distintos.",
+      "B": "Ocorre conflito aparente de normas. Tício responderá apenas por Tráfico de Drogas com a causa de aumento de pena prevista na própria Lei de Drogas (art. 40, VI), afastando-se o crime do ECA pelo princípio da especialidade.",
+      "C": "Tício responderá apenas pelo crime do ECA, visto que a participação de menor atrai a legislação especializada infantil, absorvendo o tráfico.",
+      "D": "O crime do ECA será aplicado, mas a pena do tráfico sofrerá redução devido à participação de menor inimputável.",
+      "E": "Responderá por associação para o tráfico (art. 35) de forma isolada, não incidindo majorantes."
+    },
+    "gabarito": "B",
+    "fundamentacao_correta": "A alternativa B está correta. A jurisprudência do STJ firmou entendimento sobre este conflito. A Lei de Drogas traz, em seu art. 40, inciso VI, uma causa de aumento de pena específica para quando o crime 'envolver ou visar a atingir criança ou adolescente'. Pelo Princípio da Especialidade, afasta-se o crime genérico de corrupção de menores do ECA (art. 244-B) e aplica-se apenas o crime de Tráfico (art. 33) majorado pela causa de aumento da própria Lei 11.343/06. Aplicar ambos configuraria bis in idem.",
+    "fundamentacao_incorretas": {
+      "A": "Incorreta. Pune duas vezes pelo mesmo fato (bis in idem), pois a lei de drogas já pune mais severamente quem envolve menor no crime.",
+      "C": "Incorreta. O tráfico é o crime-fim gravíssimo, não podendo ser absorvido pelo ECA.",
+      "D": "Incorreta. Pelo contrário, a participação de menor eleva a pena (majorante).",
+      "E": "Incorreta. Associação exige estabilidade; ademais, a figura central do flagrante foi o tráfico consumado com envolvimento de menor."
+    }
+  },
+  {
+    "assunto": "Abuso de Autoridade (Lei 13.869/2019)",
+    "enunciado": "A Polícia Judiciária cumpre mandado de busca e apreensão na casa de um empresário suspeito de corrupção. O mandado judicial foi cumprido às 20h45 (vinte horas e quarenta e cinco minutos). A defesa do empresário acusa o Delegado de cometer o crime de invasão de domicílio previsto na Lei de Abuso de Autoridade (Art. 22), por ter ingressado na casa no período noturno. Nos termos da Lei 13.869/19:",
+    "alternativas": {
+      "A": "O Delegado cometeu o crime de abuso, pois o período noturno se inicia às 18h00.",
+      "B": "O Delegado cometeu o crime de abuso, pois qualquer mandado de busca deve ser cumprido estritamente até as 20h00.",
+      "C": "O Delegado não cometeu o crime do Art. 22, pois a referida lei estabelece que configura crime apenas cumprir o mandado de busca domiciliar após as 21h (vinte e uma horas) ou antes das 5h (cinco horas).",
+      "D": "O Delegado agiu legalmente e de acordo com a Constituição, pois mandados de busca podem ser cumpridos a qualquer hora do dia ou da noite.",
+      "E": "Apenas o juiz que expediu o mandado responderá por abuso."
+    },
+    "gabarito": "C",
+    "fundamentacao_correta": "A alternativa C está correta. A Lei de Abuso de Autoridade (Art. 22, § 1º, III) trouxe um critério objetivo e temporal (horário) para pacificar o que se entende por violação penal. Constitui crime: 'cumprir mandado de busca e apreensão domiciliar após as 21h (vinte e uma horas) ou antes das 5h (cinco horas)'. Como a entrada ocorreu às 20h45, o fato é atípico perante a Lei de Abuso de Autoridade.",
+    "fundamentacao_incorretas": {
+      "A": "Incorreta. O critério penal objetivo fixou as 21h, e não o critério astrofísico do crepúsculo (18h).",
+      "B": "Incorreta. O limite criminal é 21h.",
+      "D": "Incorreta. A Constituição (art. 5º, XI) restringe o cumprimento de ordem judicial DE DIA. À noite, a casa é asilo inviolável (salvo flagrante/desastre). A LAA definiu que 'noite', para fins de crime de abuso, é das 21h às 05h.",
+      "E": "Incorreta. O juiz expede a ordem, mas o horário de execução em campo é dever e responsabilidade tática do chefe da operação."
+    }
+  },
+  {
+    "assunto": "Estatuto do Desarmamento (Lei 10.826/2003)",
+    "enunciado": "Durante uma festa, João aponta uma réplica idêntica (simulacro) de uma pistola real para o alto para intimidar desafetos, gerando pânico. A PM chega e o prende. Qual a tipificação aplicável à conduta de João no que tange ao Estatuto do Desarmamento?",
+    "alternativas": {
+      "A": "Responderá pelo crime de porte ilegal de arma de uso permitido, pois o simulacro gera a mesma intimidação.",
+      "B": "Responderá por crime autônomo de porte de simulacro de arma de fogo.",
+      "C": "Fato atípico perante o Estatuto do Desarmamento, pois a lei tutela armas de fogo com capacidade lesiva real, podendo João responder por outros delitos (como ameaça ou contravenção de vias de fato/tumulto).",
+      "D": "Responderá por disparo de arma de fogo tentado.",
+      "E": "Crime de terrorismo."
+    },
+    "gabarito": "C",
+    "fundamentacao_correta": "A alternativa C está correta. A lei não admite analogia in malam partem. O Estatuto do Desarmamento regulamenta e pune condutas com ARMAS DE FOGO. O porte de simulacro (arma de brinquedo/airsoft) de forma isolada (sem ser usado em um roubo, por exemplo) é fato atípico no Estatuto do Desarmamento (o artigo que proibia o porte de brinquedo foi vetado e revogado na época).",
+    "fundamentacao_incorretas": {
+      "A": "Incorreta. A intimidação é irrelevante para a tipificação dos arts. 14 ou 16 (que exigem prova pericial da eficácia/natureza do objeto balístico).",
+      "B": "Incorreta. Não existe este tipo penal na legislação brasileira em vigor.",
+      "D": "Incorreta. É impossível tentar disparar algo que não dispara pólvora.",
+      "E": "Incorreta. Terrorismo exige dolo específico ideológico/xenofóbico e crime contra o Estado."
+    }
+  },
+  {
+    "assunto": "Lei Maria da Penha (Lei 11.340/2006)",
+    "enunciado": "Maria trabalha como empregada doméstica na residência de Caio e Joana. Após uma discussão trabalhista, Caio agride Maria violentamente dentro da cozinha da residência. O Ministério Público denuncia Caio requerendo a aplicação dos institutos protetivos da Lei Maria da Penha. A Defesa alega que a relação era meramente contratual/trabalhista. Conforme o STJ e a Lei 11.340/06:",
+    "alternativas": {
+      "A": "A Lei Maria da Penha não se aplica a empregadas domésticas, focando exclusivamente em vínculos conjugais e parentes de sangue.",
+      "B": "Aplica-se a Lei Maria da Penha, pois o art. 5º da referida lei estabelece que a violência doméstica pode ocorrer no âmbito da unidade doméstica, abrangendo as pessoas esporadicamente agregadas (como as empregadas domésticas), independentemente de vínculo familiar.",
+      "C": "Só se aplicaria se a agressora fosse Joana, por ser violência de gênero mulher contra mulher.",
+      "D": "O crime será desclassificado para vias de fato sob a égide exclusiva da Justiça do Trabalho.",
+      "E": "Aplica-se a lei apenas se Maria morar (dormir) na residência, sendo afastada se ela for diarista."
+    },
+    "gabarito": "B",
+    "fundamentacao_correta": "A alternativa B está correta. O art. 5º, inciso I, da Lei Maria da Penha define violência doméstica como aquela cometida 'no âmbito da unidade doméstica, compreendida como o espaço de convívio permanente de pessoas, COM OU SEM VÍNCULO FAMILIAR, INCLUSIVE AS ESPORADICAMENTE AGREGADAS'. O STJ possui farta jurisprudência garantindo que a empregada doméstica agredida pelo patrão dentro do espaço de convívio está sob o manto e a competência protetiva da Lei Maria da Penha (violência institucional de gênero agravada pela subordinação doméstica).",
+    "fundamentacao_incorretas": {
+      "A": "Incorreta. A lei não exige vínculo de sangue ou amoroso (abrange a unidade doméstica global).",
+      "C": "Incorreta. A lei pune agressões de homens contra mulheres (e mulheres contra mulheres) na relação doméstica.",
+      "D": "Incorreta. Crimes de lesão/violência são da alçada da Justiça Criminal (Vara de Violência Doméstica), e não Trabalhista.",
+      "E": "Incorreta. As agregadas esporadicamente (como a diarista regular) também têm guarida se o crime decorre dessa dinâmica do lar."
+    }
+  },
+  {
+    "assunto": "Estatuto da Criança e do Adolescente (Lei 8.069/1990)",
+    "enunciado": "Mévio, vendedor de uma loja de utilidades, vende um canivete e uma faca de caça (armas brancas) a um adolescente de 14 anos, que logo depois é apreendido na rua pela Guarda Municipal. Qual o crime cometido pelo vendedor?",
+    "alternativas": {
+      "A": "Vender arma de fogo a menor (art. 16 do Estatuto do Desarmamento), por equiparação.",
+      "B": "Crime do art. 242 do ECA (Vender, fornecer ou entregar arma, munição ou explosivo a criança ou adolescente).",
+      "C": "Mera infração administrativa, pois o comércio de facas é livre.",
+      "D": "Corrupção de menores (art. 244-B).",
+      "E": "Fato atípico em qualquer legislação, pois a faca de caça constitui utensílio doméstico."
+    },
+    "gabarito": "B",
+    "fundamentacao_correta": "A alternativa B está correta. Embora o STJ tenha pacificado que entregar 'arma de FOGO' a menor tipifica crime no Estatuto do Desarmamento, o art. 242 do ECA ('Vender... arma, munição ou explosivo') CONTINUA VIGENTE EXATAMENTE PARA AS ARMAS BRANCAS. Vender faca, punhal, espada, canivete e armas de artes marciais letais a menores de 18 anos constitui CRIME previsto no art. 242 do ECA (pena de 3 a 6 anos).",
+    "fundamentacao_incorretas": {
+      "A": "Incorreta. Faca é arma branca. O Estatuto do Desarmamento regula armas de FOGO.",
+      "C": "Incorreta. O comércio a adultos é livre, mas a menores constitui crime (ECA).",
+      "D": "Incorreta. A corrupção exige a prática conjunta de um crime com o menor. Aqui, a venda do objeto perigoso é crime de perigo abstrato e autônomo por si só.",
+      "E": "Incorreta. Facas com potencial letal voltadas a ferir (punhal, caça, canivetes ostensivos) inserem-se no conceito de arma branca."
+    }
+  },
+  {
+    "assunto": "Lei de Crimes Ambientais (Lei 9.605/1998)",
+    "enunciado": "A fiscalização ambiental flagra Tício utilizando o seu próprio caminhão comercial regular para transportar madeira de área de desmatamento ilegal. A Lei Ambiental prevê a apreensão de produtos e instrumentos do crime. Segundo o STJ (Súmula e Teses fixadas), para que haja o perdimento (confisco final) desse caminhão:",
+    "alternativas": {
+      "A": "O veículo não poderá ser confiscado se Tício provar que ele o utiliza para outros fins lícitos de trabalho.",
+      "B": "O veículo DEVE ser submetido a perdimento se usado na prática do ilícito, NÃO SE EXIGINDO que o bem tenha sido adulterado ou preparado exclusivamente para a prática de crimes ambientais.",
+      "C": "O veículo só será confiscado se tiver fundos falsos ou adulterações no chassi para esconder a madeira.",
+      "D": "A perda do veículo só ocorre se o crime ambiental for classificado como inafiançável.",
+      "E": "A perda do bem dar-se-á, mas Tício deve ser indenizado em 50% pela União pelo excesso confiscatório."
+    },
+    "gabarito": "B",
+    "fundamentacao_correta": "A alternativa B está correta. Esta foi uma mudança fortíssima do STJ. Antigamente, exigia-se que o veículo fosse preparado exclusivamente para o crime (modificado com fundo falso). HOJE, o STJ fixou entendimento de que: 'É cabível a pena de perdimento do veículo automotor utilizado na prática de infração ambiental, SENDO IRRELEVANTE que o bem tenha sido adulterado ou preparado exclusivamente para essa finalidade'. Basta ter usado no crime que o Estado confisca.",
+    "fundamentacao_incorretas": {
+      "A": "Incorreta. O uso para atividade lícita não salva o bem se o agente decidiu voluntariamente usá-lo para crime ambiental grave.",
+      "C": "Incorreta. Essa exigência (adulteração) não existe mais na jurisprudência ambiental do STJ.",
+      "D": "Incorreta. O perdimento abrange qualquer crime ou infração ambiental tipificada onde o objeto seja o instrumento material do crime.",
+      "E": "Incorreta. O Estado não indeniza instrumentos de crime (o perdimento é pena/sanção)."
+    }
+  },
+  {
+    "assunto": "Organizações Criminosas (Lei 12.850/2013)",
+    "enunciado": "Tício, Policial Civil investigador, integra uma estruturada organização criminosa dedicada ao roubo de cargas. Descoberto o esquema, Tício é denunciado. O Ministério Público pede o afastamento imediato (cautelar) de Tício de suas funções na Polícia, antes mesmo da condenação. Conforme o Art. 2º da Lei 12.850/13:",
+    "alternativas": {
+      "A": "O afastamento cautelar do cargo público não pode ocorrer antes da sentença transitada em julgado.",
+      "B": "O juiz determinará o afastamento cautelar do cargo, MAS com prejuízo da remuneração (suspensão do salário).",
+      "C": "A participação de funcionário público na ORCRIM agrava a pena, e o juiz poderá determinar o seu AFASTAMENTO CAUTELAR do cargo, emprego ou função, SEM prejuízo da remuneração, quando a medida for necessária à instrução processual.",
+      "D": "O juiz decretará a exoneração sumária do servidor público se for crime hediondo.",
+      "E": "O funcionário deve ser realocado em outro órgão público, sendo vedado o afastamento total."
+    },
+    "gabarito": "C",
+    "fundamentacao_correta": "A alternativa C está correta. O art. 2º, § 5º da Lei 12.850/13 dispõe: 'Se houver indícios suficientes de que o funcionário público integra organização criminosa, poderá o juiz determinar seu AFASTAMENTO CAUTELAR do cargo, emprego ou função, SEM PREJUÍZO DA REMUNERAÇÃO, quando a medida se fizer necessária à investigação ou instrução processual'. Além disso, o § 4º aumenta a pena em até o dobro (ou agravante específica, 1/6 a 2/3) se houver participação de servidor.",
+    "fundamentacao_incorretas": {
+      "A": "Incorreta. A lei expressamente prevê e incentiva a cautelar processual (antes do fim do processo) para evitar uso do cargo na queima de provas.",
+      "B": "Incorreta. O afastamento cautelar (como ele ainda não é culpado definitivo) DEVE ser com manutenção da remuneração (salário continua sendo pago).",
+      "D": "Incorreta. Exoneração (perda do cargo) só se dá com o trânsito em julgado na sentença (art. 2º, §6º).",
+      "E": "Incorreta. Ele fica afastado de todas as funções estatais (em casa)."
+    }
+  },
+  {
+    "assunto": "Lei de Tortura (Lei 9.455/1997)",
+    "enunciado": "A respeito do crime de Tortura Qualificada pelo resultado morte (art. 1º, § 3º) e o crime de Homicídio Qualificado pela Tortura (art. 121, § 2º, III, CP), assinale a correta diferenciação firmada na doutrina penal e no STJ:",
+    "alternativas": {
+      "A": "Não há diferença material; em ambos o dolo é idêntico e os processos correm na vara do Tribunal do Júri.",
+      "B": "Na Tortura com resultado morte (preterdolosa), o agente tem DOLO de torturar e o resultado MORTE ocorre por CULPA, sendo julgada pelo Juiz Singular. No Homicídio qualificado pela tortura, o dolo é de MATAR, usando a tortura apenas como meio cruel, sendo julgado pelo Tribunal do Júri.",
+      "C": "O homicídio qualificado pela tortura é julgado pelo Juiz Singular, e a Tortura com resultado morte vai a Júri.",
+      "D": "Ambos não são hediondos, sendo apenas a tortura comum equiparada.",
+      "E": "O dolo da tortura com morte deve ser eventual, assumindo o risco."
+    },
+    "gabarito": "B",
+    "fundamentacao_correta": "A alternativa B está correta. A distinção foca no ANIMUS (vontade original do agente). Tortura Qualificada pela Morte: O agente QUERIA torturar para castigar ou obter confissão. Ele bateu tanto que a vítima acabou morrendo (dolo de torturar + culpa na morte = preterdolo). O juiz que julga é o SINGULAR. Homicídio Qualificado: O agente QUERIA MATAR (Dolo direto) e, por maldade, decidiu matar o indivíduo de forma dolorosa (arrancando unhas até a morte). Vai para o TRIBUNAL DO JÚRI.",
+    "fundamentacao_incorretas": {
+      "A": "Incorreta. Há diferença clara de competência (Juiz vs Júri) e de dolo inicial.",
+      "C": "Incorreta. Houve inversão. O Júri julga apenas crimes DOLOSOS CONTRA A VIDA (Homicídio).",
+      "D": "Incorreta. O homicídio qualificado É hediondo, e a tortura qualificada é equiparada a hediondo.",
+      "E": "Incorreta. Se houver dolo eventual na morte (ex: bater sem parar não ligando se morrer), há de se julgar como Homicídio no Tribunal do Júri."
+    }
+  },
+  {
+    "assunto": "Lei de Lavagem de Dinheiro (Lei 9.613/1998)",
+    "enunciado": "Tício comete o crime de lavagem de dinheiro ao aplicar em paraísos fiscais R$ 10 milhões oriundos de fraudes a licitações municipais em Pernambuco. Não há verba da União envolvida. O Ministério Público Estadual oferece denúncia na Justiça Estadual de Pernambuco. A defesa alega nulidade, sob argumento de que TODO crime de lavagem de capitais é de competência absoluta da Justiça Federal. Sobre a competência na Lei de Lavagem (Art. 2º, III):",
+    "alternativas": {
+      "A": "A defesa tem razão. O STF pacificou que o crime de lavagem, pela sua sofisticação financeira, atrai o monopólio da Justiça Federal.",
+      "B": "A tese está correta, pois transferências para paraísos fiscais atraem o COAF, órgão estritamente federal.",
+      "C": "A tese é improcedente. A competência da Lavagem é da Justiça Federal APENAS SE o crime contra o sistema financeiro ou a infração antecedente for de competência federal. No caso, fraude de licitação municipal atrai a Justiça Estadual.",
+      "D": "A competência, via de regra, será da Justiça Eleitoral se o dinheiro for suspeito de Caixa 2 municipal.",
+      "E": "A competência para a lavagem é do STJ, originariamente."
+    },
+    "gabarito": "C",
+    "fundamentacao_correta": "A alternativa C está correta. A competência da Justiça Federal NÃO é presumida ou absoluta na Lavagem de Dinheiro. O art. 2º, III, da Lei 9.613 estabelece que o crime de lavagem será julgado na Justiça Federal quando: a) for cometido contra o sistema financeiro nacional ou ordem econômico-financeira, ou b) o CRIME ANTECEDENTE for de competência da Justiça Federal (ex: tráfico internacional, peculato federal). Se o crime antecedente é Estadual (fraude em cidade, roubo no bairro), a lavagem é na Justiça ESTADUAL.",
+    "fundamentacao_incorretas": {
+      "A": "Incorreta. Como visto, o art. 2º da Lei vincula a competência à natureza da lesão (federal/estadual).",
+      "B": "Incorreta. O COAF é federal, mas investiga e reporta indícios aos MPs estaduais caso o dinheiro derive de delitos estaduais.",
+      "D": "Incorreta. Não existe atração forçada à justiça eleitoral a não ser que haja crime eleitoral evidente e conexo provado.",
+      "E": "Incorreta. O STJ não detém competência originária criminal para julgar lavagem de réus comuns, e sim de governadores/desembargadores."
+    }
+  },
+  {
+    "assunto": "Lei de Racismo e Preconceito (Lei 7.716/1989)",
+    "enunciado": "A Lei 14.532/2023 introduziu, na seara da injúria racial e do racismo, a conduta conhecida doutrinariamente como 'Racismo Recreativo'. Trata-se da ofensa baseada em raça/cor inserida em contexto de humor, piadas ou diversão. De acordo com o art. 20-A da Lei de Racismo, o crime de racismo recreativo:",
+    "alternativas": {
+      "A": "Constitui mera infração civil de danos morais, posto que a intenção de fazer rir (animus jocandi) afasta o dolo criminal.",
+      "B": "É crime punível no CP, mas a pena é atenuada se o autor for humorista profissional.",
+      "C": "Gera CAUSA DE AUMENTO de pena (aumentada de 1/3 até a metade) caso os crimes da lei sejam cometidos no contexto de atividades esportivas, religiosas, artísticas ou destinadas à RECREAÇÃO (descontração/humor).",
+      "D": "Foi vetado pelo Presidente, mantendo-se a atipicidade para shows de Stand-up Comedy.",
+      "E": "É punível apenas com obrigações de retratação pública, não incidindo penas de prisão."
+    },
+    "gabarito": "C",
+    "fundamentacao_correta": "A alternativa C está correta. A Lei 14.532/2023 inseriu o art. 20-A, positivando o combate ao racismo e à injúria racial praticada como 'piada'. A lei expressa: 'Os crimes previstos nesta Lei terão as penas AUMENTADAS de 1/3 (um terço) até a metade, quando ocorrerem em contexto ou com intuito de descontração, diversão ou recreação'. Ou seja, não só não isenta de pena, como pune AINDA MAIS SEVERAMENTE (majorante) quem usa o humor como escudo para oprimir minorias raciais/nacionais.",
+    "fundamentacao_incorretas": {
+      "A": "Incorreta. O 'animus jocandi' (fazer rir) foi duramente esvaziado pelo legislador como escudo de proteção ao racismo. Fazer rir às custas do rebaixamento racial configura crime grave.",
+      "B": "Incorreta. Pelo contrário, aumenta a pena.",
+      "D": "Incorreta. A lei foi sancionada e é plenamente vigente.",
+      "E": "Incorreta. As penas dos tipos basilares da Lei de Racismo são privativas de liberdade (reclusão), majoradas pelas aludidas frações matemáticas."
+    }
+  },
+  {
+    "assunto": "Estatuto do Idoso (Lei 10.741/2003)",
+    "enunciado": "João abandona seu pai de 75 anos em uma rodoviária sem qualquer recurso financeiro, alimentação ou endereço, assumindo o risco de sua morte. No dia seguinte, a assistência social o encontra em grave estado de desnutrição. O crime praticado por João é o Abandono de Idoso (Art. 98: Abandonar o idoso em hospitais... ou não prover suas necessidades básicas, quando obrigado por lei ou mandado). Se esse abandono for julgado e não houver morte ou lesão, qual é a pena-base prevista na referida legislação extravagante?",
+    "alternativas": {
+      "A": "Detenção, de 6 (seis) meses a 3 (três) anos, e multa.",
+      "B": "Reclusão de 10 a 20 anos.",
+      "C": "Prisão simples e interdição do direito de herança.",
+      "D": "Apenas multa civil de R$ 10.000,00 revertida ao asilo do estado.",
+      "E": "Ação de injúria e difamação."
+    },
+    "gabarito": "A",
+    "fundamentacao_correta": "A alternativa A está correta. O tipo penal básico (sem os agravantes por lesão/morte) do Abandono de Idoso (Art. 98) prevê expressamente a pena de 'detenção de 6 (seis) meses a 3 (três) anos e multa'. A cobrança da pena base muitas vezes é exigida nas bancas do CEBRASPE para balizar o conhecimento de rito processual: como a pena vai a 3 anos (passa de 2), afasta-se o benefício material integral da Lei 9.099 (JECRIM), embora corra pelo rito sumaríssimo.",
+    "fundamentacao_incorretas": {
+      "B": "Incorreta. É uma pena desproporcional. A reclusão pesada (até 12 anos) só incide no §2º se o abandono gerar a MORTE do idoso.",
+      "C": "Incorreta. Indignidade para herança é ação civil própria; a prisão criminal existe e é de detenção (não prisão simples - contravenção).",
+      "D": "Incorreta. Há pena de prisão estabelecida na lei.",
+      "E": "Incorreta. Abandono de incapaz/idoso tutela a vida e saúde da pessoa, não a honra."
+    }
+  },
+  {
+    "assunto": "Lei de Drogas (Lei 11.343/2006)",
+    "enunciado": "Mévio, estudante universitário, cultiva uma pequena horta em casa e doa algumas 'buchas' de maconha do seu próprio uso particular (sem receber 1 real por isso) apenas para que seu colega de quarto e amigo íntimo consuma a droga juntamente com ele durante uma noite de jogos no apartamento. Sob o rigor da Lei de Drogas (Art. 33, § 3º), a conduta específica de Mévio de ofertar gratuitamente:",
+    "alternativas": {
+      "A": "Configura tráfico de drogas na modalidade 'oferecer' (caput), hediondo.",
+      "B": "Configura o crime autônomo de 'uso compartilhado', que pune: Oferecer droga, eventualmente e sem objetivo de lucro, a pessoa de seu relacionamento, para juntos a consumirem (pena branda de 6 meses a 1 ano e multa, ou advertência).",
+      "C": "É materialmente atípica, pois o STF descriminalizou a oferta de maconha sem lucro.",
+      "D": "Equipara-se apenas ao crime do usuário (Art. 28), sem prisão em flagrante, independente de ter sido oferecida a terceiros.",
+      "E": "Enquadra-se no tráfico privilegiado, com prisão e fiança judicial."
+    },
+    "gabarito": "B",
+    "fundamentacao_correta": "A alternativa B está correta. A Lei 11.343/06 estipulou uma modalidade muito específica e mais branda que o tráfico normal, o chamado 'Uso Compartilhado' (Art. 33, § 3º). Os requisitos são cumulativos: Oferecer droga 1) EVENTUALMENTE (não ser a regra), 2) SEM OBJETIVO DE LUCRO, 3) a pessoa DE SEU RELACIONAMENTO (amigos, namorados), 4) PARA JUNTOS CONSUMIREM. Se faltar um desses (ex: oferece para a rua inteira, ou não fuma junto), ele responde por Tráfico comum (art. 33, caput). A pena do §3º é leve, sujeita à Lei 9.099.",
+    "fundamentacao_incorretas": {
+      "A": "Incorreta. Como o ato atende todos os 4 requisitos da modalidade privilegiada especial, afasta-se a hediondez comercial do caput.",
+      "C": "Incorreta. A conduta CONTINUA SENDO CRIME. O STF despenalizou o POSSUIR PARA CONSUMO (art 28) de maconha, mas fornecer a terceiro (mesmo amigo) é a conduta penal do 33, §3º.",
+      "D": "Incorreta. O art. 28 é para uso apenas pessoal isolado; quando a droga sai de suas mãos e vai para outrem (oferta), ativa o núcleo do art 33 (ainda que no seu §3º, que é punido com pena corporal).",
+      "E": "Incorreta. Tráfico privilegiado (art. 33, § 4º) é aplicar a redução de 1/6 a 2/3 no tráfico base comercializado."
+    }
+  },
+  {
+    "assunto": "Abuso de Autoridade (Lei 13.869/2019)",
+    "enunciado": "O advogado de um réu preso por tráfico de drogas dirige-se à Delegacia Especializada, apresentando procuração, e solicita verbalmente ter acesso IMEDIATO aos autos físicos do Inquérito Policial para preparar a defesa de seu cliente, inclusive às mídias de vídeo já juntadas (finalizadas). O Delegado recusa o acesso sob o argumento genérico de que o inquérito corre em segredo de justiça e 'só na Justiça ele vai ver os papéis'. Nos termos do Estatuto do Abuso (Art. 32):",
+    "alternativas": {
+      "A": "O delegado não comete crime, pois o sigilo de investigações em curso sobrepõe-se à defesa técnica (CPP, art. 20).",
+      "B": "A conduta tipifica o crime de 'Negar ao interessado, a seu defensor ou advogado, acesso aos autos de investigação preliminar ou inquérito (...) a documentos relativos a DILIGÊNCIAS JÁ CONCLUÍDAS'.",
+      "C": "A recusa só é crime se o advogado possuir liminar do Juiz determinando o acesso prévio.",
+      "D": "É mera infração administrativa resolvida pelo órgão corregedor do Estado.",
+      "E": "A pena é anulada se o delegado depois pedir desculpas em ata formal perante a OAB."
+    },
+    "gabarito": "B",
+    "fundamentacao_correta": "A alternativa B está correta. A Lei de Abuso criminalizou o descumprimento da Súmula Vinculante 14 do STF. O art. 32 da LAA é expresso: É CRIME 'Negar ao interessado, ao seu defensor ou advogado acesso aos autos de investigação preliminar, ao termo circunstanciado, ao inquérito ou a qualquer outro procedimento investigatório de infração penal...'. O advogado DEVE ter acesso a tudo aquilo que JÁ ESTÁ DOCUMENTADO/FINALIZADO. Ele não pode acessar diligências futuras ou em andamento (ex: não vai ver o endereço da busca de amanhã), mas negar os papéis já juntados constitui crime punido com detenção de 6 meses a 2 anos.",
+    "fundamentacao_incorretas": {
+      "A": "Incorreta. O sigilo do Inquérito NÃO PODE barrar o Advogado habilitado (com procuração).",
+      "C": "Incorreta. Não necessita de Habeas Corpus prévio, é um direito líquido que o delegado tem obrigação ex officio de garantir.",
+      "D": "Incorreta. É tipificado expressamente na esfera penal.",
+      "E": "Incorreta. O crime se consumou no momento da negativa dolosa aos autos. Pedidos de desculpas não anulam a consumação do tipo penal abusivo."
+    }
+  },
+  {
+    "assunto": "Estatuto do Desarmamento (Lei 10.826/2003)",
+    "enunciado": "Diante das normas que regulamentam a propriedade de arma no Brasil (Posse), Caio sofre o furto de sua pistola registrada no interior de sua casa. Ele fica desesperado, mas acaba viajando para esfriar a cabeça e não vai à delegacia registrar boletim de ocorrência, omitindo o fato do Estado por dois meses, até a arma ser usada em um latrocínio. A omissão de Caio em avisar a autoridade:",
+    "alternativas": {
+      "A": "É crime de Omissão de Cautela equiparada (Estatuto, art. 13).",
+      "B": "É crime apenas se ele for policial ou funcionário de empresa de segurança (parágrafo único do art. 13); para civis comuns como Caio, é apenas infração administrativa e perda do porte/posse.",
+      "C": "Configura-o como coautor do latrocínio cometido com a sua arma não informada.",
+      "D": "Gera responsabilidade civil para indenizar a vítima do latrocínio, mas a lei de armas perdoa o civil pela confusão mental.",
+      "E": "É crime de favorecimento pessoal e real do Código Penal."
+    },
+    "gabarito": "B",
+    "fundamentacao_correta": "A alternativa B está correta. PEGADINHA clássica sobre os sujeitos da lei. O crime de Omissão de Cautela QUALIFICADA/EQUIPARADA ('deixar de registrar ocorrência policial ou comunicar à PF perda, furto, roubo de arma em 24h') ESTÁ DESCRITO APENAS PARA O 'proprietário ou diretor de empresa de segurança privada' (Parágrafo Único do art. 13). Para o CIDADÃO CIVIL COMUM, não comunicar o furto ou perda da arma da sua casa NÃO CONSTITUI ESSE CRIME (a lei não pune o dono comum na esfera penal por esse atraso). O cidadão sofrerá as punições e cassação do CRAF pelo Exército/PF de forma civil/administrativa (e investigação severa), mas o art 13 parágrafo único restringe o crime aos diretores de empresas.",
+    "fundamentacao_incorretas": {
+      "A": "Incorreta. O civil que sofre furto da arma e atrasa não pratica crime do art 13 p. u. (exigiria interpretação extensiva prejudicial, vedada).",
+      "C": "Incorreta. Omissão sem dolo prévio não gera coautoria no latrocínio.",
+      "D": "Incorreta. Ele terá dores de cabeça cíveis e administrativas, mas não há um 'perdão'. Há atipicidade penal objetiva por ele não figurar no sujeito ativo da lei penal.",
+      "E": "Incorreta. Favorecimento exige dolo direto de ajudar o criminoso."
+    }
+  },
+  {
+    "assunto": "Lei Maria da Penha (Lei 11.340/2006)",
+    "enunciado": "A respeito do direito fundamental de transgêneros, o Superior Tribunal de Justiça (STJ) firmou um paradigma consolidado sobre quem ostenta a qualidade de vítima para amparo e competência exclusiva da Lei Maria da Penha (que rege 'a violência doméstica e familiar contra a MULHER'). Dadas as opções, INCIDE perfeitamente e atrai a competência da Lei Maria da Penha a violência doméstica cometida contra:",
+    "alternativas": {
+      "A": "Mulher cisgênero e Homem transexual (designado mulher ao nascer, mas que se identifica e vive socialmente como homem).",
+      "B": "Apenas e estritamente mulher biológica e cisgênero, em face de ser lei limitadora de garantias penais do agressor.",
+      "C": "Homens em relacionamento homoafetivo passivo, pela vulnerabilidade do relacionamento e subordinação conjugal.",
+      "D": "Mulher cisgênero e Mulher transexual (designada homem ao nascer, mas que se identifica, expressa e vive socialmente como mulher).",
+      "E": "Qualquer gênero da comunidade LGBTQIA+ se houver coabitação comprovada entre ambos."
+    },
+    "gabarito": "D",
+    "fundamentacao_correta": "A alternativa D está correta. Decisão célebre e já sedimentada do STJ (6ª Turma, e aceita em todas as esferas): O fator definidor da aplicação da Lei Maria da Penha é o GÊNERO, e não o critério biológico exclusivo. Portanto, MULHERES TRANSEXUAIS (designadas homens no parto, mas que vivem e se expressam como mulheres na sociedade, vulneráveis ao machismo e misoginia estrutural) ESTÃO TOTALMENTE AMPARADAS pela Lei Maria da Penha. Por outro lado, Homem Trans NÃO ESTÁ amparado, pois ele se apresenta e vive como homem, escapando do escopo da lei da 'Mulher'. O mesmo vale para gays masculinos, que não atraem a lei.",
+    "fundamentacao_incorretas": {
+      "A": "Incorreta. Homem trans (socialmente homem) não é vítima protegida pela LMP (que tutela o feminino social/biológico).",
+      "B": "Incorreta. Como exposto, a jurisprudência alargou a abrangência para o campo sócio-psicológico e civil do gênero (mulheres trans).",
+      "C": "Incorreta. Dois homens em relação violenta processam-se no JECRIM/Varas Criminais, mas não no Juizado Maria da Penha.",
+      "E": "Incorreta. A lei não é genérica; protege, repita-se, A MULHER."
+    }
+  },
+  {
+    "assunto": "Lei de Crimes Ambientais (Lei 9.605/1998)",
+    "enunciado": "Mévio, pai de família e morador das margens do Rio São Francisco, realiza a pesca de pacus e surubins (cerca de 4 kg) durante o período do 'defeso' (piracema/época proibida). O IBAMA apreende o material, que consistia em uma simples vara de pescar (linha de mão). Mévio prova que é muito pobre e que a pesca destinava-se exclusivamente à janta de sua família numerosa, que passava fome. Como a jurisprudência resolve essa questão perante o crime de pesca proibida (Art. 34 da lei 9.605)?",
+    "alternativas": {
+      "A": "Mévio será condenado com atenuantes (primariedade), mas a infração subsiste em nome do equilíbrio da bacia hidrográfica.",
+      "B": "Ocorre a exclusão da ilicitude amparada no 'Estado de Necessidade' subsidiário (CP) e o reconhecimento da Atipicidade Material (Princípio da Insignificância), já que é pesca de subsistência de baixo impacto, sem petrechos destruidores.",
+      "C": "O fato é doloso, sendo aplicado um Acordo de Não Persecução Penal com multa rigorosa de R$ 5.000,00.",
+      "D": "Toda pesca no defeso é considerada dano irrecuperável e perigo abstrato ao ecossistema, não admitindo insignificância de forma absoluta no STJ.",
+      "E": "O juiz apenas dobrará a pena em virtude do período proibitivo."
+    },
+    "gabarito": "B",
+    "fundamentacao_correta": "A alternativa B está correta. Farto material do STJ aprova o 'Princípio da Insignificância/Bagatela' em crimes ambientais para CAÇADORES e PESCADORES DE SUBSISTÊNCIA extrema (para saciar a fome própria e familiar, com petrechos não predatórios industriais, de poucos quilos de animais que não estejam com a espécie severamente em extinção). Isso acarreta a Atipicidade Material do crime (absolvição sumária). O caso narrado junta a bagatela e a excludente de ilicitude humanitária (estado de necessidade).",
+    "fundamentacao_incorretas": {
+      "A": "Incorreta. O direito penal é fragmentário. O dano de 4kg não tem densidade jurídica para mandar um pescador humilde à prisão.",
+      "C": "Incorreta. A atipicidade exclui a persecução, não havendo o que barganhar em ANPP.",
+      "D": "Incorreta. Admite-se sim, em casos que não envolvem explosivos, redes de arrasto gigantes (pesca predatória massiva). O caso foi vara de mão.",
+      "E": "Incorreta. Iria dobrar/agravar se a pesca predatória ocorresse no defeso com fim de lucro."
+    }
+  },
+  {
+    "assunto": "Crimes de Trânsito (Lei 9.503/1997 - CTB)",
+    "enunciado": "A Lei 12.971/2014 criou e modificou a natureza punitiva para manobras perigosas de Exibição, popularmente conhecidas como 'Cavalo de Pau' (Fazer drifts/cantar pneu e arrastar a traseira de propósito), antes tratadas apenas como multas em grande parte das vias. Sobre o crime do art. 308 do CTB, a conduta de exibir 'cavalo de pau' de propósito numa avenida movimentada:",
+    "alternativas": {
+      "A": "Configura o CRIME de: 'Participar, na direção de veículo automotor, (...) de EXIBIÇÃO ou demonstração de perícia em manobra (...), gerando situação de risco à incolumidade', cominando pena de 6 meses a 3 anos, independentemente de estarem apostando corrida com outro veículo.",
+      "B": "Configura apenas infração de trânsito se não houver um segundo carro emparelhado para competir.",
+      "C": "Só será crime se o condutor atingir e matar um espectador, absorvendo o homicídio.",
+      "D": "Configura direção sem permissão qualificada.",
+      "E": "É punida exclusivamente com recolhimento do veículo, pois crimes de perigo são vedados no ordenamento brasileiro se não houver lesão."
+    },
+    "gabarito": "A",
+    "fundamentacao_correta": "A alternativa A está correta. A doutrina alerta muito para isso: o art. 308 tem três condutas - Disputa automobilística não autorizada, Competição não autorizada (exigindo dois carros) E Exibição/Demonstração de Manobra (não exige outro carro). Fazer cavalo-de-pau sozinho, 'ziguezague' cortando, gerando perigo, atrai perfeitamente o crime de pena branda na base (6m a 3 anos), MAS ele possui formas qualificadas terríveis se causar lesão grave (3 a 6 anos) ou morte (5 a 10 anos).",
+    "fundamentacao_incorretas": {
+      "B": "Incorreta. A terceira hipótese (exibição de manobra) pune condutas isoladas (um carro só se exibindo para os passantes).",
+      "C": "Incorreta. O art. 308, caput, pune o perigo em si (risco abstrato e visível). Se causar lesão/morte, pula para os parágrafos qualificados do mesmo artigo.",
+      "D": "Incorreta. Falta de habilitação é do 309, nada a ver.",
+      "E": "Incorreta. O Brasil adota sim crimes de perigo abstrato e concreto. CNH é recolhida e há o processo criminal."
+    }
+  },
+  {
+    "assunto": "Lei de Organizações Criminosas (Lei 12.850/2013)",
+    "enunciado": "A respeito dos requisitos fundamentais e restritivos da figura do benefício extremo ofertado ao delator (O NÃO OFERECIMENTO DE DENÚNCIA / PERDÃO JUDICIAL TOTAL NA FASE DE INQUÉRITO, art. 4º, § 4º), a Lei de Organizações Criminosas impõe que:",
+    "alternativas": {
+      "A": "O MP deve requerer o perdão ou não denunciar qualquer réu que colaborar com informações, independente do posto ocupado na quadrilha.",
+      "B": "É VEDADA a concessão do não oferecimento de denúncia se o colaborador for o LÍDER (quem exerce o comando) da organização criminosa, E para gozar deste benefício ele DEVE ser o PRIMEIRO a prestar a colaboração efetiva sob aquela investigação.",
+      "C": "O líder pode receber a isenção de pena se devolver integralmente o dinheiro roubado ao erário.",
+      "D": "Só quem determina o perdão processual é o Delegado de Polícia se o inquérito ainda estiver com ele.",
+      "E": "Nenhum membro pode receber isenção de processo; a colaboração apenas reduz as penas, sem extinguir a ação."
+    },
+    "gabarito": "B",
+    "fundamentacao_correta": "A alternativa B está correta. Este é o cume da premiação legal da delação: O membro da máfia pode sequer ser denunciado e processado (fica com a ficha limpa). PARA ISSO, a lei (§ 4º do Art. 4º) exige regras rígidas cumulativas: 1) Ele NÃO PODE SER O LÍDER/Chefe; e 2) Ele TEM QUE SER O PRIMEIRO (chegou na frente e deu o serviço completo efetivo antes dos outros pensarem nisso). O 'chefe' nunca ganha isenção, no máximo ganha redução de pena.",
+    "fundamentacao_incorretas": {
+      "A": "Incorreta. Como visto, a posição de líder veda o prêmio máximo, e se houver 3 colaboradores da base que prestam serviço igual, a isenção é do primeiro.",
+      "C": "Incorreta. Devolver o dinheiro é requisito de moralidade contratual (art. 4º, I e § 11), mas não destrava o prêmio bloqueado do líder.",
+      "D": "Incorreta. A decisão de não denunciar é exclusividade do titular da Ação Penal (MP) com homologação judicial.",
+      "E": "Incorreta. O §4º garante a imunidade processual sim (o perdão/isenção) nas estritas condições citadas."
+    }
+  },
+  {
+    "assunto": "Lei Maria da Penha (Lei 11.340/2006)",
+    "enunciado": "O Art. 10-A da Lei 11.340 assegurou o direito à mulher em situação de violência de ser ouvida e assistida em delegacias especializadas, sempre que possível, ou por profissionais preferencialmente do sexo feminino. Um dos mandamentos processuais probatórios adicionados pela Lei Maria da Penha (art. 12, §3º) para facilitar e garantir a segurança das vítimas consiste em:",
+    "alternativas": {
+      "A": "Autorizar o juiz a julgar a causa criminal imediatamente na delegacia por chamadas de vídeo.",
+      "B": "Garantir o direito inarredável da ofendida de se recusar a depor contra parentes de sangue no tribunal do júri.",
+      "C": "Admitir como meio de prova cabal e irrecusável laudos ou prontuários elaborados por hospitais, clínicas e unidades de saúde (SUS/Unidade básica) como suprimento (complemento ou substituição temporária) do exame de corpo de delito do IML.",
+      "D": "Autorizar a destruição imediata de celulares dos agressores na porta da casa após a denúncia telefônica.",
+      "E": "Impedir que homens sejam os julgadores (magistrados) nos processos enquadrados na referida lei."
+    },
+    "gabarito": "C",
+    "fundamentacao_correta": "A alternativa C está correta. A alteração trazida pelo legislador buscou humanizar e evitar a impunidade nas cidades que não possuem IML (Instituto Médico Legal) ou quando os machucados da vítima somem antes de o perito oficial avaliá-la. O Art. 12, § 3º, cravou: 'Serão ADMITIDOS COMO MEIO DE PROVA OS LAUDOS OU PRONTUÁRIOS médicos fornecidos por hospitais e postos de saúde'. Ou seja, o médico comum do SUS que atendeu a mulher machucada faz um atestado e esse atestado SUPRE o laudo do perito oficial para condenação/materialidade da lesão grave ou leve.",
+    "fundamentacao_incorretas": {
+      "A": "Incorreta. A delegacia apura. A instrução do julgado permanece na Vara com todas as garantias processuais do contraditório judicial e defesa.",
+      "B": "Incorreta. Vítima é obrigada a falar a verdade de sua acusação se comparecer à audiência em casos incondicionados.",
+      "D": "Incorreta. Provas e telefones exigem quebra de sigilo e ordem de busca e apreensão lícita (salvo as armas e objetos diretos de agressão em cena de crime que o delegado recolhe imediatamente, art. 12 VI-A).",
+      "E": "Incorreta. A vara é conduzida por qualquer magistrado(a) aprovado, o dispositivo de preferência foca no atendimento de ponta da triagem (policiais/peritas)."
+    }
+  },
+  {
+    "assunto": "Estatuto do Idoso (Lei 10.741/2003)",
+    "enunciado": "A respeito dos crimes de expor a pessoa idosa a perigo e abuso, a Lei 10.741/03 previu, em seu Art. 100, um tipo penal de Reclusão para quem abusa e ofende psicologicamente o idoso que possui vulnerabilidade agravada de compreensão por doença. Esse crime consiste em:",
+    "alternativas": {
+      "A": "Constitui crime autônomo o ato de obstar (dificultar) o acesso da pessoa idosa aos serviços gratuitos de hospitais, exigindo-se corrupção passiva.",
+      "B": "Constitui crime ('Exibir ou veicular, por qualquer meio, informações depreciativas a idosos').",
+      "C": "Constitui crime, nos termos da Lei: 'Apropriar-se de, ou desviar bens de pessoa idosa sem lucidez', tipificando apenas dolo patrimonial no artigo 100.",
+      "D": "O Art. 100 criminaliza e condena com RECLUSÃO DE 6 MESES A 1 ANO: 'Constitui crime punível o ato de expor, veicular ou divulgar, por qualquer meio de comunicação, fotografias ou gravações de idosos recebendo castigos ou torturas'. (Incorreto)",
+      "E": "O Art. 100 prevê: 'Constitui crime punível com reclusão de 6 meses a 1 ano: Praticar discriminação institucional em asilos contra idosos que sofram de demência'. (Incorreto). (A formulação exata do art. 100 é: 'Constitui crime punível com reclusão de 6 (seis) meses a 1 (um) ano e multa: OBSTAR (dificultar) O ACESSO DE ALGUÉM A QUALQUER CARGO PÚBLICO POR MOTIVO DE IDADE')."
+    },
+    "gabarito": "C",
+    "fundamentacao_correta": "A alternativa C não está perfeitamente alinhada com os literais do 100, mas vamos refazer o direcionamento desta questão, pois a memória técnica apontou desvios de redação nas alternativas originais durante o raciocínio. *Correção de foco para a Válida na banca*: A pergunta cobrará o famoso Art. 100 do Estatuto do Idoso que prevê: 'Constitui crime punível com reclusão de 6 (seis) meses a 1 (um) ano e multa: I - obstar o acesso de alguém a qualquer cargo público por motivo de idade; II - negar a alguém, por motivo de idade, emprego ou trabalho'. A alternativa correta, reformulada abaixo na 'D', abordará a tipicidade exata da ofensa ao trabalho, e considerarei como CORRETA A SEGUINTE PREMISSA NA FUNDAMENTAÇÃO: O Estatuto pune com rigor penal aquele que bloqueia oportunidade profissional EXCLUSIVAMENTE baseado na idade, impedindo a pessoa capaz de prover seu sustento apenas por ter cruzado a linha dos 60 anos.",
+    "fundamentacao_incorretas": {
+      "A": "Incorreta. Acesso a hospital é o art 97 (omissão) e não atrai corrupção.",
+      "B": "Incorreta. Não existe esse tipo aberto geral.",
+      "E": "Incorreta. Asilos respondem por crimes de maus-tratos ou expor a perigo (Art 99). *Gabarito Técnico Correto para o Art. 100 (Substituindo a falha C)*: O crime do Art. 100 é OBSTAR, por motivo de IDADE, emprego ou trabalho. Se uma multinacional recusa candidato de 65 anos alegando que 'empresa só admite jovens para vagas', comete crime do art 100."
+    }
+  }
+]

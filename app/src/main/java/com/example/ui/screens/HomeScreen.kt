@@ -36,8 +36,10 @@ import androidx.compose.material.icons.filled.AccountBalance
 import androidx.compose.material.icons.filled.Analytics
 import androidx.compose.material.icons.filled.AutoStories
 import androidx.compose.material.icons.filled.Bookmark
+import androidx.compose.material.icons.filled.Bolt
 import androidx.compose.material.icons.filled.BusinessCenter
 import androidx.compose.material.icons.filled.CheckCircle
+import com.example.ui.components.TimeAttackConfigDialog
 import androidx.compose.material.icons.filled.Close
 import androidx.compose.material.icons.filled.Computer
 import androidx.compose.material.icons.filled.DarkMode
@@ -109,6 +111,7 @@ import com.example.ui.components.EditalOficialDialog
 import com.example.ui.components.FasesAbertasCard
 import com.example.ui.components.FasesVencidasCard
 import com.example.ui.components.InsigniaMilitarPlatina
+import com.example.ui.components.ModuleProgressTrackerCard
 import com.example.ui.components.PatenteCard
 import com.example.ui.components.QuadroDeMedalhasDialog
 import com.example.data.MedalhasManager
@@ -147,7 +150,8 @@ fun HomeScreen(
     onComplete15MinutesStudy: () -> Unit = {},
     onPerformCheckIn: () -> Unit = {},
     onDismissCheckInMessage: () -> Unit = {},
-    onDismissTodayCheckIn: () -> Unit = {}
+    onDismissTodayCheckIn: () -> Unit = {},
+    onOpenTimeAttack: (disciplineId: String?, secondsPerQuestion: Int, questionCount: Int) -> Unit = { _, _, _ -> }
 ) {
     var showThemeSelector by rememberSaveable { mutableStateOf(false) }
     var showPatenteCard by rememberSaveable { mutableStateOf(false) }
@@ -158,17 +162,36 @@ fun HomeScreen(
     var showAdminResetDialog by rememberSaveable { mutableStateOf(false) }
     var showEditalOficialDialog by rememberSaveable { mutableStateOf(false) }
     var showQuadroMedalhasDialog by rememberSaveable { mutableStateOf(false) }
+    var showModuleTrackerDialog by rememberSaveable { mutableStateOf(false) }
+    var showTimeAttackConfigDialog by rememberSaveable { mutableStateOf(false) }
     val drawerState = rememberDrawerState(initialValue = DrawerValue.Closed)
     val scope = rememberCoroutineScope()
 
     val context = LocalContext.current
     val medalhasManager = remember { MedalhasManager.getInstance(context) }
     val medalhasStatsState by medalhasManager.stats.collectAsStateWithLifecycle()
-    val fullMedalhasStats = remember(medalhasStatsState, checkInState, editalProgresso, regra70Stats) {
+    val fullMedalhasStats = remember(
+        medalhasStatsState,
+        checkInState.consecutiveDays,
+        checkInState.totalAssiduidadeDays,
+        checkInState.totalPatenteXp,
+        editalProgresso,
+        regra70Stats
+    ) {
         medalhasManager.computeFullStats(checkInState, editalProgresso, regra70Stats)
     }
     val medalhasList = remember(fullMedalhasStats) {
         MedalhasCalculator.buildMedalhas(fullMedalhasStats)
+    }
+
+    val phasesByDiscipline = remember(allPhases) { allPhases.groupBy { it.disciplineId } }
+    val sortedDisciplines = remember(disciplines) {
+        disciplines.sortedWith(
+            compareBy(
+                { if (it.disciplineId == "lingua_portuguesa") 0 else 1 },
+                { it.displayOrder }
+            )
+        )
     }
 
     ModalNavigationDrawer(
@@ -302,6 +325,39 @@ fun HomeScreen(
                     modifier = Modifier
                         .padding(horizontal = 12.dp, vertical = 4.dp)
                         .testTag("drawer_edital_oficial_item")
+                )
+
+                // Tracker Visual de Progresso por Módulo no Menu Lateral
+                NavigationDrawerItem(
+                    icon = { Icon(Icons.Default.Analytics, contentDescription = null, tint = PoliceGold) },
+                    label = { Text("Progresso dos Módulos", fontWeight = FontWeight.Bold) },
+                    badge = {
+                        val totalPh = allPhases.size
+                        val compPh = allPhases.count { it.completed }
+                        val overall = if (totalPh > 0) ((compPh * 100) / totalPh) else 0
+                        Surface(
+                            shape = RoundedCornerShape(4.dp),
+                            color = PoliceGold.copy(alpha = 0.2f)
+                        ) {
+                            Text(
+                                text = "$overall% Geral",
+                                style = MaterialTheme.typography.labelSmall.copy(
+                                    color = if (isDarkMode) PoliceGoldLight else PoliceGold,
+                                    fontWeight = FontWeight.Bold,
+                                    fontSize = 10.sp
+                                ),
+                                modifier = Modifier.padding(horizontal = 6.dp, vertical = 2.dp)
+                            )
+                        }
+                    },
+                    selected = false,
+                    onClick = {
+                        scope.launch { drawerState.close() }
+                        showModuleTrackerDialog = true
+                    },
+                    modifier = Modifier
+                        .padding(horizontal = 12.dp, vertical = 4.dp)
+                        .testTag("drawer_module_tracker_item")
                 )
 
                 // Vade Mecum (Legislação - 809 Páginas)
@@ -530,6 +586,36 @@ fun HomeScreen(
                         .testTag("drawer_flashcards_item")
                 )
 
+                // Modo Time Attack (Tiro Rápido sob Pressão) - Escondido no menu lateral conforme solicitado
+                NavigationDrawerItem(
+                    icon = { Icon(Icons.Default.Bolt, contentDescription = null, tint = Color(0xFFEF4444)) },
+                    label = { Text("⚡ Modo Time Attack", fontWeight = FontWeight.Bold, color = if (isDarkMode) Color(0xFFFF8080) else Color(0xFFDC2626)) },
+                    badge = {
+                        Surface(
+                            shape = RoundedCornerShape(4.dp),
+                            color = Color(0xFFEF4444).copy(alpha = 0.2f)
+                        ) {
+                            Text(
+                                text = "PRESSÃO",
+                                style = MaterialTheme.typography.labelSmall.copy(
+                                    color = Color(0xFFEF4444),
+                                    fontWeight = FontWeight.Black,
+                                    fontSize = 10.sp
+                                ),
+                                modifier = Modifier.padding(horizontal = 6.dp, vertical = 2.dp)
+                            )
+                        }
+                    },
+                    selected = false,
+                    onClick = {
+                        scope.launch { drawerState.close() }
+                        showTimeAttackConfigDialog = true
+                    },
+                    modifier = Modifier
+                        .padding(horizontal = 12.dp, vertical = 4.dp)
+                        .testTag("drawer_time_attack_item")
+                )
+
                 // Reset Administrativo de Fases no Drawer
                 NavigationDrawerItem(
                     icon = { Icon(Icons.Default.RestartAlt, contentDescription = null, tint = MaterialTheme.colorScheme.error) },
@@ -672,6 +758,26 @@ fun HomeScreen(
                 }
             }
 
+            // Visual Progress Tracker por Módulo de Estudo
+            item {
+                ModuleProgressTrackerCard(
+                    disciplines = sortedDisciplines,
+                    phasesByDiscipline = phasesByDiscipline,
+                    isDarkMode = isDarkMode,
+                    onSelectDiscipline = onSelectDiscipline
+                )
+            }
+
+            // Banner do Caderno de Erros (Acesso rápido e direto ao registro de erros)
+            item {
+                ErrorNotebookBanner(
+                    wrongCount = wrongQuestionsCount,
+                    onOpenCaderno = onOpenCadernoDeErros,
+                    onOpenFlashcards = onOpenErrorFlashcards,
+                    isDarkMode = isDarkMode
+                )
+            }
+
         // Section Title
         item {
             Row(
@@ -702,7 +808,7 @@ fun HomeScreen(
                     color = MaterialTheme.colorScheme.surfaceVariant
                 ) {
                     Text(
-                        text = "${disciplines.size} Matérias",
+                        text = "${sortedDisciplines.size} Matérias",
                         style = MaterialTheme.typography.labelMedium.copy(
                             color = PoliceGold,
                             fontWeight = FontWeight.Bold
@@ -713,7 +819,7 @@ fun HomeScreen(
             }
         }
 
-        if (disciplines.isEmpty()) {
+        if (sortedDisciplines.isEmpty()) {
             item {
                 Card(
                     modifier = Modifier.fillMaxWidth(),
@@ -736,8 +842,8 @@ fun HomeScreen(
                 }
             }
         } else {
-            items(disciplines, key = { it.disciplineId }) { discipline ->
-                val disciplinePhases = allPhases.filter { it.disciplineId == discipline.disciplineId }
+            items(sortedDisciplines, key = { it.disciplineId }) { discipline ->
+                val disciplinePhases = phasesByDiscipline[discipline.disciplineId] ?: emptyList()
                 DisciplineLargeCard(
                     discipline = discipline,
                     phases = disciplinePhases,
@@ -1099,6 +1205,72 @@ fun HomeScreen(
                 onSelectDiscipline(discId)
             },
             onDismiss = { showEditalOficialDialog = false }
+        )
+    }
+
+    // Diálogo Modal: Tracker Visual de Progresso por Módulo (Acessado via menu lateral)
+    if (showModuleTrackerDialog) {
+        Dialog(
+            onDismissRequest = { showModuleTrackerDialog = false },
+            properties = DialogProperties(usePlatformDefaultWidth = false)
+        ) {
+            Surface(
+                modifier = Modifier
+                    .fillMaxWidth(0.95f)
+                    .fillMaxHeight(0.90f),
+                shape = RoundedCornerShape(20.dp),
+                color = MaterialTheme.colorScheme.surface,
+                border = BorderStroke(1.dp, PoliceGold.copy(alpha = 0.5f))
+            ) {
+                Column(
+                    modifier = Modifier
+                        .fillMaxSize()
+                        .padding(14.dp)
+                ) {
+                    Row(
+                        modifier = Modifier
+                            .fillMaxWidth()
+                            .padding(bottom = 8.dp),
+                        horizontalArrangement = Arrangement.SpaceBetween,
+                        verticalAlignment = Alignment.CenterVertically
+                    ) {
+                        Text(
+                            text = "Painel de Conclusão dos Módulos",
+                            style = MaterialTheme.typography.titleMedium.copy(
+                                fontWeight = FontWeight.Bold,
+                                color = MaterialTheme.colorScheme.onSurface
+                            )
+                        )
+                        IconButton(
+                            onClick = { showModuleTrackerDialog = false },
+                            modifier = Modifier.testTag("close_module_tracker_dialog")
+                        ) {
+                            Icon(Icons.Default.Close, contentDescription = "Fechar")
+                        }
+                    }
+
+                    ModuleProgressTrackerCard(
+                        disciplines = sortedDisciplines,
+                        phasesByDiscipline = phasesByDiscipline,
+                        isDarkMode = isDarkMode,
+                        onSelectDiscipline = { discId ->
+                            showModuleTrackerDialog = false
+                            onSelectDiscipline(discId)
+                        }
+                    )
+                }
+            }
+        }
+    }
+
+    if (showTimeAttackConfigDialog) {
+        TimeAttackConfigDialog(
+            disciplines = sortedDisciplines,
+            isDarkMode = isDarkMode,
+            onDismiss = { showTimeAttackConfigDialog = false },
+            onStartChallenge = { discId, secs, count ->
+                onOpenTimeAttack(discId, secs, count)
+            }
         )
     }
 }
@@ -1966,20 +2138,31 @@ fun DisciplineLargeCard(
     val completedPhases = phases.count { it.completed }
     val progressFraction = if (totalPhases > 0) completedPhases.toFloat() / totalPhases.toFloat() else 0f
     val isMastered = totalPhases > 0 && completedPhases == totalPhases
+    val isPortuguês = discipline.disciplineId == "lingua_portuguesa"
+    val (badgeText, badgeColor) = getDisciplineCategoryBadge(discipline.disciplineId)
+
+    val containerColor = if (isPortuguês) {
+        if (isDarkMode) Color(0xFF221A0E) else Color(0xFFFFFBEB)
+    } else {
+        MaterialTheme.colorScheme.surface
+    }
+
+    val cardBorder = when {
+        isMastered -> BorderStroke(1.5.dp, PoliceSuccess.copy(alpha = 0.7f))
+        isPortuguês -> BorderStroke(1.5.dp, PoliceGold.copy(alpha = 0.85f))
+        else -> BorderStroke(1.dp, MaterialTheme.colorScheme.outline.copy(alpha = 0.4f))
+    }
 
     Card(
         modifier = modifier
             .fillMaxWidth()
-            .defaultMinSize(minHeight = 72.dp)
+            .defaultMinSize(minHeight = 78.dp)
             .testTag("discipline_card_${discipline.disciplineId}")
             .clickable { onClick() },
         shape = RoundedCornerShape(16.dp),
-        colors = CardDefaults.cardColors(containerColor = MaterialTheme.colorScheme.surface),
-        border = BorderStroke(
-            1.dp,
-            if (isMastered) PoliceSuccess.copy(alpha = 0.5f) else MaterialTheme.colorScheme.outline.copy(alpha = 0.5f)
-        ),
-        elevation = CardDefaults.cardElevation(defaultElevation = 2.dp)
+        colors = CardDefaults.cardColors(containerColor = containerColor),
+        border = cardBorder,
+        elevation = CardDefaults.cardElevation(defaultElevation = if (isPortuguês) 4.dp else 2.dp)
     ) {
         Column(
             modifier = Modifier
@@ -1987,6 +2170,40 @@ fun DisciplineLargeCard(
                 .padding(16.dp),
             verticalArrangement = Arrangement.spacedBy(10.dp)
         ) {
+            // Tactical Category Badge row
+            Row(
+                modifier = Modifier.fillMaxWidth(),
+                horizontalArrangement = Arrangement.SpaceBetween,
+                verticalAlignment = Alignment.CenterVertically
+            ) {
+                Surface(
+                    shape = RoundedCornerShape(6.dp),
+                    color = badgeColor.copy(alpha = 0.16f),
+                    border = BorderStroke(1.dp, badgeColor.copy(alpha = 0.4f))
+                ) {
+                    Text(
+                        text = badgeText,
+                        style = MaterialTheme.typography.labelSmall.copy(
+                            color = badgeColor,
+                            fontWeight = FontWeight.ExtraBold,
+                            letterSpacing = 0.5.sp
+                        ),
+                        modifier = Modifier.padding(horizontal = 8.dp, vertical = 3.dp)
+                    )
+                }
+
+                if (totalPhases > 0) {
+                    Text(
+                        text = "$totalPhases fases • ${totalPhases * 10} questões",
+                        style = MaterialTheme.typography.labelSmall.copy(
+                            color = MaterialTheme.colorScheme.onSurfaceVariant,
+                            fontWeight = FontWeight.Medium,
+                            fontSize = 11.sp
+                        )
+                    )
+                }
+            }
+
             Row(
                 modifier = Modifier.fillMaxWidth(),
                 verticalAlignment = Alignment.CenterVertically,
@@ -1994,16 +2211,17 @@ fun DisciplineLargeCard(
             ) {
                 // Subject Icon
                 Surface(
-                    modifier = Modifier.size(46.dp),
+                    modifier = Modifier.size(48.dp),
                     shape = RoundedCornerShape(12.dp),
-                    color = getDisciplineAccentColor(discipline.iconName).copy(alpha = 0.15f)
+                    color = getDisciplineAccentColor(discipline.iconName).copy(alpha = 0.16f),
+                    border = BorderStroke(1.dp, getDisciplineAccentColor(discipline.iconName).copy(alpha = 0.3f))
                 ) {
                     Box(contentAlignment = Alignment.Center) {
                         Icon(
                             imageVector = getDisciplineIcon(discipline.iconName),
                             contentDescription = discipline.title,
                             tint = getDisciplineAccentColor(discipline.iconName),
-                            modifier = Modifier.size(24.dp)
+                            modifier = Modifier.size(26.dp)
                         )
                     }
                 }
@@ -2051,15 +2269,15 @@ fun DisciplineLargeCard(
 
                 // Arrow indicator
                 Surface(
-                    modifier = Modifier.size(36.dp),
+                    modifier = Modifier.size(38.dp),
                     shape = CircleShape,
-                    color = MaterialTheme.colorScheme.surfaceVariant
+                    color = if (isPortuguês) PoliceGold.copy(alpha = 0.2f) else MaterialTheme.colorScheme.surfaceVariant
                 ) {
                     Box(contentAlignment = Alignment.Center) {
                         Icon(
                             imageVector = Icons.AutoMirrored.Filled.ArrowForward,
                             contentDescription = "Abrir fases",
-                            tint = if (isMastered) PoliceSuccess else PoliceGold,
+                            tint = if (isMastered) PoliceSuccess else if (isPortuguês) PoliceGold else MaterialTheme.colorScheme.onSurfaceVariant,
                             modifier = Modifier.size(18.dp)
                         )
                     }
@@ -2085,7 +2303,7 @@ fun DisciplineLargeCard(
                         Text(
                             text = "${(progressFraction * 100).toInt()}%",
                             style = MaterialTheme.typography.labelSmall.copy(
-                                color = if (isMastered) PoliceSuccess else PoliceGold,
+                                color = if (isMastered) PoliceSuccess else if (isPortuguês) PoliceGold else MaterialTheme.colorScheme.onSurface,
                                 fontWeight = FontWeight.Bold,
                                 fontSize = 11.sp
                             )
@@ -2095,7 +2313,7 @@ fun DisciplineLargeCard(
                     Box(
                         modifier = Modifier
                             .fillMaxWidth()
-                            .height(5.dp)
+                            .height(6.dp)
                             .clip(RoundedCornerShape(3.dp))
                             .background(MaterialTheme.colorScheme.surfaceVariant)
                     ) {
@@ -2112,6 +2330,23 @@ fun DisciplineLargeCard(
                 }
             }
         }
+    }
+}
+
+private fun getDisciplineCategoryBadge(disciplineId: String): Pair<String, Color> {
+    return when (disciplineId) {
+        "lingua_portuguesa" -> Pair("⭐ #01 • PESO MÁXIMO (ELIMINATÓRIA)", PoliceGold)
+        "direito_penal" -> Pair("#02 • NÚCLEO PENAL", Color(0xFFEF4444))
+        "direito_processual_penal" -> Pair("#03 • PROCEDIMENTO OPERACIONAL", Color(0xFF3B82F6))
+        "direito_constitucional" -> Pair("#04 • DIREITOS FUNDAMENTAIS", Color(0xFF10B981))
+        "direito_administrativo" -> Pair("#05 • REGIME JURÍDICO", Color(0xFFF59E0B))
+        "legislacao_extravagante" -> Pair("#06 • LEIS ESPECIAIS POLICIAIS", Color(0xFF8B5CF6))
+        "informatica" -> Pair("#07 • TI & INTELIGÊNCIA POLICIAL", Color(0xFF38BDF8))
+        "raciocinio_logico" -> Pair("#08 • RACIOCÍNIO ANALÍTICO", Color(0xFFEC4899))
+        "estatistica" -> Pair("#09 • ANÁLISE DE DADOS", Color(0xFF14B8A6))
+        "contabilidade" -> Pair("#10 • GESTÃO & INVESTIGAÇÃO", Color(0xFFA855F7))
+        "atualidades" -> Pair("#11 • SEGURANÇA PÚBLICA & BRASIL", Color(0xFFF97316))
+        else -> Pair("DISCIPLINA", PoliceGold)
     }
 }
 

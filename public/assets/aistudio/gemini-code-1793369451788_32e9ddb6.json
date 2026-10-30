@@ -1,0 +1,287 @@
+[
+  {
+    "assunto": "Lei de Drogas (Lei 11.343/2006)",
+    "enunciado": "Tício, primário e de bons antecedentes, foi preso em flagrante transportando 10kg de cocaína. Durante a instrução criminal, restou comprovado que ele não integrava organização criminosa e atuou apenas como 'mula' do tráfico. Com base na jurisprudência do Superior Tribunal de Justiça (STJ), o juiz, ao proferir a sentença:",
+    "alternativas": {
+      "A": "não poderá aplicar o redutor do tráfico privilegiado, pois a atuação como 'mula' pressupõe, de forma absoluta, a integração em organização criminosa.",
+      "B": "poderá aplicar o redutor do tráfico privilegiado, mas o crime manterá a sua natureza hedionda, vedando-se a concessão de livramento condicional.",
+      "C": "poderá aplicar o redutor do tráfico privilegiado, pois a condição de 'mula', por si só, não afasta o benefício, e o crime perderá o caráter hediondo.",
+      "D": "deverá desclassificar a conduta para o crime de associação para o tráfico, uma vez que o transporte ocorreu a mando de terceiros.",
+      "E": "aplicará o redutor do tráfico privilegiado, mas fica vedada a substituição da pena privativa de liberdade por restritivas de direitos, por expressa vedação constitucional."
+    },
+    "gabarito": "C",
+    "fundamentacao_correta": "A alternativa C está correta. A jurisprudência pacífica do STJ (Terceira Seção) estabelece que atuar como 'mula' não afasta, por si só, o reconhecimento do tráfico privilegiado (art. 33, § 4º), desde que preenchidos os demais requisitos (primário, bons antecedentes, não dedicação a atividades criminosas). Além disso, o STF (e agora a própria Lei de Execução Penal pelo Pacote Anticrime) definiu que o tráfico privilegiado NÃO possui natureza hedionda.",
+    "fundamentacao_incorretas": {
+      "A": "Incorreta. A atuação como mula não gera presunção absoluta de pertencimento a organização criminosa, admitindo a concessão do privilégio se os requisitos do § 4º forem preenchidos.",
+      "B": "Incorreta. O STF pacificou e o Pacote Anticrime (Lei 13.964/19) positivou na LEP (art. 112, § 5º) que o tráfico privilegiado não é crime hediondo nem equiparado.",
+      "D": "Incorreta. O crime de associação para o tráfico (art. 35) exige estabilidade e permanência entre duas ou mais pessoas, não se configurando pelo mero transporte eventual (mula).",
+      "E": "Incorreta. O STF declarou inconstitucional a vedação abstrata à substituição da pena privativa de liberdade por restritivas de direitos na Lei de Drogas (Resolução 97/2012 do Senado suspendeu a eficácia da vedação)."
+    }
+  },
+  {
+    "assunto": "Estatuto do Desarmamento (Lei 10.826/2003)",
+    "enunciado": "Mévio, colecionador de armas de fogo devidamente registrado, ao sair para trabalhar, deixou seu revólver calibre .38 municiado em cima da mesa da sala. Seu filho, de 16 anos, pegou a arma para mostrar a amigos. Mévio responderá pelo crime de:",
+    "alternativas": {
+      "A": "Posse irregular de arma de fogo de uso permitido.",
+      "B": "Omissão de cautela.",
+      "C": "Porte ilegal de arma de fogo de uso permitido.",
+      "D": "Corrupção de menores em concurso com posse de arma.",
+      "E": "Nenhum crime, tratando-se de mera infração administrativa perante o Exército."
+    },
+    "gabarito": "B",
+    "fundamentacao_correta": "A alternativa B está correta. O art. 13 da Lei 10.826/03 tipifica a 'Omissão de Cautela', que consiste em deixar de observar as cautelas necessárias para impedir que menor de 18 anos ou pessoa com deficiência mental se apodere de arma de fogo que esteja sob sua posse ou propriedade. É o único crime culposo do Estatuto.",
+    "fundamentacao_incorretas": {
+      "A": "Incorreta. A posse da arma era regular (ele era colecionador registrado), o crime ocorreu por negligência na guarda, o que atrai o tipo específico da omissão de cautela.",
+      "C": "Incorreta. Porte envolve circulação com a arma fora do domicílio ou local de trabalho. Mévio não estava portando a arma em via pública.",
+      "D": "Incorreta. Não houve dolo de Mévio em facilitar a corrupção do filho, foi um ato de negligência na guarda da arma (crime específico).",
+      "E": "Incorreta. A conduta possui tipificação penal expressa no art. 13 do Estatuto do Desarmamento, punida com detenção de 1 a 2 anos e multa."
+    }
+  },
+  {
+    "assunto": "Crimes Hediondos (Lei 8.072/1990)",
+    "enunciado": "Com as alterações promovidas pelo Pacote Anticrime (Lei 13.964/2019), o rol de crimes hediondos sofreu importantes modificações. Assinale a alternativa que apresenta um crime considerado hediondo na atual legislação.",
+    "alternativas": {
+      "A": "Lesão corporal de natureza grave praticada contra qualquer pessoa em via pública.",
+      "B": "Roubo circunstanciado pela restrição de liberdade da vítima.",
+      "C": "Furto qualificado pelo emprego de explosivo ou de artefato análogo que cause perigo comum.",
+      "D": "Homicídio simples praticado por motivo fútil.",
+      "E": "Associação criminosa com emprego de arma de fogo."
+    },
+    "gabarito": "C",
+    "fundamentacao_correta": "A alternativa C está correta. O Pacote Anticrime incluiu expressamente no rol dos crimes hediondos o furto qualificado pelo emprego de explosivo ou de artefato análogo que cause perigo comum (art. 1º, inciso IX, da Lei 8.072/90).",
+    "fundamentacao_incorretas": {
+      "A": "Incorreta. A lesão corporal só é hedionda se for dolosa de natureza gravíssima ou seguida de morte, E praticada contra autoridades/agentes da segurança pública (ou familiares) no exercício da função.",
+      "B": "Incorreta. O roubo com restrição de liberdade (sequestro relâmpago - art. 157, parágrafo 2º, V) é crime grave, mas o que entrou no rol de hediondos foi o roubo com privação da liberdade, além do roubo com arma de fogo e os qualificados por lesão grave ou morte. A lei menciona 'restrição de liberdade' no art. 157, §2, mas a hediondez abrange o roubo circunstanciado pela restrição de liberdade da vítima.",
+      "D": "Incorreta. Homicídio por motivo fútil é homicídio QUALIFICADO, não simples. O homicídio simples só é hediondo quando praticado em atividade típica de grupo de extermínio.",
+      "E": "Incorreta. A organização criminosa voltada à prática de crime hediondo é crime hediondo. A mera associação criminosa (art. 288 do CP), mesmo armada, não consta no rol."
+    }
+  },
+  {
+    "assunto": "Lei Maria da Penha (Lei 11.340/2006)",
+    "enunciado": "Segundo a Lei Maria da Penha e a jurisprudência sumulada do Superior Tribunal de Justiça, para a configuração da violência doméstica e familiar contra a mulher:",
+    "alternativas": {
+      "A": "é imprescindível a comprovação de coabitação atual ou pretérita entre o agressor e a vítima.",
+      "B": "a vulnerabilidade da vítima deve ser comprovada no caso concreto mediante estudo psicossocial.",
+      "C": "a violência deve ocorrer obrigatoriamente no âmbito da unidade doméstica, excluindo-se o ambiente de trabalho compartilhado.",
+      "D": "é desnecessária a coabitação, e a vulnerabilidade da mulher é presumida pela lei.",
+      "E": "aplica-se a lei exclusivamente quando o agressor for do sexo masculino."
+    },
+    "gabarito": "D",
+    "fundamentacao_correta": "A alternativa D está correta. A Súmula 600 do STJ estabelece que 'Para a configuração da violência doméstica e familiar prevista na Lei Maria da Penha, não se exige a coabitação entre autor e vítima'. Ademais, o STJ firmou o entendimento de que a vulnerabilidade e hipossuficiência da mulher (gênero) são presumidas (presunção absoluta/iure et de iure).",
+    "fundamentacao_incorretas": {
+      "A": "Incorreta. A exigência de coabitação foi expressamente rechaçada pela Súmula 600 do STJ e pelo art. 5º, inciso III, da própria lei.",
+      "B": "Incorreta. A vulnerabilidade é presumida em lei por questões de gênero, não necessitando de prova caso a caso.",
+      "C": "Incorreta. A lei abrange a violência na unidade doméstica, na família e em qualquer relação íntima de afeto, independentemente do local do fato.",
+      "E": "Incorreta. A própria lei (art. 5º, parágrafo único) garante que as relações pessoais enunciadas independem de orientação sexual, aplicando-se também a agressoras mulheres (relações homoafetivas, mães, irmãs, etc)."
+    }
+  },
+  {
+    "assunto": "Abuso de Autoridade (Lei 13.869/2019)",
+    "enunciado": "Durante uma investigação complexa, o Delegado de Polícia, interpretando os requisitos do Código de Processo Penal de forma diversa do Ministério Público, indicia o investigado. Posteriormente, o juiz rejeita a denúncia por considerar o indiciamento infundado. Nos termos da Lei de Abuso de Autoridade, o Delegado:",
+    "alternativas": {
+      "A": "cometeu crime de abuso de autoridade na modalidade culposa, por erro de interpretação inescusável.",
+      "B": "não cometeu crime de abuso de autoridade, pois a divergência na interpretação de lei ou na avaliação de fatos e provas não configura abuso.",
+      "C": "cometeu crime, pois o indiciamento infundado gera responsabilidade objetiva do agente público.",
+      "D": "só responderá por abuso de autoridade se for reincidente na conduta de indiciamento arbitrário.",
+      "E": "comete infração penal apenas se a vítima do indiciamento for funcionário público."
+    },
+    "gabarito": "B",
+    "fundamentacao_correta": "A alternativa B está correta. O art. 1º, § 2º, da Lei 13.869/2019 consagrou a vedação ao 'crime de hermenêutica', estabelecendo expressamente que a divergência na interpretação de lei ou na avaliação de fatos e provas não configura abuso de autoridade.",
+    "fundamentacao_incorretas": {
+      "A": "Incorreta. A Lei de Abuso de Autoridade não prevê NENHUMA modalidade culposa. Todos os crimes da lei são dolosos e exigem dolo específico.",
+      "C": "Incorreta. Não existe responsabilidade penal objetiva no ordenamento jurídico brasileiro nesses casos, exigindo-se sempre dolo e culpabilidade.",
+      "D": "Incorreta. A reincidência é exigida para efeitos específicos da condenação (como a perda do cargo - art. 4º), mas não para a configuração primária do delito.",
+      "E": "Incorreta. O sujeito passivo do crime de abuso de autoridade é, primeiramente, o Estado e, secundariamente, a pessoa física ou jurídica que sofreu o abuso, independentemente de ser funcionário público."
+    }
+  },
+  {
+    "assunto": "Lei de Tortura (Lei 9.455/1997)",
+    "enunciado": "O crime de tortura é inafiançável e insuscetível de graça ou anistia. Em relação aos efeitos da condenação pela prática de tortura, assinale a opção que reflete corretamente o texto legal.",
+    "alternativas": {
+      "A": "A condenação acarretará a perda do cargo, função ou emprego público, desde que o juiz declare o efeito motivadamente na sentença.",
+      "B": "A condenação acarretará a interdição para o exercício de cargo, função ou emprego público pelo tempo correspondente ao da pena aplicada.",
+      "C": "A condenação acarretará a perda do cargo, função ou emprego público e a interdição para seu exercício pelo dobro do prazo da pena aplicada.",
+      "D": "O crime de tortura é o único crime hediondo que admite indulto, desde que o réu confesse espontaneamente.",
+      "E": "A perda do cargo público só se aplica aos crimes de tortura que resultarem em lesão corporal grave ou morte."
+    },
+    "gabarito": "C",
+    "fundamentacao_correta": "A alternativa C está correta. Conforme o art. 1º, § 5º, da Lei 9.455/1997, a condenação por crime de tortura acarretará a perda do cargo, função ou emprego público e a interdição para seu exercício pelo dobro do prazo da pena aplicada. Segundo o STJ, trata-se de efeito automático da condenação, que dispensa fundamentação específica.",
+    "fundamentacao_incorretas": {
+      "A": "Incorreta. A jurisprudência do STJ firmou-se no sentido de que, na Lei de Tortura, a perda do cargo é efeito automático (diferente do CP e da Lei de Abuso de Autoridade, onde requer motivação).",
+      "B": "Incorreta. A interdição para o exercício do cargo ocorre pelo DOBRO do prazo da pena aplicada, e não pelo mesmo tempo.",
+      "D": "Incorreta. A tortura, equiparada a hediondo, é constitucionalmente insuscetível de graça, anistia (art. 5º, XLIII, CF) e, por via de regra e jurisprudência, de indulto (Súmula Vinculante e Lei 8.072/90).",
+      "E": "Incorreta. A perda do cargo aplica-se a todas as condenações por tortura, independentemente do resultado gerado na vítima."
+    }
+  },
+  {
+    "assunto": "Lei de Organizações Criminosas (Lei 12.850/2013)",
+    "enunciado": "A Lei 12.850/2013 define organização criminosa e dispõe sobre os meios de obtenção de prova. Para a configuração de organização criminosa, exige-se:",
+    "alternativas": {
+      "A": "Associação de 3 ou mais pessoas, de forma permanente, para obter vantagem por meio da prática de infrações cujas penas máximas sejam superiores a 2 anos.",
+      "B": "Associação de 4 ou mais pessoas, estruturalmente ordenada e com divisão de tarefas, com objetivo de obter vantagem mediante prática de infrações cujas penas máximas sejam superiores a 4 anos ou de caráter transnacional.",
+      "C": "Associação de no mínimo 5 pessoas, de forma eventual, visando a prática exclusiva de crimes hediondos.",
+      "D": "Associação armada de qualquer número de pessoas para a prática de crimes contra a administração pública.",
+      "E": "Associação de 4 pessoas, não exigida a estabilidade, desde que as penas dos crimes cometidos ultrapassem 8 anos de reclusão."
+    },
+    "gabarito": "B",
+    "fundamentacao_correta": "A alternativa B está correta. Esta é a definição literal do art. 1º, § 1º, da Lei 12.850/13: considera-se organização criminosa a associação de 4 (quatro) ou mais pessoas estruturalmente ordenada e caracterizada pela divisão de tarefas, ainda que informalmente, com objetivo de obter, direta ou indiretamente, vantagem de qualquer natureza, mediante a prática de infrações penais cujas penas máximas sejam superiores a 4 (quatro) anos, ou que sejam de caráter transnacional.",
+    "fundamentacao_incorretas": {
+      "A": "Incorreta. Erra o número de pessoas (cita 3, a lei exige 4) e a pena máxima dos crimes (cita 2 anos, a lei exige superior a 4 anos).",
+      "C": "Incorreta. A lei exige estabilidade e permanência (não pode ser associação eventual) e requer mínimo de 4 pessoas, abrangendo infrações com pena máxima superior a 4 anos (não apenas hediondos).",
+      "D": "Incorreta. A lei exige número mínimo de 4 pessoas, divisão de tarefas e não restringe aos crimes contra a administração pública.",
+      "E": "Incorreta. A estabilidade/permanência ('estruturalmente ordenada') é requisito essencial que diferencia a organização criminosa do mero concurso de agentes."
+    }
+  },
+  {
+    "assunto": "Estatuto do Desarmamento (Lei 10.826/2003)",
+    "enunciado": "João, sem autorização e em desacordo com determinação legal, foi preso em flagrante portando um fuzil calibre 5.56 (arma de uso restrito), com a numeração de série raspada. Considerando a sistemática penal das armas de fogo, a conduta de portar arma com numeração raspada:",
+    "alternativas": {
+      "A": "Configura causa de aumento de pena aplicável tanto aos crimes de posse quanto aos de porte de arma de uso permitido.",
+      "B": "Configura figura típica equiparada ao porte de arma de fogo de uso proibido (art. 16, § 2º).",
+      "C": "Tipifica crime autônomo, equiparado às penas da posse ou porte ilegal de arma de fogo de uso restrito, independentemente de a arma ser originariamente de uso permitido ou restrito.",
+      "D": "Constitui crime culposo, presumindo-se que o portador não teve a intenção de raspar o chassi.",
+      "E": "Configura crime de dano ao patrimônio público, em concurso com porte ilegal, pois toda numeração de arma pertence ao Estado."
+    },
+    "gabarito": "C",
+    "fundamentacao_correta": "A alternativa C está correta. Conforme o art. 16, § 1º, inciso IV, do Estatuto do Desarmamento, portar, possuir ou adquirir arma de fogo com numeração, marca ou sinal de identificação raspado, suprimido ou adulterado equipara-se ao crime de posse ou porte de arma de uso restrito (reclusão, de 3 a 6 anos), independentemente do calibre originário da arma.",
+    "fundamentacao_incorretas": {
+      "A": "Incorreta. Não é causa de aumento, mas figura típica equiparada (crime autônomo nas mesmas penas do art. 16 caput).",
+      "B": "Incorreta. O porte de arma com numeração raspada equipara-se à arma de uso restrito (art. 16, § 1º), e não ao uso proibido (art. 16, § 2º - adicionado pelo Pacote Anticrime).",
+      "D": "Incorreta. O crime é doloso, sendo punida a conduta de portar a arma sabendo da adulteração, independente de quem raspu.",
+      "E": "Incorreta. É um crime contra a incolumidade pública (falsidade de identificação do objeto letal), não dano patrimonial ao Estado."
+    }
+  },
+  {
+    "assunto": "Lei de Lavagem de Dinheiro (Lei 9.613/1998)",
+    "enunciado": "A lavagem de capitais é concebida doutrinariamente como um processo que se desenvolve em três fases distintas. A conduta do criminoso de comprar uma rede de supermercados e injetar o dinheiro sujo no caixa diário das lojas, misturando-o ao faturamento lícito para que pareça lucro legítimo, caracteriza predominantemente qual fase da lavagem?",
+    "alternativas": {
+      "A": "Ocultação (Placement).",
+      "B": "Dissimulação (Layering).",
+      "C": "Integração (Integration).",
+      "D": "Fracionamento (Smurfing).",
+      "E": "Transmutação objetiva."
+    },
+    "gabarito": "C",
+    "fundamentacao_correta": "A alternativa C está correta. A Integração (Integration) é a fase final do ciclo, na qual o capital ilícito, já dissimulado, é formalmente incorporado ao sistema econômico 'oficial' sob aparência de licitude (ex: investimentos em negócios lícitos, compra de redes comerciais para justificar lucro).",
+    "fundamentacao_incorretas": {
+      "A": "Incorreta. A ocultação/colocação é a introdução inicial do dinheiro sujo no sistema financeiro (ex: depósitos estruturados, evasão física de divisas), distanciando-o do local do crime.",
+      "B": "Incorreta. A dissimulação ocorre quando se realizam múltiplas transações financeiras para apurar o rastro e quebrar a cadeia de evidências (ex: transferências entre contas em paraísos fiscais).",
+      "D": "Incorreta. Smurfing (fracionamento) é uma TÉCNICA utilizada na fase de ocultação (depositar valores pequenos sucessivos para fugir do controle do COAF), não uma das fases principais.",
+      "E": "Incorreta. A expressão 'transmutação objetiva' não faz parte da nomenclatura doutrinária tradicional das fases da lavagem de dinheiro fixadas pelo GAFI/FATF."
+    }
+  },
+  {
+    "assunto": "Código de Trânsito Brasileiro (Lei 9.503/1997)",
+    "enunciado": "Tício, ao fugir de uma blitz por estar com o IPVA atrasado, atropela gravemente um pedestre na faixa e foge do local sem prestar socorro, para evitar a sua prisão em flagrante. O pedestre é socorrido por populares e sobrevive com lesões graves. De acordo com o CTB, Tício responderá pelo crime de:",
+    "alternativas": {
+      "A": "Lesão corporal culposa na direção de veículo automotor, com causa de aumento de pena por deixar de prestar socorro.",
+      "B": "Apenas pelo crime autônomo de omissão de socorro no trânsito (art. 304 do CTB).",
+      "C": "Lesão corporal dolosa do Código Penal e crime de fuga do local do acidente.",
+      "D": "Crime de fuga à responsabilidade (art. 305 do CTB) apenas, sendo absorvida a lesão corporal culposa.",
+      "E": "Tentativa de homicídio doloso com dolo eventual, pois assumiu o risco ao fugir da blitz."
+    },
+    "gabarito": "A",
+    "fundamentacao_correta": "A alternativa A está correta. Tício cometeu o crime de lesão corporal culposa na direção de veículo automotor (art. 303 do CTB). A omissão de socorro, nesse caso, funciona como causa de aumento de pena de 1/3 à metade (art. 302, § 1º, III, c/c art. 303, § 1º), e não como crime autônomo (art. 304), por força do princípio da consunção/especialidade previsto no próprio dispositivo.",
+    "fundamentacao_incorretas": {
+      "B": "Incorreta. O art. 304 (omissão de socorro autônoma) é subsidiário. Se o condutor foi o causador do acidente com vítima, aplica-se o art. 303 (ou 302 se homicídio) com a causa de aumento.",
+      "C": "Incorreta. O CTB possui tipo penal específico para lesão na direção de veículo automotor. Não se presume dolo direto apenas por fugir da fiscalização de IPVA.",
+      "D": "Incorreta. O crime do art. 305 (fuga do local para fugir à responsabilidade penal/civil) concurso com a lesão corporal culposa (STJ), não a absorve.",
+      "E": "Incorreta. A fuga de blitz por pendência administrativa (IPVA) gerando atropelamento por imprudência/imperícia caracteriza culpa consciente ou inconsciente, mas não automaticamente dolo eventual (assunção de risco de matar), salvo se demonstrado contexto que indique o desdém pela vida."
+    }
+  },
+  {
+    "assunto": "Estatuto da Criança e do Adolescente (Lei 8.069/1990)",
+    "enunciado": "O dono de um bar vende, intencionalmente, duas garrafas de vodka para dois adolescentes de 16 anos que se preparavam para uma festa. O Conselho Tutelar é acionado. Sobre essa conduta perante a Lei 8.069/1990 (ECA), é correto afirmar que:",
+    "alternativas": {
+      "A": "Trata-se de mera infração administrativa de perigo abstrato, sujeita à interdição do estabelecimento.",
+      "B": "Configura a contravenção penal de fornecimento de bebida alcoólica a menores.",
+      "C": "Configura crime previsto expressamente no ECA, com pena de detenção de 2 a 4 anos e multa.",
+      "D": "É conduta atípica, pois os adolescentes já possuíam 16 anos completos (relativamente capazes).",
+      "E": "Trata-se de crime culposo, caso o dono do bar comprove que não exigiu a identidade dos jovens."
+    },
+    "gabarito": "C",
+    "fundamentacao_correta": "A alternativa C está correta. A Lei 13.106/2015 alterou o art. 243 do ECA, tornando EXPRESSAMENTE crime a conduta de vender, fornecer, servir, ministrar ou entregar bebida alcoólica a criança ou a adolescente, com pena de detenção de 2 a 4 anos e multa. Antes dessa lei, o STJ considerava contravenção penal; hoje, é crime do ECA.",
+    "fundamentacao_incorretas": {
+      "A": "Incorreta. Além das sanções administrativas cabíveis (interdição, multa), a conduta tipifica crime na esfera penal.",
+      "B": "Incorreta. Antes de 2015 a jurisprudência enquadrava como contravenção (Art. 63, I da LCP), mas a Lei 13.106/15 criou tipo penal específico no ECA (Art. 243), revogando tacitamente o artigo da LCP neste ponto.",
+      "D": "Incorreta. O ECA protege absolutamente qualquer pessoa menor de 18 anos de idade; a capacidade civil aos 16 anos não afasta a tipicidade.",
+      "E": "Incorreta. A lei não previu modalidade culposa para este delito. A ausência de pedido de identidade, dependendo do caso, demonstrará dolo eventual."
+    }
+  },
+  {
+    "assunto": "Lei de Interceptação Telefônica (Lei 9.296/1996)",
+    "enunciado": "O Ministério Público representou pela interceptação das comunicações telefônicas de um indivíduo investigado pelo crime de corrupção passiva. O juiz deferiu a medida pelo prazo de 15 dias. Como a investigação era altamente complexa, o MP requereu e o juiz deferiu prorrogações sucessivas, de modo que a interceptação durou 12 meses ininterruptos. À luz da jurisprudência do STF e STJ, essa duração:",
+    "alternativas": {
+      "A": "É nula, pois a lei e a jurisprudência estabelecem que a interceptação não pode durar mais que 30 dias no total.",
+      "B": "É lícita, pois são admitidas sucessivas prorrogações por períodos de 15 dias, desde que devidamente fundamentadas, não havendo limite máximo absoluto estipulado em lei.",
+      "C": "É nula, pois a interceptação telefônica só admite uma única prorrogação, por igual período (15 dias).",
+      "D": "É lícita, mas o prazo máximo legal total para qualquer interceptação no Brasil, com prorrogações, é de 6 meses (180 dias).",
+      "E": "É nula, pois a interceptação telefônica passou a ser atribuição exclusiva da Polícia Federal em casos que ultrapassem 60 dias."
+    },
+    "gabarito": "B",
+    "fundamentacao_correta": "A alternativa B está correta. A Lei 9.296/96 (art. 5º) fala em prazo de 15 dias, prorrogável por igual tempo. Contudo, o STF e o STJ pacificaram o entendimento de que são possíveis prorrogações SUCESSIVAS, desde que razoáveis e comprovada a indispensabilidade da medida por decisão fundamentada, não existindo um limite rígido de dias na lei.",
+    "fundamentacao_incorretas": {
+      "A": "Incorreta. Não há limite fatal de 30 dias na jurisprudência para casos complexos que demandem continuidade da medida, desde que renovadas a cada 15 dias com fundamentação idônea.",
+      "C": "Incorreta. A literalidade da lei dá a entender 'uma prorrogação', mas a interpretação sistêmica do STF/STJ garante as sucessivas prorrogações enquanto perdurarem os motivos.",
+      "D": "Incorreta. Não existe previsão de limite temporal máximo absoluto de 180 dias para interceptação telefônica (diferente da captação ambiental do art. 8º-A da Lei 9.296, incluído pelo Pacote Anticrime, que possui regras próprias).",
+      "E": "Incorreta. A Polícia Civil tem total competência para conduzir investigações complexas e executar interceptações telefônicas em âmbito estadual, independentemente do tempo."
+    }
+  },
+  {
+    "assunto": "Estatuto do Idoso (Lei 10.741/2003)",
+    "enunciado": "José, idoso com 65 anos de idade, sofre apropriação indevida de seus bens, praticada pelo próprio filho que mora na mesma casa. Sobre os crimes previstos no Estatuto do Idoso e a regra processual aplicável:",
+    "alternativas": {
+      "A": "Os crimes previstos no Estatuto do Idoso são de ação penal pública condicionada à representação do ofendido.",
+      "B": "Aplica-se a imunidade penal absoluta (escusa absolutória) prevista no Código Penal (art. 181), isentando o filho de pena, pois o crime é patrimonial sem violência.",
+      "C": "Os crimes previstos nesta Lei são de ação penal pública incondicionada, independentemente de representação.",
+      "D": "Como o idoso tem 65 anos, a prioridade especial (superprioridade) na tramitação processual lhe é garantida de imediato.",
+      "E": "O filho responderá apenas por infração de menor potencial ofensivo, pois crimes patrimoniais contra ascendentes não geram reclusão."
+    },
+    "gabarito": "C",
+    "fundamentacao_correta": "A alternativa C está correta. O art. 95 da Lei 10.741/2003 estabelece de forma categórica que 'Os crimes definidos nesta Lei são de AÇÃO PENAL PÚBLICA INCONDICIONADA'. O MP atua sem necessidade de autorização da vítima.",
+    "fundamentacao_incorretas": {
+      "A": "Incorreta. Os crimes da lei são de ação pública incondicionada.",
+      "B": "Incorreta. O art. 183, III, do Código Penal (com redação do próprio Estatuto do Idoso) impede expressamente a aplicação das escusas absolutórias (imunidades patrimoniais familiares) se o crime for praticado contra pessoa com idade igual ou superior a 60 anos.",
+      "D": "Incorreta. A chamada 'superprioridade' processual e procedimental (art. 71, §5º) é garantida às pessoas com idade igual ou superior a 80 (oitenta) anos.",
+      "E": "Incorreta. O art. 102 do Estatuto prevê o crime de apropriação de bens de idoso punido com reclusão de 1 a 4 anos e multa."
+    }
+  },
+  {
+    "assunto": "Lei de Crimes Ambientais (Lei 9.605/1998)",
+    "enunciado": "Uma grande mineradora, através de decisão tomada por seu conselho de administração visando aumentar os lucros, lança resíduos tóxicos em um rio. Com base na sistemática penal brasileira em matéria ambiental, assinale a opção correta.",
+    "alternativas": {
+      "A": "As pessoas jurídicas poderão ser responsabilizadas penalmente, devendo a denúncia ser oferecida obrigatoriamente também contra a pessoa física (Teoria da Dupla Imputação).",
+      "B": "A responsabilidade penal da pessoa jurídica exclui a responsabilidade das pessoas físicas (diretores e gerentes) que autorizaram o crime.",
+      "C": "É possível a condenação penal da pessoa jurídica, sendo dispensável que haja condenação simultânea da pessoa física atuante (rejeição da Teoria da Dupla Imputação pelo STF).",
+      "D": "Pessoas jurídicas sofrem apenas sanções administrativas e civis, não havendo previsão constitucional de pena criminal para entes fictos.",
+      "E": "A pena aplicável à pessoa jurídica será sempre a de multa pecuniária, sendo vedadas penas restritivas de direitos, como suspensão das atividades."
+    },
+    "gabarito": "C",
+    "fundamentacao_correta": "A alternativa C está correta. O STF e o STJ pacificaram o entendimento (rompendo jurisprudência antiga) de que NÃO se exige a dupla imputação (denunciar simultaneamente a empresa e a pessoa física). A pessoa jurídica pode ser processada e condenada criminalmente de forma isolada, caso a autoria da pessoa física não seja identificada no momento, desde que a infração seja cometida em benefício do ente coletivo.",
+    "fundamentacao_incorretas": {
+      "A": "Incorreta. A adoção obrigatória da dupla imputação foi superada pelo STF.",
+      "B": "Incorreta. O art. 3º, parágrafo único, da Lei 9.605/98 deixa claro que a responsabilização da PJ não exclui a das pessoas físicas, autoras ou coautoras do fato.",
+      "D": "Incorreta. A CF/88 (art. 225, §3º) e a Lei 9.605/98 prevêem expressamente sanções penais (além das administrativas e civis) para pessoas jurídicas por danos ambientais.",
+      "E": "Incorreta. O art. 21 da Lei prevê penas aplicáveis a PJs: multa, restritivas de direitos (ex: suspensão parcial/total de atividades, interdição) e prestação de serviços à comunidade."
+    }
+  },
+  {
+    "assunto": "Crimes de Preconceito (Lei 7.716/1989)",
+    "enunciado": "A respeito dos crimes resultantes de preconceito de raça ou de cor tipificados na Lei 7.716/1989, com as alterações promovidas pelas Leis 12.288/2010 (Estatuto da Igualdade Racial) e 14.532/2023, é correto afirmar que:",
+    "alternativas": {
+      "A": "O crime de injúria racial continua tipificado exclusivamente no Código Penal, sujeitando-se ao prazo prescricional de 8 anos.",
+      "B": "É causa de aumento de pena o fato de o crime de racismo ser cometido no contexto de atividades esportivas ou em meio às redes sociais da internet.",
+      "C": "As condutas descritas na Lei de Racismo são insuscetíveis de fiança, mas admitem a prescrição em 20 anos.",
+      "D": "A liberdade de expressão religiosa é absoluta, de modo que discursos proferidos por líderes religiosos nunca configurarão crime de racismo, mesmo que induzam ao ódio contra religiões de matriz africana.",
+      "E": "O juiz só poderá determinar a interdição da mensagem racista na internet após o trânsito em julgado da sentença condenatória."
+    },
+    "gabarito": "B",
+    "fundamentacao_correta": "A alternativa B está correta. A Lei 14.532/2023 inseriu agravantes e causas de aumento específicas na Lei de Racismo. O art. 2º-A e o art. 20, § 2º, preveem majoração de pena (e no caso das redes sociais e atividades esportivas, o aumento de um terço até a metade) se o crime for praticado nesse contexto de maior alcance e impacto social.",
+    "fundamentacao_incorretas": {
+      "A": "Incorreta. A Lei 14.532/2023 deslocou o crime de injúria racial do CP para a própria Lei do Racismo (art. 2º-A), consolidando sua natureza imprescritível e inafiançável.",
+      "C": "Incorreta. Por mandamento da Constituição Federal (art. 5º, XLII), a prática do racismo constitui crime INAFIANÇÁVEL e IMPRESCRITÍVEL.",
+      "D": "Incorreta. Nenhum direito é absoluto. O STF já decidiu reiteradas vezes que o discurso de incitação ao ódio (hate speech) contra minorias, mesmo travestido de dogma religioso, não está protegido pela liberdade de expressão e configura crime.",
+      "E": "Incorreta. O juiz poderá determinar, como medida cautelar ANTES do trânsito em julgado, a cessação da transmissão e a retirada do conteúdo ilícito (art. 20, §3º)."
+    }
+  }
+]

@@ -31,7 +31,7 @@ import com.example.data.db.entity.Questao
         Erro::class,
         CadernoDeErros::class
     ],
-    version = 6,
+    version = 5,
     exportSchema = false
 )
 @TypeConverters(RoomConverters::class)

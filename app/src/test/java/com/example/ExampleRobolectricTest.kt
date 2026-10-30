@@ -31,12 +31,6 @@ class ExampleRobolectricTest {
         val context = ApplicationProvider.getApplicationContext<Context>()
         database = Room.inMemoryDatabaseBuilder(context, AppDatabase::class.java)
             .allowMainThreadQueries()
-            .addCallback(object : androidx.room.RoomDatabase.Callback() {
-                override fun onOpen(db: androidx.sqlite.db.SupportSQLiteDatabase) {
-                    super.onOpen(db)
-                    db.execSQL("PRAGMA foreign_keys = ON;")
-                }
-            })
             .build()
         repository = QuestionRepository(database)
     }
@@ -55,8 +49,6 @@ class ExampleRobolectricTest {
 
     @Test
     fun databaseSeedingIntegrity() = runBlocking {
-        val context = ApplicationProvider.getApplicationContext<Context>()
-        repository = QuestionRepository(database, context)
         repository.ensureSeeded()
 
         val disciplines = repository.getAllDisciplines().first()
@@ -776,6 +768,34 @@ class ExampleRobolectricTest {
         assertEquals("Após reset administrativo, não deve haver fases vencidas", 0, prog.fasesVencidas.size)
         assertEquals("Após reset, volta a Recruta", com.example.model.PatenteExercitoBrasileiro.RECRUTA, prog.patenteInfo.patenteAtual)
         assertEquals(com.example.model.PatenteExercitoBrasileiro.SOLDADO, prog.patenteInfo.proximaPatente)
+    }
+
+    @Test
+    fun cadernoDeErrosToggleResolvedTest() = runBlocking {
+        repository.ensureSeeded()
+        val questions = repository.getQuestionsByPhase("penal_fase_1").first()
+        val q = questions.first()
+
+        repository.recordWrongAnswer(
+            questionId = q.questionId,
+            chosenLetter = "B",
+            correctLetter = q.correctLetter,
+            disciplineId = q.disciplineId,
+            phaseId = q.phaseId
+        )
+
+        val itemInitial = repository.getAllCadernoDeErros().first().first { it.questionId == q.questionId }
+        assertFalse(itemInitial.isResolved)
+
+        // Toggle to resolved
+        repository.toggleMistakeResolved(itemInitial)
+        val itemResolved = repository.getAllCadernoDeErros().first().first { it.questionId == q.questionId }
+        assertTrue(itemResolved.isResolved)
+
+        // Toggle back to unresolved
+        repository.toggleMistakeResolved(itemResolved)
+        val itemUnresolvedAgain = repository.getAllCadernoDeErros().first().first { it.questionId == q.questionId }
+        assertFalse(itemUnresolvedAgain.isResolved)
     }
 }
 

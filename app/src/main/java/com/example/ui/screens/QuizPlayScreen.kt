@@ -23,6 +23,7 @@ import androidx.compose.foundation.lazy.LazyColumn
 import androidx.compose.foundation.lazy.items
 import androidx.compose.foundation.clickable
 import androidx.compose.foundation.layout.width
+import androidx.compose.foundation.shape.CircleShape
 import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.automirrored.filled.ArrowBack
@@ -83,9 +84,14 @@ import com.example.viewmodel.SimuladoNavigationEvent
 import com.example.viewmodel.SimuladoViewModel
 import kotlinx.coroutines.flow.collectLatest
 
+import androidx.compose.material.icons.filled.Bolt
+import androidx.compose.material.icons.filled.Warning
+import com.example.ui.components.TimeAttackTimerWidget
+
 enum class StudyTimerMode {
     POMODORO,
-    SIMULADO
+    SIMULADO,
+    TIME_ATTACK
 }
 
 /**
@@ -156,6 +162,7 @@ fun QuizPlayScreen(
         onNextQuestion = { viewModel.nextQuestion() },
         onBackClick = onBackClick,
         onForceSubmit = { viewModel.forceSubmit() },
+        onQuestionTimedOut = { viewModel.onQuestionTimedOut() },
         modifier = modifier
     )
 }
@@ -176,6 +183,8 @@ fun QuizPlayScreen(
     onNextQuestion: () -> Unit,
     onBackClick: () -> Unit,
     onForceSubmit: () -> Unit = {},
+    onQuestionTimedOut: () -> Unit = {},
+    initialTimerMode: StudyTimerMode = StudyTimerMode.POMODORO,
     wrongCount: Int = 0,
     scorePercentage: Int? = null,
     cespeNetScore: Int? = null,
@@ -203,7 +212,7 @@ fun QuizPlayScreen(
 
     val isCorrect = selectedAlternative?.equals(question.correctLetter, ignoreCase = true) == true
     val isLastQuestion = currentIndex >= totalQuestions - 1
-    var activeTimerMode by rememberSaveable { mutableStateOf(StudyTimerMode.POMODORO) }
+    var activeTimerMode by rememberSaveable { mutableStateOf(initialTimerMode) }
 
     Scaffold(
         modifier = modifier
@@ -315,13 +324,14 @@ fun QuizPlayScreen(
                 cespeNetScore = cespeNetScore
             )
 
-            // Seletor de Modo: Foco Pomodoro vs Simulado Oficial com Tempo Limite
+            // Seletor de Modo: Foco Pomodoro vs Simulado Geral vs Ataque Contra o Tempo
             Row(
                 modifier = Modifier
                     .fillMaxWidth()
                     .padding(horizontal = 16.dp, vertical = 4.dp),
-                horizontalArrangement = Arrangement.spacedBy(8.dp)
+                horizontalArrangement = Arrangement.spacedBy(6.dp)
             ) {
+                // Tab 1: Pomodoro
                 Surface(
                     modifier = Modifier
                         .weight(1f)
@@ -341,19 +351,22 @@ fun QuizPlayScreen(
                             imageVector = Icons.Default.Timer,
                             contentDescription = null,
                             tint = if (activeTimerMode == StudyTimerMode.POMODORO) PoliceGold else MaterialTheme.colorScheme.onSurfaceVariant,
-                            modifier = Modifier.size(14.dp)
+                            modifier = Modifier.size(13.dp)
                         )
-                        Spacer(modifier = Modifier.width(4.dp))
+                        Spacer(modifier = Modifier.width(3.dp))
                         Text(
-                            text = "Foco Pomodoro",
+                            text = "Pomodoro",
                             style = MaterialTheme.typography.labelSmall.copy(
                                 fontWeight = if (activeTimerMode == StudyTimerMode.POMODORO) FontWeight.Bold else FontWeight.Normal,
-                                color = if (activeTimerMode == StudyTimerMode.POMODORO) PoliceGold else MaterialTheme.colorScheme.onSurfaceVariant
-                            )
+                                color = if (activeTimerMode == StudyTimerMode.POMODORO) PoliceGold else MaterialTheme.colorScheme.onSurfaceVariant,
+                                fontSize = 11.sp
+                            ),
+                            maxLines = 1
                         )
                     }
                 }
 
+                // Tab 2: Simulado Oficial
                 Surface(
                     modifier = Modifier
                         .weight(1f)
@@ -373,15 +386,52 @@ fun QuizPlayScreen(
                             imageVector = Icons.Default.Lock,
                             contentDescription = null,
                             tint = if (activeTimerMode == StudyTimerMode.SIMULADO) Color(0xFFEF4444) else MaterialTheme.colorScheme.onSurfaceVariant,
-                            modifier = Modifier.size(14.dp)
+                            modifier = Modifier.size(13.dp)
                         )
-                        Spacer(modifier = Modifier.width(4.dp))
+                        Spacer(modifier = Modifier.width(3.dp))
                         Text(
-                            text = "Simulado (Tempo Limite)",
+                            text = "Simulado",
                             style = MaterialTheme.typography.labelSmall.copy(
                                 fontWeight = if (activeTimerMode == StudyTimerMode.SIMULADO) FontWeight.Bold else FontWeight.Normal,
-                                color = if (activeTimerMode == StudyTimerMode.SIMULADO) Color(0xFFEF4444) else MaterialTheme.colorScheme.onSurfaceVariant
-                            )
+                                color = if (activeTimerMode == StudyTimerMode.SIMULADO) Color(0xFFEF4444) else MaterialTheme.colorScheme.onSurfaceVariant,
+                                fontSize = 11.sp
+                            ),
+                            maxLines = 1
+                        )
+                    }
+                }
+
+                // Tab 3: Ataque Contra o Tempo
+                Surface(
+                    modifier = Modifier
+                        .weight(1.2f)
+                        .clip(RoundedCornerShape(8.dp))
+                        .clickable { activeTimerMode = StudyTimerMode.TIME_ATTACK }
+                        .testTag("mode_time_attack_tab"),
+                    shape = RoundedCornerShape(8.dp),
+                    color = if (activeTimerMode == StudyTimerMode.TIME_ATTACK) Color(0xFF38BDF8).copy(alpha = 0.25f) else TacticalSurfaceVariant.copy(alpha = 0.5f),
+                    border = BorderStroke(1.dp, if (activeTimerMode == StudyTimerMode.TIME_ATTACK) Color(0xFF38BDF8) else TacticalBorder)
+                ) {
+                    Row(
+                        modifier = Modifier.padding(vertical = 6.dp),
+                        horizontalArrangement = Arrangement.Center,
+                        verticalAlignment = Alignment.CenterVertically
+                    ) {
+                        Icon(
+                            imageVector = Icons.Default.Bolt,
+                            contentDescription = null,
+                            tint = if (activeTimerMode == StudyTimerMode.TIME_ATTACK) Color(0xFF38BDF8) else MaterialTheme.colorScheme.onSurfaceVariant,
+                            modifier = Modifier.size(14.dp)
+                        )
+                        Spacer(modifier = Modifier.width(3.dp))
+                        Text(
+                            text = "Contra o Tempo ⚡",
+                            style = MaterialTheme.typography.labelSmall.copy(
+                                fontWeight = if (activeTimerMode == StudyTimerMode.TIME_ATTACK) FontWeight.ExtraBold else FontWeight.Normal,
+                                color = if (activeTimerMode == StudyTimerMode.TIME_ATTACK) Color(0xFF38BDF8) else MaterialTheme.colorScheme.onSurfaceVariant,
+                                fontSize = 11.sp
+                            ),
+                            maxLines = 1
                         )
                     }
                 }
@@ -401,6 +451,15 @@ fun QuizPlayScreen(
                 )
             }
 
+            AnimatedVisibility(visible = activeTimerMode == StudyTimerMode.TIME_ATTACK) {
+                TimeAttackTimerWidget(
+                    questionIndex = currentIndex,
+                    hasAnswered = hasAnswered,
+                    onTimeExpired = onQuestionTimedOut,
+                    modifier = Modifier.padding(horizontal = 16.dp, vertical = 2.dp)
+                )
+            }
+
             LazyColumn(
                 modifier = Modifier
                     .fillMaxWidth()
@@ -414,6 +473,56 @@ fun QuizPlayScreen(
                         statement = question.statement,
                         disciplineTitle = discipline?.title ?: "Direito"
                     )
+                }
+
+                // Banner de Alerta quando o Tempo Esgotar no Modo Contra o Tempo
+                if (selectedAlternative == "TEMPO_ESGOTADO") {
+                    item {
+                        Surface(
+                            shape = RoundedCornerShape(12.dp),
+                            color = Color(0xFFEF4444).copy(alpha = 0.15f),
+                            border = BorderStroke(1.dp, Color(0xFFEF4444).copy(alpha = 0.6f)),
+                            modifier = Modifier
+                                .fillMaxWidth()
+                                .testTag("question_timeout_banner")
+                        ) {
+                            Row(
+                                modifier = Modifier.padding(12.dp),
+                                verticalAlignment = Alignment.CenterVertically,
+                                horizontalArrangement = Arrangement.spacedBy(10.dp)
+                            ) {
+                                Surface(
+                                    shape = CircleShape,
+                                    color = Color(0xFFEF4444).copy(alpha = 0.25f),
+                                    modifier = Modifier.size(34.dp)
+                                ) {
+                                    Box(contentAlignment = Alignment.Center) {
+                                        Icon(
+                                            imageVector = Icons.Default.Warning,
+                                            contentDescription = null,
+                                            tint = Color(0xFFEF4444),
+                                            modifier = Modifier.size(18.dp)
+                                        )
+                                    }
+                                }
+                                Column {
+                                    Text(
+                                        text = "⏰ Tempo Esgotado Nesta Questão!",
+                                        style = MaterialTheme.typography.titleSmall.copy(
+                                            fontWeight = FontWeight.Bold,
+                                            color = Color(0xFFEF4444)
+                                        )
+                                    )
+                                    Text(
+                                        text = "O cronômetro da questão zerou antes da sua marcação. A fundamentação e o gabarito foram desbloqueados para seu estudo tático.",
+                                        style = MaterialTheme.typography.bodySmall.copy(
+                                            color = MaterialTheme.colorScheme.onSurfaceVariant
+                                        )
+                                    )
+                                }
+                            }
+                        }
+                    }
                 }
 
                 // Alternatives (A to E)

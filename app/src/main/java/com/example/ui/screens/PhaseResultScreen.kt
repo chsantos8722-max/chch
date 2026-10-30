@@ -20,6 +20,7 @@ import androidx.compose.foundation.shape.CircleShape
 import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.automirrored.filled.ArrowForward
+import androidx.compose.material.icons.filled.Bookmark
 import androidx.compose.material.icons.filled.CheckCircle
 import androidx.compose.material.icons.filled.Close
 import androidx.compose.material.icons.filled.Home
@@ -66,6 +67,7 @@ fun PhaseResultScreen(
     onRetry: () -> Unit,
     onBackToPhaseMap: () -> Unit,
     onBackToHome: () -> Unit,
+    onOpenCadernoDeErros: () -> Unit = {},
     modifier: Modifier = Modifier
 ) {
     BackHandler {
@@ -347,6 +349,79 @@ fun PhaseResultScreen(
                                 lineHeight = 16.sp
                             )
                         )
+                    }
+                }
+            }
+        }
+
+        // Card do Caderno de Erros (Se houve erros nesta fase)
+        val wrongCount = summary.totalQuestions - summary.correctCount
+        if (wrongCount > 0) {
+            item {
+                Card(
+                    modifier = Modifier
+                        .fillMaxWidth()
+                        .testTag("caderno_de_erros_result_card"),
+                    shape = RoundedCornerShape(16.dp),
+                    colors = CardDefaults.cardColors(containerColor = Color(0xFF2D1818)),
+                    border = BorderStroke(1.dp, PoliceError.copy(alpha = 0.6f))
+                ) {
+                    Row(
+                        modifier = Modifier
+                            .fillMaxWidth()
+                            .padding(16.dp),
+                        verticalAlignment = Alignment.CenterVertically,
+                        horizontalArrangement = Arrangement.spacedBy(14.dp)
+                    ) {
+                        Surface(
+                            modifier = Modifier.size(44.dp),
+                            shape = CircleShape,
+                            color = PoliceError.copy(alpha = 0.25f)
+                        ) {
+                            Box(contentAlignment = Alignment.Center) {
+                                Icon(
+                                    imageVector = Icons.Default.Bookmark,
+                                    contentDescription = null,
+                                    tint = PoliceError,
+                                    modifier = Modifier.size(24.dp)
+                                )
+                            }
+                        }
+
+                        Column(modifier = Modifier.weight(1f)) {
+                            Text(
+                                text = "CADERNO DE ERROS ATUALIZADO",
+                                style = MaterialTheme.typography.labelSmall.copy(
+                                    fontWeight = FontWeight.ExtraBold,
+                                    color = Color(0xFFFCA5A5),
+                                    letterSpacing = 0.5.sp
+                                )
+                            )
+                            Spacer(modifier = Modifier.height(2.dp))
+                            Text(
+                                text = "$wrongCount questão(ões) desta fase foram salvas para revisão com fundamentação jurídica completa.",
+                                style = MaterialTheme.typography.bodySmall.copy(
+                                    color = Color.White.copy(alpha = 0.9f),
+                                    lineHeight = 16.sp
+                                )
+                            )
+                        }
+
+                        Button(
+                            onClick = onOpenCadernoDeErros,
+                            shape = RoundedCornerShape(10.dp),
+                            colors = ButtonDefaults.buttonColors(containerColor = PoliceError),
+                            contentPadding = PaddingValues(horizontal = 10.dp, vertical = 6.dp),
+                            modifier = Modifier.testTag("open_caderno_from_result_button")
+                        ) {
+                            Text(
+                                text = "Revisar",
+                                style = MaterialTheme.typography.labelMedium.copy(
+                                    fontWeight = FontWeight.Bold,
+                                    color = Color.White
+                                )
+                            )
+                        }
                     }
                 }
             }

@@ -88,11 +88,19 @@ data class SimuladoTimerState(
     val isUrgent: Boolean = false, // <= 180s
     val isCritical: Boolean = false, // <= 60s
     val isTimeExpired: Boolean = false,
-    val showExpiredDialog: Boolean = false
+    val showExpiredDialog: Boolean = false,
+    val questionTimeLimitSeconds: Int = 60,
+    val questionRemainingSeconds: Int = 60,
+    val isQuestionTimeExpired: Boolean = false
 ) {
     val progressFraction: Float
         get() = if (totalPresetSeconds > 0) {
             (remainingSeconds.toFloat() / totalPresetSeconds.toFloat()).coerceIn(0f, 1f)
+        } else 0f
+
+    val questionProgressFraction: Float
+        get() = if (questionTimeLimitSeconds > 0) {
+            (questionRemainingSeconds.toFloat() / questionTimeLimitSeconds.toFloat()).coerceIn(0f, 1f)
         } else 0f
 }
 
@@ -421,6 +429,10 @@ class SimuladoViewModel(
                         currentIndex = nextIndex,
                         progressFraction = progressFrac,
                         isLastQuestion = nextIndex >= total - 1
+                    ),
+                    timer = current.timer.copy(
+                        questionRemainingSeconds = current.timer.questionTimeLimitSeconds,
+                        isQuestionTimeExpired = false
                     )
                 )
             }
@@ -451,6 +463,10 @@ class SimuladoViewModel(
                     currentIndex = prevIndex,
                     progressFraction = progressFrac,
                     isLastQuestion = prevIndex >= total - 1
+                ),
+                timer = current.timer.copy(
+                    questionRemainingSeconds = current.timer.questionTimeLimitSeconds,
+                    isQuestionTimeExpired = false
                 )
             )
         }
@@ -476,6 +492,10 @@ class SimuladoViewModel(
                     currentIndex = index,
                     progressFraction = progressFrac,
                     isLastQuestion = index >= total - 1
+                ),
+                timer = current.timer.copy(
+                    questionRemainingSeconds = current.timer.questionTimeLimitSeconds,
+                    isQuestionTimeExpired = false
                 )
             )
         }
@@ -558,6 +578,98 @@ class SimuladoViewModel(
             current.copy(timer = current.timer.copy(showExpiredDialog = false))
         }
         finishSimulado()
+    }
+
+    /**
+     * LÓGICA DE NEGÓCIO: Modo Ataque Contra o Tempo.
+     * Trata o esgotamento do tempo regressivo da questão:
+     * Marca a questão como 'TEMPO_ESGOTADO', contabiliza como erro para fins de pontuação
+     * e aprendizado, liberando o gabarito e a fundamentação jurídica de imediato.
+     */
+    fun onQuestionTimedOut() {
+        val currentState = _uiState.value
+        if (currentState.hasAnswered || currentState.currentQuestion == null) return
+
+        val currentQ = currentState.currentQuestion ?: return
+
+        val newWrongCount = currentState.score.wrongCount + 1
+        val newTotalAnswered = currentState.score.totalAnswered + 1
+        val totalQuestions = currentState.progress.totalQuestions.coerceAtLeast(1)
+        val newCorrectCount = currentState.score.correctCount
+
+        val newScorePercent = ((newCorrectCount.toDouble() / totalQuestions.toDouble()) * 100).toInt()
+        val netCespe = (newCorrectCount - newWrongCount).coerceAtLeast(0)
+        val isPassing = newScorePercent >= 70
+        val earnedXp = newCorrectCount * 10
+
+        val answerRecord = UserQuestionAnswer(
+            questionId = currentQ.questionId,
+            chosenAlternative = "TEMPO_ESGOTADO",
+            correctAlternative = currentQ.correctLetter,
+            isCorrect = false
+        )
+
+        val updatedAnswers = currentState.userAnswers + (currentState.progress.currentIndex to answerRecord)
+
+        _uiState.update { current ->
+            current.copy(
+                selectedAlternative = "TEMPO_ESGOTADO",
+                hasAnswered = true,
+                isCurrentAnswerCorrect = false,
+                userAnswers = updatedAnswers,
+                score = current.score.copy(
+                    wrongCount = newWrongCount,
+                    totalAnswered = newTotalAnswered,
+                    scorePercentage = newScorePercent,
+                    pontosLiquidosCespe = netCespe,
+                    xpEarned = earnedXp,
+                    isPassing = isPassing
+                ),
+                timer = current.timer.copy(
+                    isQuestionTimeExpired = true,
+                    questionRemainingSeconds = 0
+                )
+            )
+        }
+
+        viewModelScope.launch {
+            repository.recordAnswer(
+                questionId = currentQ.questionId,
+                chosenLetter = "TEMPO_ESGOTADO",
+                isCorrect = false,
+                disciplineId = currentQ.disciplineId,
+                phaseId = currentQ.phaseId
+            )
+        }
+    }
+
+    /**
+     * Define o limite de tempo por questão no Modo Ataque Contra o Tempo (ex: 30s, 45s, 60s, 90s).
+     */
+    fun setQuestionTimeLimit(seconds: Int) {
+        _uiState.update { current ->
+            current.copy(
+                timer = current.timer.copy(
+                    questionTimeLimitSeconds = seconds,
+                    questionRemainingSeconds = seconds,
+                    isQuestionTimeExpired = false
+                )
+            )
+        }
+    }
+
+    /**
+     * Reinicia o cronômetro da questão atual no Modo Ataque Contra o Tempo.
+     */
+    fun resetQuestionTimer() {
+        _uiState.update { current ->
+            current.copy(
+                timer = current.timer.copy(
+                    questionRemainingSeconds = current.timer.questionTimeLimitSeconds,
+                    isQuestionTimeExpired = false
+                )
+            )
+        }
     }
 
     /**
@@ -719,6 +831,34 @@ class SimuladoViewModel(
                     // Força envio automático ao zerar no modo Simulado
                     finishSimulado()
                     break
+                } else if (state.timer.timerMode == StudyTimerMode.TIME_ATTACK) {
+                    // Modo Ataque Contra o Tempo: contagem regressiva por questão
+                    if (!state.hasAnswered && !state.timer.isQuestionTimeExpired) {
+                        val newQuestionRemaining = (state.timer.questionRemainingSeconds - 1).coerceAtLeast(0)
+                        if (newQuestionRemaining <= 0) {
+                            onQuestionTimedOut()
+                        } else {
+                            _uiState.update { current ->
+                                current.copy(
+                                    timer = current.timer.copy(
+                                        elapsedSeconds = newElapsed,
+                                        remainingSeconds = newRemaining,
+                                        questionRemainingSeconds = newQuestionRemaining,
+                                        isUrgent = newQuestionRemaining in 11..20,
+                                        isCritical = newQuestionRemaining in 1..10
+                                    )
+                                )
+                            }
+                        }
+                    } else {
+                        _uiState.update { current ->
+                            current.copy(
+                                timer = current.timer.copy(
+                                    elapsedSeconds = newElapsed
+                                )
+                            )
+                        }
+                    }
                 } else {
                     _uiState.update { current ->
                         current.copy(

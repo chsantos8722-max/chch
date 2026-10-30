@@ -25,6 +25,8 @@ import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.ui.draw.clip
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.automirrored.filled.ArrowBack
+import androidx.compose.material.icons.filled.Analytics
+import androidx.compose.material.icons.filled.Bolt
 import androidx.compose.material.icons.filled.CheckCircle
 import androidx.compose.material.icons.filled.Info
 import androidx.compose.material.icons.filled.Lock
@@ -116,6 +118,37 @@ fun PhaseSelectionScreen(
                         )
                     }
                 },
+                actions = {
+                    val completed = phases.count { it.completed }
+                    val total = phases.size
+                    val pct = if (total > 0) ((completed * 100) / total) else 0
+                    Surface(
+                        shape = RoundedCornerShape(8.dp),
+                        color = if (pct >= 70) PoliceSuccess.copy(alpha = 0.2f) else PoliceGold.copy(alpha = 0.2f),
+                        border = BorderStroke(1.dp, if (pct >= 70) PoliceSuccess.copy(alpha = 0.5f) else PoliceGold.copy(alpha = 0.5f)),
+                        modifier = Modifier.padding(end = 12.dp)
+                    ) {
+                        Row(
+                            verticalAlignment = Alignment.CenterVertically,
+                            horizontalArrangement = Arrangement.spacedBy(4.dp),
+                            modifier = Modifier.padding(horizontal = 8.dp, vertical = 4.dp)
+                        ) {
+                            Icon(
+                                imageVector = if (pct >= 70) Icons.Default.CheckCircle else Icons.Default.Analytics,
+                                contentDescription = null,
+                                tint = if (pct >= 70) PoliceSuccess else PoliceGold,
+                                modifier = Modifier.size(14.dp)
+                            )
+                            Text(
+                                text = "$pct% Concluído",
+                                style = MaterialTheme.typography.labelSmall.copy(
+                                    fontWeight = FontWeight.ExtraBold,
+                                    color = if (pct >= 70) PoliceSuccess else PoliceGold
+                                )
+                            )
+                        }
+                    }
+                },
                 colors = TopAppBarDefaults.topAppBarColors(
                     containerColor = MaterialTheme.colorScheme.background
                 )
@@ -135,6 +168,14 @@ fun PhaseSelectionScreen(
                     disciplineTitle = discipline?.title,
                     phases = phases,
                     materiaAproveitamento = materiaAproveitamento
+                )
+            }
+
+            // Banner Ataque Contra o Tempo
+            item {
+                TimeAttackModuleBanner(
+                    phases = phases,
+                    onStartHighPressure = { phaseId -> onSelectPhase(phaseId) }
                 )
             }
 
@@ -588,6 +629,130 @@ fun PhaseLevelCard(
                             fontSize = 15.sp
                         )
                     )
+                }
+            }
+        }
+    }
+}
+
+@Composable
+private fun TimeAttackModuleBanner(
+    phases: List<PhaseEntity>,
+    onStartHighPressure: (String) -> Unit
+) {
+    val targetPhase = phases.firstOrNull { it.isUnlocked && !it.completed }
+        ?: phases.firstOrNull { it.isUnlocked }
+
+    Card(
+        modifier = Modifier
+            .fillMaxWidth()
+            .testTag("time_attack_module_banner"),
+        shape = RoundedCornerShape(18.dp),
+        colors = CardDefaults.cardColors(containerColor = TacticalSurface),
+        border = BorderStroke(1.2.dp, Color(0xFF38BDF8).copy(alpha = 0.6f))
+    ) {
+        Column(
+            modifier = Modifier
+                .fillMaxWidth()
+                .padding(16.dp),
+            verticalArrangement = Arrangement.spacedBy(10.dp)
+        ) {
+            Row(
+                modifier = Modifier.fillMaxWidth(),
+                verticalAlignment = Alignment.CenterVertically,
+                horizontalArrangement = Arrangement.SpaceBetween
+            ) {
+                Row(
+                    verticalAlignment = Alignment.CenterVertically,
+                    horizontalArrangement = Arrangement.spacedBy(8.dp)
+                ) {
+                    Surface(
+                        shape = RoundedCornerShape(8.dp),
+                        color = Color(0xFF38BDF8).copy(alpha = 0.2f),
+                        border = BorderStroke(0.8.dp, Color(0xFF38BDF8).copy(alpha = 0.5f)),
+                        modifier = Modifier.size(32.dp)
+                    ) {
+                        Box(contentAlignment = Alignment.Center) {
+                            Icon(
+                                imageVector = Icons.Default.Bolt,
+                                contentDescription = null,
+                                tint = Color(0xFF38BDF8),
+                                modifier = Modifier.size(18.dp)
+                            )
+                        }
+                    }
+
+                    Column {
+                        Text(
+                            text = "MODO ATAQUE CONTRA O TEMPO",
+                            style = MaterialTheme.typography.labelMedium.copy(
+                                fontWeight = FontWeight.ExtraBold,
+                                color = Color(0xFF38BDF8),
+                                letterSpacing = 0.5.sp
+                            )
+                        )
+                        Text(
+                            text = "Simulador de Pressão de Prova",
+                            style = MaterialTheme.typography.labelSmall.copy(
+                                color = TextMuted
+                            )
+                        )
+                    }
+                }
+
+                Surface(
+                    shape = RoundedCornerShape(6.dp),
+                    color = Color(0xFF38BDF8).copy(alpha = 0.15f),
+                    border = BorderStroke(0.6.dp, Color(0xFF38BDF8).copy(alpha = 0.4f))
+                ) {
+                    Text(
+                        text = "30s a 90s/q",
+                        style = MaterialTheme.typography.labelSmall.copy(
+                            fontWeight = FontWeight.Bold,
+                            color = Color(0xFF38BDF8),
+                            fontSize = 11.sp
+                        ),
+                        modifier = Modifier.padding(horizontal = 6.dp, vertical = 2.dp)
+                    )
+                }
+            }
+
+            Text(
+                text = "Treine agilidade sob pressão com cronômetro regressivo para cada questão individual. Domine o tempo de resposta exigido nas provas de Carreiras Policiais (Cebraspe, FCC, FGV).",
+                style = MaterialTheme.typography.bodySmall.copy(
+                    color = MaterialTheme.colorScheme.onSurfaceVariant,
+                    lineHeight = 18.sp
+                )
+            )
+
+            if (targetPhase != null) {
+                Button(
+                    onClick = { onStartHighPressure(targetPhase.id) },
+                    modifier = Modifier
+                        .fillMaxWidth()
+                        .testTag("start_time_attack_module_button"),
+                    shape = RoundedCornerShape(10.dp),
+                    colors = ButtonDefaults.buttonColors(
+                        containerColor = Color(0xFF0284C7),
+                        contentColor = Color.White
+                    )
+                ) {
+                    Row(
+                        verticalAlignment = Alignment.CenterVertically,
+                        horizontalArrangement = Arrangement.spacedBy(6.dp)
+                    ) {
+                        Icon(
+                            imageVector = Icons.Default.Bolt,
+                            contentDescription = null,
+                            modifier = Modifier.size(16.dp)
+                        )
+                        Text(
+                            text = "Treinar Fase em Ataque ao Tempo",
+                            style = MaterialTheme.typography.labelLarge.copy(
+                                fontWeight = FontWeight.Bold
+                            )
+                        )
+                    }
                 }
             }
         }

@@ -1,0 +1,382 @@
+[
+  {
+    "assunto": "Lei de Drogas (Lei 11.343/2006) e Processo Penal",
+    "enunciado": "Policiais militares em patrulhamento de rotina avistam Mévio em via pública. Ao notar a viatura, Mévio demonstra 'nervosismo' e olha para os lados de forma apreensiva. Os policiais, baseando-se exclusivamente nesse nervosismo, decidem realizar a busca pessoal (revista) e encontram 50 gramas de cocaína em seu bolso. Com base no recente e pacífico entendimento do STJ (RHC 158.580/BA), essa prova é:",
+    "alternativas": {
+      "A": "Lícita, pois o crime de tráfico é permanente, autorizando a busca pessoal independentemente de mandado ou suspeita prévia.",
+      "B": "Ilícita, pois a lei proíbe terminantemente a busca pessoal sem mandado judicial em qualquer situação na via pública.",
+      "C": "Lícita, uma vez que o resultado da busca (encontro da droga) validou a desconfiança dos policiais.",
+      "D": "Ilícita, pois a fundada suspeita (justa causa) não pode derivar exclusivamente do mero 'nervosismo' ou intuição policial sem elementos concretos que indiquem a ocultação da droga.",
+      "E": "Lícita, se o policial possuía câmera corporal gravando a revista, independentemente da fundamentação fática para a abordagem."
+    },
+    "gabarito": "D",
+    "fundamentacao_correta": "A alternativa D está correta. Este é o tema mais quente das carreiras policiais. A Sexta Turma do STJ consolidou que o mero 'nervosismo', atitudes 'suspeitas' vagas, ou a intuição do agente não constituem a 'fundada suspeita' exigida pelo art. 240, § 2º, do CPP. A busca pessoal exige elementos objetivos e concretos *prévios*. A prova obtida com busca baseada apenas no nervosismo é declarada ILÍCITA (prova nula), gerando a absolvição do réu.",
+    "fundamentacao_incorretas": {
+      "A": "Incorreta. O fato de o tráfico ser crime permanente autoriza o flagrante, mas não invalida a necessidade de justa causa (motivo plausível) para a deflagração da busca corporal.",
+      "B": "Incorreta. A busca pessoal SEM mandado é expressamente permitida (art. 244, CPP), *desde que* haja fundada suspeita de que a pessoa oculte armas, drogas ou objetos de crime.",
+      "C": "Incorreta. O resultado do crime não justifica a ilegalidade inicial. A justa causa deve ser *ex ante* (antes da busca) e não *ex post* (validada pelo que se encontrou).",
+      "E": "Incorreta. A gravação da ação prova como ela foi feita, mas não cria o requisito legal da 'fundada suspeita', que deve ser fático (ex: volume na cintura, denúncia específica, forte odor de droga, etc)."
+    }
+  },
+  {
+    "assunto": "Crimes de Trânsito (Lei 9.503/1997 - CTB)",
+    "enunciado": "Tício dirige seu veículo em via pública com a capacidade psicomotora alterada pela embriaguez (art. 306) e, além disso, não possui Permissão para Dirigir ou CNH (art. 309), gerando perigo concreto de dano. Ele é interceptado por uma viatura. Conforme a jurisprudência sumulada do Superior Tribunal de Justiça (Súmula 412), o promotor deverá:",
+    "alternativas": {
+      "A": "Denunciar Tício apenas por embriaguez ao volante, absorvendo-se a falta de CNH pelo princípio da consunção.",
+      "B": "Denunciar Tício por ambos os crimes (art. 306 e art. 309) em concurso material de delitos.",
+      "C": "Denunciar Tício por embriaguez, aplicando a falta de CNH como mera infração de trânsito.",
+      "D": "Denunciar Tício por embriaguez, mas a falta de CNH servirá como causa de aumento de pena do próprio crime de embriaguez.",
+      "E": "Extinguir a punibilidade se Tício apresentar, na delegacia, a aprovação recente na prova teórica do DETRAN."
+    },
+    "gabarito": "B",
+    "fundamentacao_correta": "A alternativa B está correta. A Súmula 412 do STJ estabeleceu de forma taxativa: 'O princípio da consunção não se aplica para a absorção do crime de direção sem habilitação (art. 309) pelo delito de embriaguez ao volante (art. 306)'. São condutas autônomas que ofendem objetividades jurídicas distintas, configurando concurso material (somam-se as penas). A falta de CNH é circunstância agravante/aumento no homicídio e lesão, mas em relação à embriaguez, é crime autônomo se gerou perigo.",
+    "fundamentacao_incorretas": {
+      "A": "Incorreta. A consunção é expressamente rechaçada pela Súmula 412 STJ, pois um crime não é meio de preparação ou de execução do outro.",
+      "C": "Incorreta. A conduta de dirigir sem CNH com perigo concreto de dano é CRIME (art. 309), e não mera infração administrativa (esta só ocorre se não houver perigo).",
+      "D": "Incorreta. A falta de CNH é causa de aumento (art. 302, § 1º, I) no crime de *homicídio* culposo e de *lesão corporal* (art. 303), mas NÃO é causa de aumento para o crime de embriaguez ao volante.",
+      "E": "Incorreta. O crime consumou-se no ato de dirigir na via pública sem a permissão formal expedida e embriagado."
+    }
+  },
+  {
+    "assunto": "Lei Maria da Penha (Lei 11.340/2006)",
+    "enunciado": "Maria, vítima de violência doméstica extrema pelo marido, procura o Juizado de Violência Doméstica e Familiar contra a Mulher (JVD). Ela solicita a concessão de medidas protetivas de urgência, a decretação imediata de seu divórcio para romper o vínculo civil, e a partilha dos bens (venda da casa) do casal. Conforme a Lei Maria da Penha e a jurisprudência do STJ, o juiz do Juizado de Violência Doméstica possui competência híbrida e deverá:",
+    "alternativas": {
+      "A": "Julgar as medidas protetivas, o divórcio e a partilha dos bens, visando à proteção integral da vítima.",
+      "B": "Julgar apenas a medida protetiva penal, remetendo todo o restante (divórcio e partilha) para a Vara de Família comum.",
+      "C": "Julgar as medidas protetivas e a ação de divórcio, mas a partilha de bens deverá obrigatoriamente ser ajuizada na Vara de Família.",
+      "D": "Negar o andamento da ação cível, pois a Lei Maria da Penha limita-se a prever assistência social e criminal à vítima.",
+      "E": "Remeter o processo ao Ministério Público para que este defina a partilha de bens de ofício, concedendo o divórcio automaticamente."
+    },
+    "gabarito": "C",
+    "fundamentacao_correta": "A alternativa C está correta. A Lei 13.894/2019 alterou a Lei Maria da Penha, incluindo o art. 14-A, que permitiu expressamente que a ofendida proponha a Ação de Divórcio (ou dissolução de união estável) no próprio Juizado de Violência Doméstica. CONTUDO, o § 1º do art. 14-A VEDA expressamente a competência do JVD para julgar a partilha de bens (pretensão patrimonial), que deve ser resolvida na Vara de Família.",
+    "fundamentacao_incorretas": {
+      "A": "Incorreta. A partilha de bens foi expressamente excluída da competência do JVD (art. 14-A, § 1º).",
+      "B": "Incorreta. A ação de divórcio PODE sim ser julgada no JVD por opção da vítima, facilitando o rompimento legal da relação abusiva.",
+      "D": "Incorreta. A competência do JVD é reconhecidamente híbrida (cível e criminal).",
+      "E": "Incorreta. O MP não tem poder jurisdicional para partilhar bens, cabendo tal ato ao juiz da Vara de Família competente."
+    }
+  },
+  {
+    "assunto": "Lei de Crimes Hediondos (Lei 8.072/1990)",
+    "enunciado": "A Lei de Crimes Hediondos sofreu diversas alterações para acompanhar a evolução da criminalidade violenta, englobando crimes além do homicídio e do latrocínio. Assinale a alternativa que traz um crime que atualmente COMPÕE o rol taxativo de crimes hediondos:",
+    "alternativas": {
+      "A": "Extorsão mediante sequestro (art. 159), apenas nas formas qualificadas pela lesão grave ou morte.",
+      "B": "Epidemia com resultado morte (art. 267, § 1º).",
+      "C": "Corrupção passiva e concussão que envolvam valores superiores a 1 milhão de reais.",
+      "D": "Redução a condição análoga à de escravo, em qualquer hipótese.",
+      "E": "Associação criminosa destinada à prática de crimes contra o patrimônio (art. 288, CP)."
+    },
+    "gabarito": "B",
+    "fundamentacao_correta": "A alternativa B está correta. O crime de Epidemia (causar epidemia mediante propagação de germes patogênicos), tipificado no art. 267 do CP, compõe o rol dos crimes hediondos EXCLUSIVAMENTE quando ocorre o seu resultado qualificador: a MORTE (Art. 1º, inciso VII, da Lei 8.072/90).",
+    "fundamentacao_incorretas": {
+      "A": "Incorreta. A extorsão mediante sequestro é crime hediondo EM QUALQUER de suas formas (simples, qualificada pela lesão, qualificada pela morte), conforme o art. 1º, IV.",
+      "C": "Incorreta. Crimes de corrupção ou crimes do colarinho branco não integram a lei dos crimes hediondos.",
+      "D": "Incorreta. O crime de trabalho escravo (art. 149, CP) é gravíssimo, fere direitos humanos, mas o legislador não o incluiu no rol taxativo dos crimes hediondos.",
+      "E": "Incorreta. A associação criminosa comum não é hedionda. Se fosse uma 'Organização Criminosa' focada em praticar crimes hediondos, aí sim (pela Lei 13.964/19), haveria a incidência da hediondez."
+    }
+  },
+  {
+    "assunto": "Lei de Interceptação Telefônica (Lei 9.296/1996)",
+    "enunciado": "Durante uma longa investigação de fraude milionária, a polícia executou, sob ordem judicial válida, 6 meses de interceptação telefônica do investigado, gerando milhares de horas de áudio. Ao relatar o inquérito, a Polícia transcreve apenas os trechos das ligações que são relevantes e incriminadores para o caso, disponibilizando a íntegra dos áudios originais à defesa. A defesa alega nulidade processual pela ausência de 'transcrição integral' de todo o material. Segundo a jurisprudência do STF e STJ:",
+    "alternativas": {
+      "A": "A defesa tem razão. O princípio da ampla defesa obriga a Polícia a transcrever integralmente todo o material interceptado.",
+      "B": "A alegação de nulidade é improcedente. É desnecessária a transcrição integral dos áudios, bastando a transcrição dos trechos relevantes e a disponibilização da mídia original às partes.",
+      "C": "A transcrição integral só não é obrigatória se o réu for confesso.",
+      "D": "A Polícia tem o dever de transcrever os trechos relevantes, mas o Ministério Público deve pagar um perito para transcrever o restante antes da denúncia.",
+      "E": "A prova é nula, mas por outro motivo: o prazo máximo de interceptação legal é de 15 dias, improrrogável."
+    },
+    "gabarito": "B",
+    "fundamentacao_correta": "A alternativa B está correta. A jurisprudência do Supremo Tribunal Federal e do Superior Tribunal de Justiça, já pacificada em Plenário e Súmulas de jurisprudência, assenta que É DESNECESSÁRIA a transcrição integral dos diálogos interceptados. Exige-se apenas que a polícia transcreva os trechos utilizados para fundamentar a acusação (relevantes) e que seja garantido à defesa o amplo e total acesso aos áudios originais (mídias) para que esta, querendo, transcreva ou pericie o que achar útil.",
+    "fundamentacao_incorretas": {
+      "A": "Incorreta. Não há exigência de transcrição total (que muitas vezes levaria anos de trabalho inútil para ouvir receitas de bolo e fofocas familiares).",
+      "C": "Incorreta. A desnecessidade independe de o réu confessar ou não o crime.",
+      "D": "Incorreta. Nem a Polícia, nem o MP têm o dever legal de transcrever partes inúteis da investigação.",
+      "E": "Incorreta. O STF entende que a interceptação pode ser prorrogada sucessivamente por iguais períodos de 15 dias enquanto perdurar a necessidade devidamente fundamentada."
+    }
+  },
+  {
+    "assunto": "Crimes de Preconceito (Lei 7.716/1989)",
+    "enunciado": "Diante da omissão legislativa do Congresso Nacional em tipificar condutas discriminatórias e ofensivas direcionadas à população LGBTQIA+, o Supremo Tribunal Federal (STF), no julgamento da ADO 26 e do MI 4733, tomou uma decisão histórica sobre o tema da Homofobia e Transfobia. Qual foi o enquadramento jurídico dado pela Corte Suprema?",
+    "alternativas": {
+      "A": "O STF criou um tipo penal novo, com pena de 5 a 10 anos de reclusão, exclusivo para a homofobia.",
+      "B": "O STF declarou que, até que o Congresso edite lei específica, as condutas homofóbicas e transfóbicas se enquadram nos crimes previstos na Lei de Racismo (Lei 7.716/89).",
+      "C": "O STF definiu que as condutas homofóbicas configuram apenas o crime de injúria comum (art. 140, CP), devendo tramitar nos Juizados Especiais.",
+      "D": "O STF determinou a imediata prisão de ofensores virtuais, mas proibiu a punição penal por atos físicos sem prévia lei.",
+      "E": "A Corte definiu que a homofobia é fato atípico penalmente, cabendo unicamente reparação civil por danos morais até a atuação do Legislativo."
+    },
+    "gabarito": "B",
+    "fundamentacao_correta": "A alternativa B está correta. Este é um dos pontos mais cobrados de Direito Constitucional e Penal. Na Ação Direta de Inconstitucionalidade por Omissão (ADO 26), o STF determinou que a discriminação por orientação sexual ou identidade de gênero (homofobia e transfobia) é uma espécie de racismo social. Enquanto o Congresso Nacional não editar lei criminal específica, tais condutas estão sujeitas às sanções e enquadramentos da Lei de Racismo (Lei 7.716/89), sendo também inafiançáveis e imprescritíveis.",
+    "fundamentacao_incorretas": {
+      "A": "Incorreta. O STF não pode 'criar' leis do zero ou prever novas penas soltas (violação da separação dos poderes). Ele realizou a interpretação conforme a constituição (analogia in bonam partem / extensão do conceito de racismo para abranger essas minorias na lei existente).",
+      "C": "Incorreta. O enquadramento é direto na Lei de Racismo (crimes muito mais graves do que a injúria comum).",
+      "D": "Incorreta. Qualquer segregação física, verbal ou impedimento de acesso enquadra-se nos tipos da Lei 7.716.",
+      "E": "Incorreta. Como o STF considerou a omissão legislativa incompatível com o mandato constitucional de criminalização das discriminações (art. 5º, XLI), autorizou o uso da lei do Racismo na esfera penal."
+    }
+  },
+  {
+    "assunto": "Estatuto do Desarmamento (Lei 10.826/2003)",
+    "enunciado": "A Polícia Civil flagra Mévio guardando em seu armário uma luneta de precisão (acessório de uso restrito), sem autorização e desacordo com determinação legal. Nenhuma arma de fogo é encontrada com ele. Nos termos do Estatuto do Desarmamento, Mévio responderá:",
+    "alternativas": {
+      "A": "Pelo crime de posse ilegal de arma de fogo de uso restrito (art. 16, caput), visto que a lei pune a posse tanto da arma quanto do 'acessório' ou da 'munição'.",
+      "B": "Por crime autônomo e de menor gravidade, apenado com detenção, específico para a posse exclusiva de acessórios.",
+      "C": "Não haverá crime (fato atípico), pois, sem a arma, o acessório perde a sua potencialidade lesiva.",
+      "D": "Pelo crime de contrabando, presumindo-se a origem internacional da luneta.",
+      "E": "Mera infração administrativa punida com perdimento do bem pelo Exército Brasileiro."
+    },
+    "gabarito": "A",
+    "fundamentacao_correta": "A alternativa A está correta. A letra da lei no art. 16, caput, é extremamente clara: 'Possuir, deter, portar, adquirir, fornecer... ARMA DE FOGO, ACESSÓRIO OU MUNIÇÃO de uso restrito, sem autorização e em desacordo com determinação legal...'. A posse isolada do acessório de uso restrito (como silenciadores ou lunetas específicas controladas) consuma o crime do art. 16, aplicando-se a mesma pena da posse da arma (reclusão, de 3 a 6 anos).",
+    "fundamentacao_incorretas": {
+      "B": "Incorreta. Não existe tipo penal autônomo para acessórios. O acessório concorre no mesmo tipo penal e pena da arma (artigos 12, 14 ou 16).",
+      "C": "Incorreta. O crime é de perigo abstrato. Diferente da ínfima quantidade de munição isolada (que o STJ aplicou bagatela), um silenciador ou mira laser de uso restrito são punidos de forma rigorosa para evitar que sejam entregues ao crime organizado.",
+      "D": "Incorreta. Presunções não servem para basear condenação. Se ele comprou dentro do Brasil, incide o Estatuto.",
+      "E": "Incorreta. É crime de reclusão (Estatuto do Desarmamento)."
+    }
+  },
+  {
+    "assunto": "Lei de Abuso de Autoridade (Lei 13.869/2019)",
+    "enunciado": "O Art. 21 da Lei 13.869/19 tipifica como crime a conduta de 'Manter presos de ambos os sexos na mesma cela ou espaço de confinamento'. Assinale a alternativa que traz a correspondência correta estabelecida no parágrafo único deste artigo sobre outros hipervulneráveis protegidos pelo mesmo dispositivo penal:",
+    "alternativas": {
+      "A": "Incorre na mesma pena a autoridade que mantém preso primário junto com preso reincidente.",
+      "B": "Incorre na mesma pena quem mantém o idoso junto com adolescentes maiores de 16 anos.",
+      "C": "Incorre na mesma pena quem mantém criança ou adolescente na mesma cela ou espaço de confinamento com pessoa maior de idade.",
+      "D": "Incorre na mesma pena a autoridade prisional que não separa os presos definitivos dos presos provisórios em pavilhões distintos.",
+      "E": "Incorre na mesma pena quem mantém presos devedores de pensão alimentícia na mesma ala dos presos por crimes violentos."
+    },
+    "gabarito": "C",
+    "fundamentacao_correta": "A alternativa C está correta. O Parágrafo Único do Art. 21 da Lei de Abuso de Autoridade dispõe literalmente: 'Incorre na mesma pena quem mantém, na mesma cela ou espaço de confinamento, CRIANÇA OU ADOLESCENTE na companhia de MAIOR DE IDADE ou em ambiente inadequado'. Tal conduta viola gravemente o ECA e atrai a pena de detenção (1 a 4 anos) da Lei de Abuso.",
+    "fundamentacao_incorretas": {
+      "A": "Incorreta. Misturar primário com reincidente fere as regras de execução penal (LEP), mas não está criminalizado na Lei de Abuso de Autoridade.",
+      "B": "Incorreta. Não há essa tipificação específica de separação etária na Lei de Abuso (embora existam regras no Estatuto do Idoso sobre respeito em instalações públicas).",
+      "D": "Incorreta. Essa mistura (provisório com definitivo) viola a LEP, mas não constitui crime punível no art. 21.",
+      "E": "Incorreta. Novamente, a segregação do preso civil por alimentos está prevista em lei processual, mas não configura crime de Abuso de Autoridade se descumprida (pode gerar punição correcional, não crime no art 21)."
+    }
+  },
+  {
+    "assunto": "Estatuto do Idoso (Lei 10.741/2003)",
+    "enunciado": "João, empresário, decide vender um plano de saúde especial. No entanto, no contrato de adesão, há uma cláusula que aumenta as mensalidades e recusa certas coberturas exclusivamente com base na idade dos clientes que ultrapassarem 60 anos, visando evitar o grupo de alto risco. Diante dos mandamentos penais do Estatuto do Idoso:",
+    "alternativas": {
+      "A": "A conduta configura mero ilícito administrativo regido pela ANS, não ensejando sanção criminal.",
+      "B": "A conduta caracteriza o crime de discriminar pessoa idosa e dificultar/obstar sua participação em operações financeiras e de saúde (Art. 96), punido com reclusão.",
+      "C": "A conduta é perfeitamente lícita, pois a livre concorrência permite o cálculo de atuária, desde que o reajuste seja avisado com 30 dias de antecedência.",
+      "D": "Configura crime apenas se o idoso tiver mais de 80 anos (superprioridade).",
+      "E": "A cláusula será considerada nula de pleno direito, mas o Ministério Público não pode oferecer denúncia criminal pela ausência de violência física."
+    },
+    "gabarito": "B",
+    "fundamentacao_correta": "A alternativa B está correta. O art. 96, caput, do Estatuto é claro e abrangente: 'Discriminar pessoa idosa, impedindo ou dificultando seu acesso a operações bancárias, aos meios de transporte, ao direito de contratar ou por qualquer outro meio ou instrumento necessário ao exercício da cidadania, por motivo de idade: Pena – reclusão de 6 meses a 1 ano e multa'. Negar coberturas contratuais plenas ou dificultar abusivamente o contrato baseado exclusivamente no idadismo do plano de saúde amolda-se à conduta tipificada.",
+    "fundamentacao_incorretas": {
+      "A": "Incorreta. Embora envolva a regulação da ANS e regras da lei de planos de saúde, a segregação dolosa é conduta criminalmente sancionada pelo Estatuto.",
+      "C": "Incorreta. O STJ (Súmula 609/ANS) repudia o reajuste focado única e puramente na discriminação da faixa etária se o reajuste for abusivo e ofender o CDC e o Estatuto da Pessoa Idosa.",
+      "D": "Incorreta. Qualquer idoso (60 anos ou mais) goza da proteção plena contra discriminação criminal.",
+      "E": "Incorreta. A cláusula é nula (esfera cível), mas o MP PODE E DEVE oferecer denúncia criminal contra os administradores (esfera penal)."
+    }
+  },
+  {
+    "assunto": "Lei de Organizações Criminosas (Lei 12.850/2013) vs Lei de Drogas (11.343/06)",
+    "enunciado": "As figuras do 'informante' (whistleblower) e do 'agente infiltrado' ganharam força normativa nos últimos anos. Sobre a infiltração de agentes, assinale a distinção que reflete CORRETAMENTE a legislação extravagante brasileira:",
+    "alternativas": {
+      "A": "Na Lei de Drogas a infiltração pode ocorrer por mera portaria do Delegado-Geral; na Lei de Organizações Criminosas, exige juiz.",
+      "B": "Na Lei de Drogas não há previsão para o instituto da infiltração de agentes.",
+      "C": "Na Lei de Organizações Criminosas a infiltração é regida rigorosamente por prazos máximos legais (6 meses prorrogáveis); e a Lei prevê também expressamente a modalidade virtual.",
+      "D": "O agente infiltrado deve sempre se identificar após 30 dias de investigação para não incorrer no crime de falsidade ideológica.",
+      "E": "A infiltração, seja para drogas ou organização criminosa, requer, para sua validade, que o policial nunca consuma bebidas alcoólicas ou dirija veículos da facção."
+    },
+    "gabarito": "C",
+    "fundamentacao_correta": "A alternativa C está correta. A Lei 12.850/13 é a norma-base mais completa sobre a infiltração no Brasil (regulando em detalhes o que a Lei de Drogas não aprofundou em 2006). A Lei 12.850 fixa prazo: 6 meses (prorrogáveis caso a caso). Além disso, o Pacote Anticrime (Lei 13.964/19) inseriu na própria Lei de Organizações Criminosas (art. 10-A) a Infiltração Policial Virtual (pela internet), que tem regramento rigoroso.",
+    "fundamentacao_incorretas": {
+      "A": "Incorreta. Na Lei de Drogas (art. 53, I) exige-se TAMBÉM ordem judicial (nunca pode ser por mera portaria policial).",
+      "B": "Incorreta. A Lei 11.343/06 foi pioneira e previu a infiltração no art. 53, I.",
+      "D": "Incorreta. O agente não se identifica; manter o disfarce sob nova identidade é o núcleo da operação (a lei lhe garante alteração de registros públicos).",
+      "E": "Incorreta. O agente, protegido pela inexigibilidade de conduta diversa, age mimetizando o ambiente criminoso (dentro da proporcionalidade), o que pode envolver atitudes rotineiras (dirigir o carro da facção, etc)."
+    }
+  },
+  {
+    "assunto": "Lei de Tortura (Lei 9.455/1997)",
+    "enunciado": "A tortura com o objetivo de obter informação, declaração ou confissão da vítima ou de terceira pessoa (tortura-confissão ou tortura-prova) está tipificada no art. 1º, inciso I, 'a', da Lei 9.455/1997. Doutrina e jurisprudência afirmam que esta modalidade:",
+    "alternativas": {
+      "A": "Constitui crime próprio, exigindo que o sujeito ativo (autor) seja obrigatoriamente um agente público de segurança ou agente prisional.",
+      "B": "Constitui crime próprio e exige, também, que o fato seja praticado no interior de estabelecimento estatal (delegacia, presídio, etc).",
+      "C": "Constitui crime comum, podendo ser praticado por qualquer pessoa, inclusive particulares (como um civil sequestrador que tortura a vítima para obter a senha do cartão).",
+      "D": "Constitui crime de ação privada se for cometido por particulares, e crime de ação pública incondicionada se praticado por policial.",
+      "E": "Sequestro com tortura-confissão atrai apenas o tipo penal de extorsão mediante sequestro (crime progressivo)."
+    },
+    "gabarito": "C",
+    "fundamentacao_correta": "A alternativa C está correta. A tortura-prova (art. 1º, I, 'a') e a tortura discriminatória (racial/religiosa - alínea 'c') são crimes COMUNS. Qualquer cidadão, policial ou particular, pode praticar. Ex: um pai que queima as mãos do filho até ele confessar que pegou dinheiro (tortura confissão por particular) ou bandidos que queimam a pele da vítima num roubo para arrancar a senha do cofre.",
+    "fundamentacao_incorretas": {
+      "A": "Incorreta. O erro mais comum do concurseiro é confundir. Só a Tortura-Castigo (art 1, II) é crime próprio (exige guarda, poder, autoridade) e também a tortura praticada por agente público (causa de aumento de pena, §4º). O caput do inciso I (prova/confissão) não restringe o sujeito ativo.",
+      "B": "Incorreta. Pode ocorrer em qualquer local (casa, carro, galpão).",
+      "D": "Incorreta. A tortura, qualquer que seja o autor, atenta contra a dignidade humana. O crime é sempre de Ação Penal Pública Incondicionada (o MP atua de ofício).",
+      "E": "Incorreta. Sequestro e tortura são tutelas distintas; há um concurso formal ou material, ou causa de aumento específica (§ 4º, III)."
+    }
+  },
+  {
+    "assunto": "Estatuto do Desarmamento (Lei 10.826/2003)",
+    "enunciado": "Mévio possui autorização para portar sua arma de fogo em razão da profissão. Em um dia de folga e descontração, vai a um bar, ingere grande quantidade de bebida alcoólica e passa a exibir e ostentar a arma carregada em via pública de forma embriagada. Nos termos do Estatuto do Desarmamento (Art. 10, § 2º) e seu decreto regulamentador:",
+    "alternativas": {
+      "A": "A conduta configura o crime de disparo de arma de fogo tentado.",
+      "B": "Mévio não pode sofrer sanções de trânsito nem do Estatuto, uma vez que não estava dirigindo veículo, apenas bebendo no bar.",
+      "C": "O porte de arma de fogo é cassado administrativamente e Mévio pode responder por porte ilegal de arma, eis que o porte perde sua eficácia (estado de embriaguez ou substâncias psicoativas).",
+      "D": "Mévio comete o crime de omissão de cautela dolosa.",
+      "E": "Mévio será punido pelo crime de perigo de contágio (CP), já que armas e álcool configuram combinação mortífera."
+    },
+    "gabarito": "C",
+    "fundamentacao_correta": "A alternativa C está correta. A regulamentação do Estatuto do Desarmamento, bem como a redação do Art. 10, § 2º (alterado e reforçado por legislações de segurança), estipulam claramente que o porte de arma perderá a eficácia temporariamente caso o portador seja flagrado em estado de embriaguez ou sob efeito de substâncias que causem dependência. Como o porte de arma é uma autorização precária baseada no estado de lucidez (aptidão psicológica), ao beber e ostentar, ele perde o amparo legal momentâneo, incorrendo no PORTE ILEGAL.",
+    "fundamentacao_incorretas": {
+      "A": "Incorreta. Não houve disparo, nem atos executórios de tentar efetuar disparo (art. 15). Houve exibição indevida.",
+      "B": "Incorreta. O controle de armas não exige a condução veicular (este é o caso do CTB) para gerar ilicitude sobre a posse/porte do armamento embriagado.",
+      "D": "Incorreta. A omissão de cautela (art. 13) aplica-se a deixar criança/deficiente ter acesso à arma.",
+      "E": "Incorreta. Perigo de contágio venéreo/moléstia são crimes contra a saúde no CP, que não tem nada a ver com álcool e armas."
+    }
+  },
+  {
+    "assunto": "Estatuto da Criança e do Adolescente (Lei 8.069/1990)",
+    "enunciado": "A respeito do prazo prescricional para a apuração de ato infracional (ação socioeducativa), o ECA foi inicialmente omisso, gerando grande debate. Hoje, com a Súmula 338 do STJ, o sistema de prescrição para menores infratores obedece à seguinte regra:",
+    "alternativas": {
+      "A": "Atos infracionais não prescrevem, visto que não são crimes, mas atos para proteção educacional.",
+      "B": "Prescrevem invariavelmente em 3 anos, que é o prazo máximo de duração da internação do adolescente.",
+      "C": "Aplica-se, de forma subsidiária, a prescrição disposta no Código Penal para o correspondente crime, sempre reduzida à metade (Art. 115 do CP).",
+      "D": "Prescrevem de acordo com as regras do Código Civil, já que o ECA é híbrido.",
+      "E": "O prazo prescricional aplicável será sempre o máximo da pena do crime correspondente, sem reduções relativas à menoridade."
+    },
+    "gabarito": "C",
+    "fundamentacao_correta": "A alternativa C está correta. A Súmula 338 do Superior Tribunal de Justiça encerrou a questão: 'A prescrição penal é aplicável nas medidas socioeducativas'. O STJ entende que se aplica a tabela do art. 109 do Código Penal baseada na pena máxima do crime (que é equivalente ao ato infracional). E, como o autor do ato possuía menos de 21 anos ao tempo do fato (no caso do ECA, menos de 18), todos os prazos da tabela do CP são REDUZIDOS DE METADE (art. 115 do CP).",
+    "fundamentacao_incorretas": {
+      "A": "Incorreta. A imprescritibilidade não encontra amparo no sistema socioeducativo (garantismo).",
+      "B": "Incorreta. O prazo prescricional não é limitado à pena da medida (3 anos), mas sim ligado à pena base do crime análogo no CP (por ex, homicídio prescreve em 20 anos; reduzido à metade, prescreve em 10 para o menor infrator).",
+      "D": "Incorreta. Usa-se a matriz penal (CP) devido à natureza punitiva-educativa e sancionadora do Estado.",
+      "E": "Incorreta. Aplica-se compulsoriamente a redução da metade em razão da menoridade ao tempo do fato."
+    }
+  },
+  {
+    "assunto": "Lei de Lavagem de Dinheiro (Lei 9.613/1998)",
+    "enunciado": "O Direito Penal moderno e a Lei 9.613/98 trouxeram um conceito importante sobre as fases do delito de lavagem de capitais. A fase que objetiva distanciar o dinheiro de sua origem ilícita, utilizando-se de contas de empresas de fachada (laranjas) para despistar investigações e quebrar a trilha documental (paper trail) mediante transferências picadas sucessivas em bancos diferentes, denomina-se:",
+    "alternativas": {
+      "A": "Colocação ou Ocultação (Placement).",
+      "B": "Dissimulação ou Mascaramento (Layering).",
+      "C": "Integração (Integration).",
+      "D": "Smurfing cambial.",
+      "E": "Evasão divisória final."
+    },
+    "gabarito": "B",
+    "fundamentacao_correta": "A alternativa B está correta. Trata-se da segunda fase da lavagem: A DISSIMULAÇÃO (Layering, em inglês, ou Mascaramento). É o processo de criar camadas e camadas de transferências eletrônicas e financeiras complexas entre empresas fictícias (laranjas) e offshores para confundir os auditores, esconder a origem verdadeira e dificultar o rastreamento documental.",
+    "fundamentacao_incorretas": {
+      "A": "Incorreta. A Colocação (Placement) é a 1ª fase: introduzir o dinheiro físico vivo nos bancos (via depósitos estruturados ou remessa física).",
+      "C": "Incorreta. A Integração é a 3ª fase: o dinheiro volta formalmente para a economia de forma aparentemente limpa, investido no negócio do criminoso (comprando shoppings, construtoras).",
+      "D": "Incorreta. Smurfing é a TÉCNICA (fracionar depósitos) que geralmente ocorre na primeira fase (colocação).",
+      "E": "Incorreta. Expressão sem correlação dogmática direta."
+    }
+  },
+  {
+    "assunto": "Lei de Abuso de Autoridade (Lei 13.869/2019)",
+    "enunciado": "Um juiz cível, visando forçar um devedor a quitar uma dívida de danos morais de R$ 5.000,00, determina, sem cautela e mediante o sistema BacenJud (Sisbajud), o bloqueio e a indisponibilidade total de R$ 200.000,00 (duzentos mil reais) existentes na poupança do devedor. Provocado pelo advogado para corrigir o excesso e liberar a quantia restante que excede a dívida (R$ 195.000,00), o juiz ignora os pedidos repetidamente e mantém a indisponibilidade total de forma dolosa e desarrazoada. O juiz comete o crime tipificado na Lei de Abuso como:",
+    "alternativas": {
+      "A": "Atipicidade formal, pois os crimes de abuso de autoridade só ocorrem na esfera do processo penal ou prisional.",
+      "B": "Crime de corrupção passiva e excesso de exação, previstos no Código Penal.",
+      "C": "Decretar, em processo judicial, a indisponibilidade de ativos financeiros em quantia que extrapole exacerbadamente o valor estimado para a satisfação da dívida, e não promover o cancelamento frente à demonstração da extrapolação (Art. 36).",
+      "D": "Demorar demasiadamente no andamento do processo por mero capricho (Art. 37).",
+      "E": "Impedir que o cidadão desfrute dos rendimentos garantidos pela Constituição Federal."
+    },
+    "gabarito": "C",
+    "fundamentacao_correta": "A alternativa C está correta. A conduta retratada é a exata infração prevista no Art. 36 da Lei 13.869/2019. O tipo penal exige dois comportamentos dolosos para se consumar: 1) decretar indisponibilidade de ativos extrapolando exageradamente a dívida, e 2) ante a demonstração por parte do executado do claro excesso, o juiz, sem motivo razoável, não retifica e não cancela o excesso.",
+    "fundamentacao_incorretas": {
+      "A": "Incorreta. A Lei 13.869/19 abrange autoridades do Executivo, Legislativo, MP, Forças Armadas e TODA a magistratura (cível, trabalhista, eleitoral, criminal).",
+      "B": "Incorreta. A conduta amolda-se à perfeição ao Estatuto do Abuso de Autoridade (princípio da especialidade).",
+      "D": "Incorreta. O art. 37 trata do juiz que segura a conclusão do processo sem despachar de propósito. O art. 36 é direto na ferida da expropriação (BacenJud/Sisbajud).",
+      "E": "Incorreta. Descrição informal (não técnica do tipo penal)."
+    }
+  },
+  {
+    "assunto": "Crimes de Trânsito (Lei 9.503/1997 - CTB)",
+    "enunciado": "Tício dirige em uma avenida urbana de velocidade máxima de 60 km/h a assustadores 140 km/h, transitando em zigue-zague para ultrapassar outros carros. Porém, não há ocorrência de disputa ou corrida com outro carro ('racha'). Apenas Tício corre isoladamente pelo gosto da velocidade, mas gerando altíssimo risco e pânico no trânsito local. Em relação à tipificação penal do CTB (artigos 308 - Racha vs Art 311 - Direção Perigosa ou excesso de velocidade):",
+    "alternativas": {
+      "A": "Tício comete infração gravíssima e o CRIME autônomo de excesso abusivo de velocidade (art. 308 modificado).",
+      "B": "Tício não comete crime, pois o CTB só pune direção perigosa sem vítimas (art. 311) nas proximidades de ESCOLAS, hospitais ou locais de grande aglomeração.",
+      "C": "Tício comete o crime de participar na direção de competição (racha 'virtual' consigo mesmo).",
+      "D": "Tício comete o crime de exibição de manobras perigosas do art. 308, que dispensa a existência de um segundo carro.",
+      "E": "O CTB determina que ele responda por tentativa de homicídio múltiplo."
+    },
+    "gabarito": "D",
+    "fundamentacao_correta": "A alternativa D está correta. PEGADINHA MONUMENTAL do CTB (após as Leis 12.971 e 13.546): O art. 308, conhecido pelo 'racha', teve sua redação ampliada. Hoje ele pune três coisas distintas se gerarem perigo de dano: 1) Corrida/Disputa; 2) Competição não autorizada; 3) EXIBIÇÃO OU DEMONSTRAÇÃO DE PERÍCIA EM MANOBRA DE VEÍCULO ('cavalo de pau', drift, ou 'costurar' em zigue zague extremo isoladamente). Assim, mesmo que Tício não dispute com ninguém, ao 'costurar' a 140km/h com acrobacias ou manobras perigosas demonstrando perícia irresponsável, atrai o art. 308.",
+    "fundamentacao_incorretas": {
+      "A": "Incorreta. Excesso de velocidade, POR SI SÓ (numa reta, de madrugada, sem manobras de exibição), não é crime de forma direta, é infração administrativa, a menos que gere lesão (art. 303) ou racha (art 308).",
+      "B": "Incorreta. O art. 311, de fato, só pune quem corre abusivamente 'nas proximidades de escolas, hospitais...'. Porém, Tício fez 'zigue-zague' abusivo (manobra) que atrai o art. 308.",
+      "C": "Incorreta. A doutrina entende que não existe 'racha' virtual. Ou há 2 carros para disputar, ou a conduta isolada enquadra-se na terceira hipótese do art. 308 (exibição de manobra/perícia).",
+      "E": "Incorreta. Para dolo eventual de homicídio exige-se o dolo comprovado de assumir o risco morte e tentar materializá-lo."
+    }
+  },
+  {
+    "assunto": "Lei Maria da Penha (Lei 11.340/2006)",
+    "enunciado": "A respeito da necessidade ou não de representação da vítima para que a autoridade policial e o Ministério Público deem seguimento a processos que envolvam violência doméstica (Lei Maria da Penha), assinale a correta e precisa distinção pacificada pelos Tribunais (Súmula 542 STJ e jurisprudência STF):",
+    "alternativas": {
+      "A": "Todos os crimes praticados no âmbito da Lei Maria da Penha são de ação penal pública INCONDICIONADA.",
+      "B": "Os crimes de lesão corporal (leve, grave ou gravíssima) praticados contra mulher são de ação PÚBLICA INCONDICIONADA, mas o crime de ameaça e os crimes contra a honra (injúria, difamação) permanecem sendo de ação PENAL CONDICIONADA (exigindo representação ou queixa).",
+      "C": "Somente a lesão corporal grave atrai a ação penal pública incondicionada; as lesões leves exigem representação.",
+      "D": "O STF autorizou que a vítima, até a sentença do juiz, retire livremente a queixa em qualquer dos crimes se ela alegar a pacificação da família.",
+      "E": "A representação é sempre necessária, devendo ser colhida em audiência exclusiva de retratação presidida por psicólogo."
+    },
+    "gabarito": "B",
+    "fundamentacao_correta": "A alternativa B está correta. Regra de ouro da Lei Maria da Penha: (STF e Súmula 542 do STJ). Quando se tratar do crime de LESÃO CORPORAL (mesmo que leve), o Estado não pergunta à vítima se ela quer denunciar: é Ação Incondicionada! A lei afastou a aplicação da Lei 9.099 (art. 41). CONTUDO, a Lei Maria da Penha não transformou todos os crimes do Código Penal em incondicionados. O crime de AMEAÇA (art. 147, CP) praticado contra a mulher continua exigindo REPRESENTAÇÃO.",
+    "fundamentacao_incorretas": {
+      "A": "Incorreta. Como explicado, ameaça e crimes contra a honra exigem iniciativa da vítima (condicionada ou privada).",
+      "C": "Incorreta. Lesão corporal, mesmo a de natureza levíssima, se for em violência doméstica, tornou-se INCONDICIONADA (o MP atua de ofício).",
+      "D": "Incorreta. Na ameaça, a vítima até pode desistir da representação (retratar-se), mas tem momento estrito: SÓ pode fazê-lo ANTES DO RECEBIMENTO da denúncia e perante o juiz em audiência (art. 16, LMP). Nas lesões, ela nunca pode desistir.",
+      "E": "Incorreta. O juiz preside a audiência (art. 16), e não o psicólogo, e isso só vale pros crimes condicionados (ameaça)."
+    }
+  },
+  {
+    "assunto": "Estatuto do Desarmamento (Lei 10.826/2003)",
+    "enunciado": "A respeito dos crimes de omissão de cautela (art. 13) previstos no Estatuto do Desarmamento, a lei apresenta um parágrafo único direcionado a proprietários ou diretores responsáveis por empresas de segurança privada ou transporte de valores. Esses dirigentes devem registrar a ocorrência e comunicar a perda, furto ou roubo de arma sob a guarda da empresa (ou o extravio das armas). Caso ocorra a subtração da arma da empresa, em qual prazo eles devem comunicar a Polícia Federal sob pena de incidir no crime do art. 13, Parágrafo Único?",
+    "alternativas": {
+      "A": "Em até 12 (doze) horas após constatarem o fato.",
+      "B": "Nas 24 (vinte e quatro) horas imediatas após observarem o fato.",
+      "C": "Nas primeiras 48 (quarenta e oito) horas corridas.",
+      "D": "No prazo máximo de 5 (cinco) dias úteis.",
+      "E": "Eles não são punidos penalmente, mas a empresa sofre sanção administrativa perante a PF."
+    },
+    "gabarito": "B",
+    "fundamentacao_correta": "A alternativa B está correta. A letra do art. 13, parágrafo único, do Estatuto do Desarmamento fixa um prazo muito exato e fatal, cobrado na literalidade em provas de concurso. 'Incorre na mesma pena o proprietário ou diretor responsável de empresa de segurança e transporte de valores que deixarem de registrar ocorrência policial e de comunicar à Polícia Federal perda, furto, roubo ou outras formas de extravio de arma de fogo, acessório ou munição que estejam sob sua guarda, NAS PRIMEIRAS 24 (VINTE E QUATRO) HORAS depois de ocorrido o fato'.",
+    "fundamentacao_incorretas": {
+      "A": "Incorreta. O prazo não é de 12 horas.",
+      "C": "Incorreta. Erra ao citar 48 horas.",
+      "D": "Incorreta. Prazo inventado de 5 dias úteis.",
+      "E": "Incorreta. Existe sanção administrativa civil (inclusive suspensão do alvará da empresa), mas há SIM tipificação penal na forma equiparada da omissão de cautela (crime formal) punida com detenção de 1 a 2 anos e multa."
+    }
+  },
+  {
+    "assunto": "Lei de Drogas (Lei 11.343/2006)",
+    "enunciado": "Segundo o entendimento do Supremo Tribunal Federal (Plenário, Tema 712 de Repercussão Geral), ao realizar a dosimetria da pena (cálculo da pena) do indivíduo condenado por tráfico de entorpecentes, o juiz que possui em mãos a informação de que foram apreendidos 1.000 (mil) quilos de cocaína:",
+    "alternativas": {
+      "A": "Deve utilizar essa 'quantidade e natureza' da droga tanto na primeira fase (pena-base aumentada) quanto na terceira fase (para negar a fração máxima do tráfico privilegiado), sem caracterizar bis in idem.",
+      "B": "Pode utilizar a 'quantidade e a natureza' da droga livremente, em qualquer fase, desde que não reduza a pena abaixo do mínimo legal.",
+      "C": "NÃO poderá utilizar concomitantemente (ao mesmo tempo) a quantidade/natureza da droga para agravar a pena-base na primeira fase e, ao mesmo tempo, para negar o privilégio (ou aplicar fração menor) na terceira fase, configurando manifesto bis in idem.",
+      "D": "Deverá ignorar a quantidade da droga, fixando-se no dolo do réu, que é idêntico para 1kg ou 1.000 kg, sob pena de violação da proporcionalidade.",
+      "E": "Usará a quantidade apenas para aferir se decreta o perdimento dos bens envolvidos."
+    },
+    "gabarito": "C",
+    "fundamentacao_correta": "A alternativa C está correta. A jurisprudência consolidada do STF (Tema 712) fixou que o magistrado NÃO PODE utilizar o critério da NATUREZA e da QUANTIDADE de drogas, simultaneamente (nas duas pontas do cálculo), para exasperar a pena-base na primeira fase da dosimetria (art. 42 da Lei 11.343/06) e depois usar de novo o MESMO ARGUMENTO para afastar ou modular (reduzir a fração de 2/3 para 1/6) a minorante do tráfico privilegiado na terceira fase (art. 33, § 4º). Isso é 'bis in idem' (punir duas vezes pelo mesmo fato). Ele tem que escolher a fase para aplicar.",
+    "fundamentacao_incorretas": {
+      "A": "Incorreta. Fere o STF: o uso simultâneo configura bis in idem.",
+      "B": "Incorreta. Como explicado, não pode usar livremente nas duas fases acumuladas.",
+      "D": "Incorreta. O juiz DEVE considerar a quantidade e a natureza (art. 42 determina que elas prevalecem sobre as demais regras judiciais), mas só deve aplicá-la em uma das fases, a sua escolha fundamentada.",
+      "E": "Incorreta. O perdimento independe da quantidade (mesmo se for 5 gramas para tráfico, as moedas ou veículos do tráfico são confiscados)."
+    }
+  },
+  {
+    "assunto": "Estatuto da Criança e do Adolescente (Lei 8.069/1990)",
+    "enunciado": "A respeito dos prazos máximos para a conclusão dos procedimentos de apuração de ato infracional (ação socioeducativa) previstos no Estatuto da Criança e do Adolescente (ECA), se um adolescente for apreendido em flagrante de ato infracional grave e a ele for decretada a internação provisória (antes da sentença), o processo penal juvenil deverá ser obrigatoriamente concluído no prazo máximo improrrogável de:",
+    "alternativas": {
+      "A": "30 (trinta) dias úteis.",
+      "B": "45 (quarenta e cinco) dias ininterruptos.",
+      "C": "60 (sessenta) dias, admitida prorrogação se houver laudos complexos.",
+      "D": "90 (noventa) dias.",
+      "E": "180 (cento e oitenta) dias, nos moldes das instruções normativas do CPP para crimes hediondos."
+    },
+    "gabarito": "B",
+    "fundamentacao_correta": "A alternativa B está correta. O art. 108 c/c o art. 183 do ECA são fatais e de conhecimento obrigatório para concursos policiais: O prazo máximo e improrrogável para a internação provisória do menor, antes de sobrevir a sentença definitiva do juiz da Infância, é de exatos 45 (QUARENTA E CINCO) DIAS ininterruptos. Ultrapassado este prazo sem que haja sentença condenatória judicial, o adolescente deve ser imediatamente solto e aguardar o restante do processo em liberdade.",
+    "fundamentacao_incorretas": {
+      "A": "Incorreta. São dias corridos e ininterruptos, não dias úteis.",
+      "C": "Incorreta. O prazo de 45 dias é absolutamente IMPRORROGÁVEL (jurisprudência firme do STJ e letra da lei - art. 108, ECA).",
+      "D": "Incorreta. Não existe a flexibilidade dos procedimentos do CPP (90 dias ou 120, etc). O sistema socioeducativo protege os adolescentes exigindo processos ultracélere e prioridade absoluta.",
+      "E": "Incorreta. Prazo de CPP não se aplica aqui para flexibilizar. O art. 183 do ECA crava: prazo máximo de quarenta e cinco dias, que importa na conclusão do procedimento."
+    }
+  }
+]

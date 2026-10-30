@@ -5,6 +5,7 @@ import androidx.room.Insert
 import androidx.room.OnConflictStrategy
 import androidx.room.Query
 import androidx.room.Transaction
+import androidx.room.Update
 import com.example.data.db.entity.DisciplineEntity
 import com.example.data.db.entity.DisciplineWithPhases
 import kotlinx.coroutines.flow.Flow
@@ -33,6 +34,9 @@ interface DisciplineDao {
 
     @Insert(onConflict = OnConflictStrategy.REPLACE)
     suspend fun insertDisciplines(disciplines: List<DisciplineEntity>)
+
+    @Update
+    suspend fun updateDiscipline(discipline: DisciplineEntity)
 
     @Query("SELECT COUNT(*) FROM disciplines")
     suspend fun getDisciplineCount(): Int

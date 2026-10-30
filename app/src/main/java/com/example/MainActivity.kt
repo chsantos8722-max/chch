@@ -149,6 +149,9 @@ class MainActivity : ComponentActivity() {
                                     },
                                     onBackToHome = {
                                         viewModel.backToHome()
+                                    },
+                                    onOpenCadernoDeErros = {
+                                        viewModel.openCadernoDeErros()
                                     }
                                 )
                             }
@@ -198,6 +201,9 @@ class MainActivity : ComponentActivity() {
                                     },
                                     onStartFlashcards = {
                                         viewModel.startErrorFlashcards()
+                                    },
+                                    onToggleResolveMistake = { item ->
+                                        viewModel.toggleMistakeResolved(item)
                                     },
                                     onBackToHome = {
                                         viewModel.backToHome()

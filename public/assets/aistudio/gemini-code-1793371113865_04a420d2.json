@@ -1,0 +1,382 @@
+[
+  {
+    "assunto": "Estatuto do Desarmamento (Lei 10.826/2003)",
+    "enunciado": "A Polícia Civil cumpre mandado de busca na casa de Tício e encontra um revólver enferrujado debaixo da cama. A defesa alega atipicidade e solicita a perícia no armamento. O laudo pericial oficial atesta, categoricamente, a INAPTIDÃO ABSOLUTA do revólver para a realização de disparos, em virtude da ausência de peças internas essenciais, não possuindo possibilidade de conserto. Com base na jurisprudência do STJ:",
+    "alternativas": {
+      "A": "Tício responderá por posse irregular de arma de fogo, pois o crime é de perigo abstrato, bastando o fato de a arma causar intimidação caso fosse usada em público.",
+      "B": "Tício será processado, mas a pena será reduzida em dois terços devido à falta de letalidade do armamento.",
+      "C": "O fato é materialmente atípico (crime impossível), pois a ineficácia absoluta do objeto afasta completamente a ofensa ao bem jurídico incolumidade pública.",
+      "D": "Aplica-se o perdão judicial a Tício em virtude de sua falta de conhecimento técnico sobre as peças da arma.",
+      "E": "Tício responderá apenas se tiver passagens criminais anteriores, configurando presunção de perigo."
+    },
+    "gabarito": "C",
+    "fundamentacao_correta": "A alternativa C está correta. Embora os crimes do Estatuto do Desarmamento sejam de PERIGO ABSTRATO (ou seja, a lei presume o risco), o STJ firmou a tese de que, se houver LAUDO PERICIAL atestando a INAPTIDÃO ABSOLUTA E DEFINITIVA da arma para realizar disparos (uma sucata sem conserto, por exemplo), há atipicidade da conduta (Crime Impossível por ineficácia absoluta do objeto - Art. 17, CP). Sem capacidade alguma de efetuar disparo, a arma não tem o condão de afetar a incolumidade pública.",
+    "fundamentacao_incorretas": {
+      "A": "Incorreta. A intimidação poderia tipificar roubo (se usada como simulacro para assaltar alguém), mas não a 'posse ilegal de arma', que exige que o objeto seja tecnicamente uma arma de fogo apta.",
+      "B": "Incorreta. Não se trata de causa de diminuição, mas de atipicidade total (absolvição).",
+      "D": "Incorreta. Não existe previsão de perdão judicial na Lei de Armas para essa situação.",
+      "E": "Incorreta. A atipicidade baseia-se na ineficácia do objeto, independentemente de quem seja o possuidor."
+    }
+  },
+  {
+    "assunto": "Lei de Drogas (Lei 11.343/2006)",
+    "enunciado": "Mévio, de 19 anos e sem antecedentes criminais, foi preso em flagrante vendendo 5 porções de crack. O Ministério Público pleiteia o afastamento do tráfico privilegiado (art. 33, § 4º) com base no fato de que, quando era adolescente, Mévio foi internado no sistema socioeducativo por três vezes pela prática de ato infracional análogo ao tráfico de drogas, o que, para o Promotor, prova a sua 'dedicação a atividades criminosas'. O juiz, aplicando a jurisprudência recente do STJ (EREsp 1.916.596):",
+    "alternativas": {
+      "A": "Afastará o tráfico privilegiado, pois atos infracionais são a prova cabal de que ele se dedica ao crime há anos.",
+      "B": "Não afastará o tráfico privilegiado, pois a Terceira Seção do STJ decidiu que atos infracionais, por não serem crimes, NÃO PODEM ser utilizados para afastar o benefício legal ou agravar a pena-base.",
+      "C": "Afastará o privilégio apenas se a apreensão atual superar os 10 quilos de entorpecentes.",
+      "D": "Aplicará o privilégio, mas não poderá converter a pena em restritiva de direitos devido ao passado no sistema socioeducativo.",
+      "E": "Extinguirá a punibilidade, reconhecendo a insignificância penal diante da pouca idade de Mévio."
+    },
+    "gabarito": "B",
+    "fundamentacao_correta": "A alternativa B está correta. MUDANÇA JURISPRUDENCIAL RECENTÍSSIMA e importantíssima: O STJ mudou seu antigo entendimento. Hoje, a Terceira Seção do STJ (embargos de divergência) pacificou que registros de ATOS INFRACIONAIS (praticados quando o agente era menor de idade) NÃO PODEM ser utilizados, nem isoladamente nem em conjunto com outros fatores, para fundamentar a exasperação da pena-base, tampouco para justificar o afastamento do tráfico privilegiado. Eles não configuram maus antecedentes nem atestam dedicação a atividades criminosas no sentido técnico do Direito Penal de adultos.",
+    "fundamentacao_incorretas": {
+      "A": "Incorreta. O STJ rechaçou a tese do MP, privilegiando o princípio de que o passado no ECA (que visa educação e apagar o estigma) não pode arrastar punições definitivas no Código Penal.",
+      "C": "Incorreta. A vedação ao uso do ato infracional independe da quantidade atual, trata-se de proibição absoluta de uso desse argumento retrospectivo.",
+      "D": "Incorreta. Se ele tiver o privilégio concedido, a fixação de regime e a conversão de pena (PRD) seguirão as regras normais do art. 44 do CP, não havendo proibição pelo fato do ato infracional anterior.",
+      "E": "Incorreta. O tráfico de entorpecentes (comercialização) nunca admite o princípio da insignificância, sendo crime gravíssimo."
+    }
+  },
+  {
+    "assunto": "Lei Maria da Penha (Lei 11.340/2006)",
+    "enunciado": "Diante da extrema necessidade de erradicação da violência contra a mulher, a Lei Maria da Penha (art. 17) trouxe uma vedação processual expressa quanto à modalidade de punição e transação de penas aplicadas ao agressor nos Juizados de Violência Doméstica. Assinale a correta correspondência à referida vedação:",
+    "alternativas": {
+      "A": "É vedada a suspensão do direito de portar arma, devendo o juiz buscar primeiro a terapia psicológica.",
+      "B": "É vedada a prisão cautelar do agressor antes de ouvida a vítima em audiência pública.",
+      "C": "É vedada a aplicação, nos casos de violência doméstica, de penas de cesta básica ou outras de prestação pecuniária, bem como a substituição de pena que implique o pagamento isolado de multa.",
+      "D": "É vedada a condenação por lesão corporal se o casal voltar a coabitar pacificamente sob o mesmo teto durante o processo.",
+      "E": "É vedada a atuação do Ministério Público se a ofendida constituir advogado particular habilitado nos autos."
+    },
+    "gabarito": "C",
+    "fundamentacao_correta": "A alternativa C está correta. A letra direta da Lei 11.340/2006 (Art. 17) estipula de forma severa: 'É vedada a aplicação, nos casos de violência doméstica e familiar contra a mulher, de penas de cesta básica ou outras de prestação pecuniária, bem como a substituição de pena que implique o pagamento isolado de multa'. A intenção do legislador foi acabar com a sensação de impunidade, onde o agressor espancava a esposa, pagava 5 cestas básicas e ia embora.",
+    "fundamentacao_incorretas": {
+      "A": "Incorreta. A suspensão e apreensão do porte/posse de arma é MEDIDA PROTETIVA DE URGÊNCIA expressa, autorizada ao juiz (art 22, I) e à autoridade policial fisicamente na ocorrência.",
+      "B": "Incorreta. A prisão cautelar (preventiva) é plenamente cabível no trâmite da Maria da Penha para garantir as medidas protetivas, sem precisar esperar audiência prévia se houver risco.",
+      "D": "Incorreta. O crime de lesão é de ação incondicionada e não se apaga caso eles voltem a viver juntos. O processo segue e ele será condenado.",
+      "E": "Incorreta. O MP atua como 'custos legis' e como titular pleno da ação penal pública (nas lesões e vias de fato, de ofício)."
+    }
+  },
+  {
+    "assunto": "Estatuto da Criança e do Adolescente (Lei 8.069/1990)",
+    "enunciado": "A respeito do Ato Infracional análogo ao crime de tráfico de drogas, as instâncias ordinárias costumam decretar a Internação dos menores com o argumento de que a venda de drogas destrói as famílias e a sociedade. Segundo o entendimento Sumulado do STJ (Súmula 492):",
+    "alternativas": {
+      "A": "A medida de internação é obrigatória, dada a hediondez equiparada do tráfico.",
+      "B": "O ato infracional análogo ao tráfico de drogas, por si só, não conduz obrigatoriamente à imposição de medida socioeducativa de internação do adolescente.",
+      "C": "O tráfico de drogas conduz à internação obrigatória apenas se o adolescente for flagrado com crack ou cocaína.",
+      "D": "Aplica-se ao adolescente as mesmas regras de prisão preventiva dos adultos, se o crime análogo superar a pena de 4 anos.",
+      "E": "É vedada qualquer medida socioeducativa acima de advertência, em virtude da ausência de violência física no tráfico."
+    },
+    "gabarito": "B",
+    "fundamentacao_correta": "A alternativa B está correta. A Súmula 492 do STJ define perfeitamente esse cenário: 'O ato infracional análogo ao tráfico de drogas, por si só, não conduz obrigatoriamente à imposição de medida socioeducativa de internação do adolescente'. A razão é técnica: o art. 122 do ECA só autoriza a internação em três casos taxativos: I- Ato com violência/grave ameaça a pessoa; II- reiteração de crimes graves; III- descumprimento de medida anterior. Como o tráfico em si não tem violência ou grave ameaça à PESSOA (é crime de perigo contra a saúde pública), ele isoladamente não enseja internação, salvo se houver histórico de reiteração infracional por parte do menor.",
+    "fundamentacao_incorretas": {
+      "A": "Incorreta. A gravidade abstrata (ser ou não equiparado a hediondo) não sobrepuja os incisos taxativos do art. 122 do ECA, que exigem ameaça/violência contra a pessoa.",
+      "C": "Incorreta. A natureza da droga agrava no CP, mas não cria regra automática de internação primária no ECA.",
+      "D": "Incorreta. As regras do CPP de preventiva não se aplicam analogamente em prejuízo ao menor. O ECA tem rito e medidas (internação provisória) com regras próprias muito mais protetivas (máx 45 dias).",
+      "E": "Incorreta. Podem ser aplicadas medidas de prestação de serviços à comunidade (PSC), liberdade assistida ou semi-liberdade (que independem de violência)."
+    }
+  },
+  {
+    "assunto": "Crimes de Trânsito (Lei 9.503/1997 - CTB)",
+    "enunciado": "A respeito do crime de Lesão Corporal Culposa na direção de veículo automotor (Art. 303 do CTB), existe uma exceção à regra geral dos Juizados Especiais Criminais referente ao tipo de Ação Penal e suas condições de procedibilidade. Assinale a hipótese em que a ação penal será obrigatoriamente PÚBLICA INCONDICIONADA (o MP atua independentemente da vontade/representação da vítima lesionada):",
+    "alternativas": {
+      "A": "A lesão corporal no trânsito será incondicionada apenas se a vítima sofrer deformidade permanente no rosto.",
+      "B": "Se o motorista estiver sob influência de álcool, participando de 'racha', ou transitando em velocidade superior a 50 km/h do limite permitido para a via.",
+      "C": "Se a vítima tiver menos de 18 anos de idade, e os pais quiserem perdoar o motorista.",
+      "D": "Todos os crimes de lesão corporal no CTB são incondicionados, sem nenhuma exceção.",
+      "E": "Apenas se o motorista não possuir carteira de habilitação."
+    },
+    "gabarito": "B",
+    "fundamentacao_correta": "A alternativa B está correta. O art. 291, § 1º do CTB, estabelece uma regra clássica em provas. Em regra, a lesão corporal culposa de trânsito é crime de Ação Penal PÚBLICA CONDICIONADA à representação (aplica-se o art. 88 da Lei 9.099). ENTRETANTO, ela vira INCONDICIONADA (aplica-se direto o CP/CPP sem JECRIM) se o agente estiver: I - Embriagado/drogado; II - Participando de racha/exibição; III - Transitando com velocidade superior a 50 km/h do limite daquela via.",
+    "fundamentacao_incorretas": {
+      "A": "Incorreta. Ao contrário do CP (onde a lesão dolosa grave é sempre incondicionada e a leve não), no trânsito (art. 303) o crime é CULPOSO. O que tira a representação não é o resultado da lesão em si, mas a CULPA gravíssima do motorista (beber, rachar, correr muito).",
+      "C": "Incorreta. A menoridade não está nas 3 excludentes da lei 9.099 no CTB.",
+      "D": "Incorreta. A regra geral do trânsito é a ação CONDICIONADA à representação para lesão culposa (se o cara bateu em mim num descuido leve e eu quebrei o braço, eu escolho se processo ele).",
+      "E": "Incorreta. A falta de CNH agrava a lesão, mas não a transforma em incondicionada sozinha. (Exigir-se-ia a representação, mas se ele responder condenado, terá aumento de pena)."
+    }
+  },
+  {
+    "assunto": "Lei de Organizações Criminosas (Lei 12.850/2013)",
+    "enunciado": "Imagine que, após ser condenado a 20 anos de reclusão em sentença definitiva que já transitou em julgado e estar cumprindo a sua pena, o preso decide colaborar com a Justiça, assinando e homologando um acordo de Colaboração Premiada válido, no qual ele entrega toda a estrutura dos chefes de sua facção, desarticulando o crime organizado no Estado. Como a sentença dele já transitou, qual o prêmio legal máximo que o juiz das execuções poderá conceder a ele nos termos expressos da Lei 12.850/13?",
+    "alternativas": {
+      "A": "O perdão judicial total, expedindo alvará de soltura imediata.",
+      "B": "Apenas a transferência compulsória para presídio de segurança mínima em outro estado.",
+      "C": "A redução da pena até a METADE ou a concessão da progressão de regime de cumprimento de pena, AINDA QUE ausentes os requisitos objetivos.",
+      "D": "O réu não pode mais receber nenhum prêmio processual, visto que o acordo deve ser entabulado obrigatoriamente antes da sentença.",
+      "E": "O indulto individual concedido pelo Presidente da República, por requisição do Juiz."
+    },
+    "gabarito": "C",
+    "fundamentacao_correta": "A alternativa C está correta. A Lei 12.850/13 garante que a colaboração premiada seja firmada em qualquer momento da persecução. O art. 4º, § 5º, diz categoricamente: 'Se a colaboração for POSTERIOR à sentença, a pena poderá ser REDUZIDA DE ATÉ A METADE ou será admitida a PROGRESSÃO DE REGIME AINDA QUE AUSENTES OS REQUISITOS OBJETIVOS (pular etapas do tempo de prisão)'. O perdão judicial ou não-denúncia só cabem antes/durante o processo de conhecimento.",
+    "fundamentacao_incorretas": {
+      "A": "Incorreta. O perdão judicial está vedado para a colaboração feita APÓS a sentença. Só cabem redução de pena (metade) e progressão fora dos prazos.",
+      "B": "Incorreta. A transferência de presídio/nome falso (medidas de proteção - Lei 9.807) não se confunde com o prêmio processual-penal sobre a pena em si.",
+      "D": "Incorreta. Como exposto, a lei expressamente abriga e estimula a colaboração pós-sentença.",
+      "E": "Incorreta. Indulto e Graça são prêmios presidenciais e não prêmios jurisdicionais do instituto da colaboração no art. 4º."
+    }
+  },
+  {
+    "assunto": "Lei de Abuso de Autoridade (Lei 13.869/2019)",
+    "enunciado": "Para combater os desrespeitos às prerrogativas funcionais, a Lei 13.869/19 (Estatuto do Abuso) modificou outras leis. Um dos dispositivos criminais mais cobrados, inserido no Estatuto da OAB (Lei 8.906/94) pelo Pacote Anticrime e pela Lei de Abuso, tipifica a conduta do agente público que viola as prerrogativas do Advogado. Assinale a afirmativa correta sobre este ponto:",
+    "alternativas": {
+      "A": "Configura crime o ato de violar as prerrogativas de advogado, independentemente de dolo específico (responsabilidade objetiva).",
+      "B": "Violar o direito do advogado de comunicar-se com seus clientes ou violar a inviolabilidade de seu escritório tipifica crime de abuso apenado com detenção de 3 meses a 1 ano, no art. 43 da Lei de Abuso c/c art. 7-B do EOAB.",
+      "C": "O Delegado que impede o advogado de olhar os autos de um inquérito que tramita sob sigilo externo absoluto comete automaticamente esse crime, pois a lei do Abuso acabou com todo tipo de sigilo processual.",
+      "D": "O policial que não prestar continência ou saudação formal ao advogado em audiência comete infração de abuso.",
+      "E": "Trata-se de infração estritamente disciplinar julgada pela OAB."
+    },
+    "gabarito": "B",
+    "fundamentacao_correta": "A alternativa B está correta. A Lei de Abuso de Autoridade inseriu o Art. 7-B no Estatuto da OAB. 'Constitui CRIME violar direito ou prerrogativa de advogado previstos nos incisos II, III, IV e V do caput do art. 7º: Pena - detenção, de 3 meses a 1 ano, e multa.' Isso inclui a inviolabilidade do escritório, a comunicação irrestrita com o cliente preso (mesmo incomunicável), o acesso à sala de Estado-Maior, etc. Evidentemente, para ser crime, o agente público deve agir com o DOLO ESPECÍFICO exigido no art. 1º, §1º da LAA (prejudicar outrem, mero capricho, etc).",
+    "fundamentacao_incorretas": {
+      "A": "Incorreta. NENHUM crime de abuso de autoridade possui responsabilidade objetiva. TODOS exigem o DOLO ESPECÍFICO do art. 1º, §1º da LAA.",
+      "C": "Incorreta. O acesso aos autos sigilosos esbarra na Súmula Vinculante 14 do STF. O advogado tem amplo acesso aos autos *já documentados/finalizados*, MAS não tem direito de ver diligências SIGILOSAS EM CURSO (ex: quebrar o sigilo do mandado de interceptação telefônica ou busca e apreensão que ainda vai ocorrer amanhã). O delegado negar o acesso ao que está *em andamento para não estragar a operação* não é crime.",
+      "D": "Incorreta. Não existe subordinação hierárquica-militar entre advogados e força policial, logo não há continência.",
+      "E": "Incorreta. O art. 7-B criminalizou a ofensa às prerrogativas."
+    }
+  },
+  {
+    "assunto": "Interceptação Telefônica (Lei 9.296/1996)",
+    "enunciado": "A Corregedoria da Polícia Militar instaura um Processo Administrativo Disciplinar (PAD) para demitir um Policial corrupto. No decorrer do PAD, a Corregedoria solicita e recebe do Juiz da Vara Criminal uma cópia dos áudios de uma Interceptação Telefônica que o juiz havia autorizado legalmente no processo penal contra esse mesmo policial. A defesa do policial tenta anular o PAD, argumentando que a lei de interceptações exige que o uso da prova sirva estritamente para o processo criminal. A respeito da tese da prova emprestada:",
+    "alternativas": {
+      "A": "A tese da defesa é acolhida, pois a interceptação telefônica só pode embasar investigações de caráter estritamente criminal. A demissão é nula.",
+      "B": "A tese não procede. O STF e o STJ pacificaram que, sendo a prova produzida licitamente no processo penal perante juiz, é plenamente lícito o seu uso como PROVA EMPRESTADA em PAD, garantido o contraditório.",
+      "C": "O uso é válido desde que a Corregedoria tenha solicitado a quebra do sigilo diretamente à operadora, sem passar pelo juiz.",
+      "D": "A prova será lícita apenas se o réu consentir por escrito que seus áudios sejam utilizados na esfera disciplinar militar.",
+      "E": "A prova emprestada da interceptação vale para o processo penal alheio, mas é absolutamente vedada para processos civis de improbidade administrativa e PAD."
+    },
+    "gabarito": "B",
+    "fundamentacao_correta": "A alternativa B está correta. A jurisprudência dos Tribunais Superiores (STF - Inq. 2725 e decisões correlatas) admite o uso da PROVA EMPRESTADA da interceptação telefônica no processo administrativo disciplinar (PAD) ou na Ação Civil Pública de Improbidade Administrativa. REQUISITOS: a interceptação originária tem que ter sido LÍCITA (autorizada por juiz para crime de reclusão etc.), foi o JUIZ quem cedeu/autorizou o compartilhamento com a esfera administrativa, e deve ser respeitado o contraditório no bojo do PAD.",
+    "fundamentacao_incorretas": {
+      "A": "Incorreta. É pacífico o empréstimo da prova penal lícita para esferas punitivas administrativas de demissão do servidor.",
+      "C": "Incorreta. A Corregedoria não pode solicitar áudios de gravação telefônica direto para a operadora. Ela pede ao juiz do processo criminal que compartilhe a prova penal dos autos.",
+      "D": "Incorreta. O consentimento do réu é irrelevante, o compartilhamento da prova é ato de cooperação jurisdicional e defesa do Estado.",
+      "E": "Incorreta. A doutrina e as Cortes Superiores aceitam perfeitamente em PAD e Ação de Improbidade."
+    }
+  },
+  {
+    "assunto": "Estatuto do Idoso (Lei 10.741/2003)",
+    "enunciado": "Mévio, de forma livre, consciente e maldosa, comparece ao cartório junto com seu avô de 85 anos. O avô sofre de Alzheimer severo e não tem qualquer entendimento da realidade (sem discernimento de seus atos). Mévio induz o avô confuso a assinar (sujar o dedo) em uma procuração concedendo a Mévio o poder de administrar, movimentar e vender todos os seus bens e contas. Neste exato momento em que o documento é lavrado, a conduta de Mévio enquadra-se no crime previsto no art. 106 do Estatuto do Idoso, que dispõe:",
+    "alternativas": {
+      "A": "Induzir pessoa idosa a outorgar procuração para fins de administração de bens ou deles dispor livremente, independentemente de ela ter ou não o discernimento dos seus atos.",
+      "B": "Induzir pessoa idosa SEM DISCERNIMENTO de seus atos a outorgar procuração para fins de administração de bens ou deles dispor livremente.",
+      "C": "Fato atípico perante o Estatuto, pois o crime só ocorrerá futuramente se Mévio efetivamente vender e desviar os imóveis.",
+      "D": "O crime de extorsão qualificada pela idade da vítima.",
+      "E": "Crime de estelionato majorado."
+    },
+    "gabarito": "B",
+    "fundamentacao_correta": "A alternativa B está correta. O Estatuto do Idoso possui um crime cirúrgico e formal para barrar parentes e golpistas que se aproveitam do estado de saúde mental da vítima. Art. 106: 'Induzir pessoa idosa SEM DISCERNIMENTO de seus atos a outorgar procuração para fins de administração de bens ou deles dispor livremente: Pena – reclusão de 2 a 4 anos'. Repare: o crime CONSUMA-SE com a simples outorga (assinatura) da procuração. Ele não precisa desviar o dinheiro para cometer *este* crime (se desviar depois, responde também por apropriação indébita/art. 102).",
+    "fundamentacao_incorretas": {
+      "A": "Incorreta. É fundamental que o idoso não possua discernimento para o Art. 106. Se o idoso tiver pleno discernimento e for enganado de outra forma, pode configurar estelionato. Se não tiver discernimento, é o tipo do 106.",
+      "C": "Incorreta. Como exposto, o Art. 106 é um crime FORMAL, consuma-se ao induzir e obter a procuração indevida.",
+      "D": "Incorreta. Extorsão exige constrangimento mediante 'violência ou grave ameaça' (impor terror à vítima). Mévio 'induziu' o avô confuso e doente, não o ameaçou.",
+      "E": "Incorreta. Como existe tipo penal específico de proteção hipervulnerável na Lei do Idoso, afasta-se o tipo genérico do CP (estelionato)."
+    }
+  },
+  {
+    "assunto": "Lei de Crimes Ambientais (Lei 9.605/1998)",
+    "enunciado": "O Ministério Público denuncia a empresa madeireira 'X-Tudo Ltda' e seu diretor-presidente, Marcos, pelo crime de destruir floresta de preservação permanente (art. 38). No curso do processo penal, Marcos consegue provar que estava viajando na época e não tinha conhecimento nem emitiu ordens para a destruição, sendo absolvido por completa atipicidade/falta de provas e dolo de sua conduta. Como deve ficar a situação processual da Pessoa Jurídica ('X-Tudo Ltda')?",
+    "alternativas": {
+      "A": "Se o diretor da empresa (pessoa física) foi absolvido, a condenação da Pessoa Jurídica deve ser extinta automaticamente por via de arrastamento, consubstanciado na teoria da dupla imputação.",
+      "B": "A Pessoa Jurídica pode prosseguir respondendo sozinha ao processo e ser condenada penalmente, caso seja comprovado que a infração foi cometida por determinação de seu ente colegiado ou em seu benefício, independentemente da absolvição da pessoa física dirigente.",
+      "C": "A Pessoa Jurídica não pode cometer crime no Brasil. Ela responde exclusivamente perante as varas civis federais.",
+      "D": "O juiz substituirá a pena da Pessoa Jurídica, aplicando uma prisão de diretores substitutos.",
+      "E": "A ação será nula desde o início, pois o MP deveria ter denunciado exclusivamente a pessoa jurídica."
+    },
+    "gabarito": "B",
+    "fundamentacao_correta": "A alternativa B está correta. A jurisprudência do Supremo Tribunal Federal (RE 548181) definiu, com repercussão geral, a INDEPENDÊNCIA E AUTONOMIA da responsabilização penal da Pessoa Jurídica nos crimes ambientais, REJEITANDO A TEORIA DA DUPLA IMPUTAÇÃO. Ou seja, a PJ pode ser processada e punida sozinha. O fato de a autoria da pessoa física (diretor) não ter sido provada, ou de ele ser absolvido (mas restar provado que a diretoria geral/empresa determinou o crime ou se beneficiou dele), não salva a PJ da sua pena (multas, suspensão de atividades, interdição).",
+    "fundamentacao_incorretas": {
+      "A": "Incorreta. A antiga jurisprudência do STJ exigia a dupla imputação forçada (denunciar os dois ou nenhum). Hoje, isso ruiu; a responsabilidade da PJ é autônoma.",
+      "C": "Incorreta. Art. 225, §3º da Constituição e a Lei 9.605/98 prevêem crime da Pessoa Jurídica (sim, pena criminal!).",
+      "D": "Incorreta. Pessoas jurídicas não vão presas fisicamente (penas são multas, interdição, proibição de contratar, serviços à comunidade).",
+      "E": "Incorreta. O MP estava correto em denunciar os dois. A absolvição de um faz parte do devido processo legal probatório, não anulando o processo contra o outro réu coletivo."
+    }
+  },
+  {
+    "assunto": "Crimes de Preconceito (Lei 7.716/1989)",
+    "enunciado": "A Lei 7.716/1989 define, em seu art. 20, § 1º, um tipo penal específico que carrega uma pena severa (Reclusão de 2 a 5 anos e multa), superior a quase todos os outros delitos de impedimento de acesso da mesma lei. Esta pena máxima refere-se à conduta específica de:",
+    "alternativas": {
+      "A": "Impedir o ingresso de alunos negros em escolas de ensino básico federais ou estaduais.",
+      "B": "Fabricar, comercializar, distribuir ou veicular símbolos, emblemas, ornamentos, distintivos ou propaganda que utilizem a cruz suástica ou gamada, para fins de divulgação do nazismo.",
+      "C": "Obstar a promoção funcional (carreira) na Polícia Militar exclusivamente em virtude de procedência nacional (xenofobia).",
+      "D": "Recusar, em hospital privado, atendimento médico de emergência baseado em homofobia.",
+      "E": "Demissão sem justa causa provada de funcionários de origem indígena."
+    },
+    "gabarito": "B",
+    "fundamentacao_correta": "A alternativa B está correta. A fabricação, veiculação e comércio da cruz suástica ou símbolos do Nazismo, com a finalidade de divulgá-lo, possuem o tipo penal de maior gravidade (pena base) dentro da referida lei: reclusão de 2 (dois) a 5 (cinco) anos e multa (art. 20, § 1º). A lei combate o nazismo como núcleo histórico primário do ódio de superioridade racial/genocida no mundo moderno.",
+    "fundamentacao_incorretas": {
+      "A": "Incorreta. O crime de impedir acesso a estabelecimento de ensino (art. 6º) prevê reclusão de 3 a 5 anos (pena máxima semelhante, mas mínima maior), porém o foco clássico do questionamento sobre pena *distinta e emblemática* com multa agregada é a Suástica.",
+      "C": "Incorreta. O crime de obstar promoção funcional/cargos (art. 3º e 4º) possui pena de 2 a 5 anos de reclusão (sem estipulação cumulada imediata da multa da mesma forma descrita).",
+      "D": "Incorreta. Hospital é estabelecimento e amolda-se à segregação de acesso local (art. 5º).",
+      "E": "Incorreta. A demissão/obstar emprego (art. 4º) prevê também pena de 2 a 5 anos."
+    }
+  },
+  {
+    "assunto": "Crimes de Trânsito (Lei 9.503/1997 - CTB)",
+    "enunciado": "Uma inovação jurídica extremamente severa foi introduzida no CTB em 2020. O art. 312-A dispõe sobre uma vedação legal impositiva imposta ao juiz na hora de aplicar as penas (fase final da sentença) para os motoristas incursos em crimes de trânsito gravíssimos e qualificados. Segundo esse artigo, aos crimes de homicídio culposo qualificado pela embriaguez (art. 302, § 3º) e lesão corporal culposa qualificada pela embriaguez (art. 303, § 2º):",
+    "alternativas": {
+      "A": "É vedada a aplicação da suspensão do direito de dirigir, para garantir que o réu possa trabalhar e pagar pensão à vítima.",
+      "B": "O juiz é obrigado a fixar regime inicialmente fechado em penitenciária de segurança máxima.",
+      "C": "Aplica-se a perda automática do veículo em favor dos parentes da vítima, independentemente da propriedade lícita.",
+      "D": "Não se aplica a substituição de pena privativa de liberdade por pena restritiva de direitos (art. 44 do CP).",
+      "E": "Fica proibido o julgamento por juízo singular estadual, avocando a competência do Tribunal do Júri independentemente do dolo."
+    },
+    "gabarito": "D",
+    "fundamentacao_correta": "A alternativa D está correta. A inserção do Art. 312-A pela Lei 14.071/2020 proibiu categoricamente um dos benefícios penais mais concedidos do Brasil aos crimes culposos: 'Para os crimes relacionados nos arts. 302, § 3º e 303, § 2º deste Código (homicídio culposo e lesão grave ou gravíssima culposa no trânsito QUANDO O AGENTE ESTIVER SOB EFEITO DE ÁLCOOL OU DROGAS), *NÃO SE APLICA a substituição de pena privativa de liberdade por pena restritiva de direitos* prevista no art. 44 do Código Penal'. Ou seja, o juiz condena à prisão (reclusão) e a pessoa terá de cumprir (fechado/semiaberto/aberto), sem poder trocar por cesta básica/serviços à comunidade.",
+    "fundamentacao_incorretas": {
+      "A": "Incorreta. A suspensão de dirigir é a principal pena cumulativa e protetiva nestes crimes (ele vai ficar sem CNH).",
+      "B": "Incorreta. Sendo crime culposo, o limite da pena baseia-se no art. 33 do CP. Um homicídio culposo no trânsito bêbado dá de 5 a 8 anos (começa no semiaberto na maioria das vezes para primários).",
+      "C": "Incorreta. O perdimento se dá com instrumentos do crime doloso, de drogas, de lavagem; no trânsito, a reparação cível (danos morais) sequestra os bens civis e o DPVAT atua.",
+      "E": "Incorreta. O júri só atua em crimes DOLOSOS contra a vida. Esses do CTB são culposos (ainda que embriagado)."
+    }
+  },
+  {
+    "assunto": "Estatuto do Desarmamento (Lei 10.826/2003)",
+    "enunciado": "Atletas do tiro desportivo, caçadores e colecionadores (conhecidos como CACs) detinham, perante os Decretos Presidenciais anteriores a 2023, permissão precária para transportar uma arma de fogo de porte, curta e municiada, no trajeto entre sua residência e o clube de tiro, utilizando-se da Guia de Tráfego como salvaguarda (chamado 'porte de trânsito'). Com as revogações e as novas regulamentações (Decreto 11.615/2023), qual é a conduta imputada, hoje, a um CAC flagrado no trajeto residência-clube com sua arma municiada (pronta para uso) no coldre da cintura?",
+    "alternativas": {
+      "A": "Ato lícito, uma vez que a lei assegura a legítima defesa do acervo (armas caras) e a Guia de Tráfego continua amparando o porte alimentado no trajeto.",
+      "B": "Fato atípico perante o Estatuto do Desarmamento, punido apenas com cassação do CR pelo Exército, se o atirador possuir a Guia de Tráfego.",
+      "C": "O atirador comete o crime de Porte Ilegal de Arma de Fogo (art. 14 ou 16), pois o novo decreto exige que as armas desportivas e de caça sejam transportadas desmuniciadas e acondicionadas separadamente das munições no trajeto.",
+      "D": "Comete omissão de cautela qualificada em razão da violação à Portaria do COLOG.",
+      "E": "Não haverá crime se o CAC comprovar filiação de no mínimo 3 anos em clube de tiro e que disparou os 100 tiros anuais regulamentares."
+    },
+    "gabarito": "C",
+    "fundamentacao_correta": "A alternativa C está correta. É preciso estar atualizadíssimo para as provas atuais! O Decreto 11.615/2023 acabou com o chamado 'porte de trânsito municiado' dos CACs. Atualmente (Art. 33 do decreto), a Guia de Tráfego autoriza o TRÂNSITO, mas exige que 'as armas de fogo desportivas e de caça (...) sejam transportadas DESMUNICIADAS e ACONDICIONADAS (dentro da mala/estojo) de maneira que NÃO POSSAM SER FEITAS DE PRONTO USO (uso imediato)', com as munições em local separado. O CAC flagrado portando-a na cintura e municiada age fora da determinação legal e comete o CRIME DE PORTE ILEGAL DE ARMA DE FOGO (art 14 ou 16 do Estatuto, a depender do calibre).",
+    "fundamentacao_incorretas": {
+      "A": "Incorreta. A regulamentação que permitia isso caiu.",
+      "B": "Incorreta. Como a arma está pronta para uso em via pública fora dos limites estritos da permissão (desmuniciada), incide o núcleo penal do porte ilegal e atrai reclusão.",
+      "D": "Incorreta. Omissão recai sobre acesso a terceiros sem cautela.",
+      "E": "Incorreta. O tempo de filiação não garante o direito de andar armado municiado nas vias públicas após os novos decretos."
+    }
+  },
+  {
+    "assunto": "Estatuto da Criança e do Adolescente (Lei 8.069/1990)",
+    "enunciado": "A fim de evitar fraudes e crimes ligados ao sequestro e tráfico de crianças, o ECA regulamenta rigidamente as viagens de menores. A respeito da autorização para viagens NACIONAIS, assinale a regra vigente no art. 83 do ECA com as alterações pela Lei 13.812/2019:",
+    "alternativas": {
+      "A": "Nenhuma criança ou adolescente menor de 18 anos poderá viajar para fora da comarca onde reside desacompanhado dos pais ou sem expressa autorização judicial.",
+      "B": "Nenhuma criança ou adolescente menor de 16 (dezesseis) anos poderá viajar para fora da comarca onde reside desacompanhado dos pais ou dos responsáveis sem expressa autorização judicial, salvo se estiver acompanhado de ascendente ou colateral maior (até 3º grau), comprovado o parentesco, ou de pessoa maior com autorização expressa do pai, mãe ou responsável.",
+      "C": "As viagens entre comarcas contíguas da mesma região metropolitana exigem autorização judicial caso o menor utilize ônibus rodoviário interestadual na rota.",
+      "D": "Menores de 16 anos podem viajar desacompanhados de qualquer familiar se possuírem passaporte válido, que substitui a autorização judicial em viagens nacionais e internacionais.",
+      "E": "É crime punido com reclusão o ato da empresa de ônibus vender a passagem sem verificar a certidão de nascimento do adolescente viajante desacompanhado."
+    },
+    "gabarito": "B",
+    "fundamentacao_correta": "A alternativa B está correta. A redação do art. 83 da Lei 8.069 sofreu uma mudança importantíssima em 2019. Antes, adolescentes a partir de 12 anos viajavam sozinhos no Brasil. Agora, a regra endureceu: CRIANÇAS OU ADOLESCENTES MENORES DE 16 (dezesseis) ANOS não podem viajar (sozinhos ou com desconhecidos) sem autorização judicial expressa. As exceções à autorização do juiz são: 1- Viagem entre comarcas contíguas (mesmo Estado/Região Metropolitana); 2- Acompanhado de ascendente ou parente até o 3º grau maior de idade (ex: tio, irmão, avô) provando o parentesco via RG; 3- Acompanhado de outro maior desde que haja autorização ASSINADA/FIRMA RECONHECIDA pelos pais/responsáveis.",
+    "fundamentacao_incorretas": {
+      "A": "Incorreta. A regra de restrição com exigência de autorização é para os menores de 16 (dezesseis), não abrangendo os adolescentes de 16 e 17 (que viajam livremente em território nacional com a própria identidade).",
+      "C": "Incorreta. A viagem de comarcas contíguas na MESMA unidade da federação (ex: Recife para Olinda) constitui exceção isenta, onde ele se desloca sem precisar bater na porta do juiz.",
+      "D": "Incorreta. Passaporte prova identidade internacional. A viagem internacional obedece as regras do CNJ/Polícia Federal (que anota autorização no próprio passaporte ou anexo).",
+      "E": "Incorreta. É infração ADMINISTRATIVA perante o ECA para a empresa transportadora (multa), mas não é crime de reclusão (não está nos tipos penais do ECA do 228 ao 244-B)."
+    }
+  },
+  {
+    "assunto": "Lei de Drogas (Lei 11.343/2006)",
+    "enunciado": "A respeito do crime de Posse de Drogas para Consumo Pessoal (art. 28) à luz do emblemático e histórico julgamento do Recurso Extraordinário (RE) 635.659 pelo Supremo Tribunal Federal em 2024, assinale a opção correta que consolida a tese fixada pela Corte Máxima sobre a Maconha (Cannabis sativa):",
+    "alternativas": {
+      "A": "O STF considerou inconstitucional todo o art. 28 e extirpou-o do ordenamento jurídico, liberando o porte e a venda de pequenas quantidades de maconha em território nacional (legalização total).",
+      "B": "O STF fixou a tese de que o porte de maconha para consumo próprio continua sendo ilícito, MAS ostenta agora a natureza de infração administrativa/ilícito civil (e não mais crime), estipulando um critério quantitativo objetivo de 40 gramas ou 6 plantas fêmeas para presumir o uso pessoal (presunção relativa).",
+      "C": "O STF manteve o caráter criminal da conduta para os usuários primários de maconha, mas determinou que o flagrante seja reduzido a 10 gramas absolutas, acima do qual será tráfico hediondo.",
+      "D": "A decisão aplicou-se também ao porte de cocaína e drogas sintéticas, descriminalizando inteiramente qualquer posse com fins de consumo, devendo a polícia se abster de fazer TCO em qualquer circunstância e para qualquer droga.",
+      "E": "O STF considerou que 40 gramas formam uma presunção absoluta de usuário (jure et de jure), de modo que o indivíduo flagrado vendendo e ofertando em dinheiro os 40 gramas será classificado forçosamente como usuário infrator civil e não traficante."
+    },
+    "gabarito": "B",
+    "fundamentacao_correta": "A alternativa B está correta. A tese vencedora e final do Tema 506 (RE 635.659) do STF definiu exatamente isso: 1) Não houve a descriminalização do tráfico e a maconha não foi legalizada (continua sendo ilícita/proibida a posse e não se pode fumar na rua). 2) A posse estrita de maconha para consumo NÃO acarreta as consequências de um CRIME PENAL, passando a ser um ILÍCITO ADMINISTRATIVO E CIVIL (permanecendo as medidas de advertência e comparecimento a curso). 3) Foi estabelecido, até que o Congresso decida, o limite quantitativo de presunção de 40 gramas ou 6 plantas fêmeas para separar o usuário de maconha do traficante. Contudo, essa presunção é RELATIVA (o sujeito pego com 20g portando balança de precisão, vendendo ou embalando fracionado pode ser indiciado e punido como traficante pelo delegado, com base nas demais provas objetivas do caso).",
+    "fundamentacao_incorretas": {
+      "A": "Incorreta. Legalizar implicaria liberar mercado e revogar os artigos. O STF realizou a DESPENALIZAÇÃO (tirar as consequências criminais/manchas penais do art 28), mantendo o ilícito no ordenamento jurídico sob a capa cível/administrativa.",
+      "C": "Incorreta. Tirou a natureza de 'infração penal' e o patamar fixado foi 40g (não 10g).",
+      "D": "Incorreta. A decisão (por limitação do pedido inicial no recurso) aplicou-se EXCLUSIVAMENTE À MACONHA (Cannabis sativa).",
+      "E": "Incorreta. A presunção (40 gramas) é RELATIVA (juris tantum). Quem porta a droga e é pego 'no ato de vender' ou preenche o dolo do art. 33 (tráfico) responde pelo crime gravíssimo, independentemente de ter menos de 40 gramas."
+    }
+  },
+  {
+    "assunto": "Lei de Abuso de Autoridade (Lei 13.869/2019)",
+    "enunciado": "Diante da entrada em vigor da nova Lei de Abuso, houve tipificação de conduta restritiva quanto à famosa e antiga 'Carteirada' e outros privilégios estatais indevidos. João, Policial Civil de Pernambuco (em dia de folga e à paisana), frequenta uma casa de espetáculos e exige ao segurança na portaria do teatro entrar sem pagar ingresso no evento privado, sacando seu distintivo e ameaçando prender o funcionário se a sua passagem for bloqueada. João argumenta que o cargo lhe dá trânsito livre (o que a lei lhe outorga só em locais sob investigação ou serviço). Considerando a Lei 13.869/19:",
+    "alternativas": {
+      "A": "João comete apenas infração ética e violação da Lei Maria da Penha (se a segurança for mulher).",
+      "B": "A conduta de João se amolda perfeitamente ao art. 33 da Lei de Abuso de Autoridade: 'Exigir informação ou cumprimento de obrigação (...) sem expresso amparo legal', com a figura equiparada de se utilizar de cargo ou função pública para obter vantagem ou privilégio indevido (Carteirada).",
+      "C": "João agiu em legítima defesa de suas prerrogativas de segurança pública (livre trânsito ostensivo).",
+      "D": "João comete crime de concussão (art. 316, CP) qualificada, pois a carteirada impôs pagamento de propina (equivalente ao valor do ingresso) contra o empresário.",
+      "E": "João comete o crime de invasão a domicílio alheio de espetáculos desportivos (crime extravagante)."
+    },
+    "gabarito": "B",
+    "fundamentacao_correta": "A alternativa B está correta. A chamada 'Carteirada' tem tipo penal certeiro: Parágrafo Único do Art. 33 da LAA. 'Incorre na mesma pena quem se UTILIZA DE CARGO OU FUNÇÃO PÚBLICA (João com seu distintivo de policial) ou invoca a condição de agente público para EXIMIR-SE DE OBRIGAÇÃO LEGAL (pagar a bilheteria) ou para OBTER VANTAGEM OU PRIVILÉGIO INDEVIDO (entrar de graça no teatro particular)'. A pena é branda (detenção de 6 meses a 2 anos), mas fere severamente o agente ao macular os antecedentes para eventuais efeitos secundários e condenações no estatuto.",
+    "fundamentacao_incorretas": {
+      "A": "Incorreta. Há previsão de tipificação penal sim.",
+      "C": "Incorreta. Livre acesso/ingresso das forças de segurança aplica-se, por lei, ESTRITAMENTE QUANDO ESTÃO EM SERVIÇO DE APURAÇÃO ou diligência local. Exigir benefício cível para lazer próprio de folga (de graça) é crime.",
+      "D": "Incorreta. Concussão exige exigir VANTAGEM INDEVIDA para SI. Se João pedisse $500,00 para proteger o teatro, seria concussão. Mas ele usou do cargo para furtar-se da regra geral de convivência. No conflito aparente de normas, o princípio da especialidade e proporcionalidade puxa o ato vexatório puro de 'dar carteirada e exigir entrar' para a Lei 13.869/19.",
+      "E": "Incorreta. O local era público na circulação de pessoas (teatro de bilheteria)."
+    }
+  },
+  {
+    "assunto": "Estatuto do Idoso (Lei 10.741/2003)",
+    "enunciado": "A respeito do crime de 'Apropriação Indébita' peculiar às pessoas idosas (Art. 102), imagine que um indivíduo retire R$ 5.000,00 da conta bancária de um idoso sem o consentimento deste ou com vício de vontade e, posteriormente, aplique esse dinheiro na sua própria poupança pessoal ou compre uma motocicleta no seu nome (em nome do réu). Além de consumar o crime base do art. 102 (Apropriar-se de proventos do idoso - reclusão de 1 a 4 anos), esse dinheiro desviado do idoso está sob escopo da:",
+    "alternativas": {
+      "A": "Imunidade familiar absoluta, não sofrendo arresto criminal se o dinheiro foi depositado no nome do filho do idoso.",
+      "B": "Invisibilidade bancária do idoso falecido.",
+      "C": "Lei de Lavagem de Dinheiro (ocultar os R$ 5 mil e comprar bem no nome para dissimular/gastar produto de crime antecedente contra o idoso), configurando concurso material dependendo da complexidade das transferências.",
+      "D": "Não caracteriza nenhum crime patrimonial e a vítima só processa a agência bancária pelo CDC.",
+      "E": "Gera para o réu o privilégio legal na restituição de dívidas civis da família contraída sem assinatura."
+    },
+    "gabarito": "C",
+    "fundamentacao_correta": "A alternativa C está correta. Este é um tipo de cobrança interdisciplinar focada no alto nível das carreiras policiais. O crime do art. 102 do Idoso ('apropriar-se ou desviar') constitui infração penal. Como no Brasil (após 2012) a Lei de Lavagem de Dinheiro (Lei 9.613) adotou a 3ª Geração, QUALQUER crime pode ser antecedente. Se o réu rouba o idoso (obtém dinheiro sujo - crime do Estatuto) e depois oculta o rastro desse dinheiro no sistema bancário ou compra uma moto tentando dar aparência de negócio lícito com o seu lucro marginal sujo, ele passa a incidir também (concurso material) no crime de Lavagem de Capitais (reclusão 3 a 10).",
+    "fundamentacao_incorretas": {
+      "A": "Incorreta. O art. 183 do Código Penal impede que escusas absolutórias recaiam sobre vítimas idosas (acima de 60 anos). O filho pode ser preso e condenado e terá arresto patrimonial.",
+      "B": "Incorreta. Expressão juridicamente inexistente.",
+      "D": "Incorreta. Tais atos geram graves crimes patrimoniais perante o Estatuto do Idoso e a jurisprudência processual.",
+      "E": "Incorreta. Privilégio onde o crime corrói o patrimônio da vítima não tem nenhum amparo no ordenamento."
+    }
+  },
+  {
+    "assunto": "Lei Maria da Penha (Lei 11.340/2006)",
+    "enunciado": "A respeito do instituto das Medidas Protetivas de Urgência concedidas ao ofensor (agressor), existe uma determinação específica elencada no inciso II do art. 22 para proteger não apenas a vítima, mas todo o núcleo sensível. Assinale a regra de proibição cabível que pode ser decretada pelo Juiz de Violência Doméstica ao ofensor que espancou a mulher:",
+    "alternativas": {
+      "A": "Proibição de o agressor de ingressar exclusivamente na residência oficial/cartorial do casal; aos locais de trabalho da mulher ele tem passe livre pela Constituição.",
+      "B": "Proibição de aproximação da ofendida, limitando-se esta regra à pessoa da mulher, sendo vedado o juiz ordenar distância dos familiares (como a mãe e os irmãos dela) por não habitarem ali.",
+      "C": "Proibição de contato com a ofendida, de seus familiares e de testemunhas por qualquer meio de comunicação, além do limite mínimo de distância entre eles estipulado pelo juiz.",
+      "D": "Proibição de saída do município por um período superior a dois anos imposto ao ofensor sumariamente.",
+      "E": "Proibição absoluta de utilizar a rede social ou ter qualquer conta no Whatsapp ou no Instagram por toda a vida."
+    },
+    "gabarito": "C",
+    "fundamentacao_correta": "A alternativa C está correta. A letra seca da Lei (Art. 22, III) é um pacote amplo para salvaguardar a paz total. O juiz pode determinar a PROIBIÇÃO DE CONDUTAS, entre elas: 'Aproximação da ofendida, de seus FAMILIARES (mãe, pai dela) e das TESTEMUNHAS, fixando o limite mínimo de distância'. E o inciso seguinte vai além: 'Contato com a ofendida, de seus FAMILIARES e testemunhas POR QUALQUER MEIO DE COMUNICAÇÃO' (o agressor fica proibido de ligar, passar zap, e-mail para a mulher e para a sogra/cunhado, e de intimidar a testemunha).",
+    "fundamentacao_incorretas": {
+      "A": "Incorreta. O juiz proíbe expressamente a aproximação e frequência em locais de ofício da mulher (local de trabalho, padaria que frequenta, ginásio onde ela treina - art. 22, III, 'c').",
+      "B": "Incorreta. Os familiares da ofendida possuem escudo pela proteção do art. 22. Impedir que ele assedie e ameace os pais da vítima é fundamental para garantir a rede de apoio da mulher.",
+      "D": "Incorreta. Isso requer decreto cautelar criminal do CP, não sendo arrolada meramente como protetiva civil inibitória básica na MP (e não se decreta 'sumariamente para fora da cidade').",
+      "E": "Incorreta. A lei proíbe 'contato com a ofendida por meios eletrônicos', mas a exclusão das contas sociais integrais sem limite é um decreto atípico exagerado que feriria o contato dele com outras esferas lícitas do trabalho ou mundo (o juiz bane o contato com as pessoas chaves)."
+    }
+  },
+  {
+    "assunto": "Interceptação Telefônica (Lei 9.296/1996)",
+    "enunciado": "A respeito do crime previsto na Lei 9.296/1996 (Realizar interceptação telefônica sem ordem judicial ou quebrar segredo de justiça), o artigo 10 da referida lei prevê penalidades severas de 2 a 4 anos e multa. Porém, esse tipo foi ampliado para abarcar também as novas tecnologias ambientais inseridas na lei. Segundo a jurisprudência que incide sobre este artigo, realizar a gravação clandestina de uma conversa entre DUAS pessoas (ambas sem saberem da gravação) por alguém (um terceiro que instalou a escuta escondida) que as quer prejudicar gera qual responsabilidade para este 3º invasor?",
+    "alternativas": {
+      "A": "A conduta configura crime autônomo da Lei 9.296, respondendo ele por Interceptação e Captação Ambiental Clandestina, cuja tipificação legal atinge terceiros e não as próprias vítimas da gravação.",
+      "B": "A conduta do agente é um simples atentado cível de violação de privacidade (Art. 5, X da CF) amparada apenas por danos morais.",
+      "C": "O crime apenas existirá se o 3º divulgou a gravação publicamente num canal de televisão para ganhar dinheiro, caso contrário a gravação amadora guardada no pen drive é atípica.",
+      "D": "O agente será julgado e processado perante o juizado especial criminal por se tratar da infração penal de bisbilhotar das contravenções penais.",
+      "E": "O agente ficará imune (isenção de pena), pois a Lei autoriza qualquer cidadão a produzir prova contra qualquer autoridade pública por meio da interceptação do cidadão anônimo em desfavor da malversação (o 'Cidadão X' interceptando a prefeitura)."
+    },
+    "gabarito": "A",
+    "fundamentacao_correta": "A alternativa A está correta. A conduta de 'terceiros' inserindo microfones ou grampeando um telefone entre a vítima 1 e a vítima 2 clandestinamente consuma perfeitamente o CRIME do Art. 10 da Lei 9.296/96 (Realizar interceptação de comunicações, de informática, ou quebrar sigilo de forma sub-reptícia, SEM ORDEM JUDICIAL ou fora das condições em lei). Também há previsão inserida no Art. 10-A (inserido pelo Pacote Anticrime em 2019): Realizar 'captação ambiental' de sinais acústicos ou ópticos, sem ordem e fora da lei, para fins além da autodefesa. O terceiro espião é quem pratica a invasão.",
+    "fundamentacao_incorretas": {
+      "B": "Incorreta. É crime punido com RECLUSÃO de 2 a 4 anos, e multa. Além do dano cível evidente.",
+      "C": "Incorreta. O tipo do art. 10 diz 'REALIZAR interceptação'. O verbo núcleo foca no *ato da espionagem clandestina para captar* os sinais telefônicos ou de rede, não exigindo a venda ou transmissão na TV para o crime do grampeamento se consumar (sendo formal materializada ali).",
+      "D": "Incorreta. As penas (chegando a 4 anos de reclusão) sobem para as varas comuns criminais. Excedendo a competência dos JECs (teto 2 anos).",
+      "E": "Incorreta. Não existe a figura do cidadão justiceiro interceptador perante a CF/88. Apenas o Estado (com autorização de juiz) pode violar os sinais entre duas pessoas alheias (terceiros) para buscar prova."
+    }
+  },
+  {
+    "assunto": "Estatuto da Criança e do Adolescente (Lei 8.069/1990)",
+    "enunciado": "A respeito das Disposições Finais e Transitórias de crimes, o Art. 241-A pune o indivíduo que 'OFRECER, trocar, disponibilizar, transmitir, por qualquer meio, na rede de computadores ou internet, registros que contenham cena de sexo envolvendo criança ou adolescente'. Já o Art. 241-B pune o 'ADQUIRIR, possuir (HD) ou armazenar (em nuvem/disco)' a pornografia. Se um adolescente de 16 anos baixa, coleciona (arquiva) no celular e repassa num grupo os vídeos pornográficos que gravou de outra menina de 13 anos com o consentimento dela na escola. Como as Varas lidam com essa gravidade do adolescente espalhador e armazenador:",
+    "alternativas": {
+      "A": "O adolescente infrator deverá ser julgado pelo Tribunal do Júri e sofrer as penalidades na Penitenciária Nacional Juvenil pela nova portaria interministerial de segurança cibernética.",
+      "B": "O adolescente incorre nas sanções civis multadas, não podendo receber internação nem semi-liberdade por não haver a 'violência física ou grave ameaça' prevista no inciso I do 122 do ECA, cabendo-lhe penas alternativas, desde que não seja infrator reiterado.",
+      "C": "O adolescente responde pela 'Lei Geral de Proteção de Dados - LGPD', tendo o aparelho desconfigurado por determinação judicial, sem aplicação da ação socioeducativa.",
+      "D": "É inimputável total com as medidas educacionais dispensadas diante do ato consentido pela menina da mesma idade.",
+      "E": "O adolescente responderá, após aos 18 anos, por todos os compartilhamentos retroativos numa única pena estipulada pela vara de entorpecentes e abuso unificada perante a Polícia Federal."
+    },
+    "gabarito": "B",
+    "fundamentacao_correta": "A alternativa B está correta. Este é um dilema diário na Justiça. O adolescente comete atos infracionais extremamente graves (análogos ao art. 241-A e B e art. 240, produção e distribuição de pornografia infantil). CONTUDO, a Sexta Turma do STJ e o ECA (Art. 122) firmaram regra que: como os atos cibernéticos de pornografia (mesmo pedofilia virtual) não abrigam o uso de *violência física* no contato ou de *grave ameaça direta contra a pessoa* do ofendido na rua, ele NÃO atrai a internação do inciso I. Sem a violência, o adolescente só será internado se comprovarem reiteração nos ilícitos do sistema. Na prática, a vara juvenil instaura a ação por Ato Infracional, aplicando-lhe as medidas do meio aberto (liberdade assistida, serviços à comunidade) em sua sentença de 1º grau primária.",
+    "fundamentacao_incorretas": {
+      "A": "Incorreta. O Júri não tem jurisdição para menor. E 'Penitenciária Nacional Juvenil' não existe (e fere os nomes do Sinase - Fundação Casa, Case, etc).",
+      "C": "Incorreta. Vai receber a Ação Socioeducativa grave promovida pelo Promotor de Justiça. (Não é tratado pela LGPD que gerencia e-commerces e bancos de dados civis).",
+      "D": "Incorreta. Consentimento de vulnerável (13 anos) é irrelevante frente ao abuso moral da sua divulgação, materializando a corrupção do bem jurídico. O adolescente infrator de 16, como ofensor, responderá penalmente na Seara do Sinase (ECA).",
+      "E": "Incorreta. Aos 18 anos termina o CP e o tempo retroativo das ações análogas é da data do FATO (onde tinha 16). Responde tudo no crivo dos ritos juvenis protetivos até seus 21 de idade máxima, pela Justiça Estadual de Infância e não pelas Varas da PF."
+    }
+  }
+]

@@ -74,10 +74,13 @@ class DailyCheckInManager(context: Context) {
         val baseSeconds = if (lastStudyDate == today) current.todayStudySeconds else 0
         val newSeconds = (baseSeconds + seconds).coerceAtLeast(0)
 
-        prefs.edit()
-            .putString(KEY_LAST_STUDY_DATE, today)
-            .putInt(KEY_TODAY_STUDY_SECONDS, newSeconds)
-            .apply()
+        // Throttle disk writes: persist every 10 seconds or on bulk increment to prevent I/O stutter
+        if (newSeconds % 10 == 0 || seconds >= 10) {
+            prefs.edit()
+                .putString(KEY_LAST_STUDY_DATE, today)
+                .putInt(KEY_TODAY_STUDY_SECONDS, newSeconds)
+                .apply()
+        }
 
         _checkInState.value = current.copy(
             todayStudySeconds = newSeconds
@@ -160,6 +163,13 @@ class DailyCheckInManager(context: Context) {
     }
 
     fun setTimerRunning(isRunning: Boolean) {
+        if (!isRunning) {
+            val today = DailyCheckInHelper.getTodayDateString()
+            prefs.edit()
+                .putString(KEY_LAST_STUDY_DATE, today)
+                .putInt(KEY_TODAY_STUDY_SECONDS, _checkInState.value.todayStudySeconds)
+                .apply()
+        }
         _checkInState.value = _checkInState.value.copy(isTimerRunning = isRunning)
     }
 

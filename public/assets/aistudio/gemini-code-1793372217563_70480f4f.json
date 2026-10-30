@@ -1,0 +1,382 @@
+[
+  {
+    "assunto": "Lei de Drogas (Lei 11.343/2006)",
+    "enunciado": "Policiais militares em patrulhamento de rotina passam em frente a uma residência e sentem um 'forte odor de maconha' vindo de dentro do imóvel. Com base exclusivamente nesse odor, invadem a casa sem mandado judicial, encontram 10 kg de maconha e prendem o morador por tráfico de drogas. Segundo a pacífica jurisprudência do Superior Tribunal de Justiça (STJ) sobre a inviolabilidade domiciliar:",
+    "alternativas": {
+      "A": "A invasão é lícita, pois o crime de guardar drogas é permanente e o odor forte caracteriza a fundada suspeita de flagrante delito.",
+      "B": "A invasão é lícita apenas se o morador confessar informalmente o crime antes de os policiais abrirem a porta.",
+      "C": "A invasão é ilícita (prova nula), pois o mero odor de droga não constitui, por si só, justa causa evidente para o ingresso forçado em domicílio sem prévia investigação.",
+      "D": "A invasão é ilícita no período noturno, mas perfeitamente legal se ocorrer durante o dia.",
+      "E": "O STJ considera a prova lícita, mas o policial responderá por abuso de autoridade na modalidade culposa."
+    },
+    "gabarito": "C",
+    "fundamentacao_correta": "A alternativa C está correta. A Terceira Seção do STJ pacificou o entendimento de que o mero cheiro de maconha (odor) ou a atitude suspeita de 'correr para dentro de casa' ao ver a viatura NÃO SÃO SUFICIENTES para configurar a justa causa (fundadas razões) exigida para excepcionar a inviolabilidade do domicílio (art. 5º, XI, da CF). A polícia precisa de investigações prévias (campanas, denúncias detalhadas confirmadas) para invadir sem mandado.",
+    "fundamentacao_incorretas": {
+      "A": "Incorreta. O STJ superou a tese de que a mera natureza de 'crime permanente' daria carta branca à invasão. É preciso justa causa prévia demonstrada.",
+      "B": "Incorreta. O STJ exige que o consentimento do morador seja comprovado (idealmente gravado em vídeo) e livre de coação; o odor não legitima o ato, nem 'confissões informais' sob coerção policial.",
+      "D": "Incorreta. Sem justa causa, a invasão é ilícita de dia ou de noite.",
+      "E": "Incorreta. Não existe abuso de autoridade culposo e a prova (droga encontrada) é declarada absolutamente nula por derivação (frutos da árvore envenenada)."
+    }
+  },
+  {
+    "assunto": "Crimes de Trânsito (Lei 9.503/1997 - CTB)",
+    "enunciado": "Tício, motorista de um caminhão bitrem, comete um grave atropelamento culposo. A vítima morre no local. Tício, com medo de ser linchado pela população revoltada, foge imediatamente sem prestar socorro. Durante o inquérito, Tício alega que fugiu em razão do estado de necessidade (risco real de linchamento). Comprovado o risco de linchamento, como fica a responsabilização de Tício pelo crime do art. 302, § 1º, inciso III (Homicídio culposo majorado pela omissão de socorro)?",
+    "alternativas": {
+      "A": "Responderá pelo homicídio culposo com a pena majorada, pois o risco de linchamento não afasta a obrigação de prestar socorro.",
+      "B": "Responderá pelo homicídio culposo, mas a majorante da omissão de socorro será AFASTADA, pois a lei do CTB exige que o socorro seja prestado apenas 'quando possível fazê-lo sem risco pessoal'.",
+      "C": "Será totalmente absolvido, pois o estado de necessidade anula todo o fato criminoso.",
+      "D": "Responderá apenas por homicídio doloso em concurso com fuga do local (art. 305).",
+      "E": "Responderá pelo crime de omissão de socorro autônomo (art. 304)."
+    },
+    "gabarito": "B",
+    "fundamentacao_correta": "A alternativa B está correta. A causa de aumento de pena da omissão de socorro no CTB (tanto no homicídio quanto na lesão culposa) possui uma cláusula expressa de inexigibilidade de conduta diversa: 'deixar de prestar socorro, QUANDO POSSÍVEL FAZÊ-LO SEM RISCO PESSOAL'. Se comprovado o risco real de linchamento, o motorista não é obrigado a ficar no local apanhando. A majorante (aumento de pena) cai, e ele responde apenas pelo Homicídio Culposo simples.",
+    "fundamentacao_incorretas": {
+      "A": "Incorreta. A lei expressamente ressalva o 'risco pessoal' para afastar a obrigação da permanência física no local imediato.",
+      "C": "Incorreta. O estado de necessidade afastou apenas a exigência do socorro local (a majorante), mas não apaga o crime de homicídio culposo que ele já havia cometido ao atropelar por imprudência.",
+      "D": "Incorreta. A fuga por medo de agressão justa afasta a fuga voltada a burlar a responsabilidade penal (afasta o dolo do art 305). E o crime base segue culposo.",
+      "E": "Incorreta. Se ele foi o causador, a omissão seria majorante (art 302), mas como havia risco, nem a majorante e nem o crime autônomo incidem."
+    }
+  },
+  {
+    "assunto": "Estatuto do Desarmamento (Lei 10.826/2003)",
+    "enunciado": "Após as intensas alterações promovidas por Decretos Presidenciais, muitas armas antes classificadas como de uso permitido passaram a ser de uso restrito, e vice-versa. Caso um cidadão seja pego hoje portando um fuzil calibre 5.56 (arma de uso restrito pelas Forças Armadas) e uma pistola 9mm raspada (cuja numeração foi adulterada), o enquadramento hediondo na Lei 8.072/1990 será:",
+    "alternativas": {
+      "A": "Aplicado a ambas as armas, pois a lei de crimes hediondos abarca qualquer porte ilegal.",
+      "B": "Aplicado apenas ao fuzil, por ser arma longa.",
+      "C": "Aplicado a NENHUMA das armas, pois o Pacote Anticrime retirou a arma de USO RESTRITO do rol de crimes hediondos, mantendo apenas a arma de USO PROIBIDO (ex: armas químicas/disfarçadas).",
+      "D": "Aplicado apenas à pistola 9mm raspada, que se equipara a uso proibido.",
+      "E": "Aplicado a ambas, desde que comprovada a participação em organização criminosa."
+    },
+    "gabarito": "C",
+    "fundamentacao_correta": "A alternativa C está correta. ATENÇÃO MÁXIMA: O Pacote Anticrime (Lei 13.964/19) alterou a Lei dos Crimes Hediondos. Antes, arma de uso RESTRITO era hedionda. Agora, SOMENTE a posse ou porte de arma de fogo de uso PROIBIDO (art. 16, § 2º) é crime hediondo. Arma raspada (art. 16, §1º) e arma de uso restrito (art. 16, caput, como o fuzil 5.56) NÃO são mais crimes hediondos.",
+    "fundamentacao_incorretas": {
+      "A": "Incorreta. Apenas o uso proibido é hediondo.",
+      "B": "Incorreta. Arma longa ou curta não dita a hediondez, mas sim sua classificação como PROIBIDA.",
+      "D": "Incorreta. Arma raspada/com numeração suprimida (art 16, §1º) EQUIPARA-SE às penas do uso RESTRITO, logo, também NÃO É hediondo.",
+      "E": "Incorreta. A organização criminosa agrava penas, mas a natureza hedionda do crime de armas depende estritamente do enquadramento no art. 16, § 2º (Uso Proibido)."
+    }
+  },
+  {
+    "assunto": "Lei Maria da Penha (Lei 11.340/2006)",
+    "enunciado": "A respeito do crime de Descumprimento de Medida Protetiva de Urgência (Art. 24-A), Mévio aproxima-se de sua ex-mulher, violando a ordem de distanciamento, apenas para tentar entregar um presente ao filho do casal. Sendo preso em flagrante delito, Mévio alega que o crime é inconstitucional por ferir o princípio da intervenção mínima. Segundo o STJ, a consumação desse crime:",
+    "alternativas": {
+      "A": "Exige dolo específico de intimidar a ofendida; a mera entrega de presente afasta a tipicidade.",
+      "B": "Depende da ocorrência de violência física ou grave ameaça simultânea.",
+      "C": "Configura-se com o simples descumprimento deliberado da ordem judicial (crime formal), sendo irrelevante o motivo (entregar presente, saudade) ou a concordância da vítima.",
+      "D": "Fica absorvida pelo crime de desobediência se a ofendida perdoá-lo no local.",
+      "E": "É atípica se Mévio demonstrar que não foi devidamente citado da decisão por oficial de justiça, bastando aviso por whatsapp."
+    },
+    "gabarito": "C",
+    "fundamentacao_correta": "A alternativa C está correta. A jurisprudência assenta que o crime do Art. 24-A é de natureza FORMAL. O dolo exigido é o genérico: ter ciência da ordem judicial e descumpri-la voluntariamente. A finalidade do agente (entregar presente, pedir perdão, ou bater) é irrelevante para a consumação do crime, bem como o eventual 'consentimento' da vítima (pois o bem jurídico protegido é a Administração da Justiça / o respeito à ordem do Estado).",
+    "fundamentacao_incorretas": {
+      "A": "Incorreta. Não se exige dolo específico de intimidação.",
+      "B": "Incorreta. O mero cruzar a barreira de distância (ex: 200 metros) ou mandar uma mensagem no Whatsapp já consuma o crime.",
+      "D": "Incorreta. O art. 24-A afasta o crime geral de desobediência (princípio da especialidade).",
+      "E": "Incorreta. A ciência da medida pelo agressor pode ocorrer por qualquer meio válido (oficial de justiça, intimação na delegacia, audiência), desde que ele saiba da proibição."
+    }
+  },
+  {
+    "assunto": "Lei de Abuso de Autoridade (Lei 13.869/2019)",
+    "enunciado": "O Promotor de Justiça de uma cidade requisita ao Delegado de Polícia, de forma injustificada e com fim de perseguição pessoal, a instauração de um inquérito policial contra o prefeito, sabendo que o prefeito é totalmente inocente e não havendo indício algum de crime (conduta típica do art. 27 da LAA). O Delegado, por receio do Promotor, obedece à requisição e instaura o IP. Considerando o sujeito ativo nos crimes de abuso de autoridade:",
+    "alternativas": {
+      "A": "Somente o Delegado comete abuso de autoridade, pois apenas a polícia possui o poder de instaurar inquéritos.",
+      "B": "Somente o Promotor comete abuso de autoridade, pois Membros do Ministério Público sujeitam-se à LAA, e o Delegado agiu sob obediência hierárquica.",
+      "C": "Nenhum deles comete crime, eis que inquérito não gera prisão e não ofende bem jurídico.",
+      "D": "Tanto o Promotor quanto o Delegado poderão responder pelo crime, visto que a Lei de Abuso de Autoridade abrange membros do MP, magistrados, policiais e qualquer agente público que requisite ou instaure procedimento de forma abusiva.",
+      "E": "O Promotor responde por denunciação caluniosa e o Delegado por prevaricação."
+    },
+    "gabarito": "D",
+    "fundamentacao_correta": "A alternativa D está correta. O art. 2º da Lei 13.869/19 é claríssimo: 'É sujeito ativo do crime de abuso de autoridade QUALQUER agente público, servidor ou não, da administração direta, indireta ou fundacional de qualquer dos Poderes...'. O inciso III abarca expressamente 'membros do Ministério Público'. O art. 27 pune tanto quem REQUISITA (promotor) quanto quem INSTAURA (delegado) inquérito sem justa causa (sabendo da inocência). Como não há obediência hierárquica entre Delegado e MP (são órgãos independentes), a obediência cega a ordem manifestamente ilegal configura coautoria no abuso.",
+    "fundamentacao_incorretas": {
+      "A": "Incorreta. O Promotor que requisita o inquérito indevido pratica o núcleo do art. 27 da LAA.",
+      "B": "Incorreta. O Delegado não é subordinado do MP. Requisições ministeriais manifestamente ilegais não devem ser cumpridas sob pena de coautoria.",
+      "C": "Incorreta. Responder a um inquérito gera grave ofensa à honra, paz e status do cidadão, sendo crime o seu uso indevido.",
+      "E": "Incorreta. Sendo autoridades públicas atuando sob a capa do Estado (para prejudicar outrem), incide a Lei de Abuso de Autoridade (Especialidade)."
+    }
+  },
+  {
+    "assunto": "Estatuto da Criança e do Adolescente (Lei 8.069/1990)",
+    "enunciado": "Tício, em um ataque de fúria, mata o seu próprio filho recém-nascido. Diante desse crime bárbaro (homicídio contra descendente menor), a Justiça decreta a prisão preventiva de Tício e também a perda de seu poder familiar em relação aos seus outros dois filhos pequenos que moram na casa. Segundo o ECA, a perda do poder familiar em virtude de condenação criminal por crime doloso contra outrem exercida sob a mesma autoridade (filhos):",
+    "alternativas": {
+      "A": "Exige que a pena aplicada a Tício seja superior a 8 anos de reclusão.",
+      "B": "Depende de Ação Cível autônoma movida pelo Ministério Público; o juiz criminal não pode decretar a perda na própria sentença penal.",
+      "C": "É decretada como efeito extrapenal na própria sentença condenatória criminal, desde que o crime doloso sujeito a reclusão tenha sido cometido contra outrem igualmente titular do mesmo poder familiar ou contra o próprio filho.",
+      "D": "Ocorre de forma automática no recebimento da denúncia, não precisando constar na sentença final.",
+      "E": "Só se aplica caso Tício seja reincidente em crimes contra a vida."
+    },
+    "gabarito": "C",
+    "fundamentacao_correta": "A alternativa C está correta. A alteração trazida pela Lei 13.715/2018 incluiu no Código Penal (art. 92, II) e no ECA a previsão exata sobre o tema. A condenação por crime doloso sujeito à pena de reclusão cometido contra outrem igualmente titular do mesmo poder familiar (ex: matar a esposa) ou contra filho, filha ou outro descendente, IMPLICA a decretação da incapacidade para o exercício do poder familiar. Esse é um EFEITO EXTRAPENAL da sentença penal condenatória, declarado expressamente pelo juiz criminal na própria condenação (não precisa de ação cível separada).",
+    "fundamentacao_incorretas": {
+      "A": "Incorreta. Não há exigência de montante mínimo de pena; basta que seja crime DOLOSO SUJEITO A RECLUSÃO (homicídio, estupro, lesão gravíssima).",
+      "B": "Incorreta. O juiz criminal tem, sim, o dever e a competência de decretar esse efeito na sentença (art. 92 do CP).",
+      "D": "Incorreta. Efeitos secundários (art 92 CP) dependem do Trânsito em Julgado da condenação, e exigem declaração motivada na sentença (não são automáticos pelo mero recebimento da denúncia).",
+      "E": "Incorreta. A primariedade não salva o assassino do próprio filho de perder o pátrio poder (poder familiar) sobre os demais."
+    }
+  },
+  {
+    "assunto": "Lei de Crimes Ambientais (Lei 9.605/1998)",
+    "enunciado": "Uma grande construtora realiza o desmatamento de uma área de preservação permanente (APP) para erguer um condomínio de luxo, mediante decisões deliberadas de sua diretoria executiva visando maximizar lucros. O Ministério Público denuncia APENAS a pessoa jurídica (Construtora) pelo crime ambiental. Segundo a jurisprudência do STF (RE 548.181):",
+    "alternativas": {
+      "A": "A denúncia é nula, pois a responsabilização penal de Pessoa Jurídica no Brasil é inconstitucional.",
+      "B": "A denúncia é nula por desrespeitar a Teoria da Dupla Imputação, que exige a denúncia conjunta obrigatória da Pessoa Física (diretores).",
+      "C": "A denúncia é válida, pois é admissível a responsabilização penal isolada da pessoa jurídica por crimes ambientais, rejeitando-se a Teoria da Dupla Imputação.",
+      "D": "A Pessoa Jurídica será processada, mas as penas aplicáveis são exclusivamente civis (reparação do dano).",
+      "E": "A denúncia é válida apenas se a empresa for reincidente em crimes ambientais."
+    },
+    "gabarito": "C",
+    "fundamentacao_correta": "A alternativa C está correta. Assunto pacificado e cobrado repetidamente! O Supremo Tribunal Federal e o STJ firmaram tese de que o art. 225, § 3º da CF e o art. 3º da Lei 9.605/98 permitem a responsabilização penal da Pessoa Jurídica (empresa). Mais importante ainda: a Suprema Corte REJEITOU a chamada 'Teoria da Dupla Imputação'. Portanto, o MP PODE denunciar apenas a empresa (sozinha) se não conseguir identificar na investigação qual diretor deu a ordem, bastando provar que o crime foi feito em benefício da PJ por órgão colegiado.",
+    "fundamentacao_incorretas": {
+      "A": "Incorreta. A responsabilização penal da PJ é plenamente constitucional para Crimes Ambientais.",
+      "B": "Incorreta. A Teoria da Dupla Imputação (que exigia denunciar empresa + diretor simultaneamente) foi abandonada.",
+      "D": "Incorreta. A Lei 9.605 prevê penas criminais reais para a PJ (multa, suspensão de atividades, interdição, prestação de serviços).",
+      "E": "Incorreta. Não existe requisito de reincidência para a responsabilidade criminal primária da PJ."
+    }
+  },
+  {
+    "assunto": "Interceptação Telefônica (Lei 9.296/1996)",
+    "enunciado": "Durante uma investigação de corrupção envolvendo prefeitos (crime punido com reclusão), o Delegado solicita a interceptação telefônica ao juiz argumentando ser imprescindível para a prova. O juiz defere a medida e as escutas começam. Contudo, no relatório final, constata-se que o Delegado já possuía todas as provas documentais, vídeos e testemunhas cabais sobre a autoria, não sendo a interceptação telefônica o 'único meio' de prova possível, tendo sido usada por comodidade. Segundo a Lei 9.296/96, a prova da interceptação será considerada:",
+    "alternativas": {
+      "A": "Lícita, pois crimes de corrupção admitem a interceptação independentemente da existência de outros meios de prova.",
+      "B": "Ilícita, pois a interceptação telefônica é medida subsidiária (extrema ratio), só devendo ser deferida quando a prova da infração não puder ser feita por outros meios disponíveis.",
+      "C": "Lícita, pois a decisão do juiz sana qualquer vício investigativo prévio.",
+      "D": "Ilícita, pois a lei proíbe interceptação telefônica de autoridades com foro por prerrogativa de função.",
+      "E": "Irregular apenas administrativamente, podendo ser validada na sentença se o réu confessar."
+    },
+    "gabarito": "B",
+    "fundamentacao_correta": "A alternativa B está correta. A Lei de Interceptação Telefônica (Art. 2º, inciso II) estabelece um requisito essencial e obstativo: 'Não será admitida a interceptação de comunicações telefônicas quando a prova puder ser feita por outros meios disponíveis'. É o chamado princípio da subsidiariedade. O grampo telefônico é violação profunda da intimidade; se a polícia pode provar o crime por documentos e câmeras, o grampo é ilegal. Como foi usado por comodidade, a prova é declarada ilícita.",
+    "fundamentacao_incorretas": {
+      "A": "Incorreta. Nenhum crime exime a polícia da subsidiariedade (nem o tráfico, nem a corrupção).",
+      "C": "Incorreta. O juiz foi induzido ao erro (ou agiu contra a lei), tornando a medida nula de pleno direito (prova ilícita material).",
+      "D": "Incorreta. Autoridades com foro podem ser interceptadas, desde que a ordem seja emanada pelo Tribunal competente (ex: Prefeito -> TJ do Estado).",
+      "E": "Incorreta. A confissão do réu baseada em prova ilícita (grampo ilegal) costuma ser derrubada pela teoria dos frutos da árvore envenenada."
+    }
+  },
+  {
+    "assunto": "Estatuto do Idoso (Lei 10.741/2003)",
+    "enunciado": "Mévio, indignado com a lentidão no atendimento preferencial de um banco, passa a proferir ofensas direcionadas a um cliente idoso, dizendo: 'Velho imprestável, devia estar em casa esperando a morte, atrapalhando a vida de quem trabalha'. O Ministério Público oferece denúncia pelo crime de 'Desdenhar, humilhar, menosprezar ou discriminar pessoa idosa, por qualquer motivo' (art. 96, § 1º do Estatuto do Idoso). A defesa alega tratar-se apenas do crime de Injúria do CP (art. 140). Como os tribunais enquadram essa situação?",
+    "alternativas": {
+      "A": "O agente responderá por injúria qualificada pelo preconceito à condição de idoso, tipificada no Código Penal (art. 140, §3º), afastando-se o Estatuto do Idoso pelo princípio da especialidade criminal da honra subjetiva.",
+      "B": "O agente responderá pelo crime do Estatuto do Idoso (art. 96, § 1º), que pune o ato de desdenhar, absorvendo a injúria do CP.",
+      "C": "O fato é atípico por ausência de contato físico e ocorre em virtude de stress momentâneo em fila bancária.",
+      "D": "O agente responderá por racismo, haja vista a vulnerabilidade da pessoa idosa.",
+      "E": "Haverá concurso material de crimes (Estatuto do Idoso + Injúria Qualificada do CP)."
+    },
+    "gabarito": "A",
+    "fundamentacao_correta": "A alternativa A está correta. Atenção à estrutura penal: A Lei 10.741 (Estatuto) prevê no art. 96, § 1º a figura de 'desdenhar/humilhar'. Porém, a Lei 10.741 também alterou o CÓDIGO PENAL, criando a Injúria Qualificada (art. 140, § 3º: Injuriar ofendendo a dignidade com elementos referentes a raça, religião ou CONDIÇÃO DE PESSOA IDOSA ou com DEFICIÊNCIA). O STJ possui entendimento que o xingamento direto à honra subjetiva com base na velhice da vítima é INJÚRIA QUALIFICADA PELO PRECONCEITO (CP), que, aliás, tem pena maior (1 a 3 anos) que a do Estatuto (6 meses a 1 ano).",
+    "fundamentacao_incorretas": {
+      "B": "Incorreta. O art. 96, §1º do Estatuto é voltado para atitudes discriminatórias institucionais ou gerais de humilhação e menosprezo (ex: impedir o idoso de participar de uma festa 'porque é para jovens'), mas o xingamento direto recai na Injúria Preconceituosa do CP.",
+      "C": "Incorreta. O estresse não é excludente de tipicidade (não apaga a injúria preconceituosa).",
+      "D": "Incorreta. O STF equiparou LGBTfobia ao racismo (que inclui injúria racial), mas não o fez para idadismo (preconceito de idade); a injúria de idoso continua restrita ao art. 140, § 3º do CP.",
+      "E": "Incorreta. Bis in idem. Um único xingamento é punido pelo tipo mais específico e gravoso (CP, art. 140, §3º)."
+    }
+  },
+  {
+    "assunto": "Lei de Lavagem de Dinheiro (Lei 9.613/1998)",
+    "enunciado": "A respeito do elemento subjetivo (dolo) exigido para a configuração do crime de lavagem de capitais (ocultar ou dissimular a natureza, origem, localização, disposição, movimentação ou propriedade de bens, direitos ou valores provenientes, direta ou indiretamente, de infração penal), doutrina e jurisprudência afirmam que:",
+    "alternativas": {
+      "A": "Admite-se a modalidade culposa quando o agente for gerente de banco ou corretor e for negligente na verificação dos depósitos.",
+      "B": "Apenas o dolo direto consuma o crime, exigindo a lei que o autor conheça exatamente qual foi a infração penal antecedente (ex: saber que veio do furto X no banco Y).",
+      "C": "O crime exige dolo (direto ou eventual), sendo dispensável que o agente conheça as minúcias ou o tipo exato da infração penal antecedente, bastando que tenha ciência e vontade (ou assuma o risco cegamente) de que a origem do dinheiro é ilícita.",
+      "D": "A responsabilidade é objetiva; basta estar com o dinheiro ilícito para ser punido.",
+      "E": "Exige-se o dolo específico de lucrar economicamente com o ato de esconder o dinheiro."
+    },
+    "gabarito": "C",
+    "fundamentacao_correta": "A alternativa C está correta. A jurisprudência consolidada do STJ firma que a Lavagem de Dinheiro (art. 1º) admite dolo direto (o agente sabe que o dinheiro é do tráfico e esconde) E DOLO EVENTUAL (teoria da cegueira deliberada: a operação é tão suspeita e surreal que o agente opta por fechar os olhos e fingir que não vê a ilicitude para lucrar, assumindo o risco). Além disso, o STJ diz que NÃO É PRECISO saber o crime exato (se foi roubo de carga, peculato, ou tráfico). Basta o sujeito ter a plena ciência de que o dinheiro 'vem do crime/é sujo' e realizar o ato de dissimulação.",
+    "fundamentacao_incorretas": {
+      "A": "Incorreta. A Lei 9.613/98 NÃO PREVÊ a lavagem de dinheiro na modalidade culposa (negligência).",
+      "B": "Incorreta. Admite-se o dolo eventual e não se exige conhecimento minucioso do crime matriz.",
+      "D": "Incorreta. Não existe responsabilidade objetiva no Direito Penal brasileiro. Exige-se demonstração de dolo e autoria.",
+      "E": "Incorreta. A pessoa que oculta dinheiro sujo em sua casa de favor para um amigo (sem cobrar nada) responde por lavagem, não precisando ter o 'lucro' como objetivo final, bastando o dolo de 'esconder a origem'."
+    }
+  },
+  {
+    "assunto": "Estatuto do Desarmamento (Lei 10.826/2003)",
+    "enunciado": "Mévio, atirador desportivo com Certificado de Registro (CR) de Colecionador ativo, é abordado pela Polícia Rodoviária Federal com grande quantidade de munições importadas e não autorizadas (calibre 50) e 2 fuzis de assalto contrabandeados em seu veículo. O Delegado, no flagrante, tipifica-lhe o crime do art. 16 (Posse ou Porte de arma/munição de uso restrito/proibido). Com as recentes mudanças do Pacote Anticrime, o Delegado aplica a Mévio uma causa de AUMENTO DE PENA (da metade). Essa majorante é legalmente lícita perante o art. 20 do Estatuto?",
+    "alternativas": {
+      "A": "Sim. O art. 20 aplica a causa de aumento da metade aos crimes dos arts. 14, 15 e 16 se o autor for possuidor de registro de Colecionador, Atirador Desportivo ou Caçador (CAC).",
+      "B": "Não. O Estatuto só prevê essa causa de aumento para Policiais e Militares (agentes de segurança pública).",
+      "C": "Não. Os CACs recebem atenuação de pena, pois atuam em fomento ao esporte nacional.",
+      "D": "Sim, a majorante aplica-se apenas porque as armas eram importadas, atraindo a hediondez transnacional.",
+      "E": "Não. O aumento incidiria apenas no comércio de armas e não no mero porte."
+    },
+    "gabarito": "A",
+    "fundamentacao_correta": "A alternativa A está correta. A Lei 13.964/2019 (Pacote Anticrime) alterou profundamente o Art. 20 da Lei de Armas. Antes, a pena aumentava da metade apenas para policiais e guardas. Agora, a redação expressa diz: 'Nos crimes previstos nos arts. 14, 15 e 16, a pena é AUMENTADA DA METADE se: (...) II - o agente for portador de registro de colecionador, atirador desportivo ou caçador (CAC)'. A lógica é dura: o CAC conhece as leis armamentistas perfeitamente; ao burlá-las traficando armamento não autorizado ou portando ilegalmente, a quebra de confiança estatal justifica o rigor da pena dobrada pela metade.",
+    "fundamentacao_incorretas": {
+      "B": "Incorreta. Como exposto, a lei inseriu expressamente os CACs no inciso II do art. 20.",
+      "C": "Incorreta. A violação do privilégio e acesso armamentista atrai severa repulsa penal.",
+      "D": "Incorreta. O fato de a arma ser importada clandestinamente pode atrair o art. 18 (Tráfico Internacional). Contudo, a pergunta foca no aumento do art. 20 que de fato recai no título de 'CAC' de Mévio.",
+      "E": "Incorreta. O art. 20 diz expressamente 'nos crimes previstos nos arts. 14, 15 e 16', abrangendo perfeitamente o porte."
+    }
+  },
+  {
+    "assunto": "Lei de Organizações Criminosas (Lei 12.850/2013)",
+    "enunciado": "A Lei de Organizações Criminosas regulou a figura do 'Colaborador' e os direitos assegurados a ele em face do extremo risco à sua vida. Nos termos do art. 5º da referida lei, assinale a opção que NÃO CORRESPONDE a um direito garantido expressamente pela legislação ao réu que assina a delação premiada:",
+    "alternativas": {
+      "A": "Ter sua identidade e imagem preservadas na mídia e nos autos.",
+      "B": "Usufruir de medidas de proteção garantidas por lei (Programa de Proteção a Testemunhas/Vítimas).",
+      "C": "Cumprir pena em estabelecimento penal diverso dos demais corréus condenados.",
+      "D": "Participar das audiências de instrução sem contato visual com os outros acusados.",
+      "E": "Ter a isenção tributária imediata e remissão de todos os impostos devidos pelo produto do crime (lucro ilícito confessado)."
+    },
+    "gabarito": "E",
+    "fundamentacao_correta": "A alternativa E está correta. A colaboração premiada oferta prêmios de natureza PROCESSUAL PENAL (redução de pena de prisão, mudança de regime, proteção física). A lei (e a jurisprudência) VEDA anistias tributárias sobre o lucro ilícito. Pelo contrário: para obter o acordo, o delator DEVE devolver o produto/proveito do crime e estará sujeito à tributação sobre o acréscimo patrimonial a descoberto. O artigo 5º elenca os incisos I a VI de proteção à vida e integridade do colaborador, mas não versa sobre isenções fiscais ou perdão de multas do Banco Central/Receita.",
+    "fundamentacao_incorretas": {
+      "A": "Incorreta. Ter a imagem e nome preservados é direito assegurado no inciso II do art. 5º.",
+      "B": "Incorreta. Usufruir de programas de proteção está assegurado no inciso I.",
+      "C": "Incorreta. Cumprir pena separado dos inimigos e corréus é essencial para manter o delator vivo (inciso V).",
+      "D": "Incorreta. Não ter contato visual com os acusados evita a grave intimidação durante seu depoimento em juízo (inciso IV)."
+    }
+  },
+  {
+    "assunto": "Crimes de Preconceito (Lei 7.716/1989)",
+    "enunciado": "Um jornal veicula uma charge de humor na qual ridiculariza e discrimina publicamente a comunidade de matriz africana, associando seus praticantes à criminalidade de forma generalizada. O Ministério Público denuncia o chargista e o editor do jornal pelo crime do art. 20 (Praticar, induzir ou incitar a discriminação ou preconceito), agravado pelo fato de o crime ter sido cometido 'por intermédio dos meios de comunicação social' (§ 2º). Além da pena de reclusão e multa, o juiz, ANTES mesmo da sentença final, no decorrer do processo, pode impor medidas assecuratórias (Art. 20, § 3º). Assinale a opção correta sobre essas medidas:",
+    "alternativas": {
+      "A": "O juiz só pode agir após o trânsito em julgado para não censurar a imprensa (liberdade de expressão).",
+      "B": "O juiz poderá determinar, ouvido o Ministério Público, ou a pedido deste, ainda antes do inquérito ser concluído, o RECOLHIMENTO imediato ou a BUSCA E APREENSÃO dos exemplares do material e a cessação das respectivas transmissões na internet.",
+      "C": "O juiz determinará a prisão preventiva do editor, como única cautelar possível na lei de racismo.",
+      "D": "O material racista deve ser destruído no momento da apreensão policial, sendo incabível análise judicial.",
+      "E": "As medidas de recolhimento de materiais impressos e digitais só podem ser pedidas pela Ordem dos Advogados do Brasil."
+    },
+    "gabarito": "B",
+    "fundamentacao_correta": "A alternativa B está correta. A Lei 7.716/89 previu fortes mecanismos de cautela para impedir que o discurso de ódio continue lesionando o grupo durante os anos em que durar o processo penal. O Art. 20, § 3º e § 4º estipula que o JUIZ PODERÁ determinar, ANTES do inquérito policial ou a qualquer momento da ação penal, o recolhimento/apreensão do material físico, a destruição, ou a cessação das transmissões, páginas e perfis na internet. Isso não configura 'censura prévia', pois a CF/88 veda a censura prévia, mas a ordem é POSTERIOR à consumação do crime flagrante de injúria racial/racismo para impedir o prosseguimento delitivo.",
+    "fundamentacao_incorretas": {
+      "A": "Incorreta. O STF já assentou que barrar a difusão contínua de crime de racismo (hate speech) com liminares judiciais repressivas é constitucional.",
+      "C": "Incorreta. Há a cautela real e cível atrelada (bloquear o site, apreender os livros/jornais).",
+      "D": "Incorreta. A polícia apreende e o juiz quem ordena a destruição após os devidos laudos (salvo flagrantes e excludentes materiais).",
+      "E": "Incorreta. O Ministério Público (titular da ação penal de racismo) é o legitimado principal."
+    }
+  },
+  {
+    "assunto": "Lei de Crimes Ambientais (Lei 9.605/1998)",
+    "enunciado": "A respeito do instituto do Perdão Judicial e da suspensão condicional da pena (sursis penal) previstos na Lei dos Crimes Ambientais, é correto afirmar sobre as penas privativas de liberdade:",
+    "alternativas": {
+      "A": "Os crimes ambientais não admitem penas privativas de liberdade, sendo punidos exclusivamente com multas.",
+      "B": "A pena privativa de liberdade será substituída por restritivas de direitos, MAS essa substituição nos crimes ambientais exige que o crime seja apenas o de modalidade CULPOSA (art. 7º, I), não se admitindo a conversão em crimes dolosos mesmo que a pena seja inferior a 4 anos.",
+      "C": "A Lei autoriza a substituição da pena privativa de liberdade por restritivas de direitos (art. 7º) caso o crime seja CULPOSO OU, se DOLOSO, a pena aplicada seja INFERIOR ou IGUAL a 4 (quatro) anos, somado às boas circunstâncias do réu.",
+      "D": "O perdão judicial aplica-se a todos os crimes da Lei 9.605/98 se o réu confessar.",
+      "E": "A pena de prestação de serviços ambientais é vedada, devendo o réu prestar serviços a creches ou asilos (LEP)."
+    },
+    "gabarito": "C",
+    "fundamentacao_correta": "A alternativa C está correta. A regra de conversão de pena de prisão na Lei Ambiental (Art. 7º) é a mesma matriz lógica do art. 44 do Código Penal: O juiz substitui a cadeia por serviços/multa se: 1) Tratar-se de crime CULPOSO (não importa a pena) OU 2) For crime DOLOSO, desde que a pena imposta não supere 4 anos e o indivíduo não reincida em crime doloso específico, sendo a culpabilidade e antecedentes favoráveis. No âmbito ambiental, a maior diferença reside no § 1º (Prestação de serviços), que prefere focar em parques, praças e recuperação de áreas degradadas ao invés de creches e asilos (mas não sendo proibido).",
+    "fundamentacao_incorretas": {
+      "A": "Incorreta. Crimes ambientais graves (ex: incêndio em floresta, desmatamento massivo) podem culminar em severas penas de prisão (reclusão).",
+      "B": "Incorreta. Admite-se a conversão nos crimes dolosos (de até 4 anos de pena imposta), como maus-tratos simples ou pichação.",
+      "D": "Incorreta. O perdão judicial tem hipótese limitadíssima (ex: caça por necessidade, guarda doméstica de silvestre), não servindo para confissões em crimes de poluição industrial.",
+      "E": "Incorreta. O art. 8º da Lei 9.605/98 determina expressamente e de forma preferencial que a prestação de serviços à comunidade consista em 'tarefas em parques, jardins, e recuperação de áreas degradadas'."
+    }
+  },
+  {
+    "assunto": "Estatuto da Criança e do Adolescente (Lei 8.069/1990)",
+    "enunciado": "O Art. 16 do ECA assegura à criança e ao adolescente o direito à liberdade, que compreende, dentre outros aspectos, o direito de ir, vir e estar nos logradouros públicos e espaços comunitários, ressalvadas as restrições legais. Neste sentido, prefeitos de algumas cidades e juizados locais tentaram baixar o famoso 'Toque de Recolher' para menores após as 22h. De acordo com a jurisprudência do STJ e do STF, portarias de juízes da infância que estabelecem 'toques de recolher' proibindo genericamente a circulação de adolescentes à noite nas ruas:",
+    "alternativas": {
+      "A": "São plenamente lícitas e constitucionais por força do Poder de Polícia Protetivo.",
+      "B": "São ilegais e inconstitucionais. O Juiz da Infância e da Juventude NÃO PODE editar portaria normativa estabelecendo 'toque de recolher' de caráter geral, por violar o direito de ir e vir (liberdade), usurpando competência do Legislativo.",
+      "C": "São válidas desde que chanceladas pelo Promotor de Justiça.",
+      "D": "O toque de recolher é válido apenas para crianças (menores de 12 anos), mas não para adolescentes.",
+      "E": "Aplica-se apenas em municípios que decretem Estado de Sítio local."
+    },
+    "gabarito": "B",
+    "fundamentacao_correta": "A alternativa B está correta. Decisão sumular e histórica do STJ e STF: Juiz não é legislador (não faz leis gerais). O art. 149 do ECA autoriza o juiz a disciplinar (via portaria) a entrada e permanência de menores em ESTABELECIMENTOS PRIVADOS (bailes, cinemas, shows, estádios de futebol, bares). No entanto, o juiz NÃO PODE criar uma portaria proibindo o jovem de andar na VIA PÚBLICA / PRAÇA DE RUA após as 22h (o chamado 'Toque de Recolher'). Isso ofende frontalmente o direito de locomoção (art. 16, ECA e art. 5º, CF).",
+    "fundamentacao_incorretas": {
+      "A": "Incorreta. A limitação drástica ao direito fundamental de ir e vir geral exige Lei Federal em Estado de Defesa ou Sítio.",
+      "C": "Incorreta. O MP também não pode legislar.",
+      "D": "Incorreta. A regra de liberdade pública vale para todos, a proteção aos de 12 anos se dá com abordagem social ou acionamento dos conselhos nos bares e boates, mas não banindo o direito de estar no asfalto.",
+      "E": "Incorreta. Município não decreta Estado de Sítio, apenas o Presidente da República decreta com aprovação do Congresso."
+    }
+  },
+  {
+    "assunto": "Lei de Abuso de Autoridade (Lei 13.869/2019)",
+    "enunciado": "O Art. 15 da LAA criminaliza a conduta do agente que constrange o preso ou detento a submeter-se a exame médico. Imagine a seguinte cena: a Polícia Civil encerra uma operação e prende vários criminosos em flagrante de madrugada. Antes de colocá-los nas celas, e em obediência às normas sanitárias e de proteção contra a tortura estatal, o Delegado leva os presos ao IML e determina o 'exame de corpo de delito e lesões corporais cautelar de entrada', independentemente da vontade do preso, que estava embriagado e queria dormir, sendo examinado à força mínima. O Delegado:",
+    "alternativas": {
+      "A": "Comete o crime de abuso de autoridade por forçar o preso a exame não consentido.",
+      "B": "Comete lesão corporal contra o preso em concurso de abuso.",
+      "C": "Não comete crime. A lei ressalva expressamente os exames periciais cautelares essenciais para a investigação (como o exame de corpo de delito/entrada e saída), cuja recusa não ampara o tipo penal de abuso, por envolver incolumidade institucional.",
+      "D": "É condenado por tortura institucional, proibida pela ONU.",
+      "E": "Não comete crime desde que o advogado particular autorize por telefone."
+    },
+    "gabarito": "C",
+    "fundamentacao_correta": "A alternativa C está correta. A LAA protegeu os agentes! O Art. 15 veda constranger a 'produzir prova contra si'. CONTUDO, o inciso III do Art. 13 (que fala sobre prova contra si) e as disposições dos laudos de corpo de delito acautelam o Estado. O Exame de Corpo de Delito cautelar ADMISSIONAL (para provar que a PM ou a PC não bateram nele na rua e entregaram o preso íntegro) é obrigatório e visual, resguardando direitos fundamentais (inclusive do próprio preso, que não detém a capacidade de vetar que o médico do IML olhe as marcas para registrar no laudo de flagrante a sanidade). Isso não configura abuso, configura estrito cumprimento de dever legal.",
+    "fundamentacao_incorretas": {
+      "A": "Incorreta. A força mínima e razoável para fazer a perícia de lesões essenciais na captura não é abuso.",
+      "B": "Incorreta. Não há dolo de machucar.",
+      "D": "Incorreta. Tortura exige dolo de intenso sofrimento. A triagem médica é tutela oposta à tortura.",
+      "E": "Incorreta. A obrigação processual independe da anuência da defesa (trâmite administrativo sanitário de custódia)."
+    }
+  },
+  {
+    "assunto": "Estatuto do Desarmamento (Lei 10.826/2003)",
+    "enunciado": "As Polícias Federal e Estadual deflagram operação de busca e apreensão na casa de Mévio, um idoso de 70 anos. Na residência, a Polícia encontra um antigo revólver calibre .38 sem numeração raspada (uso permitido). A arma era 'de herança', o réu não detém ficha criminal, e o revólver JAMAIS possuía qualquer tipo de registro no SINARM ou Exército. Mévio foi indiciado no art. 12 (Posse ilegal de arma). Durante o processo, Mévio consegue regularizar e emitir, tardiamente, o Registro (CRAF) provando boa procedência e requisitos. A jurisprudência sobre a regularização SUPERVENIENTE (após o flagrante e inquérito) dita que:",
+    "alternativas": {
+      "A": "A regularização tardia torna o fato penalmente atípico e extingue a punibilidade retroativamente (abolitio criminis).",
+      "B": "O fato é típico, pois o crime se consumou no momento da apreensão policial (a arma não tinha registro na hora), sendo a regularização tardia irrelevante para afastar a conduta criminosa (salvo excludentes do período das antigas campanhas).",
+      "C": "Mévio não responde por crime, pois idosos estão isentos de posse de armas lícitas de herança.",
+      "D": "A regularização tardia não extingue a posse, mas extingue o Porte se ele estivesse na rua.",
+      "E": "Gera direito a Habeas Corpus para anulação do Inquérito se a arma estiver desmuniciada."
+    },
+    "gabarito": "B",
+    "fundamentacao_correta": "A alternativa B está correta. A jurisprudência do STJ é muito rígida com o momento da consumação. O crime de posse irregular de arma (art. 12) consuma-se no instante em que o indivíduo é flagrado mantendo na sua casa a arma que deveria, NAQUELE MOMENTO, estar regularizada pelo poder estatal. O fato de ele conseguir reunir a papelada, provar que a arma era de família e conseguir o registro formal do SINARM (regularização superveniente, meses depois) NÃO tem o condão de tornar o crime pretérito atípico ou de apagar a pena. Servirá no máximo como atenuante e boa prova de antecedentes, mas não como perdão absoluto.",
+    "fundamentacao_incorretas": {
+      "A": "Incorreta. Como visto, o 'ato de obter o papel depois' não apaga o lapso temporal criminoso em que o Estado perdeu o controle sobre a existência do maquinário letal.",
+      "C": "Incorreta. Não há isenção etária ou imunidade para o crime de armas.",
+      "D": "Incorreta. Se não extingue a posse, muito menos extinguiria o porte (infração 10x mais perigosa na via pública).",
+      "E": "Incorreta. Armas desmuniciadas consumam perigo abstrato, e o HC não seria concedido nesse cenário base."
+    }
+  },
+  {
+    "assunto": "Lei de Tortura (Lei 9.455/1997)",
+    "enunciado": "A respeito do instituto da Competência Extraterritorial da Lei de Tortura, analise a seguinte hipótese: Um cidadão brasileiro entra ilegalmente na África do Sul e, lá, é submetido à tortura cruel por parte de agentes estatais sul-africanos e de civis alemães para confessar um furto. O agente agressor alemão vem passar o carnaval no Rio de Janeiro (Brasil) e é reconhecido nas ruas pela vítima. O Brasil poderá processar e punir o cidadão alemão com base na Lei de Tortura brasileira?",
+    "alternativas": {
+      "A": "Não, pois o princípio da territorialidade (locus regit actum) barra o julgamento de crimes ocorridos em solo estrangeiro cometidos por estrangeiros.",
+      "B": "Sim. A Lei de Tortura (Art. 2º) consagra expressamente a extraterritorialidade incondicionada para o crime de tortura quando a vítima for BRASILEIRA ou quando o autor do crime ingressar em local sob JURISDIÇÃO BRASILEIRA.",
+      "C": "Sim, mas dependerá da autorização formal prévia do governo alemão pela extradição (extraterritorialidade condicionada).",
+      "D": "Não, pois a Constituição Federal veda a jurisdição nacional contra atos de estado soberano fora das suas terras.",
+      "E": "Apenas se o cidadão alemão for considerado militar; se for civil, será apenas deportado."
+    },
+    "gabarito": "B",
+    "fundamentacao_correta": "A alternativa B está correta. A Lei 9.455/97 é vanguardista nos Direitos Humanos. Seu Art. 2º define hipótese clara de Extraterritorialidade: 'O disposto nesta Lei aplica-se ainda quando o crime não tenha sido cometido em território nacional, Sendo a VÍTIMA BRASILEIRA, Ou encontrando-se o AGENTE em local sob JURISDIÇÃO BRASILEIRA'. Essa extraterritorialidade, na dogmática dominante, tende a ser incondicionada em virtude de tratados internacionais de direitos humanos ratificados pelo Brasil, visando reprimir torturadores globais.",
+    "fundamentacao_incorretas": {
+      "A": "Incorreta. A territorialidade mitiga-se com os princípios da Defesa/Real e Justiça Universal da lei de tortura.",
+      "C": "Incorreta. Se ele já está em solo brasileiro, a lei tem premissa incondicional de atuar.",
+      "D": "Incorreta. O Brasil é signatário da Convenção Contra Tortura, obrigando-se a processar quem está em seu solo. Atos soberanos não cobrem tortura.",
+      "E": "Incorreta. A lei não diferencia civis e militares para as hipóteses de extraterritorialidade universal contra a tortura."
+    }
+  },
+  {
+    "assunto": "Estatuto do Idoso (Lei 10.741/2003)",
+    "enunciado": "Mévio, filho de 40 anos, desempregado e viciado em jogos de aposta, passa a morar com a mãe viúva (70 anos). Todos os meses, ele exige, aos gritos e quebrando objetos na casa, que a mãe lhe dê o cartão e a senha da aposentadoria integral, senão ele quebrará o resto da casa (Ameaça/Dano). Mévio vai ao banco e saca o benefício dela, gastando 100% em apostas, deixando a mãe sem comida ou remédios. O Ministério Público oferece a denúncia penal. Sob as regras do Estatuto do Idoso e do Código Penal:",
+    "alternativas": {
+      "A": "Mévio ficará impune penalmente (escusa absolutória do art. 181 do CP, pois moram juntos e é crime contra a mãe), restando a prisão civil por alimentos.",
+      "B": "Mévio não se beneficia da imunidade penal de mãe e filho, pois a Lei 10.741 (art. 94/102) incluiu no art. 183 do CP a regra de que NENHUMA ESCUSA ABSOLUTÓRIA (imunidade entre parentes) SE APLICA a crimes se a vítima tem idade igual ou superior a 60 anos.",
+      "C": "A imunidade familiar afasta o crime patrimonial do desvio da aposentadoria, restando apenas o crime de Ameaça para Mévio.",
+      "D": "A Justiça desclassificará para furto simples, pois os bens de família pertencem à meação natural herdável pelo filho.",
+      "E": "Mévio responderá apenas a medidas protetivas cíveis com ordem de despejo do lar, sem pena de reclusão."
+    },
+    "gabarito": "B",
+    "fundamentacao_correta": "A alternativa B está correta. Fato tristemente comum no Brasil protegido pelo Direito Penal. O artigo 181 do CP cria a 'escusa absolutória' (imunidade isenta de pena se um filho furta/subtrai coisas da mãe, mantendo o problema no âmbito da família). CONTUDO, o Estatuto do Idoso inseriu no Art. 183 do CP o inciso III: 'Não se aplicam as imunidades (...) III - se o crime é praticado contra pessoa com idade igual ou superior a 60 (sessenta) anos'. Assim, Mévio não escapa. Responderá em concurso por Extorsão (pois a coagiu para pegar o cartão) e Dano, além de afastar qualquer imunidade familiar. Se não houvesse violência e ameaça (só passasse a mão no cartão escondido), responderia por Apropriação/Desvio (art 102) sem imunidade também.",
+    "fundamentacao_incorretas": {
+      "A": "Incorreta. A regra da escusa cai totalmente contra vítimas 60+.",
+      "C": "Incorreta. A proteção engloba todas as esferas (patrimonial, violência moral). O crime do 102 (Estatuto) ou furto/extorsão (CP) prosseguem plenamente.",
+      "D": "Incorreta. Herança viva não existe, o dinheiro é da aposentadoria tutelada unicamente da mãe idosa.",
+      "E": "Incorreta. Haverá persecução criminal dura contra o filho."
+    }
+  },
+  {
+    "assunto": "Lei Maria da Penha (Lei 11.340/2006)",
+    "enunciado": "A respeito do processamento da Ação Penal e da atuação das Defensorias Públicas nos crimes atinentes à Lei Maria da Penha (Lei 11.340/06), é notório o debate sobre a quem cabe custear e providenciar advogado. Assinale a regra processual instituída pela Lei Maria da Penha e alterações relativas ao acompanhamento jurídico das partes:",
+    "alternativas": {
+      "A": "A ofendida (vítima) só terá acesso à Defensoria Pública após o esgotamento do trâmite na delegacia, para a fase de julgamento.",
+      "B": "É garantido a TODA mulher em situação de violência doméstica e familiar o acesso aos serviços da Defensoria Pública ou de Assistência Judiciária Gratuita, em sede policial e judicial, SEM NECESSIDADE de comprovar hipossuficiência financeira, devendo o juiz nomear defensor para o réu (agressor) caso este não tenha.",
+      "C": "A presença de advogado é facultativa, o MP é o único órgão processante legítimo que cobre todos os pólos cíveis e penais.",
+      "D": "A mulher tem assistência jurídica gratuita garantida, mas o Estado proíbe que a Defensoria Pública atenda o agressor em processos de violência doméstica, para evitar conflito.",
+      "E": "A Defensoria atua apenas em caso de crimes hediondos contra a mulher (Feminicídio)."
+    },
+    "gabarito": "B",
+    "fundamentacao_correta": "A alternativa B está correta. A Lei 11.340/2006, nos artigos 27 e 28, estipula como regra o direito vital: 'Em todos os atos processuais, cíveis e criminais, a mulher em situação de violência (...) DEVERÁ estar acompanhada de advogado (...). Art. 28. É garantido a toda mulher (...) o acesso aos serviços de Defensoria Pública...'. A jurisprudência vem estendendo que essa proteção transcende a prova de miserabilidade (embora haja debate doutrinário de custos, o STJ tende a proteger o status vulnerável na porta). Ademais, para preservar o princípio constitucional da ampla defesa, caso o ofensor (agressor) não contrate advogado, o juiz lhe nomeará obrigatoriamente um Defensor Público para defender os seus atos (com núcleos da Defensoria distintos: NUDEM para a mulher e Defesa Criminal Comum para o réu).",
+    "fundamentacao_incorretas": {
+      "A": "Incorreta. A vítima tem direito à presença de defensor público ou dativo desde o balcão da delegacia para acompanhar os boletins ou medidas protetivas emergenciais.",
+      "C": "Incorreta. O MP acusa; a vítima tem direito a formular queixas, cobrar medidas cíveis (divórcio no JVD) e ser assistente de acusação, daí a necessidade do advogado/defensor.",
+      "D": "Incorreta. O Estado tem o dever constitucional de garantir a defesa criminal de todo réu (agressor). O NUDEM (Núcleo da Mulher) atende a vítima; o Defensor Criminal atende o réu.",
+      "E": "Incorreta. Acompanha até infrações penais (lesão simples, ameaça) e atos cíveis (guarda, protetivas, divórcio)."
+    }
+  }
+]

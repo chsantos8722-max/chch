@@ -78,6 +78,11 @@ interface SimuladoQuestionRepository {
     suspend fun getRandomQuestionsForDiscipline(disciplineId: String, limit: Int): List<QuestionEntity>
 
     /**
+     * Retorna uma seleção aleatória de questões de uma matéria ou mista de todas as matérias (Time Attack).
+     */
+    suspend fun getRandomQuestions(disciplineId: String?, limit: Int): List<QuestionEntity>
+
+    /**
      * Observa questões erradas pelo usuário em uma matéria específica.
      */
     fun getWrongQuestionsByDiscipline(disciplineId: String): Flow<List<QuestionEntity>>
@@ -162,6 +167,11 @@ interface SimuladoQuestionRepository {
      * Limpa todo o Caderno de Erros.
      */
     suspend fun clearAllCadernoDeErros()
+
+    /**
+     * Alterna o status de resolvido de um item no Caderno de Erros.
+     */
+    suspend fun toggleMistakeResolved(item: CadernoDeErros)
 
     // --- Controle de Desbloqueio e Regra dos 70% ---
 

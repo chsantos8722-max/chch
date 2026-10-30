@@ -1,0 +1,192 @@
+[
+  {
+    "assunto": "Crimes Hediondos (Lei 8.072/1990)",
+    "enunciado": "Durante uma operação policial, as equipes apreendem duas armas de fogo irregulares. A primeira é um fuzil calibre 5.56 (classificado pelo Exército como de uso restrito). A segunda é um artefato explosivo dissimulado em forma de caneta, sem registro (classificado como arma de uso proibido). À luz das alterações promovidas pelo Pacote Anticrime na Lei de Crimes Hediondos, qual conduta configura crime hediondo?",
+    "alternativas": {
+      "A": "Ambas as posses configuram crime hediondo, pois tanto a arma de uso restrito quanto a de uso proibido constam no rol.",
+      "B": "Apenas a posse da arma de fogo de uso restrito é hedionda, pois armas proibidas se sujeitam à Lei de Segurança Nacional.",
+      "C": "Nenhuma das duas. O Pacote Anticrime retirou todos os crimes do Estatuto do Desarmamento do rol de crimes hediondos.",
+      "D": "Apenas a posse ou porte ilegal de arma de fogo de uso proibido configura crime hediondo.",
+      "E": "Somente será hediondo se as armas estiverem com a numeração de série raspada."
+    },
+    "gabarito": "D",
+    "fundamentacao_correta": "A alternativa D está correta. ATENÇÃO para essa pegadinha clássica do Pacote Anticrime (Lei 13.964/19): O pacote ALTEROU o art. 1º, parágrafo único, inciso II, da Lei 8.072/90. Atualmente, APENAS o crime de posse ou porte ilegal de arma de fogo de uso PROIBIDO (art. 16, § 2º, do Estatuto) é crime hediondo. A arma de uso RESTRITO (art. 16, caput) DEIXOU de ser crime hediondo.",
+    "fundamentacao_incorretas": {
+      "A": "Incorreta. A posse de arma de uso restrito (como o fuzil 5.56, para o qual não haja proibição absoluta por tratado) deixou de ser crime hediondo com a vigência do Pacote Anticrime.",
+      "B": "Incorreta. O art. 16, § 2º (arma de uso proibido), está sim no Estatuto do Desarmamento e é o único do gênero a ser hediondo.",
+      "C": "Incorreta. O comércio ilegal (art. 17), tráfico internacional (art. 18) e a arma de uso proibido (art. 16, §2º) continuam no rol de hediondos.",
+      "E": "Incorreta. A arma com numeração raspada equipara-se à de uso RESTRITO, que, como vimos, não é mais crime hediondo."
+    }
+  },
+  {
+    "assunto": "Estatuto do Desarmamento (Lei 10.826/2003)",
+    "enunciado": "O município X, que possui 30 mil habitantes, acaba de instituir a sua Guarda Municipal. O prefeito questiona a assessoria jurídica sobre a possibilidade de armar a corporação, considerando os limites populacionais previstos no art. 6º do Estatuto do Desarmamento. Com base na decisão do Supremo Tribunal Federal (ADI 5948), a assessoria deve informar que:",
+    "alternativas": {
+      "A": "É vedado o porte, pois o Estatuto exige um mínimo de 50 mil habitantes para que a Guarda Municipal ande armada.",
+      "B": "É permitido o porte, mas restrito exclusivamente ao horário de serviço, devido à baixa população.",
+      "C": "Os Guardas Municipais de qualquer município, independentemente do número de habitantes, possuem direito ao porte de arma de fogo, inclusive fora de serviço.",
+      "D": "O porte de arma para GMs é inconstitucional, devendo a segurança pública municipal ser realizada com equipamentos não letais.",
+      "E": "É permitido apenas o porte de armas de uso permitido, sendo vedado que corporações de municípios pequenos tenham armas institucionais longas."
+    },
+    "gabarito": "C",
+    "fundamentacao_correta": "A alternativa C está correta. O STF, no julgamento da ADI 5948, declarou inconstitucionais os incisos III e IV do art. 6º do Estatuto do Desarmamento, que estabeleciam restrições ao porte de arma por GMs baseadas no número de habitantes do município. Hoje, TODOS os guardas municipais, de qualquer cidade, podem portar arma de fogo institucional ou particular, em serviço ou de folga.",
+    "fundamentacao_incorretas": {
+      "A": "Incorreta. O critério de 50 mil habitantes foi declarado inconstitucional pelo STF (fere a isonomia e a proteção à vida do agente).",
+      "B": "Incorreta. O porte foi garantido de forma plena, aplicável também nos momentos de folga (fora de serviço), sem restrição populacional.",
+      "D": "Incorreta. O STF reconheceu a Guarda Municipal como integrante do Sistema Único de Segurança Pública, com pleno direito ao porte.",
+      "E": "Incorreta. Embora a regra seja o uso permitido, o limite não é a população da cidade, e sim as portarias do Comando do Exército/PF sobre o que constitui arma institucional, mas a decisão do STF tratou especificamente do direito ao porte em si."
+    }
+  },
+  {
+    "assunto": "Lei Maria da Penha (Lei 11.340/2006)",
+    "enunciado": "Tício, em um momento de descontrole, ameaça de morte sua esposa, Maria, que o denuncia. O crime de ameaça (art. 147, CP) prevê pena máxima de 6 meses de detenção. Na audiência perante o juiz, a defesa técnica requer os benefícios da Lei dos Juizados Especiais (Lei 9.099/95), como a transação penal e a suspensão condicional do processo. O magistrado deverá:",
+    "alternativas": {
+      "A": "Deferir a transação penal, pois o crime tem pena máxima igual ou inferior a 2 anos (menor potencial ofensivo).",
+      "B": "Deferir a suspensão condicional do processo, pois a pena mínima é igual ou inferior a 1 ano.",
+      "C": "Indeferir os benefícios, pois aos crimes praticados com violência doméstica e familiar contra a mulher é absolutamente vedada a aplicação da Lei 9.099/95.",
+      "D": "Indeferir a transação penal, mas deferir a suspensão condicional do processo, conforme pacificado pelo STJ.",
+      "E": "Remeter os autos ao Ministério Público para que ofereça acordo de não persecução penal (ANPP), expressamente permitido nesses casos."
+    },
+    "gabarito": "C",
+    "fundamentacao_correta": "A alternativa C está correta. Por determinação expressa do art. 41 da Lei Maria da Penha e consagração na Súmula 536 do STJ, é ABSOLUTAMENTE VEDADA a aplicação dos institutos da Lei 9.099/95 (como transação penal e sursis processual) aos crimes e contravenções cometidos com violência doméstica e familiar contra a mulher, não importando a pena aplicada ao delito.",
+    "fundamentacao_incorretas": {
+      "A": "Incorreta. A regra do JECRIM é afastada independentemente de ser crime de menor potencial. A Lei Maria da Penha proíbe a aplicação da Lei 9.099/95 na sua totalidade (Art. 41).",
+      "B": "Incorreta. A suspensão condicional do processo (Art. 89 da L. 9099) também é incabível (Súmula 536 STJ).",
+      "D": "Incorreta. Não cabe NENHUM dos dois institutos previstos na Lei dos Juizados Especiais.",
+      "E": "Incorreta. O Pacote Anticrime incluiu no CPP o art. 28-A, § 2º, IV, que VEDA EXPRESSAMENTE a oferta de Acordo de Não Persecução Penal (ANPP) nos crimes praticados no âmbito de violência doméstica ou familiar, ou praticados contra a mulher por razões da condição de sexo feminino."
+    }
+  },
+  {
+    "assunto": "Abuso de Autoridade (Lei 13.869/2019)",
+    "enunciado": "A Lei de Abuso de Autoridade criminaliza a conduta de 'submeter o preso a interrogatório policial durante o período de repouso noturno' (Art. 18). No entanto, o próprio artigo traz duas exceções claras nas quais o Delegado NÃO responderá pelo crime. Assinale a alternativa que contém uma dessas exceções legais:",
+    "alternativas": {
+      "A": "O interrogatório for realizado em crimes hediondos ou equiparados.",
+      "B": "O preso tiver sido capturado em flagrante delito naquele momento.",
+      "C": "O Ministério Público autorizar a tomada de depoimento por telefone.",
+      "D": "O interrogatório for acompanhado por advogado dativo nomeado na hora.",
+      "E": "O crime investigado envolver corrupção no âmbito da Administração Pública."
+    },
+    "gabarito": "B",
+    "fundamentacao_correta": "A alternativa B está correta. O art. 18 da Lei 13.869/19 criminaliza o interrogatório noturno, MAS traz duas exceções no seu § 1º: I - se o preso for capturado em flagrante delito; ou II - se ele, devidamente assistido por seu advogado ou defensor público, consentir em prestar declarações.",
+    "fundamentacao_incorretas": {
+      "A": "Incorreta. A hediondez do crime não autoriza a violação do repouso noturno para interrogatório, salvo se houver o flagrante imediato.",
+      "C": "Incorreta. A autorização do MP não supre o requisito legal (não é exceção prevista na lei).",
+      "D": "Incorreta. A mera presença de advogado não basta, é exigido que, com a presença do advogado, o preso CONSINTA formalmente em ser interrogado à noite.",
+      "E": "Incorreta. A natureza do crime (corrupção) não flexibiliza a regra de proteção ao repouso noturno do preso."
+    }
+  },
+  {
+    "assunto": "Lavagem de Dinheiro (Lei 9.613/1998)",
+    "enunciado": "Um doleiro repassa milhares de dólares em espécie para um empresário do ramo imobiliário, pedindo que ele invista em fazendas e coloque em nome de laranjas. O empresário, por receber uma polpuda comissão e 'desconfiar' da origem ilícita (embora não tenha perguntado de onde veio o dinheiro), fecha os olhos para a verdade e aceita o negócio para não perder o lucro. No Brasil, o STJ tem admitido a condenação do empresário pelo crime de lavagem de dinheiro através da Teoria da Cegueira Deliberada (Willful Blindness). Essa teoria visa:",
+    "alternativas": {
+      "A": "Punir objetivamente qualquer pessoa que faça negócios com traficantes, independentemente do dolo.",
+      "B": "Configurar o dolo eventual na conduta do agente que se coloca, intencionalmente, em estado de ignorância para não conhecer a origem ilícita dos bens.",
+      "C": "Afastar o crime de lavagem, transferindo a culpa apenas para o criminoso antecedente, pois exige-se dolo direto e cabal da lavagem.",
+      "D": "Reduzir a pena pela metade, pois o agente agiu apenas com culpa consciente (negligência grave).",
+      "E": "Converter o crime de lavagem de capitais em crime de favorecimento pessoal."
+    },
+    "gabarito": "B",
+    "fundamentacao_correta": "A alternativa B está correta. A Teoria da Cegueira Deliberada (também conhecida como doutrina da avestruz ou willful blindness) é amplamente aceita pelo STJ/STF. Ela atua para equiparar a 'ignorância intencional' ao DOLO EVENTUAL. O agente 'finge que não vê' ou evita intencionalmente obter o conhecimento de que o capital é sujo para poder se beneficiar, assumindo assim o risco da lavagem (dolo eventual).",
+    "fundamentacao_incorretas": {
+      "A": "Incorreta. O ordenamento jurídico brasileiro não admite a responsabilização objetiva no Direito Penal. A cegueira deliberada não cria responsabilidade objetiva, ela fundamenta o dolo eventual.",
+      "C": "Incorreta. Muito pelo contrário, a teoria serve exatamente para CONDENAR o sujeito por lavagem, demonstrando que a sua ignorância foi estratégica.",
+      "D": "Incorreta. Não gera redução de pena (não é culpa). A cegueira deliberada caracteriza DOLO (eventual), e não culpa consciente/negligência. A pena é aplicada integralmente.",
+      "E": "Incorreta. Não desclassifica o crime. O ato de ocultar o capital sabendo (ou preferindo não saber) que é sujo consuma a lavagem."
+    }
+  },
+  {
+    "assunto": "Estatuto do Idoso (Lei 10.741/2003)",
+    "enunciado": "A respeito do Estatuto da Pessoa Idosa, existe uma diferença jurídica importante entre a 'idade para configurar idoso' e a idade exigida para obtenção da 'prioridade especial' (superprioridade) em trâmites processuais e procedimentos institucionais. Assinale a alternativa que traz a correta diferenciação prevista na lei:",
+    "alternativas": {
+      "A": "Idoso é a pessoa com idade igual ou superior a 60 anos, e a prioridade especial é garantida aos maiores de 75 anos.",
+      "B": "Idoso é a pessoa com idade igual ou superior a 65 anos, e a prioridade especial é garantida aos maiores de 80 anos.",
+      "C": "Idoso é a pessoa com idade igual ou superior a 60 anos, e a prioridade especial é garantida àqueles com idade igual ou superior a 80 anos.",
+      "D": "Ambas as classificações exigem 60 anos, não havendo hierarquia ou prioridade especial dentre os idosos.",
+      "E": "A prioridade especial é concedida a partir dos 60 anos se o idoso possuir doença grave, e a partir dos 70 de forma automática."
+    },
+    "gabarito": "C",
+    "fundamentacao_correta": "A alternativa C está correta. A Lei 10.741/03 instituiu (Art. 1º) que idoso é a pessoa com idade igual ou superior a 60 (sessenta) anos. Porém, o Art. 3º, § 2º, criou a chamada 'superprioridade': Dentre os idosos, é assegurada prioridade especial aos maiores de 80 (oitenta) anos, que serão atendidos com preferência sobre os demais idosos.",
+    "fundamentacao_incorretas": {
+      "A": "Incorreta. A idade para a prioridade especial é de 80 anos, e não 75.",
+      "B": "Incorreta. A idade base para configurar idoso na lei é 60 anos (e não 65, como exige a CF para benefício assistencial/BPC e gratuidade em transporte coletivo urbano, ressalvado desconto local).",
+      "D": "Incorreta. A lei expressamente estabeleceu hierarquia com a inserção do § 2º no art. 3º (prioridade dos +80).",
+      "E": "Incorreta. Doença grave gera prioridade legal em outras leis (ex: CPC e Lei de Isenção de IR), mas o parâmetro ETÁRIO da superprioridade no Estatuto do Idoso é estritamente os 80 anos."
+    }
+  },
+  {
+    "assunto": "Lei de Tortura (Lei 9.455/1997)",
+    "enunciado": "A babá de uma criança, inconformada com o choro incessante, decide dar três fortes palmadas e um 'puxão de orelha' na vítima com o animus exclusivo de corrigi-la e repreendê-la, causando um pequeno hematoma na orelha. Os vizinhos denunciam à polícia. Qual a diferença fundamental apontada pela jurisprudência do STJ para tipificar esse fato como 'Maus-Tratos' (Art. 136, CP) e NÃO como 'Tortura-Castigo' (Lei 9.455/97)?",
+    "alternativas": {
+      "A": "A idade da vítima. Tortura só ocorre se a vítima for adulto, sendo maus-tratos para crianças.",
+      "B": "A intensidade do sofrimento. Na tortura, exige-se a demonstração de intenso sofrimento físico ou mental como finalidade do castigo, além do mero excesso de correção.",
+      "C": "A habitualidade. O crime de tortura exige que os castigos ocorram diariamente, enquanto os maus-tratos podem ser um evento isolado.",
+      "D": "A guarda jurídica. A babá não tem guarda legal sobre a criança, impedindo o enquadramento em tortura, que exige parentesco de primeiro grau.",
+      "E": "Não há diferença. Para o STJ, qualquer palmada que deixe hematoma classifica-se obrigatoriamente como Tortura-Castigo hedionda."
+    },
+    "gabarito": "B",
+    "fundamentacao_correta": "A alternativa B está correta. O STJ possui farta jurisprudência diferenciando os dois crimes. O crime de maus-tratos ocorre quando há EXCESSO nos meios de correção/disciplina. A Tortura-castigo (Art. 1, II, Lei 9.455) ocorre quando o agente visa impingir INTENSO SOFRIMENTO FÍSICO OU MENTAL. É o grau de violência e sadismo que qualifica a conduta como tortura.",
+    "fundamentacao_incorretas": {
+      "A": "Incorreta. Crianças são vítimas comuns de tortura, existindo inclusive causa de aumento de pena (§ 4º) para esse caso.",
+      "C": "Incorreta. A tortura não exige habitualidade, podendo ser configurada mediante um único ato violento de intenso sofrimento.",
+      "D": "Incorreta. O crime de tortura-castigo exige que a vítima esteja sob guarda, PODER ou autoridade do agente. A babá detém autoridade/poder momentâneo e contratual sobre a criança, preenchendo o requisito.",
+      "E": "Incorreta. Uma palmada/puxão de orelha com animus de correção (mesmo que constitua excesso ilícito - maus tratos) dificilmente atinge o dolo de 'intenso sofrimento' exigido para a tortura, devendo ser analisado o dolo (animus) do autor e a gravidade objetiva da lesão/suplício."
+    }
+  },
+  {
+    "assunto": "Lei de Drogas (Lei 11.343/2006)",
+    "enunciado": "Tício foi encontrado em sua residência cultivando 3 (três) pés de maconha no quintal. Em juízo, a perícia e os testemunhos comprovaram inequivocamente que Tício cultiva as plantas estritamente para o seu consumo pessoal e recreativo, não havendo indício de comércio. Como o Código Penal e a Lei de Drogas tipificam a conduta do 'autocultivo'?",
+    "alternativas": {
+      "A": "É conduta materialmente atípica, pois plantar para si não afeta a saúde pública.",
+      "B": "Equipara-se ao tráfico de drogas (art. 33, § 1º, II), mas o juiz poderá aplicar o redutor do tráfico privilegiado.",
+      "C": "É crime equiparado ao porte para consumo pessoal (art. 28, § 1º), sujeitando-se às penas de advertência, prestação de serviços ou medida educativa.",
+      "D": "É contravenção penal sujeita exclusivamente ao pagamento de multa e destruição da plantação.",
+      "E": "Trata-se de infração de menor potencial ofensivo que não admite transação penal por ser ligado ao tráfico."
+    },
+    "gabarito": "C",
+    "fundamentacao_correta": "A alternativa C está correta. A própria Lei de Drogas traz a distinção clara entre quem planta para vender e quem planta para usar. O Art. 28, § 1º, prevê que às MESMAS MEDIDAS (advertência, serviço, curso) submete-se quem, para SEU CONSUMO PESSOAL, semeia, cultiva ou colhe plantas destinadas à preparação de pequena quantidade de droga.",
+    "fundamentacao_incorretas": {
+      "A": "Incorreta. O STF, no julgamento recente (RE 635659) sobre o porte de maconha (40g/6 pés), determinou que a conduta do usuário deixou de ser CRIME e passou a ser INFRAÇÃO ADMINISTRATIVA/ILÍCITO CIVIL, mas NÃO é atípica e ainda atrai o regramento da lei para o usuário/autocultivador (advertência, curso) nas instâncias próprias.",
+      "B": "Incorreta. O art. 33, §1º, tipifica quem semeia ou cultiva sem autorização legal, mas RESSALVA expressamente a hipótese do usuário ('...ainda que gratuitamente, sem autorização ou em desacordo, ressalvada a hipótese do art. 28').",
+      "D": "Incorreta. Não é contravenção, o enquadramento é direto na Lei de Drogas (art. 28, §1º).",
+      "E": "Incorreta. Os ilícitos do art. 28, quando aplicáveis no rito do JECRIM (conforme a nova determinação do STF no tocante às medidas), admitem transação."
+    }
+  },
+  {
+    "assunto": "Lei de Interceptação Telefônica (Lei 9.296/1996)",
+    "enunciado": "Durante uma interceptação telefônica judicialmente autorizada para investigar crimes de tráfico de drogas, a Polícia Civil grava, de forma puramente acidental (sem previsão), o investigado confessando e ajustando os detalhes de um homicídio encomendado. Sobre esse fenômeno, batizado pela jurisprudência de 'serendipidade' ou 'encontro fortuito de provas', é correto afirmar:",
+    "alternativas": {
+      "A": "A prova do homicídio é ilícita e deve ser desentranhada, pois a interceptação estava restrita exclusivamente ao tráfico.",
+      "B": "A prova do homicídio é lícita e válida, independentemente de conexão com o tráfico, desde que a interceptação originária tenha sido lícita e autorizada por juiz competente.",
+      "C": "A prova só será admitida se a polícia pedir nova autorização judicial e gravar a confissão do homicídio uma segunda vez.",
+      "D": "A serendipidade só é admitida pelo STJ em crimes estritamente contra a administração pública.",
+      "E": "A prova é anulada, mas poderá ser utilizada na esfera civil para reparação de danos familiares."
+    },
+    "gabarito": "B",
+    "fundamentacao_correta": "A alternativa B está correta. A jurisprudência do STJ e do STF consolidou-se no sentido de que a interceptação telefônica lícita é válida não só para os crimes que fundamentaram o pedido, mas também para eventuais delitos descobertos fortuitamente (serendipidade), mesmo que não haja conexão entre os crimes (como tráfico originário descobrindo homicídio paralelo).",
+    "fundamentacao_incorretas": {
+      "A": "Incorreta. O encontro fortuito não contamina a prova com ilicitude material. Se o mandado originário era legal, o 'achado' paralelo é considerado lícito.",
+      "C": "Incorreta. A prova da gravação fortuita já vale por si mesma, não precisando 'encenar' o crime para regravar.",
+      "D": "Incorreta. Aplica-se a qualquer crime descoberto de forma lícita, notadamente crimes punidos com reclusão como o homicídio.",
+      "E": "Incorreta. A prova é perfeitamente válida na esfera penal, servindo para instaurar inquérito policial autônomo sobre o homicídio."
+    }
+  },
+  {
+    "assunto": "Organizações Criminosas (Lei 12.850/2013)",
+    "enunciado": "Após intensas negociações e com o acordo de colaboração premiada devidamente homologado, o réu colaborador decide arrepender-se e 'retratar-se' do que disse, revogando seu interesse no acordo. Segundo a Lei de Organizações Criminosas, qual o efeito processual gerado pela retratação do colaborador?",
+    "alternativas": {
+      "A": "As provas autoincriminatórias (que o réu produziu contra si mesmo) no acordo não poderão ser utilizadas exclusivamente em desfavor do colaborador retratante.",
+      "B": "O processo é anulado ab initio, e todas as provas tornam-se ilícitas por derivação (Teoria dos Frutos da Árvore Envenenada).",
+      "C": "O Ministério Público fica impedido de oferecer nova denúncia contra os outros membros citados na delação.",
+      "D": "O colaborador deve ser processado pelo crime de falso testemunho e calúnia de forma imediata e automática.",
+      "E": "A retratação não é permitida. Uma vez homologado, o acordo torna-se um título executivo judicial irrenunciável."
+    },
+    "gabarito": "A",
+    "fundamentacao_correta": "A alternativa A está correta. É a exata redação do Art. 4º, § 10, da Lei 12.850/13: 'As partes podem retratar-se da proposta, caso em que as provas autoincriminatórias produzidas pelo colaborador não poderão ser utilizadas EXCLUSIVAMENTE EM SEU DESFAVOR'. Ou seja, o MP não pode usar o que o delator confessou SOMENTE para condenar o próprio delator arrependido, mas pode usar as provas contra a facção.",
+    "fundamentacao_incorretas": {
+      "B": "Incorreta. A lei não exige a anulação do processo. O MP perde o uso autoincriminatório direto contra o delator, mas a investigação já deflagrada contra terceiros não morre.",
+      "C": "Incorreta. O MP pode seguir investigando e processando os demais (delatados), usando os fios de evidência recolhidos durante a negociação.",
+      "D": "Incorreta. O fato de se retratar da proposta do prêmio não significa automaticamente que ele mentiu antes. Responderá por crime se provado que ele delatou inocentes dolosamente (art. 19 da Lei), mas não é efeito automático da simples retratação.",
+      "E": "Incorreta. A lei permite expressamente a retratação das partes da proposta/acordo."
+    }
+  }
+]

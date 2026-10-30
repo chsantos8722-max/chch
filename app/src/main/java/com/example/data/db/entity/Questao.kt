@@ -14,6 +14,14 @@ import com.example.model.Alternative
  */
 @Entity(
     tableName = "questions",
+    foreignKeys = [
+        ForeignKey(
+            entity = PhaseEntity::class,
+            parentColumns = ["id"],
+            childColumns = ["phaseId"],
+            onDelete = ForeignKey.CASCADE
+        )
+    ],
     indices = [
         Index(value = ["phaseId"]),
         Index(value = ["disciplineId"]),

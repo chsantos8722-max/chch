@@ -1,0 +1,477 @@
+[
+  {
+    "assunto": "Lei de Drogas (Lei 11.343/2006)",
+    "enunciado": "Tício é preso em flagrante vendendo cocaína na praça, utilizando-se do auxílio direto de um adolescente de 15 anos que recebia o dinheiro dos usuários. O Ministério Público denuncia Tício por Tráfico de Drogas (art. 33) em concurso material com o crime de Corrupção de Menores (art. 244-B do ECA). De acordo com a jurisprudência pacificada do STJ:",
+    "alternativas": {
+      "A": "O concurso material está correto, pois os crimes tutelam bens jurídicos diferentes (saúde pública e formação do menor).",
+      "B": "Ocorre conflito aparente de normas, devendo Tício responder apenas por Corrupção de Menores, que absorve o tráfico.",
+      "C": "Ocorre conflito aparente de normas, resolvido pelo princípio da especialidade. Tício responderá apenas pelo Tráfico de Drogas (art. 33) majorado pela causa de aumento de pena da própria Lei de Drogas (art. 40, VI - envolver adolescente), afastando-se o ECA.",
+      "D": "O juiz aplicará concurso formal ideal, aumentando a pena do tráfico em um sexto.",
+      "E": "Tício responderá apenas pelo crime de associação para o tráfico (art. 35), uma vez que formou quadrilha com o menor."
+    },
+    "gabarito": "C",
+    "fundamentacao_correta": "A alternativa C está correta. A Terceira Seção do STJ (Tema 1030/1139 e julgados constantes) entende que punir o agente pelo crime de Tráfico COM a causa de aumento do art. 40, VI (por envolver menor) e, ao mesmo tempo, pelo art. 244-B do ECA, configura inaceitável 'bis in idem'. Pelo princípio da especialidade, a Lei de Drogas previu uma majorante específica para o tráfico com menores, logo, aplica-se apenas a Lei 11.343/06 (Tráfico majorado), rechaçando a denúncia pelo ECA.",
+    "fundamentacao_incorretas": {
+      "A": "Incorreta. Concurso material gera dupla punição (bis in idem) pelo mesmo fato (envolver menor na venda de drogas).",
+      "B": "Incorreta. O ECA (corrupção genérica) cede espaço à lei especial (Drogas).",
+      "D": "Incorreta. Não há concurso, afasta-se totalmente o crime do ECA.",
+      "E": "Incorreta. Associação exige vínculo associativo estável e permanente, não provado pelo mero concurso eventual de agentes no flagrante."
+    }
+  },
+  {
+    "assunto": "Lei de Drogas (Lei 11.343/2006)",
+    "enunciado": "Mévio, reincidente na prática do crime de furto simples (reincidência genérica), é flagrado portando pequena quantidade de maconha embalada para venda. Em juízo, sua defesa pede a aplicação do Tráfico Privilegiado (art. 33, § 4º), alegando que ele não é reincidente específico em crimes de tráfico. O Superior Tribunal de Justiça, analisando esse pleito, determinou que:",
+    "alternativas": {
+      "A": "A reincidência genérica (furto) não impede o tráfico privilegiado, exigindo a lei que a reincidência seja específica em drogas.",
+      "B": "A reincidência, seja ela genérica ou específica, impede absolutamente a concessão do tráfico privilegiado, por faltar o requisito objetivo legal.",
+      "C": "O privilégio deve ser aplicado, mas o juiz escolherá a menor fração de redução (1/6).",
+      "D": "A reincidência genérica afasta o privilégio apenas se o crime anterior tiver sido praticado com violência ou grave ameaça.",
+      "E": "O STF e o STJ admitem o privilégio aos reincidentes, desde que provem trabalho lícito atual."
+    },
+    "gabarito": "B",
+    "fundamentacao_correta": "A alternativa B está correta. A redação do art. 33, § 4º, exige quatro requisitos cumulativos: 1) primariedade; 2) bons antecedentes; 3) não dedicação a atividades criminosas; 4) não integrar organização criminosa. O STJ possui entendimento pacífico de que a lei falou 'não reincidente', sem distinção. Logo, TANTO A REINCIDÊNCIA ESPECÍFICA QUANTO A GENÉRICA afastam a concessão da minorante do tráfico privilegiado.",
+    "fundamentacao_incorretas": {
+      "A": "Incorreta. O STJ rechaça essa tese. Qualquer reincidência bloqueia o privilégio.",
+      "C": "Incorreta. A concessão é totalmente negada na terceira fase.",
+      "D": "Incorreta. O furto (crime sem violência) já basta para gerar a reincidência genérica que veda o benefício.",
+      "E": "Incorreta. A lei não admite flexibilização por trabalho lícito se houver reincidência criminal reconhecida."
+    }
+  },
+  {
+    "assunto": "Estatuto do Desarmamento (Lei 10.826/2003)",
+    "enunciado": "Um revólver calibre .38, apreendido em uma residência rural, possui o número de série parcialmente ilegível devido, comprovadamente, à ferrugem e à oxidação natural provocada pelo decurso de 30 anos exposto à umidade (desgaste natural), sem qualquer indício de rasura ou ação humana dolosa. O Ministério Público denuncia o dono pelo crime do art. 16, § 1º, inciso IV (arma com numeração suprimida/raspada). O juiz deverá:",
+    "alternativas": {
+      "A": "Condenar pelo art. 16, § 1º, IV, pois o crime é de perigo abstrato e a responsabilidade é objetiva quanto ao controle da arma.",
+      "B": "Desclassificar a conduta para Posse Irregular de Arma de Uso Permitido (art. 12), pois a supressão exige DOLO de apagar a numeração; sendo desgaste natural, a arma não se equipara ao uso restrito.",
+      "C": "Absolver o réu por erro de proibição inevitável.",
+      "D": "Condenar pelo art. 16, aplicando causa de diminuição por força do tempo.",
+      "E": "Considerar fato atípico, pois a arma antiga tornou-se sucata perante a ferrugem."
+    },
+    "gabarito": "B",
+    "fundamentacao_correta": "A alternativa B está correta. A jurisprudência do STJ é clara: a equiparação da arma com numeração raspada às penas do uso restrito (art. 16) baseia-se na gravidade da conduta dolosa de FRUSTRAR A RASTREABILIDADE estatal da arma. Se a perícia comprovar que a numeração sumiu por OXIÇÃO/DESGASTE NATURAL do tempo (ferrugem), afasta-se o tipo penal mais grave (art. 16), respondendo o réu apenas pelo porte/posse básico correspondente ao calibre (neste caso, art. 12 - posse de uso permitido).",
+    "fundamentacao_incorretas": {
+      "A": "Incorreta. O Direito Penal brasileiro repele a responsabilidade objetiva. O art. 16 exige dolo humano direto (ou dolo de ter recebido a arma sabendo que foi raspada de propósito).",
+      "C": "Incorreta. Ele sabia que precisava de registro; o erro recai sobre a qualificação do crime, que se desclassifica, mas não o inocenta do art 12.",
+      "D": "Incorreta. Desclassifica-se o crime integralmente.",
+      "E": "Incorreta. A ferrugem apagou o número, mas a arma ainda podia disparar (estava apta), logo, o art. 12 existe."
+    }
+  },
+  {
+    "assunto": "Estatuto do Desarmamento (Lei 10.826/2003)",
+    "enunciado": "José mora na zona rural, de onde retira o sustento alimentar básico (subsistência) de sua família. Para caçar pequenos animais para comer e se defender, ele adquire legalmente uma arma. O Estatuto do Desarmamento (art. 6º, § 5º) previu uma figura protetiva aos residentes de área rural (caçadores de subsistência). Essa permissão abrange:",
+    "alternativas": {
+      "A": "O porte livre de armas de grosso calibre, em todo o território nacional, sem burocracia.",
+      "B": "A concessão de porte de arma de fogo, na categoria caçador para subsistência, de UMA arma de uso permitido, de tiro simples, com 1 ou 2 canos, de alma lisa e de calibre igual ou inferior a 16, desde que o requerente comprove a necessidade.",
+      "C": "Apenas a posse da arma dentro do limite da sua casa, não autorizando porte em nenhuma hipótese.",
+      "D": "A concessão de porte de até 4 armas de cano estriado, isenta de registro na Polícia Federal.",
+      "E": "O uso de qualquer arma artesanal sem registro para subsistência."
+    },
+    "gabarito": "B",
+    "fundamentacao_correta": "A alternativa B está correta. A letra da Lei (Art. 6º, § 5º) institui uma proteção exata ao morador humilde: 'Aos residentes em áreas rurais, maiores de 25 anos que comprovem depender do emprego de arma de fogo para prover sua subsistência alimentar familiar será concedido PORTE DE ARMA na categoria CAÇADOR PARA SUBSISTÊNCIA, de 1 (uma) arma de uso permitido, de tiro simples, com 1 (um) ou 2 (dois) canos, de alma lisa e de calibre igual ou inferior a 16, desde que apresente atestado de bons antecedentes'.",
+    "fundamentacao_incorretas": {
+      "A": "Incorreta. Restringe a 1 arma, de pequeno potencial (alma lisa, limite calibre 16).",
+      "C": "Incorreta. Ele ganha o PORTE especial (pode andar nas matas da sua região para caçar).",
+      "D": "Incorreta. A arma deve ser registrada; o limite é de 1 arma; e a alma deve ser LISA (espingardas e cartucheiras), não estriada (pistolas/fuzis).",
+      "E": "Incorreta. Toda arma, mesmo do caçador, exige registro formal no SINARM."
+    }
+  },
+  {
+    "assunto": "Lei de Abuso de Autoridade (Lei 13.869/2019)",
+    "enunciado": "Um Delegado de Polícia instaura um inquérito investigativo perfeitamente legal e fundamentado. Passados 60 dias, percebe-se claramente que não há qualquer prova e o inquérito não aponta a lugar nenhum. Visando prejudicar politicamente o investigado às vésperas da eleição, o Delegado indefere o fechamento e continua estendendo o Inquérito sem qualquer motivo, apenas para mantê-lo 'na mira da polícia' indefinidamente. Nos moldes da LAA:",
+    "alternativas": {
+      "A": "O Delegado comete prevaricação simples.",
+      "B": "O Delegado comete o crime do art. 31: 'Estender injustificadamente a investigação, procrastinando-a em prejuízo do investigado ou fiscalizado'.",
+      "C": "O Delegado age no poder discricionário, pois inquéritos não possuem prazos materiais fatais.",
+      "D": "A conduta é atípica se não houver decretação de prisão, visto que investigações em aberto não ferem a honra.",
+      "E": "O Ministério Público é o único que pode cometer esse delito, pois é o detentor da ação."
+    },
+    "gabarito": "B",
+    "fundamentacao_correta": "A alternativa B está correta. A Lei 13.869/19 criminalizou (Art. 31) a popular 'investigação de gaveta' voltada à perseguição política/pessoal. Constitui abuso de autoridade: 'Estender injustificadamente a investigação, procrastinando-a em prejuízo do investigado ou fiscalizado: Pena - detenção, de 6 (seis) meses a 2 (dois) anos, e multa'. Como ele tinha dolo de prejudicar (ânimo político exigido no art 1º, §1º), a conduta consuma-se perfeitamente.",
+    "fundamentacao_incorretas": {
+      "A": "Incorreta. Sendo policial, atrai a lei especial (LAA), afastando o tipo genérico do CP (prevaricação).",
+      "C": "Incorreta. Inquéritos possuem prazo (art 10 do CPP) e, embora possam ser prorrogados, estendê-los de propósito e sem razão de diligências atrai a repressão penal abusiva.",
+      "D": "Incorreta. Estar figurando indefinidamente no rol de 'investigados' criminalmente ofende a integridade moral e social da pessoa.",
+      "E": "Incorreta. Qualquer autoridade presidente de investigação criminal, cível ou administrativa (delegado, promotor, chefe de comissão) pode incidir."
+    }
+  },
+  {
+    "assunto": "Lei de Abuso de Autoridade (Lei 13.869/2019)",
+    "enunciado": "A Lei 13.869/2019 tipifica, em seu Art. 25, o uso de Provas Ilícitas. Imagine que um Promotor de Justiça utilize, de forma consciente e dolosa, uma gravação clandestina flagrantemente ilegal contra um réu na denúncia, com dolo específico de prejudicá-lo, sabendo de sua ilicitude total. Assinale a correta sobre este tipo penal:",
+    "alternativas": {
+      "A": "Constitui crime proceder à obtenção de prova, em procedimento de investigação ou fiscalização, por meio manifestamente ilícito; MAS a lei NÃO PUNE quem apenas FAZ USO dessa prova no processo, punindo apenas quem a obteve em campo.",
+      "B": "Incorre na mesma pena (detenção de 1 a 4 anos) quem FAZ USO de prova, em desfavor do investigado ou processado, com PRÉVIO CONHECIMENTO de sua ilicitude.",
+      "C": "O uso de prova ilícita acarreta apenas a nulidade do processo, não havendo tipo penal para o uso processual.",
+      "D": "É admitida a prova ilícita no Brasil quando o crime investigado for hediondo, excluindo o abuso de autoridade.",
+      "E": "A pena é dobrada por ser membro do Ministério Público."
+    },
+    "gabarito": "B",
+    "fundamentacao_correta": "A alternativa B está correta. A LAA tipificou a prova ilícita em DUAS vias (Art. 25). Caput: Pune a Polícia (ou auditor) que obtém a prova batendo em alguém ou grampeando ilegalmente. Parágrafo Único: Pune a autoridade (Delegado, Promotor ou Juiz) que, mesmo não tendo participado do ato de tortura/grampo em campo, FAZ USO DESSA PROVA sabendo previamente que ela é suja e nula, visando prejudicar o réu. Trata-se de pena dura (1 a 4 anos de detenção).",
+    "fundamentacao_incorretas": {
+      "A": "Incorreta. Como visto, o Parágrafo Único pune exatamente quem 'faz uso'.",
+      "C": "Incorreta. Além da nulidade garantida pelo CPP, o estatuto do Abuso criminalizou o servidor que usa a prova sabendo da sujeira.",
+      "D": "Incorreta. A prova ilícita NUNCA é aceita pro societate no Brasil (contra o réu), seja o crime qual for. Ela é rejeitada (e punida se usada).",
+      "E": "Incorreta. Não existe causa de aumento na lei por pertencer a um órgão específico, pune-se a qualidade geral de agente público."
+    }
+  },
+  {
+    "assunto": "Crimes Hediondos (Lei 8.072/1990)",
+    "enunciado": "A Lei 13.142/2015 inseriu os crimes funcionais cometidos contra agentes de segurança pública (homicídio funcional e lesão funcional) na classe de delitos gravíssimos. Considere que Tício desfera um tiro de fuzil em um Policial Rodoviário Federal (PRF) de serviço, com intuito de matá-lo, porém o PRF sobrevive, mas perde o movimento das pernas (Lesão Corporal de Natureza Gravíssima - debilidade permanente de membro). A conduta de Tício perante a Lei 8.072/90:",
+    "alternativas": {
+      "A": "É crime hediondo, pois a lei elenca expressamente o crime de Lesão Corporal Dolosa de natureza gravíssima ou seguida de morte praticada contra agente de segurança em serviço ou em razão dele.",
+      "B": "Não é crime hediondo, pois apenas o Homicídio contra policial (morto consumado) compõe a tabela hedionda.",
+      "C": "Configura Tentativa de Homicídio Hediondo, sendo o resultado da lesão irrelevante para a classificação na Lei 8.072.",
+      "D": "A hediondez da lesão corporal contra agentes só se aplica às Polícias Militares e Civis estaduais.",
+      "E": "É crime hediondo, mas se houver arrependimento posterior, perde a hediondez."
+    },
+    "gabarito": "A",
+    "fundamentacao_correta": "A alternativa A está correta. O Art. 1º, inciso I-A da Lei 8.072/90 é expresso. É HEDIONDO o crime de: 'lesão corporal dolosa de natureza GRAVÍSSIMA e lesão corporal SEGUIDA DE MORTE, quando praticadas contra autoridade ou agente descrito nos arts. 142 e 144 da Constituição (Forças Armadas, Polícias Federais, PRF, Civis, PMs, GCM e Agentes Penitenciários), no exercício da função ou em decorrência dela...'. Como houve lesão gravíssima (perda/inutilização do membro), o crime é hediondo. (OBS: Se a tese do MP for Tentativa de Homicídio Qualificado Funcional, ela também é hedionda, mas o STF exige rigor na formulação. A assertiva explora a letra expressa do tipo lesão gravíssima).",
+    "fundamentacao_incorretas": {
+      "B": "Incorreta. Lesão Gravíssima e Lesão com Morte contra agentes formam os únicos casos em que o crime de Lesão Corporal no Brasil é considerado HEDIONDO.",
+      "C": "Incorreta. Se houver desclassificação no júri para lesão (ex: ele desistiu de matar), a lesão gerada continua sendo hedionda pelo I-A.",
+      "D": "Incorreta. O rol engloba PF, PRF, Forças Armadas, Guardas e Polícias Penais.",
+      "E": "Incorreta. Arrependimento posterior (dificílimo em crimes com violência física contra a pessoa) não apaga o carimbo da lei de hediondez."
+    }
+  },
+  {
+    "assunto": "Crimes Hediondos (Lei 8.072/1990)",
+    "enunciado": "Para fechar as brechas que permitiam a exploração da prostituição infantil, o Estatuto da Criança e do Adolescente criou o crime de 'Favorecimento da Prostituição ou Outra Forma de Exploração Sexual de Criança ou Adolescente' (Art. 218-B, CP e 244-A, ECA). Em relação à natureza jurídica dessa infração penal perante o sistema brasileiro:",
+    "alternativas": {
+      "A": "É crime comum e afiançável sem maiores restrições executórias.",
+      "B": "Foi expressamente classificado como CRIME HEDIONDO pelo Art. 1º, inciso VIII, da Lei 8.072/1990, e pela Constituição, submetendo o autor às vedações de indulto e progressão de regime rigorosa.",
+      "C": "É hediondo apenas se a vítima tiver idade inferior a 12 (doze) anos.",
+      "D": "É considerado crime equiparado a hediondo (como o tráfico), mas não compõe o rol taxativo da lei.",
+      "E": "Tornou-se crime imprescritível pelas recentes decisões do STF."
+    },
+    "gabarito": "B",
+    "fundamentacao_correta": "A alternativa B está correta. A Lei 12.978/2014 incluiu EXPRESSAMENTE no rol de CRIMES HEDIONDOS puros (Art. 1º, inciso VIII) o 'Favorecimento da prostituição ou de outra forma de exploração sexual de criança ou adolescente ou de vulnerável' (art. 218-B do CP, e art. 244-A do ECA). Diferente de crimes 'equiparados', ele figura no corpo taxativo dos hediondos originais, não permitindo livramento fácil nem anistia.",
+    "fundamentacao_incorretas": {
+      "A": "Incorreta. Sendo hediondo, exige progressão dura e inafiançabilidade.",
+      "C": "Incorreta. Abarca 'criança ou adolescente' (abrange menores de 18 anos) e 'vulnerável' (adulto com deficiência/enfermidade grave).",
+      "D": "Incorreta. É hediondo 'puro sangue', elencado textualmente no artigo 1º.",
+      "E": "Incorreta. Apenas racismo e ação de grupos armados são imprescritíveis na CF."
+    }
+  },
+  {
+    "assunto": "Lei Maria da Penha (Lei 11.340/2006)",
+    "enunciado": "O Art. 22 da Lei Maria da Penha elenca Medidas Protetivas que obrigam o agressor. Uma ofendida, desempregada e com filhos pequenos, é agredida pelo marido, que é o provedor do lar. Ela pede afastamento dele, mas fica aterrorizada com a possibilidade de morrer de fome se ele parar de sustentar a casa. O que o Juiz do Juizado de Violência Doméstica pode deferir liminarmente de ofício ou a requerimento?",
+    "alternativas": {
+      "A": "O juiz criminal não pode deferir valores pecuniários, devendo orientar a vítima a procurar a Defensoria Pública para ingressar na Vara de Família.",
+      "B": "O Juiz da violência doméstica pode, como Medida Protetiva de Urgência, determinar a PRESTAÇÃO DE ALIMENTOS PROVISIONAIS OU PROVISÓRIOS, obrigando o agressor a pagar pensão à ofendida e dependentes imediatamente.",
+      "C": "O juiz só concederá pensão se a ofendida provar lesão corporal gravíssima que a impeça de trabalhar.",
+      "D": "O valor da pensão será sacado do fundo do INSS temporariamente e repassado pela União.",
+      "E": "O juiz criminal pode arbitrar os alimentos, mas eles caem em 30 dias improrrogáveis."
+    },
+    "gabarito": "B",
+    "fundamentacao_correta": "A alternativa B está correta. A competência do Juizado da Violência Doméstica é CÍVEL e CRIMINAL (natureza híbrida). O Art. 22, inciso V, garante expressamente que o Juiz, como Medida Protetiva contra o agressor, pode determinar 'PRESTAÇÃO DE ALIMENTOS PROVISIONAIS OU PROVISÓRIOS'. O magistrado obriga o homem afastado do lar a depositar imediatamente uma quantia para o sustento da mulher e filhos, assegurando que o terror financeiro não obrigue a mulher a aceitá-lo de volta por fome.",
+    "fundamentacao_incorretas": {
+      "A": "Incorreta. A competência híbrida ampara o deferimento cível na mesma audiência cautelar.",
+      "C": "Incorreta. A vulnerabilidade é presumida. Basta ela requerer provando dependência familiar padrão.",
+      "D": "Incorreta. A obrigação é civil e patrimonial do agressor (sequestro de sua conta/salário), e não do Estado.",
+      "E": "Incorreta. Como qualquer protetiva e cautelar de alimentos, subsiste enquanto houver risco e necessidade, não caindo em 30 dias."
+    }
+  },
+  {
+    "assunto": "Lei Maria da Penha (Lei 11.340/2006)",
+    "enunciado": "A respeito do crime de Vias de Fato (Art. 21 da Lei das Contravenções Penais - dar empurrões, tapas sem lesão, puxar o cabelo) quando praticado no âmbito da violência doméstica e familiar contra a mulher, a jurisprudência sumulada do STJ consolidou entendimento sobre a natureza da ação penal correspondente. Assinale a afirmativa correta:",
+    "alternativas": {
+      "A": "Trata-se de ação penal pública condicionada à representação da ofendida, exigindo-se sua anuência processual.",
+      "B": "Trata-se de infração de menor potencial ofensivo, atraindo plenamente o rito dos Juizados Especiais Criminais.",
+      "C": "Trata-se de ação penal pública INCONDICIONADA (Súmula 542 e precedentes do STJ), tal qual a lesão corporal no ambiente doméstico, sendo incabível a retratação da ofendida para extinguir o processo.",
+      "D": "Trata-se de contravenção que depende de queixa-crime, por não haver resultado visível.",
+      "E": "É caso de suspensão condicional do processo automático."
+    },
+    "gabarito": "C",
+    "fundamentacao_correta": "A alternativa C está correta. O STJ estendeu a proteção máxima das lesões para as infrações físicas menores! A jurisprudência consolidada assevera que a Contravenção Penal de Vias de Fato (praticada contra mulher no contexto doméstico) é de Ação Penal Pública INCONDICIONADA. O Ministério Público atua de ofício, pois envolve violência física (mesmo que não deixe marcas, como um empurrão brutal). E, em reforço, o art. 41 afasta os benefícios da Lei 9.099 para qualquer crime ou contravenção ali cometida.",
+    "fundamentacao_incorretas": {
+      "A": "Incorreta. Sendo violência física direta, não se pergunta à vítima se ela quer 'perdoar' o empurrão/tapa. O Estado age.",
+      "B": "Incorreta. O art. 41 da Lei 11.340 VEDA a aplicação da Lei 9.099 a crimes ou CONTRAVENÇÕES com violência doméstica.",
+      "D": "Incorreta. É infração pública e o Estado tem titularidade exclusiva.",
+      "E": "Incorreta. A Súmula 536 do STJ proíbe expressamente a Suspensão Condicional do Processo."
+    }
+  },
+  {
+    "assunto": "Estatuto da Criança e do Adolescente (Lei 8.069/1990)",
+    "enunciado": "A respeito do crime de 'Infiltração Policial Virtual' para repressão à pornografia infantil no ECA (inserido no ECA pela Lei 13.441/2017 - Art. 190-A), existem diferenças procedimentais rígidas quando comparadas à Infiltração tradicional. O policial que atua se passando por um agressor para desarticular quadrilhas de pedofilia em fóruns da internet (Dark Web) deve cumprir prazos judiciais. Qual o prazo admitido no ECA?",
+    "alternativas": {
+      "A": "6 meses prorrogáveis sem limite máximo.",
+      "B": "A infiltração virtual no ECA não precisa de juiz, apenas ordem do Delegado.",
+      "C": "Prazo de 6 (seis) meses, podendo ser renovado mediante ordem fundamentada até o LIMITE MÁXIMO absoluto de 720 dias.",
+      "D": "Prazo de até 90 (noventa) dias, sem possibilidade de renovação, em respeito à rápida volatilidade da internet.",
+      "E": "O policial não pode usar perfil falso (nome civil inalterado)."
+    },
+    "gabarito": "C",
+    "fundamentacao_correta": "A alternativa C está correta. O ECA foi a primeira lei brasileira a trazer a infiltração virtual (antes da lei OrCrim do Pacote Anticrime). A regra está no art. 190-A, §3º, e IDÊNTICA à norma da Organização Criminosa para o digital: Exige PRÉVIA ORDEM JUDICIAL (com parecer do MP). O prazo inicial é de ATÉ 6 (SEIS) MESES. Se necessário, o juiz renova (por blocos de até 6) ATÉ BATER O TETO DE 720 (SETECENTOS E VINTE) DIAS (quase 2 anos investigando o fórum pedófilo online).",
+    "fundamentacao_incorretas": {
+      "A": "Incorreta. O ECA e o Código Processual limitaram a ação invasiva e duradoura ao teto de 720 dias.",
+      "B": "Incorreta. Exige rigoroso crivo do juiz (art. 190-A).",
+      "D": "Incorreta. Investigar quadrilhas cibernéticas globais demora muito; 90 dias não cobririam a aproximação de credibilidade nos fóruns de hackers. Daí o prazo alongado para 720 dias.",
+      "E": "Incorreta. A lei expressamente autoriza a criação de identidade falsa e perfis fake para a operação."
+    }
+  },
+  {
+    "assunto": "Estatuto da Criança e do Adolescente (Lei 8.069/1990)",
+    "enunciado": "Tício, dono da banca de jornais e apostas da cidade, vende diretamente a uma criança de 11 anos de idade um bilhete das Loterias da Caixa Econômica e duas revistas contendo ensaios nus frontais, embaladas de forma opaca (vedada/plástico preto), porém sabendo que era para o garoto olhar. Segundo o ECA (arts. 258 e afins), as condutas do jornaleiro configuram:",
+    "alternativas": {
+      "A": "Crimes de corrupção de menores qualificada, punido com reclusão.",
+      "B": "Meras infrações administrativas, ambas punidas exclusivamente com multa e possível fechamento ou interdição do estabelecimento.",
+      "C": "Vender revistas lacradas é crime, mas vender loteria é infração civil.",
+      "D": "Vender bilhetes de loteria a menor é fato atípico, sendo os pais punidos pela irresponsabilidade.",
+      "E": "Os dois casos configuram contravenção penal tuteladas pelo Procon."
+    },
+    "gabarito": "B",
+    "fundamentacao_correta": "A alternativa B está correta. Pegadinha enorme em provas de polícia. No ECA, vender revistas adultas INADEQUADAS (Art. 258-C) ou vender BILHETES DE LOTERIA E APOSTAS a menores (Art. 258-B) SÃO INFRAÇÕES ADMINISTRATIVAS, punidas pelo Juiz da Infância com pesadas multas (ex: 3 a 10 salários mínimos para loterias, interdição do bar/banca). Isso NÃO CONSTITUI CRIME PENAL perante o ECA. (O crime penal do art 241/241-E envolve PORNOGRAFIA INFANTIL/ESTUPRO, e não revistas Playboy/venda de bilhete).",
+    "fundamentacao_incorretas": {
+      "A": "Incorreta. A venda de revistas adultas seladas a menores fere regras de distribuição e censura, mas não produz o crime de exploração da prostituição infanto-juvenil.",
+      "C": "Incorreta. Ambas são tratadas no Título VII - 'Das Infrações Administrativas' da lei 8.069.",
+      "D": "Incorreta. O dono da banca responde por infração administrativa e o juiz o multa severamente (art. 258-B).",
+      "E": "Incorreta. São infrações administrativas regidas com pena do Estatuto da Criança."
+    }
+  },
+  {
+    "assunto": "Estatuto do Idoso (Lei 10.741/2003)",
+    "enunciado": "A respeito do crime previsto no Art. 101 do Estatuto do Idoso: 'Deixar de cumprir, retardar ou frustrar, sem justo motivo, a execução de ordem judicial expedida na ação civil a que alude esta Lei', considere que um diretor de um hospital recuse o leito de UTI a um idoso gravemente ferido mesmo após ser intimado da decisão liminar de um juiz. O Diretor:",
+    "alternativas": {
+      "A": "Comete o crime de Desobediência (CP), absorvendo a infração do idoso.",
+      "B": "Comete o crime especial do art. 101 do Estatuto, punível com detenção de 6 meses a 1 ano e multa.",
+      "C": "Responderá por desacato.",
+      "D": "Responderá apenas a multa pecuniária cível (astreintes), não existindo tipo criminal para o ato de descumprir liminares de saúde.",
+      "E": "Ficará isento de pena se comprovar que a UTI estava ocupada por jovens em situação mais grave, dado o critério de prioridade do SUS."
+    },
+    "gabarito": "B",
+    "fundamentacao_correta": "A alternativa B está correta. A Lei 10.741 criou um tipo penal especialíssimo e muito mais grave que a desobediência comum para proteger decisões vitais e patrimoniais em prol dos idosos. O Art. 101 pune exatamente o 'retardar ou frustrar' a ORDEM JUDICIAL (da ação civil pública de obrigação de fazer) expedida para tutelar o idoso. A pena vai de detenção (6 meses a 1 ano).",
+    "fundamentacao_incorretas": {
+      "A": "Incorreta. Pelo princípio da especialidade, a norma do Estatuto (crime contra idoso) afasta a Desobediência genérica da Administração Pública do CP.",
+      "C": "Incorreta. Desacato requer ofensa direta e presencial à autoridade.",
+      "D": "Incorreta. O art. 101 garante que, além das multas (astreintes) da justiça civil, haverá o processo criminal contra o diretor negligente.",
+      "E": "Incorreta. O Estatuto assegura a prioridade de atendimento e não há exceções genéricas de triagem que revoguem unilateralmente, sem comunicar ao juiz de imediato a recusa, a ordem judicial de plantão (cometeu o crime e deve responder pela preterição)."
+    }
+  },
+  {
+    "assunto": "Estatuto do Idoso (Lei 10.741/2003)",
+    "enunciado": "O Artigo 71 da Lei 10.741/2003 garante 'prioridade na tramitação dos processos e procedimentos e na execução dos atos e diligências judiciais em que figure como parte ou interveniente pessoa com idade igual ou superior a 60 anos'. Ocorre que, numa Ação Cível ou Inquérito, duas pessoas disputam o direito. João tem 65 anos e Marcos tem 82 anos. O juiz despachou ordenando prioridade urgente a Marcos perante João. A decisão do juiz está:",
+    "alternativas": {
+      "A": "Certa, pois a Constituição prioriza pessoas acima de 80 anos em relação a todos os demais, aplicando a superprioridade etária do §5º do Art. 71, que assegura que os maiores de 80 anos tenham suas demandas processadas e julgadas com preferência sobre os demais idosos.",
+      "B": "Errada, uma vez que a lei considera todos como idosos absolutos após os 60 anos, ferindo o princípio da isonomia criar distinções entre a velhice.",
+      "C": "Certa, porém Marcos só terá prioridade no julgamento; na parte das diligências periciais, ambos são iguais.",
+      "D": "Errada, a prioridade especial para maiores de 80 anos só se aplica no recebimento de precatórios (pagamentos), não afetando andamento judicial penal ou civil.",
+      "E": "Certa, mas o benefício cai se Marcos for réu em processo criminal e João for a vítima."
+    },
+    "gabarito": "A",
+    "fundamentacao_correta": "A alternativa A está correta. A Lei 13.466/2017 incluiu expressamente no Estatuto a chamada SUPERPRIORIDADE ou PRIORIDADE ESPECIAL. O § 5º do art. 71 cravou: 'Dentre os processos de idosos, dar-se-á prioridade especial aos maiores de 80 (oitenta) anos'. Assim, se a fila tem um processo de um senhor de 65 anos e outro de uma senhora de 81, a senhora de 81 terá seu processo julgado mais rápido pela Vara/Tribunal.",
+    "fundamentacao_incorretas": {
+      "B": "Incorreta. Como exposto, a lei criou o desnível de prioridade para garantir que pessoas muito avançadas em idade vejam o fim de seus processos em vida.",
+      "C": "Incorreta. Abrange trâmites processuais e todas as diligências.",
+      "D": "Incorreta. Precatórios constitucionais também obedecem (Art. 100 CF), mas a lei processual do ECA ampliou para os balcões do fórum geral.",
+      "E": "Incorreta. A regra é ampla para que a jurisdição termine (se ele é réu velho, terá andamento acelerado inclusive para sofrer ou não a sentença antes de falecer)."
+    }
+  },
+  {
+    "assunto": "Crimes de Trânsito (Lei 9.503/1997 - CTB)",
+    "enunciado": "A pena de 'Suspensão ou de Proibição de se obter a permissão ou a habilitação para dirigir veículo automotor' (art. 292 e art. 293 do CTB) tem enorme impacto nas carreiras estatais. Quando imposta pelo juiz na condenação de um crime de trânsito (ex: homicídio culposo, art. 302, que pune com detenção E suspensão), o prazo de duração dessa suspensão/proibição obedece aos limites de:",
+    "alternativas": {
+      "A": "6 (seis) meses a 3 (três) anos, a critério judicial.",
+      "B": "2 (dois) meses a 5 (cinco) anos, devendo o juiz aplicá-la de forma CUMULATIVA à pena restritiva de liberdade, sem possuir o arbítrio de deixar de aplicá-la se houver condenação pelo crime previsto.",
+      "C": "30 (trinta) dias a 2 (dois) anos, idêntico à pontuação estourada no Detran.",
+      "D": "Fica ao livre critério do juiz suspender a CNH ou apenas multar, dependendo de o motorista usar o carro para trabalhar (motoristas de aplicativo são isentos).",
+      "E": "1 (um) ano a 10 (dez) anos, por ser o tempo prescricional padrão."
+    },
+    "gabarito": "B",
+    "fundamentacao_correta": "A alternativa B está correta. Este assunto é alvo de SÚMULAS e decisões literais! O Art. 293 do CTB diz expressamente: 'A penalidade de suspensão ou de proibição... TEM A DURAÇÃO DE DOIS MESES A CINCO ANOS'. A jurisprudência consolidada impõe que é pena CUMULATIVA obrigatória. O juiz que condena por embriaguez, lesão culposa ou homicídio do CTB NÃO TEM OPÇÃO de 'sentir pena' e não aplicar a suspensão, nem mesmo para motoristas profissionais. Se ele condenou à prisão/serviço comunitário, DEVE suspender a CNH de 2 meses a 5 anos proporcionalmente à gravidade.",
+    "fundamentacao_incorretas": {
+      "A": "Incorreta. 2 meses a 5 anos.",
+      "C": "Incorreta. Esse prazo longo de 2 a 5 anos difere fortemente da suspensão administrativa (pontos) aplicada pelo DETRAN.",
+      "D": "Incorreta. O STJ assentou que motorista profissional/de aplicativo NÃO goza de isenção da sanção penal de suspensão (pena acessória inafastável).",
+      "E": "Incorreta. Prazo inventado."
+    }
+  },
+  {
+    "assunto": "Crimes de Trânsito (Lei 9.503/1997 - CTB)",
+    "enunciado": "Mévio, que teve sua Carteira Nacional de Habilitação (CNH) cassada e suspensa pela Justiça no ano anterior, é flagrado conduzindo seu veículo em via pública com velocidade excedente a 30% do limite da pista, em manobras imprudentes. Cometeu Mévio a mesma conduta de alguém que nunca tirou carteira de motorista?",
+    "alternativas": {
+      "A": "Sim, responderão ambos pelo crime do art. 309, pois o CTB unifica a pena de inabilitados (não tirou) e suspensos.",
+      "B": "Não. Mévio responderá pelo crime específico e muito mais rigoroso de Violar Suspensão ou Proibição judicial de obter habilitação (art. 307). Trata-se de crime de natureza diferente do 309, pois pune a desobediência frontal à ordem de um juiz.",
+      "C": "Não, pois Mévio não responderá por crime. A suspensão judicial não impede a direção se não houver acidente no período.",
+      "D": "Ambos responderão por desobediência do Código Penal.",
+      "E": "Sim, e a infração penal é punida com detenção de 2 a 4 anos."
+    },
+    "gabarito": "B",
+    "fundamentacao_correta": "A alternativa B está correta. Dirigir sem NUNCA ter tirado CNH é o crime do Art. 309 (Exige prova do perigo de dano) = Pena 6 meses a 1 ano. Agora, o cara que teve a CNH SUSPENSA ou PROIBIDA PELO JUIZ e vai dirigir mesmo assim, incide no Art. 307 (Violar a suspensão ou proibição). Esse crime consuma-se pelo ato afrontoso de dirigir com o 'direito congelado pelo Estado', e sua pena é um pouco mais severa (detenção de 6 meses a 1 ano + nova suspensão dobrada). Ele atenta contra a Administração da Justiça, e não só contra a segurança do trânsito.",
+    "fundamentacao_incorretas": {
+      "A": "Incorreta. Os tipos penais (307 e 309) tutelam objetos diferentes e têm naturezas distintas.",
+      "C": "Incorreta. O art. 307 (dirigir suspenso) tipifica a ofensa criminal à decisão jurisdicional.",
+      "D": "Incorreta. O Código de Trânsito Brasileiro é a lei especial que absorve a desobediência com seu tipo específico.",
+      "E": "Incorreta. A pena base é de detenção (6 meses a 1 ano) e nova suspensão, não 4 anos."
+    }
+  },
+  {
+    "assunto": "Lei de Lavagem de Dinheiro (Lei 9.613/1998)",
+    "enunciado": "A respeito dos meios de obtenção de prova previstos expressamente na Lei de Lavagem de Capitais, o art. 4º-B, introduzido no sistema, disciplinou a chamada 'Ação Controlada' (retardar a interdição policial ou administrativa para aguardar momento mais propício à colheita de provas e identificação do esquema). Contudo, há uma diferença crucial entre a Ação Controlada na Lavagem e a Ação Controlada na Lei de Organizações Criminosas. Qual é ela?",
+    "alternativas": {
+      "A": "Na Lei de Lavagem a autorização cabe exclusivamente ao COAF e não ao juiz.",
+      "B": "Na Lei de Organizações Criminosas basta ao Delegado COMUNICAR PREVIAMENTE ao juiz; já na Lei de Lavagem de Dinheiro, a Ação Controlada DEPENDE OBRIGATORIAMENTE de AUTORIZAÇÃO JUDICIAL PRÉVIA.",
+      "C": "Ambas as leis determinam o rito da comunicação prévia simples ao Promotor de Justiça para deflagrar a campana de ação controlada.",
+      "D": "Na Lavagem, a ação controlada foi declarada inconstitucional, restando válida apenas na Organização Criminosa.",
+      "E": "A ação controlada na Lavagem tem prazo máximo de 15 dias, ao passo que na organização criminosa ela é ilimitada."
+    },
+    "gabarito": "B",
+    "fundamentacao_correta": "A alternativa B está correta. Foco absurdo das bancas: Existe uma diferença sutil. - Ação controlada na LEI 12.850/13 (ORCRIM): A lei fala em COMUNICAÇÃO prévia ao juízo (ou seja, não precisa o juiz autorizar; o delegado comunica, o juiz fixa limites e a polícia atua). - Ação controlada na LEI DE DROGAS (11.343) E LEI DE LAVAGEM DE DINHEIRO (art. 4-B): O texto fala em 'ouvida a representação, O JUIZ AUTORIZARÁ a ação controlada...'. Exige-se AUTORIZAÇÃO JUDICIAL expressa (decisão mandamental).",
+    "fundamentacao_incorretas": {
+      "A": "Incorreta. A polícia e o MP representam ao Juiz.",
+      "C": "Incorreta. Em nenhuma delas a decisão ou comunicação é dirigida estritamente (ou exclusividade) ao MP como órgão limitador primário (vai ao Juiz).",
+      "D": "Incorreta. O artigo 4-B está plenamente vigente.",
+      "E": "Incorreta. A lei não taxa o limite de 15 dias para a ação em campo (isso é da captação ou grampo)."
+    }
+  },
+  {
+    "assunto": "Lei de Lavagem de Dinheiro (Lei 9.613/1998)",
+    "enunciado": "Mévio comanda uma rede internacional de hackers. Para lavar os 5 milhões de dólares extraídos de contas bancárias (furto mediante fraude), Mévio converte imediatamente os valores roubados para Bitcoins (criptomoedas virtuais descentralizadas) usando exchanges clandestinas, fracionando o valor na Blockchain e em seguida transformando-os em euros para gastar na França. O emprego de criptoativos e carteiras virtuais ('Wallets'):",
+    "alternativas": {
+      "A": "Torna a conduta atípica no Brasil, pois a lei de lavagem exige transação bancária formal pelo Banco Central e criptomoeda não é considerada ativo ou valor amparado pelo Direito Penal.",
+      "B": "Afastará o crime de Lavagem, respondendo Mévio apenas por crime cibernético e evasão de divisas.",
+      "C": "Configura perfeitamente o crime de Lavagem de Capitais, pois a lei 9.613 pune quem dissimula a origem de 'bens, direitos ou valores', sendo as criptomoedas consideradas Ativos Virtuais (valores de cunho patrimonial), com amparo total da tipificação e das operações financeiras contemporâneas.",
+      "D": "Só atrai punição se as criptomoedas possuírem lastro físico em ouro comprovado.",
+      "E": "Configura lavagem de dinheiro, devendo a pena ser julgada nos Estados Unidos em respeito ao princípio do local dos servidores criptografados."
+    },
+    "gabarito": "C",
+    "fundamentacao_correta": "A alternativa C está correta. A jurisprudência do STJ é forte e cristalina (e a evolução legislativa do Marco Cripto - Lei 14.478/22 solidificou): Criptomoedas e Tokens são representações digitais de 'valores' ou 'bens'. Odiadas por doleiros do passado e amadas hoje, transacionar bitcoins na deep web para esconder lucro do crime consuma totalmente o verbo 'Ocultar e Dissimular a natureza ou rastreabilidade de BENS e VALORES'. É a lavagem de dinheiro 4.0, tipificada sem problema na Lei 9.613/98.",
+    "fundamentacao_incorretas": {
+      "A": "Incorreta. A lei foca no conteúdo patrimonial de bens, direitos e valores. Bitcoins possuem valor de mercado líquido evidente.",
+      "B": "Incorreta. É conduta perfeita e complexa de dissimulação de patrimônio sujo.",
+      "D": "Incorreta. A descentralização ou ausência de lastro metálico não retira a capacidade do ativo em maquiar ou absorver o capital criminoso.",
+      "E": "Incorreta. Se o crime base (o furto hacker) partiu ou lesou o Brasil e o mentor operava em bases brasileiras, atrai competência do Judiciário brasileiro (CF e CP)."
+    }
+  },
+  {
+    "assunto": "Lei de Interceptação Telefônica (Lei 9.296/1996)",
+    "enunciado": "A Autoridade Policial cumpre mandado judicial de busca e apreensão na casa de Tício e recolhe o computador dele. Lá, descobre milhares de e-mails antigos (baixados no Outlook/computador) e diversas conversas de WhatsApp com mensagens velhas já lidas e guardadas no histórico do aparelho físico de Tício, confessando um crime grave. O policial, no entanto, NÃO posuía ordem de 'Interceptação Telemática' específica para monitorar as conversas ativas. Com relação à licitude de ler as mensagens velhas já armazenadas:",
+    "alternativas": {
+      "A": "A leitura do WhatsApp é ilícita (nulidade) se não houver decisão judicial específica autorizando o 'rompimento e acesso aos dados do aparelho', visto que o STJ afirma que a mera ordem genérica de busca (para apreender a coisa) não engloba automaticamente a leitura dos dados internos arquivados.",
+      "B": "As provas (e-mails antigos) são ilícitas porque o acesso ao computador viola a regra da Interceptação Telefônica (Lei 9.296/96), que cuida tanto de fala viva quanto de arquivos mortos.",
+      "C": "As provas são lícitas automaticamente porque a ordem de Busca e Apreensão carrega de forma intrínseca e implícita a permissão do juiz para devassar senhas e ler histórico.",
+      "D": "O policial age em legítima defesa do Estado e é lícito acessar mensagens de whatsapp antigas e novas, sem que o juiz precise especificar.",
+      "E": "Trata-se de interceptação de comunicação e seria necessário prorrogar o prazo a cada 15 dias para ler o conteúdo arquivado."
+    },
+    "gabarito": "A",
+    "fundamentacao_correta": "A alternativa A está correta. Muita atenção na diferença estabelecida pelo STJ: 1) Grampear ligação no momento que ocorre = Interceptação Telefônica/Telemática. 2) Pegar celular e ler Whatsapp 'morto/velho' salvo na memória = QUEBRA DE SIGILO DE DADOS TELEMÁTICOS ARMAZENADOS (quebra do direito de privacidade). Se a Polícia tem só o 'Mandado de Busca e Apreensão' na mão (leva o bem material, o pedaço de plástico), ELA NÃO PODE sentar na delegacia e ler as mensagens se o juiz NÃO COLOCOU no papel que 'autoriza a quebra do sigilo dos dados do aparelho apreendido'. O STJ entende que sem a ordem ESPECÍFICA para invadir os 'dados', a leitura ofende a intimidade e a prova é ilegal e nula.",
+    "fundamentacao_incorretas": {
+      "B": "Incorreta. Ler arquivos e mídias do passado que estão parados no celular não se submete à Lei de Interceptação 9.296, mas sim ao inciso X e XII do Art. 5 da CF (Privacidade e Sigilo de Dados), exigindo quebra por outra via (Ordem Judicial normal).",
+      "C": "Incorreta. A doutrina e a Corte Cidadã são claras: Ordem para Busca material não serve de 'cheque em branco' para invasão de sistema e contas eletrônicas.",
+      "D": "Incorreta. A necessidade de fundamentação por escrito do magistrado para a quebra de dados no aparelho é um direito fundamental imposto pela Constituição no inquérito.",
+      "E": "Incorreta. Como exposto, leitura de dados não exige limite renovável de 15 dias (esse prazo é do grampo de conversas presentes e futuras da 9.296/96)."
+    }
+  },
+  {
+    "assunto": "Lei de Interceptação Telefônica e Captação Ambiental (Lei 9.296/1996)",
+    "enunciado": "O Pacote Anticrime (2019) inseriu na Lei o Art. 8º-A (Captação Ambiental). O Ministério Público descobre que uma facção planeja um grande roubo de carga e solicita ao juiz autorização para entrar clandestinamente e de madrugada na residência privada noturna do líder, para instalar câmeras escondidas e microfones no quarto dele (plantar a escuta). Com relação aos limites da Invasão Domiciliar para essa instalação em período noturno:",
+    "alternativas": {
+      "A": "É plenamente autorizada, e a polícia pode entrar à noite sem conhecimento do réu, pois crimes de roubo superam 4 anos de prisão.",
+      "B": "É totalmente VEDADA, pois o caput e parágrafos do art. 8º-A impõem baliza explícita, proibindo a instalação de escutas no PERÍODO NOTURNO em domicílios particulares se houver invasão ou invasão que ofenda direitos constitucionais de repouso noturno da casa, sob pena da lei de abuso de autoridade.",
+      "C": "O juiz determinará a invasão noturna apenas se houver flagrante no momento.",
+      "D": "Câmeras escondidas em quarto não precisam de autorização, pois não captam áudio.",
+      "E": "A captação pode durar até 2 anos ininterruptos, bastando uma invasão domiciliar diurna."
+    },
+    "gabarito": "B",
+    "fundamentacao_correta": "A alternativa B está correta. A Constituição é categórica: 'A casa é asilo inviolável, ninguém podendo penetrar sem consentimento, SALVO DURANTE O DIA por determinação judicial' (art. 5, XI). Baseado nisso, o Pacote Anticrime previu que a operação policial, autorizada pelo juiz, de 'plantar uma escuta/microfone' escondido DEVE OCORRER DURANTE O DIA (das 05h às 21h). A Lei de Abuso de Autoridade (Art. 22) reforça a proibição do ingresso noturno por determinação judicial. Logo, o juiz não pode ordenar invasão às 03h da manhã sem consentimento só para plantar os bugs escondidos (estratégia que a polícia amava usar nas sombras). Devem plantar disfarçados durante a manhã/tarde.",
+    "fundamentacao_incorretas": {
+      "A": "Incorreta. Como detalhado, a restrição noturna é uma imposição da inviolabilidade da casa (exceto no flagrante).",
+      "C": "Incorreta. Se houver flagrante à noite, eles invadem para prender e salvar vidas, não para 'plantar escuta' (que é diligência investigativa de médio/longo prazo para buscar futuras confissões).",
+      "D": "Incorreta. A captação ambiental engloba áudio (sinais acústicos) OU VÍDEO (ópticos). Um quarto é de inviolabilidade máxima.",
+      "E": "Incorreta. O prazo legal da ordem da escuta ambiental é de 15 dias (renováveis, não limitados textualmente a 2 anos)."
+    }
+  },
+  {
+    "assunto": "Lei de Crimes Ambientais (Lei 9.605/1998)",
+    "enunciado": "A respeito do instituto da Prescrição no Direito Ambiental, e tendo em vista que graves vazamentos (como Mariana e Brumadinho) ou incêndios generalizados arrasam ecossistemas em níveis seculares. O Supremo Tribunal Federal, ao pacificar o Tema 999 de Repercussão Geral sobre a reparação dos danos ecológicos, consolidou que:",
+    "alternativas": {
+      "A": "A Ação Penal e a Reparação Civil do dano ambiental são ambas imprescritíveis no Brasil.",
+      "B": "O CRIME ambiental prescreve (Ação Penal tem prazo extintivo seguindo a tabela do CP), NO ENTANTO, a Ação Civil Pública de REPARAÇÃO do dano ambiental causado (refazer a flora, pagar multas bilionárias compensatórias) é IMPRESCRITÍVEL, persistindo ad aeternum.",
+      "C": "A reparação civil prescreve no mesmo prazo em que prescreve o crime ambiental (teoria da acessoriedade da culpa).",
+      "D": "A Constituição previu apenas a imprescritibilidade para racismo; todos os crimes e dívidas ambientais morrem em 20 anos.",
+      "E": "A prescrição civil ambiental alcança 5 anos nos moldes da Fazenda Pública, e o processo penal em 10 anos."
+    },
+    "gabarito": "B",
+    "fundamentacao_correta": "A alternativa B está correta. A tese firmada no Tema 999 do STF cravou um pilar formidável para a Advocacia Pública/MP. É IMPRESCRITÍVEL A REPARAÇÃO CIVIL DO DANO AMBIENTAL (como não dá para devolver a natureza, as mineradoras ou desmatadores terão a obrigação de recuperar e indenizar para sempre na esfera cível). PORÉM, O CRIME EM SI, na Ação Penal (ir preso, condenação do art. 54 e afins), PRESCREVE normalmente nos prazos tradicionais do artigo 109 do Código Penal. Ou seja, se o MP demorar 30 anos para processar pelo rompimento e pelo desmatamento, os diretores não vão presos (crime prescreveu), mas a empresa será obrigada a pagar a indenização ambiental, que é perpétua.",
+    "fundamentacao_incorretas": {
+      "A": "Incorreta. O crime (penal) prescreve.",
+      "C": "Incorreta. É justamente essa a separação da Corte: o civil-ambiental resiste, o penal sofre o tempo e o direito ao esquecimento processual.",
+      "D": "Incorreta. A constituição previu de forma genérica proteção total ao meio ambiente, e o STF interpretou o art. 225 c/c §3º, não abarcando limite temporal à expropriação civil para recompor o habitat de todos.",
+      "E": "Incorreta. Decreto 20.910 não serve para afastar a devolução e indenização do meio ambiente destruído."
+    }
+  },
+  {
+    "assunto": "Lei de Crimes Ambientais (Lei 9.605/1998)",
+    "enunciado": "Diante do crescente número de poluições sonoras e acústicas emitidas por igrejas, baladas abertas e carros de som potentes (paredões) no interior urbano, o Ministério Público recorre ao art. 54 da Lei 9.605/98 (Poluição... que resulte ou possa resultar em dano à saúde humana). A fim de atestar o 'dano à saúde e configurar o crime ambiental' por excesso de som (estresse de vizinhança), a jurisprudência firme do STJ e tribunais exige que:",
+    "alternativas": {
+      "A": "A ocorrência registrada por mais de 5 vizinhos na Polícia Militar basta para a condenação ambiental.",
+      "B": "Haja imperativa elaboração de PERÍCIA TÉCNICA por instrumento aferidor (decibelímetro) ou laudos precisos atestando que os níveis em decibéis superam substancialmente as normas da ABNT/CONAMA e causam risco real à saúde auditiva humana.",
+      "C": "O crime é de perigo abstrato. O mero incômodo já consuma, independentemente do volume do som emitido.",
+      "D": "Aplica-se apenas a contravenção de perturbação do sossego se não houver mortes ou colapsos cardíacos.",
+      "E": "A pena é dobrada se a emissão for em período de Carnaval, abarcando as excludentes locais."
+    },
+    "gabarito": "B",
+    "fundamentacao_correta": "A alternativa B está correta. A jurisprudência impõe uma diferenciação essencial. Ligar som no máximo incomodando o vizinho à noite = Contravenção de Perturbação do Sossego (Art. 42, LCP, que depende de denúncia sem laudo super rigoroso, provando o distúrbio aos vizinhos e JECRIM). Porém, para incidir o CRIME AMBIENTAL grave (Art. 54 da Lei 9.605/98, reclusão 1 a 4 anos), o STJ exige PERÍCIA e uso do DECIBELÍMETRO para provar, objetivamente, que a pressão sonora foi além do mero incômodo e atingiu limites tóxicos e adoecedores perante o CONAMA, causando risco real à 'saúde da comunidade e seus aparelhos auditivos/neurológicos'. Sem o laudo/perícia, a denúncia de Crime Ambiental de poluição sonora é rejeitada.",
+    "fundamentacao_incorretas": {
+      "A": "Incorreta. B.O. ou testemunhas bastam para contravenção do 42, LCP. Mas não comprovam as exigências de poluição tóxica à saúde humana requeridas no rigoroso art. 54 Ambiental.",
+      "C": "Incorreta. O tipo materializou a necessidade de comprovar o potencial de causar danos fisiológicos (e não apenas o aborrecimento de ouvir música do vizinho).",
+      "D": "Incorreta. A contravenção incide onde o laudo do crime ambiental não atestou superação drástica ou não fora produzido; mas não necessita de mortes para ter o crime ambiental de perigo (só de laudo aferido excedendo os limites absurdos).",
+      "E": "Incorreta. Não existe previsão dobrada no Carnaval (geralmente, o município até flexibiliza posturas no carnaval)."
+    }
+  },
+  {
+    "assunto": "Lei de Organizações Criminosas (Lei 12.850/2013)",
+    "enunciado": "A fim de garantir a sobrevida física dos agentes estatais e suas famílias após uma operação bem-sucedida onde atuou como Agente Infiltrado (Lei 12.850/13), o Artigo 14 elenca direitos imutáveis ao infiltrado. Assinale um desses direitos cruciais e explícitos conferidos pelo Estatuto para a segurança após ou durante a ação profunda:",
+    "alternativas": {
+      "A": "Direito de usufruir de anistia civil definitiva pelos bens furtados da quadrilha para consumo próprio.",
+      "B": "Ter sua identidade ALTERADA ou seu nome trocado nos assentos públicos (Registro Civil), provisoriamente ou em definitivo, mantendo-se a identidade verdadeira no arquivo sigiloso.",
+      "C": "Imunidade jurisdicional permanente e aposentadoria integral precoce aos 35 anos.",
+      "D": "Transferência da polícia judiciária para as Forças Armadas com patente comissionada.",
+      "E": "O agente infiltrado deve processar os membros da facção para garantir indenizações da LAA."
+    },
+    "gabarito": "B",
+    "fundamentacao_correta": "A alternativa B está correta. A vida de quem enganou facções como PCC ou máfias de milícias acaba após a revelação. O Art. 14, inciso III, da referida Lei previu o direito mais grave de proteção de Estado (semelhante ao PROVITA, mas direcionado ao Agente Público de inteligência): 'Ter seu nome, sua qualificação, sua imagem, sua voz e demais informações pessoais preservadas... TENDO SUA IDENTIDADE ALTERADA, aplicadas, no que couber, as disposições da Lei de Proteção a Testemunhas (9.807/99)'. O nome, RG e a história pregressa dele e da sua família mudam e eles saem do local onde vivem, em caráter provisório e se provado em juízo, definitivo.",
+    "fundamentacao_incorretas": {
+      "A": "Incorreta. Ele tem isenção (não inexigibilidade de conduta diversa) de crimes que teve de cometer para disfarce. Furto em consumo não provido da missão é crime e abuso.",
+      "C": "Incorreta. Não existem aposentadorias precoces (regime previdenciário), e sim aposentadoria por invalidez psíquica/física, ou remanejamento de local de serviço.",
+      "D": "Incorreta. Instituições separadas por leis matrizes inconfundíveis.",
+      "E": "Incorreta. O alvo é o Estado criminalmente."
+    }
+  },
+  {
+    "assunto": "Lei de Racismo e Preconceito (Lei 7.716/1989)",
+    "enunciado": "As alterações trazidas pela Lei 14.532/2023 à Lei de Racismo foram contundentes para combater o ódio manifestado pelas torcidas e indivíduos em partidas e shows. O art. 20-A da Lei (Injúria Racial em ambientes públicos ou coletivos) previu uma pena restritiva de direitos (alternativa à prisão ou cumulativa) gravosa direcionada às infrações que ocorram 'no contexto de atividades esportivas'. Qual a punição restritiva incluída ali para o racista ou ofensor de injúria racial do estádio?",
+    "alternativas": {
+      "A": "Aprovação prévia em tribunal eugênico local perante líderes comunitários.",
+      "B": "Banimento definitivo de ingressar no estado da federação (exílio) onde cometeu a ofensa racial no estádio.",
+      "C": "Suspensão temporária, por 1 a 3 anos, da emissão e uso do passaporte perante a Polícia Federal.",
+      "D": "Proibição de frequência, por 3 (três) anos, a locais destinados a práticas esportivas, artísticas ou culturais destinadas ao público (ex: proibição de ir ao Estádio ver jogo).",
+      "E": "Detenção obrigatória no vestiário e multa administrativa convertida para o jogador."
+    },
+    "gabarito": "D",
+    "fundamentacao_correta": "A alternativa D está correta. A nova lei apertou o cerco contra a chamada 'injúria da bancada'. O Art. 20-A, § 2º da Lei 7.716/89 afirma categoricamente: 'Se os crimes (injúria racial/racismo) ocorrerem no contexto de atividades esportivas, religiosas, artísticas ou culturais... impõe-se a pena AUMENTADA DE UM TERÇO ATÉ A METADE (...) Sem prejuízo da pena privativa de liberdade, a pena poderá determinar a PROIBIÇÃO DE FREQUÊNCIA, POR 3 (TRÊS) ANOS, a locais destinados a práticas esportivas, artísticas ou culturais destinadas ao público, conforme o caso'. Trata-se de pena acessória assemelhada a que existe no Estatuto do Torcedor para banir os racistas e violentos da arquibancada.",
+    "fundamentacao_incorretas": {
+      "A": "Incorreta. Sem fundamento jurídico-estatal (prática banida internacionalmente).",
+      "B": "Incorreta. Banimento e exílio ferem o Art 5º, XLVII (proibições penais da CF).",
+      "C": "Incorreta. Passaporte é limitador subsidiário acautelatório geral, e não pena matriz deste artigo de frequentar as arquibancadas.",
+      "E": "Incorreta. A justiça condena e executa mediante acompanhamento (assinatura em delegacias nos horários de jogos) e não detenção provisória vexatória do vestiário."
+    }
+  },
+  {
+    "assunto": "Lei de Tortura (Lei 9.455/1997)",
+    "enunciado": "A tortura não abrange apenas atos para buscar informações ou castigos, tutelando e criminalizando também a 'Tortura Discriminatória'. O Art. 1º, inciso I, alínea 'c', estipula o ato de constranger alguém com violência, impondo sofrimento físico/mental 'em razão de discriminação racial ou religiosa'. Assinale a alternativa que reflete o posicionamento uníssono sobre esse tipo específico:",
+    "alternativas": {
+      "A": "Exige que o agente (autor do crime) seja funcionário público; caso seja cometido por civis que odeiam uma religião, enquadra-se no crime de ódio (Injúria ou Intolerância), sem atrair a hediondez da Lei de Tortura.",
+      "B": "O crime de tortura por discriminação religiosa ou racial é Crime COMUM, podendo ser cometido por qualquer pessoa do povo (civismo privado), bastando que alguém imponha terrível dor para hostilizar brutalmente a raça ou a religião de outrem, atraindo assim todo o rigor, prisões sem fiança e penas altas (2 a 8 anos) do Estatuto.",
+      "C": "A Lei só previu aumento de pena para discriminação política e sindical (Art. 5º da CF).",
+      "D": "O STF considerou tal artigo inconstitucional por bis in idem com a lei do Racismo.",
+      "E": "Se o torturador matar a vítima por racismo na tortura, responderá perante os Juizados Militares."
+    },
+    "gabarito": "B",
+    "fundamentacao_correta": "A alternativa B está correta. Este é um tipo de 'Crime Comum' que o candidato sempre tropeça, achando que tortura sempre requer algemas e delegacias. Um grupo neonazista particular, no meio do mato à noite, que agarra uma pessoa judia e arranca sua pele viva dizendo barbaridades em nome da 'supremacia', ou que tortura um membro do Candomblé 'pela sua religião', NÃO pratica apenas Racismo. A ação enquadra-se perfeitamente, por especialidade e agressividade (sofrimento físico intenso), na Lei 9.455/97, art. 1º, I, 'c'. E como não exigiu sujeito ativo específico, QUALQUER CIVIL que agir ali incide no rigor e hediondez equiparada da tortura. (Dica de Prova: as únicas torturas que exigem qualidade são a Tortura-Castigo que exige guarda/poder, e a Omissão de quem tinha o dever/apuração).",
+    "fundamentacao_incorretas": {
+      "A": "Incorreta. Como exposto, a lei não exige que seja agente público. Civis cometem.",
+      "C": "Incorreta. A lei expressa 'racial ou religiosa', não contemplando 'política e sindical' nessa mesma alínea 'c'.",
+      "D": "Incorreta. Não existe conflito. O racismo veda acesso e ofende. A tortura arrebenta a integridade psicofísica pela mesma motivação nojenta (especialidade e acúmulo moral).",
+      "E": "Incorreta. A Justiça militar requer militar na jogada. Se civis comuns (skinheads) matam torturando o civil discriminado, irão para o Tribunal do Júri Comum (Homicídio qualificado com meio tortura + hediondo)."
+    }
+  }
+]

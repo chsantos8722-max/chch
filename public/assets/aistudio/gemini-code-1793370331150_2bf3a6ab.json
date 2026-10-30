@@ -1,0 +1,382 @@
+[
+  {
+    "assunto": "Lei de Drogas (Lei 11.343/2006)",
+    "enunciado": "Tício foi flagrado pela Receita Federal, através de uma encomenda internacional enviada da Holanda, importando 15 (quinze) sementes de maconha (*Cannabis sativa*). O pacote foi apreendido e a Polícia Federal instaurou inquérito policial. Considerando a reiterada jurisprudência do STF e do STJ sobre o tema, a conduta de Tício:",
+    "alternativas": {
+      "A": "Configura o crime de tráfico internacional de drogas (art. 33 c/c art. 40, I).",
+      "B": "Configura o crime de contrabando, pois as sementes são de importação proibida no Brasil.",
+      "C": "Configura a conduta de semear/cultivar para consumo pessoal (art. 28, § 1º).",
+      "D": "É materialmente atípica perante a Lei de Drogas, pois as sementes não possuem a substância psicoativa (THC).",
+      "E": "Configura o crime de induzimento ao uso de drogas, de natureza hedionda."
+    },
+    "gabarito": "D",
+    "fundamentacao_correta": "A alternativa D está correta. A jurisprudência das Turmas do STF e das Seções do STJ pacificou o entendimento de que a importação de pequena quantidade de sementes de maconha é conduta ATÍPICA (não é crime). O fundamento é que a semente em si não contém a substância química psicoativa (THC - tetrahidrocanabinol) e não constitui 'droga' para fins de subsunção à Lei 11.343/06. Para o STJ, a conduta também não tipifica contrabando.",
+    "fundamentacao_incorretas": {
+      "A": "Incorreta. Como não possui THC, a semente não se enquadra na portaria da ANVISA que define o que é droga, logo não há crime de tráfico.",
+      "B": "Incorreta. O STJ também já afastou a tese de contrabando para a importação de pequenas quantidades de sementes, por falta de potencialidade lesiva direta à saúde pública e por falta de tipicidade material.",
+      "C": "Incorreta. Ele não iniciou o cultivo (ato de semear). O simples importar a semente não tipifica o §1º do art. 28.",
+      "E": "Incorreta. Totalmente dissociada do fato, induzimento ao uso (art. 33, § 2º) exige outra conduta e, ademais, não é crime hediondo."
+    }
+  },
+  {
+    "assunto": "Lei de Drogas (Lei 11.343/2006)",
+    "enunciado": "Mévio, de nacionalidade colombiana, é preso pela Polícia Federal no saguão de embarque do Aeroporto Internacional de Guarulhos/SP. Na sua mala despachada, que já estava na esteira prestes a ser embarcada para a Europa, a PF encontra 10 kg de cocaína. Mévio argumenta que não houve tráfico internacional, pois a droga não chegou a sair do território brasileiro. Nos termos da Súmula 607 do STJ:",
+    "alternativas": {
+      "A": "Aplica-se a causa de aumento de pena da transnacionalidade, sendo inexigível a efetiva transposição de fronteiras, bastando a comprovação da destinação internacional da droga.",
+      "B": "O crime é de tráfico privilegiado nacional, pois o iter criminis internacional foi interrompido antes do embarque.",
+      "C": "Configura-se a tentativa de tráfico internacional de drogas, reduzindo-se a pena de um a dois terços.",
+      "D": "Mévio responde por tráfico internacional consumado, mas a competência para julgar é da Justiça Estadual, por não ter cruzado o espaço aéreo.",
+      "E": "O crime fica absorvido pelo delito de contrabando de entorpecentes."
+    },
+    "gabarito": "A",
+    "fundamentacao_correta": "A alternativa A está correta. A Súmula 607 do STJ põe fim a essa antiga tese defensiva: 'A majorante do tráfico transnacional de drogas (art. 40, I, da Lei n. 11.343/2006) configura-se com a prova da destinação internacional das drogas, AINDA QUE NÃO CONSUMADA A TRANSPOSIÇÃO DE FRONTEIRAS'. Sendo a destinação certa para o exterior, aplica-se a majorante.",
+    "fundamentacao_incorretas": {
+      "B": "Incorreta. A transnacionalidade se comprova pela destinação. O STJ não exige o cruzamento físico da fronteira.",
+      "C": "Incorreta. O crime de tráfico na modalidade 'transportar', 'trazer consigo' ou 'guardar' consumou-se desde o instante que Mévio pegou a droga. Não há falar em tentativa de tráfico internacional, e sim tráfico consumado com a majorante do art. 40, I.",
+      "D": "Incorreta. Se incide a majorante do tráfico transnacional, a competência é originária e absoluta da Justiça Federal (art. 109, V, da CF e art. 70 da Lei 11.343/06).",
+      "E": "Incorreta. A importação/exportação de droga atrai a incidência exclusiva da Lei de Drogas pelo princípio da especialidade."
+    }
+  },
+  {
+    "assunto": "Estatuto do Desarmamento (Lei 10.826/2003)",
+    "enunciado": "Durante uma blitz, policiais encontram no console central do veículo de João (que não possuía registro ou porte) exatamente 2 (duas) munições calibre .22 intactas. Nenhuma arma de fogo foi encontrada no veículo, na residência ou sob a posse de João, que declarou ter achado as munições na rua. Com base na mais recente jurisprudência dos Tribunais Superiores:",
+    "alternativas": {
+      "A": "João responderá por porte ilegal de munição de uso permitido, sendo crime de perigo abstrato e insuscetível de insignificância.",
+      "B": "João não responderá por crime, uma vez que a munição não é considerada acessório de arma de fogo pelo Estatuto.",
+      "C": "Aplica-se o princípio da insignificância, acarretando a atipicidade material da conduta, por se tratar de ínfima quantidade de munição apreendida desacompanhada de arma de fogo.",
+      "D": "Aplica-se o perdão judicial automático, restando apenas a apreensão do material.",
+      "E": "Configura-se crime impossível, pois a munição sem a arma é absolutamente ineficaz."
+    },
+    "gabarito": "C",
+    "fundamentacao_correta": "A alternativa C está correta. Em regra, os crimes do Estatuto são de perigo abstrato. NO ENTANTO, o STF e o STJ abriram uma exceção para o Princípio da Insignificância em casos muito específicos: quando houver apreensão de ÍNFIMA QUANTIDADE DE MUNIÇÃO (ex: 2, 3 cápsulas), TOTALMENTE DESACOMPANHADA de arma de fogo apta a deflagrá-la. Nessas condições, entende-se que a potencialidade lesiva é nula, gerando atipicidade material.",
+    "fundamentacao_incorretas": {
+      "A": "Incorreta. A regra geral do perigo abstrato é mitigada neste cenário específico (ínfima munição + sem arma).",
+      "B": "Incorreta. O art. 14 pune expressamente o porte de arma de fogo, acessório OU MUNIÇÃO.",
+      "D": "Incorreta. O instituto correto não é o perdão judicial, mas a atipicidade material do fato penal (a conduta não atinge o bem jurídico tutelado).",
+      "E": "Incorreta. Crime impossível (art. 17 CP) exige impropriedade absoluta do objeto. A munição não era ineficaz, ela estava íntegra. O que exclui o crime é a bagatela (insignificância)."
+    }
+  },
+  {
+    "assunto": "Estatuto do Desarmamento (Lei 10.826/2003)",
+    "enunciado": "A Lei 10.826/03 criminaliza, em seu art. 16, § 1º, inciso I, a conduta de 'suprimir ou alterar marca, numeração ou qualquer sinal de identificação de arma de fogo ou artefato'. O indivíduo que raspa a numeração do seu próprio revólver calibre .38 (arma originalmente de uso permitido) responde por qual delito, de acordo com o entendimento consolidado?",
+    "alternativas": {
+      "A": "Dano qualificado (art. 163 do CP), pois a identificação pertence ao Estado.",
+      "B": "Crime equiparado à posse ou porte de arma de fogo de uso proibido (art. 16, § 2º).",
+      "C": "Crime autônomo com a mesma pena aplicável à posse ou porte de arma de fogo de uso restrito (art. 16, caput), independentemente do calibre originário da arma.",
+      "D": "Causa de aumento de pena sobre o crime de posse irregular de uso permitido.",
+      "E": "Fato atípico, visto que o proprietário pode dispor do bem materialmente."
+    },
+    "gabarito": "C",
+    "fundamentacao_correta": "A alternativa C está correta. A conduta de suprimir/raspar a numeração possui tipificação própria no art. 16, § 1º, que prevê EXATAMENTE as mesmas penas do caput do art. 16 (Arma de uso restrito: reclusão de 3 a 6 anos e multa). A jurisprudência diz que se pune o ato de raspar, não importando se a arma era de calibre permitido.",
+    "fundamentacao_incorretas": {
+      "A": "Incorreta. A conduta atenta contra a incolumidade e segurança pública (controle de armas) e possui tipo próprio, não sendo dano.",
+      "B": "Incorreta. A equiparação é às penas de uso RESTRITO (art 16, caput), e não ao USO PROIBIDO (§2º). Inclusive, a arma raspada não é considerada crime hediondo, enquanto a proibida é.",
+      "D": "Incorreta. Não é causa de aumento na terceira fase da dosimetria, é crime autônomo autossuficiente (o agente é condenado direto pelo art. 16, §1º).",
+      "E": "Incorreta. O controle do acervo bélico é prerrogativa do Estado, sendo crime gravíssimo apagar a rastreabilidade."
+    }
+  },
+  {
+    "assunto": "Estatuto da Criança e do Adolescente (Lei 8.069/1990)",
+    "enunciado": "O dono de um comércio vende voluntariamente um maço de cigarros comuns a um adolescente de 15 anos de idade. No Brasil, qual a consequência penal exata para a conduta do comerciante perante o Estatuto da Criança e do Adolescente?",
+    "alternativas": {
+      "A": "Comete o crime tipificado no art. 243 (vender produtos cujos componentes possam causar dependência física ou psíquica), punido com detenção de 2 a 4 anos e multa.",
+      "B": "Comete mera infração administrativa perante o Procon local, pois o cigarro é produto de venda lícita.",
+      "C": "Comete a contravenção penal de perigo à incolumidade, prevista na LCP.",
+      "D": "O crime exige que a venda seja de bebida alcoólica; a venda de fumo para menores não é tutelada penalmente pelo ECA.",
+      "E": "Comete crime, desde que provado por laudo toxicológico que o adolescente fumou e tornou-se viciado."
+    },
+    "gabarito": "A",
+    "fundamentacao_correta": "A alternativa A está correta. O art. 243 do ECA tipifica como crime: 'Vender, fornecer, servir, ministrar ou entregar, ainda que gratuitamente, de qualquer forma, a criança ou a adolescente, bebida alcoólica ou, sem justa causa, OUTROS PRODUTOS CUJOS COMPONENTES POSSAM CAUSAR DEPENDÊNCIA FÍSICA OU PSÍQUICA'. O cigarro (nicotina), assim como o vaper e solventes (loló), enquadram-se perfeitamente neste tipo penal.",
+    "fundamentacao_incorretas": {
+      "B": "Incorreta. Além da multa administrativa pesada no ECA, é crime.",
+      "C": "Incorreta. Há tipificação clara em lei especial (ECA), afastando qualquer contravenção subsidiária.",
+      "D": "Incorreta. O art. 243 tutela as duas frentes: bebida alcoólica e outros produtos que causem dependência (cigarro incluso).",
+      "E": "Incorreta. É crime formal e de perigo abstrato. A simples entrega consuma o delito, sem necessidade de provar que o menor se viciou ou sequer fumou."
+    }
+  },
+  {
+    "assunto": "Crimes Hediondos (Lei 8.072/1990)",
+    "enunciado": "O Supremo Tribunal Federal, através de súmula vinculante, tratou dos efeitos da lei no tocante à aplicação de regime penitenciário. Sobre os crimes hediondos, a fixação de regime integralmente ou inicialmente fechado possui atualmente qual regramento perante a Corte Suprema?",
+    "alternativas": {
+      "A": "É constitucional a fixação obrigatória do regime inicial fechado, vedando-se apenas o regime integralmente fechado.",
+      "B": "A exigência legal de cumprimento da pena em regime inicial fechado, pautada exclusivamente na natureza hedionda do delito, é inconstitucional.",
+      "C": "O juiz só pode afastar a obrigatoriedade do regime inicial fechado nos crimes hediondos tentados.",
+      "D": "A Súmula Vinculante 26 exige o início da pena sempre no regime mais gravoso nos casos de tráfico de drogas e hediondos.",
+      "E": "A pena por crime hediondo será cumprida obrigatoriamente em penitenciária federal de segurança máxima."
+    },
+    "gabarito": "B",
+    "fundamentacao_correta": "A alternativa B está correta. O Plenário do STF (HC 111.840 e reiterado em repercussão geral) declarou inconstitucional o § 1º do art. 2º da Lei de Crimes Hediondos (que impunha o cumprimento da pena 'inicialmente' no regime fechado). O STF determinou que a escolha do regime inicial deve respeitar o art. 33 do Código Penal, analisando a quantidade da pena, reincidência e as circunstâncias judiciais do art. 59, ofendendo o princípio da individualização da pena a fixação compulsória abstrata pelo legislador.",
+    "fundamentacao_incorretas": {
+      "A": "Incorreta. O STF derrubou tanto o regime integral (em 2006) quanto a obrigatoriedade do regime inicial fechado (em 2012).",
+      "C": "Incorreta. O juiz deve analisar em todos os crimes hediondos (consumados ou tentados) as condições pessoais do réu (embora, na prática, penas altas acima de 8 anos sempre vão para o fechado pelo CP).",
+      "D": "Incorreta. A SV 26 diz que o exame criminológico não é obrigatório, mas admissível. Não obriga regime inicial gravoso.",
+      "E": "Incorreta. A penitenciária federal é reservada a presos de altíssima periculosidade (chefes de facção, risco de fuga), e não uma regra cega para todo condenado por hediondo."
+    }
+  },
+  {
+    "assunto": "Lei Maria da Penha (Lei 11.340/2006)",
+    "enunciado": "A respeito do descumprimento de Medidas Protetivas de Urgência (art. 24-A da Lei 11.340/2006), imagine que Tício, ciente de que está proibido de se aproximar de Maria por ordem judicial, receba uma ligação da própria vítima implorando que ele vá à sua casa ajudá-la com um vazamento na cozinha. Tício vai e é preso em flagrante pela viatura de ronda. De acordo com o STJ:",
+    "alternativas": {
+      "A": "O crime não resta configurado (atipicidade), pois o consentimento da vítima afasta a ilicitude do descumprimento da ordem judicial.",
+      "B": "O crime de descumprimento consuma-se perfeitamente, pois o bem jurídico tutelado pelo art. 24-A é a Administração da Justiça, sendo irrelevante o consentimento da ofendida.",
+      "C": "O crime fica absorvido pelo crime de desobediência (art. 330 do CP).",
+      "D": "Aplica-se o perdão judicial devido às circunstâncias que motivaram o encontro.",
+      "E": "A prisão em flagrante é ilegal, pois o delegado pode, nestes casos excepcionais, conceder fiança para o crime do art. 24-A."
+    },
+    "gabarito": "B",
+    "fundamentacao_correta": "A alternativa B está correta. A jurisprudência do STJ é firme (e isso é pegadinha das grandes): o crime de descumprimento de medida protetiva (art. 24-A) tem como sujeito passivo principal o ESTADO (a Administração da Justiça), pois tutela o respeito à decisão do Juiz. A vítima não tem o poder jurídico de revogar a medida por conta própria, tampouco seu 'consentimento' anula a ordem judicial. Tício descumpriu a ordem e consumou o crime.",
+    "fundamentacao_incorretas": {
+      "A": "Incorreta. A vítima de violência doméstica não possui legitimidade (consentimento do ofendido) para afastar a força da decisão judicial em prol da ordem pública.",
+      "C": "Incorreta. A Lei Maria da Penha possui o tipo próprio (art. 24-A), afastando o crime geral de desobediência do CP (princípio da especialidade).",
+      "D": "Incorreta. Não há previsão de perdão judicial para o art. 24-A.",
+      "E": "Incorreta. O art. 24-A, §2º, VEDA de forma absoluta que o delegado de polícia conceda fiança. Apenas o juiz pode concedê-la."
+    }
+  },
+  {
+    "assunto": "Abuso de Autoridade (Lei 13.869/2019)",
+    "enunciado": "Um policial, durante o cumprimento de um mandado de prisão preventiva, depara-se com o suspeito tentando destruir provas dentro da casa, sem contudo resistir à prisão ou tentar fugir. Para punir a tentativa de destruição das provas, o policial algema o investigado com as mãos para trás de forma excessivamente apertada e o expõe publicamente perante jornalistas na calçada. Segundo a Lei 13.869/19:",
+    "alternativas": {
+      "A": "O policial não comete crime, pois havia mandado de prisão preventiva e o preso estava manipulando o local do crime.",
+      "B": "O policial comete o crime de abuso por constranger o preso a submeter-se a situação vexatória (art. 13) e por mantê-lo algemado sem resistência ou receio de fuga.",
+      "C": "O uso de algemas justifica-se para proteger as provas, sendo apenas infração administrativa a exposição na mídia.",
+      "D": "A conduta tipifica o crime de tortura física contra o preso, independentemente da dor sentida.",
+      "E": "A exposição à mídia constitui o crime de divulgação de segredo (art. 153 do CP) e não abuso de autoridade."
+    },
+    "gabarito": "B",
+    "fundamentacao_correta": "A alternativa B está correta. A atitude do policial configura crime tipificado no art. 13, inciso I e II, e seu parágrafo único: constranger o preso, mediante violência ou ameaça, ou reduzi-lo (algemas) para que se exponha a curiosidade pública/situação vexatória, bem como mantê-lo algemado quando manifestamente não houver resistência a prisão ou risco de fuga. O ato de destruir provas não autoriza, legalmente, a punição do uso das algemas nem a exposição como troféu.",
+    "fundamentacao_incorretas": {
+      "A": "Incorreta. A existência do mandado legaliza a captura, mas não autoriza o excesso, a humilhação ou o desrespeito aos direitos (Súmula Vinculante 11 - que exige Perigo, Resistência ou Fuga).",
+      "C": "Incorreta. A situação vexatória (mídia) possui previsão criminal expressa na Lei de Abuso, não sendo mera infração.",
+      "D": "Incorreta. A tortura exige a demonstração de intenso sofrimento infligido como castigo. O caso retrata nitidamente constrangimento vexatório do Estatuto do Abuso.",
+      "E": "Incorreta. A ofensa é à dignidade do preso (Estatuto do Abuso), e não a correspondências/segredos do CP."
+    }
+  },
+  {
+    "assunto": "Lei de Organizações Criminosas (Lei 12.850/2013)",
+    "enunciado": "O artigo 10-A da Lei 12.850/2013, inserido pelo Pacote Anticrime, disciplinou a 'Infiltração Virtual' por agentes de polícia na internet, com o fim de investigar organizações criminosas. Sobre este procedimento, assinale a opção correta quanto às suas regras e prazos:",
+    "alternativas": {
+      "A": "A infiltração virtual dispensa autorização judicial prévia, por ser realizada em ambiente de acesso público (fóruns ou redes sociais).",
+      "B": "A autorização judicial estabelecerá o prazo de até 6 (seis) meses para a infiltração virtual, prorrogável mediante decisão fundamentada, não ultrapassando o limite total de 720 (setecentos e vinte) dias.",
+      "C": "A infiltração virtual é restrita aos agentes da Polícia Federal, não se aplicando às investigações da Polícia Civil dos Estados.",
+      "D": "O agente policial não pode usar identidade falsa (perfil fake) durante a operação virtual, sob pena de cometer crime de falsidade ideológica.",
+      "E": "Qualquer prova obtida virtualmente prescinde (não precisa) ser salva (armazenada) nos autos em meio físico ou pendrive, bastando o relatório descritivo do agente infiltrado."
+    },
+    "gabarito": "B",
+    "fundamentacao_correta": "A alternativa B está correta. A letra da lei (art. 10-A, § 1º) é estrita: a autorização judicial fixará prazo máximo de até 6 (seis) meses. No entanto, se demonstrada a necessidade, a infiltração poderá ser prorrogada (por iguais períodos sucessivos de até 6 meses), limitando-se ao PRAZO MÁXIMO ABSOLUTO DE 720 (setecentos e vinte) dias.",
+    "fundamentacao_incorretas": {
+      "A": "Incorreta. A lei expressamente exige (caput do art. 10-A) a prévia autorização judicial e manifestação técnica antes de iniciar a infiltração.",
+      "C": "Incorreta. A lei se refere a 'agentes de polícia', não fazendo distinção, cabendo às Polícias Civis também operarem o instituto em crimes estaduais.",
+      "D": "Incorreta. A natureza da infiltração pressupõe a omissão ou ocultação da verdadeira identidade (profiling falso), o que é totalmente abarcado pela inexigibilidade de conduta diversa no cumprimento da função.",
+      "E": "Incorreta. O art. 10-C obriga que a operação seja registrada, gravada, salva e seus registros (logs, áudios, prints) encaminhados ao juiz com o relatório."
+    }
+  },
+  {
+    "assunto": "Lei de Lavagem de Dinheiro (Lei 9.613/1998)",
+    "enunciado": "A respeito do crime antecedente e o princípio da autonomia no processamento do crime de lavagem de capitais, considere que João e Maria tenham praticado um grande roubo a banco, o qual restou prescrito no ano passado (houve a extinção da punibilidade). No entanto, o Ministério Público descobre hoje que, no mês passado, Maria comprou imóveis luxuosos usando laranjas para lavar o dinheiro daquele roubo. Diante da prescrição do roubo, a lavagem de dinheiro:",
+    "alternativas": {
+      "A": "Tornou-se atípica, pois a lavagem é um crime acessório e segue a sorte do principal.",
+      "B": "Pode ser processada e julgada normalmente, pois a denúncia de lavagem não exige a vigência ou condenação pelo crime antecedente, bastando indícios da sua ocorrência no passado.",
+      "C": "A denúncia será rejeitada, pois se o crime não pode ser provado com condenação definitiva, os bens não podem ter origem considerada ilícita.",
+      "D": "Admite denúncia apenas contra Maria, devendo a investigação ser reclassificada como enriquecimento ilícito.",
+      "E": "A prescrição do crime antecedente obriga a prescrição automática dos crimes consequentes, por força do princípio da gravitação jurídica."
+    },
+    "gabarito": "B",
+    "fundamentacao_correta": "A alternativa B está correta. A Lei 9.613/1998 adotou a AUTONOMIA DO CRIME DE LAVAGEM DE DINHEIRO. O art. 2º, § 1º, diz expressamente que 'A denúncia será instruída com INDÍCIOS SUFICIENTES da infração penal antecedente, sendo a punibilidade dos crimes previstos nesta Lei INDEPENDENTE DE O PROCESSO OU JULGAMENTO das infrações antecedentes, ou MESMO de o autor do crime antecedente estar ISENTO DE PENA ou ter sua PUNIBILIDADE EXTINTA (prescrição)'.",
+    "fundamentacao_incorretas": {
+      "A": "Incorreta. A lavagem de capitais NÃO é um crime de natureza acessória dependente (embora seja derivado). A lei conferiu-lhe plena autonomia procedimental e processual.",
+      "C": "Incorreta. Não se exige condenação do crime que gerou o lucro. Exigem-se apenas indícios veementes de que o dinheiro oriundou de infração penal (seja ela julgada ou não).",
+      "D": "Incorreta. O crime praticado por ela continua sendo Lavagem (art 1º), e não um vago enriquecimento sem causa civil.",
+      "E": "Incorreta. O § 1º do art. 2º fulmina essa tese ao dizer que as causas de extinção da punibilidade do crime 1 (roubo) não afetam a persecução do crime 2 (lavagem)."
+    }
+  },
+  {
+    "assunto": "Estatuto do Idoso (Lei 10.741/2003)",
+    "enunciado": "Mévio, de 30 anos, sobrinho do senhor Caio (75 anos), pega e retém o cartão bancário de aposentadoria de seu tio sob a justificativa de que ele 'gasta tudo com bobagens', mesmo o idoso estando totalmente lúcido e exigindo a devolução imediata do cartão magnético. A conduta de Mévio perante a Lei 10.741/03 (Estatuto do Idoso):",
+    "alternativas": {
+      "A": "É considerada atípica materialmente pela ausência de prejuízo, já que a intenção era proteger o idoso.",
+      "B": "Configura o crime autônomo de reter cartão magnético de conta bancária de pessoa idosa com o objetivo de assegurar recebimento ou ressarcimento de dívida, previsto no Art. 104.",
+      "C": "Só seria crime se Mévio efetivamente utilizasse o cartão e realizasse saques. A mera retenção é infração civil.",
+      "D": "Fica coberta pela imunidade penal absoluta por serem parentes consanguíneos e morarem juntos.",
+      "E": "Configura o crime de constrangimento ilegal do Código Penal, pois o Estatuto do Idoso não tipifica a conduta sem violência física."
+    },
+    "gabarito": "B",
+    "fundamentacao_correta": "A alternativa B está correta. A conduta se subsome EXATAMENTE à letra do Art. 104 da Lei 10.741/2003: 'Reter o cartão magnético de conta bancária relativa a benefícios, proventos ou pensão do idoso, bem como qualquer outro documento com objetivo de assegurar recebimento ou ressarcimento de dívida. Pena – detenção de 6 meses a 2 anos e multa'. A jurisprudência estende o tipo à retenção abusiva voltada a controlar as finanças do idoso contra a vontade dele.",
+    "fundamentacao_incorretas": {
+      "A": "Incorreta. O idoso é livre e capaz. Reter seus meios de subsistência é crime formal.",
+      "C": "Incorreta. O crime do art. 104 é de natureza FORMAL, ou seja, consuma-se com a mera retenção do cartão magnético, independentemente do agente sacar o dinheiro ou não (se sacar para proveito próprio, incide em concurso material com apropriação - art 102).",
+      "D": "Incorreta. O Art. 183 do Código Penal impede a aplicação da escusa absolutória familiar quando a vítima possui idade igual ou superior a 60 anos.",
+      "E": "Incorreta. Há tipificação penal extravagante e especial que afasta o CP."
+    }
+  },
+  {
+    "assunto": "Lei de Tortura (Lei 9.455/1997)",
+    "enunciado": "O crime de tortura prevê a modalidade omissiva (tortura-omissão) no art. 1º, § 2º ('Aquele que se omite em face dessas condutas, quando tinha o dever de evitá-las ou apurá-las, incorre na pena de detenção de 1 a 4 anos'). Em relação à competência e aos sujeitos desta modalidade delitiva, é correto afirmar que:",
+    "alternativas": {
+      "A": "A tortura-omissão é considerada crime hediondo, aplicando-se os rigores de proibição de progressão de regime rápida.",
+      "B": "É crime próprio, que só pode ser praticado por agente garantidor que deveria EVITAR a tortura, mas é crime comum para quem tinha o dever funcional de APURAR.",
+      "C": "O cidadão comum, sem qualquer vínculo legal de proteção com a vítima ou dever legal de investigação, que presencia uma tortura na rua e nada faz, comete a tortura-omissão.",
+      "D": "A pena da tortura-omissão é a mesma aplicável à tortura por ação, em respeito ao princípio da isonomia.",
+      "E": "O delegado de polícia que recebe laudos atestando cabalmente que um preso sob sua custódia foi torturado e omite dolosamente a instauração de inquérito, comete tortura-omissão."
+    },
+    "gabarito": "E",
+    "fundamentacao_correta": "A alternativa E está correta. O § 2º abrange duas condutas: não EVITAR (praticada por quem tem o dever de garante no local) e não APURAR (praticada por autoridade que tomou ciência do fato e tem o dever legal e funcional de iniciar a investigação criminal ou disciplinar, como o Delegado, MP, Corregedor). Ao omitir-se do dever institucional de apurar a ocorrência de tortura, essa autoridade pratica o crime de tortura-omissão.",
+    "fundamentacao_incorretas": {
+      "A": "Incorreta. A doutrina e a jurisprudência (bem como as disposições recentes da LEP) determinam que a tortura-OMISSÃO NÃO é equiparada a crime hediondo, pois a omissão possui menor gravidade objetiva (pena de detenção).",
+      "B": "Incorreta. A conduta de APURAR exige qualidade especial do agente (apenas autoridades policiais, judiciárias ou correcionais possuem esse dever/poder do Estado). Portanto, apurar é crime próprio, não comum.",
+      "C": "Incorreta. O cidadão comum (transeunte) não tem o 'dever legal' exigido pelo tipo penal. No máximo responderá por omissão de socorro comum se houver lesão.",
+      "D": "Incorreta. A tortura por ação (caput) tem pena de RECLUSÃO de 2 a 8 anos. A tortura-omissão tem pena mais leve: DETENÇÃO de 1 a 4 anos."
+    }
+  },
+  {
+    "assunto": "Lei de Crimes Ambientais (Lei 9.605/1998)",
+    "enunciado": "A respeito da apreensão e destinação de bens, instrumentos e produtos do crime e infração ambiental (Art. 25), caso a Polícia Ambiental apreenda dezenas de gaiolas, motoserras, redes de pesca ilegais e produtos florestais oriundos da infração, qual é o destino prioritário e correto autorizado pela lei?",
+    "alternativas": {
+      "A": "Os animais perecíveis deverão ser leiloados em favor do Ibama.",
+      "B": "A madeira ilegal (produto perecível/florestal) poderá ser doada a instituições científicas, hospitalares, penais e outras com fins beneficentes.",
+      "C": "Os instrumentos de caça ou pesca (redes, gaiolas, armadilhas) devem ser obrigatoriamente leiloados, com o dinheiro revertido ao Fundo Penitenciário.",
+      "D": "Os animais silvestres apreendidos vivos devem ser devolvidos, obrigatoriamente, aos seus donos/infratores, se provado vínculo de afetividade.",
+      "E": "Toda a madeira apreendida será obrigatoriamente destruída pelo fogo no local do flagrante para evitar transporte ilegal."
+    },
+    "gabarito": "B",
+    "fundamentacao_correta": "A alternativa B está correta. A redação do art. 25, § 2º, da Lei 9.605/98 determina expressamente que 'Tratando-se de produtos perecíveis ou madeiras, serão estes avaliados e DOADOS a instituições científicas, hospitalares, penais e outras com fins beneficentes'. A doação rápida evita o apodrecimento e serve a um bem social (escolas e hospitais frequentemente recebem madeiras apreendidas para reforma de telhados, por exemplo).",
+    "fundamentacao_incorretas": {
+      "A": "Incorreta. Animais silvestres vivos são restituídos ao habitat natural, zoológicos ou santuários (art 25, § 1º).",
+      "C": "Incorreta. A regra do art. 25, § 4º é taxativa: 'Os instrumentos utilizados na prática da infração (gaiolas, tarrafas ilegais, laços) serão vendidos, garantida sua descaracterização por meio de reciclagem'. Já os 'petrechos' ilegais (que só servem para crime) DESTRUÍDOS.",
+      "D": "Incorreta. Animais silvestres, se em boas condições, vão para habitat ou centro de triagem. Apenas a guarda doméstica excepcional consolidada há décadas possui mitigação pelo STJ, mas não é regra na apreensão da infração ambiental geral.",
+      "E": "Incorreta. O art. 25 prevê a destruição apenas em casos muito excepcionais ou quando a madeira não for doada; a prioridade definida em lei é a doação."
+    }
+  },
+  {
+    "assunto": "Estatuto do Desarmamento (Lei 10.826/2003)",
+    "enunciado": "A respeito do instituto da 'Abolitio Criminis' temporária prevista na Lei 10.826/2003 (Campanha do Desarmamento, art. 30 e 32), que permitiu a entrega voluntária de armas de fogo à Polícia Federal presumindo-se a boa-fé do portador/possuidor, é correto afirmar segundo a jurisprudência majoritária do STJ:",
+    "alternativas": {
+      "A": "A abolitio criminis temporária extinguiu a punibilidade tanto da POSSE ilegal de arma (dentro de casa) quanto do PORTE ilegal (na rua), durante os anos da campanha inicial.",
+      "B": "Atualmente, a entrega espontânea da arma de fogo (com recibo provisório do trânsito até a PF) gera apenas extinção da pena, mas o registro criminal da apreensão se mantém.",
+      "C": "A entrega voluntária gera a presunção de boa-fé e torna o fato atípico apenas e exclusivamente para o crime de POSSE ilegal de arma de fogo (art. 12), sendo inaplicável para excluir o crime de PORTE (art. 14 e 16).",
+      "D": "A campanha alcançou apenas armas de uso permitido, não abrangendo as armas de uso restrito ou proibido (fuzis, submetralhadoras).",
+      "E": "Para garantir a extinção da punibilidade, a arma deve estar municiada no momento da entrega."
+    },
+    "gabarito": "C",
+    "fundamentacao_correta": "A alternativa C está correta. A jurisprudência do STJ e do STF, interpretando os artigos 30, 31 e 32 do Estatuto do Desarmamento e suas sucessivas prorrogações, consolidou o entendimento de que a descriminalização temporária (e atual causa de atipicidade caso haja guia de trânsito) só recaiu sobre os crimes de POSSE irregular de arma de fogo (art. 12) ou posse de arma de uso restrito (art. 16) mantida no interior da residência. Quem foi flagrado na rua (PORTE ILEGAL - art. 14) respondia e responde por crime.",
+    "fundamentacao_incorretas": {
+      "A": "Incorreta. A abolitio criminis NÃO abarcou o porte. Caminhar armado na rua (salvo no exato trajeto de ida à PF munido da guia temporária impressa para devolução) nunca foi descriminalizado.",
+      "B": "Incorreta. A entrega espontânea PRESUME a boa-fé e extingue a punibilidade (hoje vista como causa geradora de atipicidade momentânea) no ato da devolução. Não gera 'registro criminal' pelo ato de devolver.",
+      "D": "Incorreta. A campanha incentivava a entrega de qualquer armamento (restrito, permitido ou proibido) visando enxugar o arsenal clandestino da sociedade.",
+      "E": "Incorreta. A arma deveria preferencialmente ser transportada até o posto de entrega desmontada ou desmuniciada (no porta-malas), para evitar disparos acidentais, sob pena de caracterizar porte doloso."
+    }
+  },
+  {
+    "assunto": "Lei de Crimes de Preconceito e Racismo (Lei 7.716/1989)",
+    "enunciado": "Tício, gerente de um sofisticado restaurante, orienta os recepcionistas a dizerem a todos os clientes de etnia cigana que as mesas estão lotadas, impedindo, assim, o acesso deles ao estabelecimento em razão de sua procedência e tradição. Segundo a Lei 7.716/89, a conduta de Tício:",
+    "alternativas": {
+      "A": "Configura apenas ilícito civil e ofensa ao Código de Defesa do Consumidor.",
+      "B": "Configura o crime autônomo de 'impedir acesso a estabelecimento comercial' previsto na Lei de Racismo, independentemente de ofensa verbal dirigida a indivíduo específico.",
+      "C": "Configura o crime de injúria racial (art. 2º-A), pois o racismo exige manifestação teórica em livros ou na internet.",
+      "D": "Será crime apenas se o estabelecimento pertencer ao Poder Público (autarquias ou fundações estatais).",
+      "E": "Trata-se de contravenção penal de discriminação de clientela."
+    },
+    "gabarito": "B",
+    "fundamentacao_correta": "A alternativa B está correta. A Lei 7.716/89 não pune apenas o xingamento. A lei pune ATOS FÍSICOS DE SEGREGAÇÃO (que é a base estrutural do racismo clássico). O Art. 5º da Lei dispõe expressamente: 'Recusar ou impedir acesso a estabelecimento comercial, negando-se a servir, atender ou receber cliente ou comprador. Pena - reclusão de um a três anos'.",
+    "fundamentacao_incorretas": {
+      "A": "Incorreta. A conduta possui tipificação criminal de nível constitucional (inafiançável e imprescritível).",
+      "C": "Incorreta. O art. 2º-A (injúria racial) é a ofensa individualizada ('você é um x'). A segregação de espaço ('vocês aqui não entram porque são ciganos/negros/indígenas') enquadra-se nos tipos penais específicos da ação física (arts. 3º ao 14 da lei).",
+      "D": "Incorreta. A lei foca intensamente na esfera privada (acesso a supermercados, bares, clubes esportivos privados, cabeleireiros - art 8º, shopping).",
+      "E": "Incorreta. As contravenções foram superadas pela Lei 7.716 que tornou o ato CRIME inafiançável."
+    }
+  },
+  {
+    "assunto": "Lei de Organizações Criminosas (Lei 12.850/2013)",
+    "enunciado": "O Acordo de Não Persecução Penal (ANPP) foi instituído pelo Pacote Anticrime para infrações médias cometidas sem violência. No âmbito da Lei de Organizações Criminosas, caso o delator faça acordo de Colaboração Premiada com o MP, é correto afirmar sobre a possibilidade do perdão judicial previsto na Lei 12.850:",
+    "alternativas": {
+      "A": "O perdão judicial, embora previsto, exige a reparação de 100% dos danos à União, sob pena de conversão em pena restritiva de direitos.",
+      "B": "O juiz só concederá o perdão judicial se a colaboração resultar na recuperação total do produto do crime e identificação de todos os coautores, sendo vedado o perdão para quem for o líder da facção.",
+      "C": "O Ministério Público poderá deixar de oferecer denúncia ao colaborador, configurando um benefício maior que a simples redução da pena, se ele não for o líder e for o primeiro a prestar a colaboração efetiva.",
+      "D": "O juiz é obrigado a conceder o perdão judicial a pedido do Ministério Público.",
+      "E": "O perdão judicial extingue os efeitos secundários da condenação, mas mantém os reincidentes."
+    },
+    "gabarito": "C",
+    "fundamentacao_correta": "A alternativa C está correta. A Lei de Organizações Criminosas prevê como prêmio máximo (Art. 4º, § 4º) que o Ministério Público NÃO OFEREÇA DENÚNCIA. Para esse benefício extremo (que impede sequer o início do processo contra ele), exigem-se dois requisitos cumulativos: 1) o colaborador não pode ser o líder da organização criminosa; e 2) ele precisa ser O PRIMEIRO a prestar efetiva colaboração.",
+    "fundamentacao_incorretas": {
+      "A": "Incorreta. O perdão judicial exclui o crime, não possuindo vinculação de pena restritiva se concedido (a restritiva é um prêmio diverso: a substituição da pena privativa).",
+      "B": "Incorreta. O perdão judicial pelo JUIZ (art 4º, caput e §11) é cabível mesmo que recupere apenas parte do lucro e identifique parte da estrutura. A restrição ao Líder é, por texto de lei expresso, para o benefício do MP de NÃO OFERECER DENÚNCIA (que é pré-processual).",
+      "D": "Incorreta. O juiz controla o mérito e a legalidade na hora da sentença (pode conceder prêmio menor se achar desproporcional - STF).",
+      "E": "Incorreta. O perdão judicial é causa extintiva de punibilidade (art. 107, IX, do CP) e apaga todos os efeitos, inclusive a reincidência processual."
+    }
+  },
+  {
+    "assunto": "Abuso de Autoridade (Lei 13.869/2019)",
+    "enunciado": "A Lei 13.869/19 definiu no seu art. 27 um crime pertinente à instauração processual indevida: 'Requisitar instauração ou instaurar procedimento investigatório de infração penal ou administrativa, em desfavor de alguém, à falta de qualquer indício da prática de crime, de ilícito funcional ou de infração administrativa'. Contudo, o § 1º trouxe uma causa de excludente ou ressalva para esta conduta. Assinale-a.",
+    "alternativas": {
+      "A": "O crime não se configura quando o procedimento é instaurado contra autoridades protegidas por foro privilegiado.",
+      "B": "Não há crime se a instauração do Inquérito ocorrer sob ordem judicial, mesmo sem indícios.",
+      "C": "Não há crime quando se tratar de verificação preliminar de informação (VPI) para apurar os indícios (averiguação prévia do 'denúncia anônima').",
+      "D": "Não há crime caso a vítima investigada seja membro do PCC.",
+      "E": "O crime será desclassificado para infração ética policial."
+    },
+    "gabarito": "C",
+    "fundamentacao_correta": "A alternativa C está correta. O Parágrafo Único do Art. 27 estipula a ressalva perfeita para a atividade policial rotineira: 'Não há crime quando se tratar de sindicância ou investigação preliminar sumária, devidamente justificada, para apurar a procedência das informações' (a famosa VPI - Verificação Preliminar de Informação). Se chega uma carta anônima sem indícios suficientes, o delegado pode abrir uma VPI (não um Inquérito formal) sem cometer o crime de abuso de autoridade.",
+    "fundamentacao_incorretas": {
+      "A": "Incorreta. Não existe ressalva para foro (as garantias visam proteger qualquer cidadão do uso arbitrário da máquina de investigação).",
+      "B": "Incorreta. Uma ordem judicial que exija a abertura de IP sem crime não anula a ilicitude do ato persecutório infundado.",
+      "D": "Incorreta. Não existem pessoas 'excluídas' do direito penal e das garantias de devido processo legal por suas fichas (salvo flagrantes com justa causa materializada).",
+      "E": "Incorreta. A conduta, sem a ressalva da VPI (ou seja, instaurar IP formal sabendo que não tem prova nenhuma contra fulano), caracteriza crime punido com detenção."
+    }
+  },
+  {
+    "assunto": "Crimes de Trânsito (Lei 9.503/1997 - CTB)",
+    "enunciado": "Caio dirige seu veículo com habilitação categoria B válida. Em certo cruzamento, colide culposamente com uma motocicleta. Caio percebe que o motoqueiro está lesionado no chão. Vendo que há dezenas de pessoas correndo para ajudar o motoqueiro e já ligando para o SAMU, Caio decide ir embora imediatamente para não perder uma entrevista de emprego que teria em 10 minutos. Sobre a responsabilidade de Caio perante o CTB, ele:",
+    "alternativas": {
+      "A": "Não comete crime algum, pois a prestação de socorro já estava sendo providenciada por terceiros (fator elisivo).",
+      "B": "Comete o crime de omissão de socorro, pois é o causador do acidente e deve prestar socorro, salvo risco pessoal grave.",
+      "C": "Comete lesão corporal culposa na direção de veículo automotor, agravada (aumento de pena) pela omissão de socorro, mesmo que terceiros já estivessem no local.",
+      "D": "Comete infração de trânsito puramente administrativa.",
+      "E": "Responderá apenas por não comunicar o acidente à autoridade policial (fuga do local do acidente), não havendo omissão médica pois ele não é médico."
+    },
+    "gabarito": "C",
+    "fundamentacao_correta": "A alternativa C está correta. A doutrina e o STJ afirmam (Súmula 73 STJ, embora editada para CP, aplica-se no CTB e entendimento firmado): o fato de haver terceiros prestando socorro NÃO EXIME O MOTORISTA CAUSADOR DO ACIDENTE de permanecer no local e providenciar o socorro (salvo risco real de linchamento). Caio era o autor do acidente e omitiu-se. Ele responderá pela lesão corporal culposa de trânsito (art. 303, caput) com AUMENTO DE PENA da omissão de socorro (§ 1º c/c art 302, §1º, III).",
+    "fundamentacao_incorretas": {
+      "A": "Incorreta. O causador tem a obrigação inarredável, a presença de populares não extingue seu dever penal especial previsto no CTB.",
+      "B": "Incorreta. A omissão de socorro (art. 304, CTB) atua como regra subsidiária se ele não for o causador, ou atua como causa de aumento de pena do homicídio/lesão (arts. 302/303) se ele for o causador. Como a questão diz que ele colidiu (culposamente causou), o art 304 é absorvido pela causa de aumento.",
+      "D": "Incorreta. Além da infração gravíssima (art 176), atrai crime penal (lesão no trânsito c/ aumento).",
+      "E": "Incorreta. A lei exige a prestação de socorro (chamar autoridade, SAMU, garantir a vítima) que independe de diploma médico."
+    }
+  },
+  {
+    "assunto": "Estatuto da Criança e do Adolescente (Lei 8.069/1990)",
+    "enunciado": "A respeito dos crimes de produção, armazenamento e compartilhamento de pornografia infantil na internet (arts. 240 a 241-B do ECA), o STF e o STJ definiram, recentemente, importante tese sobre o princípio da insignificância e da atipicidade. Assinale a correta:",
+    "alternativas": {
+      "A": "O princípio da insignificância aplica-se ao crime de armazenamento (ter em seu computador) se for apreendido no máximo 10 fotos.",
+      "B": "A conduta de armazenar pornografia infantil (art. 241-B) é de perigo abstrato. Portanto, o armazenamento, não importando a quantidade de arquivos (ainda que seja apenas 1 imagem), é fato típico e grave, NÃO admitindo o princípio da insignificância (bagatela).",
+      "C": "O armazenamento é considerado apenas infração preparatória impunível.",
+      "D": "Aplica-se o princípio da adequação social, pois o download em sites abertos remove a tipicidade dolosa.",
+      "E": "A competência para julgar esses crimes (compartilhar ou baixar) será sempre dos Juizados Especiais Criminais, pois são penas baixas."
+    },
+    "gabarito": "B",
+    "fundamentacao_correta": "A alternativa B está correta. A Súmula 608 do STJ prevê que os crimes que envolvem exploração sexual (inclusive armazenamento) são incompatíveis com o princípio da insignificância, pois tutelam bens indisponíveis e de proteção integral (dignidade da criança e adolescente). O STF (Tema 1030) confirmou: guardar, compartilhar ou produzir APENAS UMA imagem (1 foto/vídeo) já basta para a consumação material e não admite insignificância (Súmula Vinculante 37 veda mitigação genérica, além de afastar qualquer tolerância social).",
+    "fundamentacao_incorretas": {
+      "A": "Incorreta. Não existe cota mínima permitida ou 'tolerada'. Uma única imagem atrai o artigo 241-B (detenção de 1 a 4 anos).",
+      "C": "Incorreta. Trata-se de crime consumado, de perigo abstrato contra a dignidade sexual das crianças cujos corpos e mentes foram abusados para gerar aquela mídia.",
+      "D": "Incorreta. A pedofilia/exploração sexual nunca encontra adequação social ou guarida nos tribunais superiores.",
+      "E": "Incorreta. As penas superam o teto do JECRIM (2 anos). Exemplo: o 241-B vai a 4 anos. O 240 e 241-A chegam a 8 anos de reclusão (vai para a Vara Criminal comum Federal ou Estadual, a depender de transnacionalidade)."
+    }
+  },
+  {
+    "assunto": "Lei de Tortura (Lei 9.455/1997)",
+    "enunciado": "A respeito dos efeitos do crime de tortura contra vítimas específicas e suas causas de aumento de pena (majorantes de 1/6 a 1/3), o art. 1º, § 4º enumera situações peculiares. Qual das vítimas ou circunstâncias listadas NÃO constitui, de forma explícita, causa de aumento de pena na Lei de Tortura?",
+    "alternativas": {
+      "A": "Vítima criança, adolescente ou idoso.",
+      "B": "Crime cometido por agente público no exercício da função (na tortura-confissão).",
+      "C": "Crime cometido contra mulher gestante.",
+      "D": "Crime cometido mediante emboscada ou promessa de recompensa.",
+      "E": "Crime cometido mediante sequestro."
+    },
+    "gabarito": "D",
+    "fundamentacao_correta": "A alternativa D está correta. A pergunta exige conhecimento literal das majorantes do Art. 1º, § 4º da Lei de Tortura. Aumenta-se a pena de um sexto até um terço se o crime é cometido: I - por agente público; II - contra criança, gestante, portador de deficiência, adolescente ou maior de 60 anos; III - mediante seqüestro. Emboscada ou promessa de recompensa SÃO qualificadoras do HOMICÍDIO (art 121, CP), mas NÃO SÃO causas de aumento previstas na Lei 9.455/1997.",
+    "fundamentacao_incorretas": {
+      "A": "Incorreta. Criança, idoso e adolescente (menor de idade) são causas expressas de aumento (inciso II).",
+      "B": "Incorreta. O agente público responde com pena aumentada porque ele tinha, duplamente, o dever estatal de proteção e usou a farda para violá-lo (inciso I).",
+      "C": "Incorreta. A lei expressamente incluiu a mulher 'gestante' no rol das vítimas hipervulneráveis do aumento (inciso II).",
+      "E": "Incorreta. O sequestro (cercear a liberdade previamente) constitui causa de aumento taxativa (inciso III)."
+    }
+  }
+]

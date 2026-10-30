@@ -1,0 +1,382 @@
+[
+  {
+    "assunto": "Lei de Drogas (Lei 11.343/2006)",
+    "enunciado": "Mévio, residente em Recife/PE, compra 5 kg de maconha e embarca em um ônibus interestadual com destino a João Pessoa/PB, com o intuito de vender a droga na capital paraibana. Contudo, o ônibus é interceptado pela Polícia Rodoviária Federal ainda em Igarassu/PE, dentro do território pernambucano, antes de cruzar a fronteira estadual. Segundo a jurisprudência do STJ (Súmula 587), a conduta de Mévio:",
+    "alternativas": {
+      "A": "Configura tráfico local (art. 33, caput), não incidindo a majorante do tráfico interestadual, pois a fronteira entre os Estados não foi efetivamente ultrapassada.",
+      "B": "Configura tráfico interestadual, incidindo a causa de aumento de pena do art. 40, inciso V, pois a majorante se configura com a mera comprovação da destinação interestadual da droga, ainda que não consumada a transposição de fronteiras.",
+      "C": "Configura tentativa de tráfico interestadual, acarretando a redução da pena em um a dois terços.",
+      "D": "Atrai a competência exclusiva da Justiça Federal, uma vez que o transporte de drogas envolvia rodovia federal (BR-101) e dois Estados da Federação.",
+      "E": "É atípica, pois a droga ainda não havia sido exposta à venda no Estado de destino."
+    },
+    "gabarito": "B",
+    "fundamentacao_correta": "A alternativa B está correta. A Súmula 587 do STJ pacificou o entendimento de que: 'Para a incidência da majorante prevista no art. 40, V, da Lei 11.343/06 (tráfico interestadual), é DESNECESSÁRIA a efetiva transposição de fronteiras entre estados da Federação, sendo suficiente a demonstração inequívoca da intenção de realizar o tráfico interestadual'. Como Mévio tinha a passagem e a destinação clara para a Paraíba, a majorante incide perfeitamente.",
+    "fundamentacao_incorretas": {
+      "A": "Incorreta. O STJ não exige o cruzamento físico da divisa estadual, bastando a prova do destino (passagem, mensagens, etc).",
+      "C": "Incorreta. O crime de tráfico já estava consumado na modalidade 'transportar/trazer consigo', não cabendo tentativa para o crime em si. A majorante incide sobre o crime consumado.",
+      "D": "Incorreta. Tráfico interestadual (entre Estados da mesma Federação) é julgado pela Justiça Estadual (no caso, de Pernambuco, onde o crime se consumou/foi flagrado). Justiça Federal só atua no tráfico TRANSNACIONAL (internacional).",
+      "E": "Incorreta. O tráfico é crime de ação múltipla e perigo abstrato; 'transportar' já consuma o crime, não precisando vender."
+    }
+  },
+  {
+    "assunto": "Estatuto do Desarmamento (Lei 10.826/2003)",
+    "enunciado": "Durante uma blitz da PM, Tício é flagrado portando, na cintura, uma faca de caça de 25 centímetros de lâmina (arma branca). Ele alega que a utiliza para autodefesa nas ruas de Recife. O policial militar deve adotar qual enquadramento jurídico para o porte de arma branca em via pública para fins de defesa?",
+    "alternativas": {
+      "A": "Prisão em flagrante pelo crime de porte ilegal de arma de uso permitido, previsto no art. 14 do Estatuto do Desarmamento.",
+      "B": "Lavratura de Termo Circunstanciado de Ocorrência (TCO) pela contravenção penal de porte de arma (art. 19 da Lei de Contravenções Penais).",
+      "C": "Fato atípico, visto que o Estatuto do Desarmamento revogou todas as tipificações anteriores sobre armas brancas no Brasil.",
+      "D": "Crime de perigo à vida ou saúde de outrem (art. 132 do CP), pois a faca configura risco concreto.",
+      "E": "Apreensão administrativa do objeto, sem qualquer tipo penal, pois a Constituição garante o porte de instrumentos não balísticos."
+    },
+    "gabarito": "B",
+    "fundamentacao_correta": "A alternativa B está correta. A jurisprudência do STJ é pacífica no sentido de que o porte de ARMA BRANCA (faca, punhal, espada) fora do contexto de ferramenta de trabalho (ou seja, quando portada com fim de ataque/defesa nas ruas) configura a CONTRAVENÇÃO PENAL do art. 19 da LCP (Lei de Contravenções Penais). O Estatuto do Desarmamento cuida apenas de armas de FOGO. A contravenção do art. 19 da LCP continua plenamente vigente para armas brancas.",
+    "fundamentacao_incorretas": {
+      "A": "Incorreta. O art. 14 da Lei 10.826/03 (Estatuto) exige arma de FOGO, acessório ou munição.",
+      "C": "Incorreta. O Estatuto do Desarmamento revogou a antiga Lei das Armas de Fogo (Lei 9.437/97), mas NÃO revogou o art. 19 da LCP no que tange às armas brancas.",
+      "D": "Incorreta. A conduta possui tipificação específica (contravencional).",
+      "E": "Incorreta. A conduta é típica e punível (prisão simples ou multa), ensejando o procedimento da Lei 9.099/95 (JECRIM)."
+    }
+  },
+  {
+    "assunto": "Lei de Abuso de Autoridade (Lei 13.869/2019)",
+    "enunciado": "Uma investigadora de polícia civil do sexo feminino, ao prender em flagrante uma gestante, percebe que a presa está em trabalho de parto iminente. Mesmo durante o deslocamento na ambulância e dentro da sala de parto do hospital, a policial mantém a gestante algemada pelas mãos, alegando 'procedimento padrão de segurança'. De acordo com o CPP e a Lei de Abuso de Autoridade (Lei 13.869/19):",
+    "alternativas": {
+      "A": "A conduta é legal, pois o uso de algemas é discricionário e atende ao princípio da segurança do agente estatal.",
+      "B": "A policial comete o crime de tortura, por impor sofrimento físico à gestante.",
+      "C": "A policial incorre em crime de abuso de autoridade, tipificado expressamente na conduta de manter a presa algemada durante o parto, violando ressalva específica de direitos.",
+      "D": "A conduta é apenas infração administrativa, já que não houve violência física.",
+      "E": "A policial não comete crime, pois a proibição de uso de algemas em parto só se aplica a presas preventivas, e não no flagrante."
+    },
+    "gabarito": "C",
+    "fundamentacao_correta": "A alternativa C está correta. A Lei de Abuso de Autoridade é clara. O art. 13, Parágrafo Único, estabelece as condutas equiparadas à sujeição a vexame, e o Art. 292, parágrafo único, do Código de Processo Penal (alterado e reforçado por normas de direitos humanos) diz expressamente: 'É VEDADO o uso de algemas em mulheres grávidas durante os exames médico-hospitalares, durante o TRABALHO DE PARTO e na fase de Puerpério Imediato'. Desrespeitar essa regra sem causa idônea, submetendo a presa a situação vexatória grave e proibida em lei, atrai a figura criminal do abuso de autoridade (art. 13).",
+    "fundamentacao_incorretas": {
+      "A": "Incorreta. Não existe discricionariedade. É uma VEDAÇÃO legal absoluta no trabalho de parto (CPP).",
+      "B": "Incorreta. A tortura exige dolo específico de causar 'intenso sofrimento' como castigo. A policial alegou 'procedimento de segurança', atraindo o tipo especial de abuso (constrangimento e vexame ilegais).",
+      "D": "Incorreta. Há tipificação penal (crime de abuso).",
+      "E": "Incorreta. A vedação legal (Súmula Vinculante 11 e Art. 292 do CPP) aplica-se a qualquer modalidade de prisão (flagrante, temporária, preventiva, definitiva)."
+    }
+  },
+  {
+    "assunto": "Estatuto da Criança e do Adolescente (Lei 8.069/1990)",
+    "enunciado": "Um delegado de polícia prende um adolescente de 17 anos envolvido em um crime de grande repercussão midiática. Um repórter pede ao delegado a ficha criminal do adolescente e a sua fotografia. O delegado fornece os documentos e permite que o repórter fotografe o rosto do adolescente infrator. Qual é a responsabilidade penal pela divulgação dessas imagens perante o ECA?",
+    "alternativas": {
+      "A": "O delegado comete o crime de submeter adolescente a vexame ou constrangimento (art. 232), mas o repórter não comete crime, pois está acobertado pela liberdade de imprensa.",
+      "B": "O repórter comete infração administrativa, e o delegado não comete ilícito, pois dados de crimes graves são de interesse público.",
+      "C": "O delegado e o repórter cometem crime previsto na Lei de Abuso de Autoridade, não havendo tipo penal específico no ECA.",
+      "D": "O ECA pune criminalmente (crime do art. 247) quem divulgar, total ou parcialmente, sem autorização devida, por qualquer meio de comunicação, nome, ato ou documento de procedimento policial que permita a identificação do adolescente infrator.",
+      "E": "O ECA não pune a exibição da fotografia de adolescentes infratores, apenas de crianças (menores de 12 anos)."
+    },
+    "gabarito": "D",
+    "fundamentacao_correta": "A alternativa D está correta. O art. 247 do ECA criminaliza exatamente a violação do sigilo de identidade do menor infrator: 'Divulgar, total ou parcialmente, sem autorização devida, por qualquer meio de comunicação, nome, ato ou documento de procedimento policial, administrativo ou judicial relativo a criança ou adolescente a que se atribua ato infracional: Pena - multa de 3 a 20 salários mínimos' (O CESPE muitas vezes considera crime embora a pena seja só multa). Mas ATENÇÃO: a pena do caput é pecuniária. No entanto, o ato de expor à execração pública mediante fotografia pode, em concurso para o delegado (que o exibe de propósito), atrair o Art. 232 (Submeter a vexame ou constrangimento, detenção de 6 meses a 2 anos).",
+    "fundamentacao_incorretas": {
+      "A": "Incorreta. A liberdade de imprensa não é absoluta e não acoberta o crime/infração do art. 247 do ECA e do art. 143 do ECA (vedação de identificação). O repórter responde e o veículo de mídia também.",
+      "B": "Incorreta. O interesse público não revoga o ECA; a identidade do adolescente infrator é blindada por sigilo legal absoluto (art. 143, ECA).",
+      "C": "Incorreta. Existe tipificação no ECA (232 e 247), atraindo o princípio da especialidade.",
+      "E": "Incorreta. O sigilo protege crianças E adolescentes a quem se atribua a prática de ato infracional."
+    }
+  },
+  {
+    "assunto": "Lei Maria da Penha (Lei 11.340/2006)",
+    "enunciado": "A respeito do crime de descumprimento de Medida Protetiva de Urgência (Art. 24-A), o legislador trouxe uma restrição específica quanto ao arbitramento da fiança na fase policial (Delegacia). Se o autor do descumprimento for preso em flagrante delito por um Delegado de Polícia, este Delegado:",
+    "alternativas": {
+      "A": "Poderá arbitrar a fiança imediatamente, posto que a pena máxima do crime (2 anos) autoriza o delegado a fixá-la conforme o CPP.",
+      "B": "Não poderá arbitrar a fiança, pois a Lei Maria da Penha (art. 24-A, § 2º) reservou essa prerrogativa, de forma absoluta e exclusiva, à autoridade judicial.",
+      "C": "Poderá arbitrar a fiança se o autor for réu primário e de bons antecedentes.",
+      "D": "Não poderá arbitrar a fiança pois todos os crimes da Lei Maria da Penha são inafiançáveis na fase policial.",
+      "E": "Deverá arbitrar a fiança, mas o valor arrecadado será destinado como indenização moral à vítima."
+    },
+    "gabarito": "B",
+    "fundamentacao_correta": "A alternativa B está correta. Essa é a principal 'pegadinha' de processo penal na Lei Maria da Penha. O crime do art. 24-A tem pena máxima de detenção de 3 meses a 2 anos. Pela regra geral do CPP (art. 322), o Delegado poderia arbitrar fiança. CONTUDO, a própria lei trouxe vedação explícita no § 2º do art. 24-A: 'Na hipótese de prisão em flagrante, APENAS A AUTORIDADE JUDICIAL poderá conceder fiança'. O delegado é obrigado a mandar o sujeito preso para a audiência de custódia.",
+    "fundamentacao_incorretas": {
+      "A": "Incorreta. A regra geral do CPP foi afastada pela regra especial do art. 24-A, §2º da Maria da Penha.",
+      "C": "Incorreta. A primariedade não afasta a vedação legal imposta ao delegado de polícia nesse caso específico.",
+      "D": "Incorreta. O erro está em generalizar. Uma 'lesão corporal leve' (art. 129, §13, pena até 3 anos) permite fiança pelo delegado. A proibição específica é apenas para o crime de DESCUMPRIMENTO de medida (24-A).",
+      "E": "Incorreta. Como exposto, ele é vedado de arbitrar a fiança."
+    }
+  },
+  {
+    "assunto": "Lei de Lavagem de Dinheiro (Lei 9.613/1998)",
+    "enunciado": "João, funcionário público, comete peculato-desvio e adquire R$ 100 mil ilicitamente. Para ocultar a origem do dinheiro, João utiliza os R$ 100 mil para abrir uma lanchonete falsa em nome de um laranja. Segundo a jurisprudência do STF sobre Lavagem de Dinheiro, a conduta de João de praticar o peculato e, em seguida, lavar o fruto de seu próprio crime (autolavagem ou self-laundering):",
+    "alternativas": {
+      "A": "É um pós-fato impunível (exaurimento do peculato), não havendo crime de lavagem, pois ele não pode ser punido duas vezes pelo mesmo dinheiro.",
+      "B": "Configura o crime autônomo de lavagem de capitais em concurso material com o peculato, pois a autolavagem é plenamente punível no Direito brasileiro.",
+      "C": "Afasta o peculato, respondendo ele apenas pelo crime fim (Lavagem de dinheiro) pelo princípio da consunção.",
+      "D": "Será crime apenas se ele utilizar a estrutura do sistema bancário para lavar o dinheiro.",
+      "E": "É punida como lavagem, mas apenas se o laranja souber do peculato."
+    },
+    "gabarito": "B",
+    "fundamentacao_correta": "A alternativa B está correta. A tese da 'autolavagem' (self-laundering) é pacífica no STF e no STJ. Ocultar e dissimular a origem do dinheiro não é mero 'exaurimento' ou gasto do dinheiro do roubo. É um comportamento criminoso NOVO, que afeta NOVO bem jurídico (a Ordem Econômica, a Administração da Justiça). Portanto, o autor do crime antecedente PODE SER PUNIDO tanto pelo crime original (peculato, tráfico, roubo) quanto pelo crime de Lavagem de Dinheiro, em concurso material de crimes.",
+    "fundamentacao_incorretas": {
+      "A": "Incorreta. A doutrina e a jurisprudência rejeitam a tese de pós-fato impunível para a lavagem, devido à distinção dos bens jurídicos tutelados.",
+      "C": "Incorreta. Consunção não se aplica aqui, a lavagem de dinheiro é crime autônomo que ofende a ordem econômico-financeira, e o peculato a probidade administrativa.",
+      "D": "Incorreta. A lavagem pode se dar fora do sistema bancário, através da compra de imóveis, gado, lanchonetes de fachada (Economia real).",
+      "E": "Incorreta. A tipificação recai sobre o ato de ocultar, o conhecimento do laranja apenas fará o laranja responder junto como coautor/partícipe, mas a ação de João por si já é crime."
+    }
+  },
+  {
+    "assunto": "Crimes Hediondos (Lei 8.072/1990)",
+    "enunciado": "Após as recentes edições legislativas e do Pacote Anticrime, o crime de Furto e o crime de Roubo receberam novos contornos na Lei de Crimes Hediondos. Assinale a alternativa que descreve corretamente UMA modalidade que NÃO É HEDIONDA segundo a lei atual:",
+    "alternativas": {
+      "A": "Roubo circunstanciado pelo emprego de arma de fogo de uso permitido.",
+      "B": "Roubo circunstanciado pela restrição de liberdade da vítima (sequestro relâmpago).",
+      "C": "Furto qualificado pelo emprego de chave micha ou fraude cibernética (hackers).",
+      "D": "Roubo qualificado pelo resultado morte (Latrocínio).",
+      "E": "Furto qualificado pelo emprego de artefato explosivo que cause perigo comum."
+    },
+    "gabarito": "C",
+    "fundamentacao_correta": "A alternativa C está correta. O Furto qualificado pelo emprego de chave falsa, fraude cibernética, destreza ou escalada NÃO faz parte do rol taxativo dos crimes hediondos da Lei 8.072/90. O único furto que o legislador tornou hediondo (art. 1º, IX) foi o 'Furto qualificado pelo emprego de explosivo ou artefato análogo que cause perigo comum'.",
+    "fundamentacao_incorretas": {
+      "A": "Incorreta. O Roubo com emprego de ARMA DE FOGO (qualquer que seja o uso: permitido, restrito ou proibido) é hediondo (art 1, II, 'b').",
+      "B": "Incorreta. O Roubo com restrição da liberdade da vítima (Art 157, §2, V) É CRIME HEDIONDO (art 1, II, 'a').",
+      "D": "Incorreta. O Latrocínio é o crime hediondo 'puro sangue' mais famoso do Brasil (art 1, II, 'c').",
+      "E": "Incorreta. O furto com explosivo foi expressamente incluído no rol de crimes hediondos pelo Pacote Anticrime."
+    }
+  },
+  {
+    "assunto": "Lei de Crimes Ambientais (Lei 9.605/1998)",
+    "enunciado": "Mévio, de origem humilde, mantém em uma gaiola simples, dentro de sua varanda, um papagaio-verdadeiro (animal silvestre nativo), sem qualquer autorização do IBAMA. O IBAMA autua Mévio e o caso vai parar na delegacia pela conduta do Art. 29 (matar, caçar, apanhar, ter em cativeiro espécimes da fauna silvestre). Em juízo, Mévio comprova que trata o animal muito bem, como um membro da família há anos, e não o utiliza para comércio. A Lei de Crimes Ambientais possui uma saída legal expressa para este exato caso (Art. 29, § 2º). Qual é ela?",
+    "alternativas": {
+      "A": "O juiz é obrigado a desclassificar o crime para infração administrativa com pagamento de multa em dobro.",
+      "B": "No caso de guarda doméstica de espécie silvestre não ameaçada de extinção, o juiz, considerando as circunstâncias, poderá deixar de aplicar a pena (Perdão Judicial).",
+      "C": "O fato torna-se materialmente atípico e a lei exige que o animal permaneça com a família por usucapião afetivo.",
+      "D": "O crime ambiental é perdoado, mas o animal deve ser sacrificado por normas sanitárias.",
+      "E": "Mévio será condenado, pois o IBAMA não permite perdão para aprisionamento de aves."
+    },
+    "gabarito": "B",
+    "fundamentacao_correta": "A alternativa B está correta. A Lei 9.605/98 trouxe expressamente a figura do Perdão Judicial Ambiental no Art. 29, § 2º: 'No caso de guarda doméstica de espécie silvestre não considerada ameaçada de extinção, pode o juiz, considerando as circunstâncias, DEIXAR DE APLICAR A PENA'. Se o papagaio não está em extinção crítica, não foi vítima de maus-tratos e havia forte laço de afeto (guarda doméstica sem fim de lucro), o magistrado aplica o perdão judicial, extinguindo a punibilidade do idoso/cidadão.",
+    "fundamentacao_incorretas": {
+      "A": "Incorreta. A previsão legal do § 2º é de isenção/perdão de pena, não de multa em dobro.",
+      "C": "Incorreta. Não gera usucapião, pois o animal continua pertencendo ao meio ambiente (União), mas a Justiça pode conferir-lhe a guarda em face da impossibilidade de readaptação na selva (Fiel Depositário). O fato é típico, e a excludente atua na punibilidade.",
+      "D": "Incorreta. Animais apreendidos vivos são reinseridos à natureza ou enviados a zoológicos. O sacrifício de animais só ocorre excepcionalmente com zoonoses incuráveis atestadas.",
+      "E": "Incorreta. A lei ambiental possui o perdão judicial expressamente no artigo citado."
+    }
+  },
+  {
+    "assunto": "Estatuto do Idoso (Lei 10.741/2003)",
+    "enunciado": "Diante das várias formas de abusos financeiros, o Estatuto do Idoso criminaliza condutas de coerção patrimonial (Art. 107). Imagine que um sobrinho ameace verbalmente de forma reiterada a sua tia de 70 anos e a coaja psicologicamente até que ela, exausta e temendo sofrer algo, concorde em ir ao cartório assinar um testamento deixando sua fazenda para ele. Qual o crime cometido?",
+    "alternativas": {
+      "A": "Estelionato qualificado pelo abuso de confiança.",
+      "B": "Extorsão mediante sequestro.",
+      "C": "Coagir, de qualquer modo, o idoso a doar, contratar, testar ou outorgar procuração (art. 107 do Estatuto).",
+      "D": "Apropriação indébita (art. 102), já que testamento é garantia fiduciária.",
+      "E": "Nenhum, pois o testamento não entra em vigor até a morte, não consumando crime atual."
+    },
+    "gabarito": "C",
+    "fundamentacao_correta": "A alternativa C está correta. O Estatuto tem um tipo penal específico para isso: Art. 107: 'COAGIR, de qualquer modo, o idoso a DOAR, contratar, TESTAR ou outorgar procuração. Pena - reclusão de 2 a 5 anos'. O ato de forçar um idoso a fazer um testamento consuma exatamente a proteção integral disposta neste artigo, protegendo a liberdade de vontade das pessoas acima de 60 anos.",
+    "fundamentacao_incorretas": {
+      "A": "Incorreta. Estelionato pressupõe enganar a vítima (fazer ela achar que é bom). Coagir é usar violência física ou moral para obrigá-la (art. 107).",
+      "B": "Incorreta. Sequestro impõe cerceamento da liberdade de ir e vir (cativeiro), o que não foi relatado no caso.",
+      "D": "Incorreta. Apropriação indébita (art 102) é pegar o dinheiro e desviar. O art 107 trata especificamente de forçar um contrato/testamento/doação.",
+      "E": "Incorreta. O crime é FORMAL. Consuma-se no momento em que ele coage a tia e consegue o ato do testamento (ou procuração), não precisando esperar ela morrer."
+    }
+  },
+  {
+    "assunto": "Lei de Organizações Criminosas (Lei 12.850/2013)",
+    "enunciado": "Durante uma investigação complexa conduzida pela Polícia Civil com autorização judicial, um agente de polícia é infiltrado fisicamente em uma facção criminosa (Infiltração de Agentes). Durante a operação de rotina da facção, para não ser descoberto e desmascarado, o Policial é ordenado pelos chefes a transportar um pacote de entorpecentes até a boca de fumo vizinha. Se recusar, ele será torturado e morto, e toda a operação fracassará. Ele realiza o transporte. De acordo com a Lei 12.850, o agente infiltrado:",
+    "alternativas": {
+      "A": "Responderá por tráfico de drogas, mas o juiz poderá conceder o perdão judicial pelo seu sacrifício.",
+      "B": "Não responderá criminalmente pelo transporte da droga, amparado pela causa excludente de culpabilidade (inexigibilidade de conduta diversa) aplicável aos agentes infiltrados pela atuação sob inexorável conflito e perigo.",
+      "C": "Responderá por tráfico, pois a infiltração só imuniza o agente para crimes de organização criminosa e não crimes da lei de drogas.",
+      "D": "Não comete crime em razão da figura da coação física irresistível imposta pela chefia de polícia.",
+      "E": "Está imune civil, penal e administrativamente a qualquer dano que causar, incluindo lesão corporal e morte de terceiros."
+    },
+    "gabarito": "B",
+    "fundamentacao_correta": "A alternativa B está correta. A Lei 12.850/13 prevê no seu art. 13 a salvaguarda essencial do agente infiltrado: 'Não é punível, no âmbito da infiltração, a prática de crime pelo agente infiltrado no curso da investigação, quando inexigível conduta diversa'. A doutrina classifica essa isenção como excludente de culpabilidade (Inexigibilidade de conduta diversa). Ele precisava manter seu disfarce e proteger sua vida, transportando a droga em obediência às leis do grupo infiltrado para não levantar suspeitas proporcionais.",
+    "fundamentacao_incorretas": {
+      "A": "Incorreta. Ele não recebe 'perdão' (que é para o delator). Ele detém ISENÇÃO de punição, a conduta não é culpável.",
+      "C": "Incorreta. A infiltração acoberta toda a rede de crimes exigidos pela dinâmica disfarçada (tráfico, contrabando).",
+      "D": "Incorreta. Coação física é quando alguém usa a força mecânica para mexer seu corpo. Ele transportou sob pressão psicológica (inexigibilidade ou coação moral irresistível do crime).",
+      "E": "Incorreta. O art. 13 prevê limite (proporcionalidade). A lei e o STF dizem que o policial não tem licença para matar ou estuprar pessoas inocentes sob a desculpa de infiltração. Deve agir com proporcionalidade estrita."
+    }
+  },
+  {
+    "assunto": "Estatuto do Desarmamento (Lei 10.826/2003)",
+    "enunciado": "A respeito do crime de Omissão de Cautela (art. 13), analise o cenário: Tício, proprietário de um revólver lícito, deixa sua arma municiada em cima do sofá. Seu filho de 17 anos aproveita o descuido, pega a arma, sai de casa e comete um crime de homicídio no bairro vizinho utilizando a arma do pai. Nos termos do Estatuto do Desarmamento e jurisprudência, o pai (Tício):",
+    "alternativas": {
+      "A": "Responderá como coautor do homicídio doloso por omissão imprópria (art. 13, § 2º, CP).",
+      "B": "Responderá apenas pelo crime formal de omissão de cautela (art. 13, Estatuto do Desarmamento), que se consumou quando o menor se apoderou da arma.",
+      "C": "Responderá pelo homicídio culposo, absorvendo-se a omissão de cautela.",
+      "D": "Não responderá por nenhum crime, visto que o filho, com 17 anos, é relativamente capaz e agiu por vontade própria independente do pai.",
+      "E": "Responderá como partícipe do homicídio por fornecimento culposo do instrumento."
+    },
+    "gabarito": "B",
+    "fundamentacao_correta": "A alternativa B está correta. A jurisprudência do STJ é consolidada: a 'Omissão de Cautela' (art. 13 do Estatuto) é crime CULPOSO. O tipo penal se consuma no EXATO MOMENTO em que o menor de 18 anos ou pessoa deficiente se apodera da arma em razão da negligência do proprietário. O fato de o filho ter cometido um homicídio depois, dolosamente, foge da previsibilidade e do dolo do pai. O pai não tinha dolo no homicídio. Assim, o pai não responde pelo homicídio de terceiros, mas exclusivamente pela 'Omissão de Cautela' na guarda do artefato.",
+    "fundamentacao_incorretas": {
+      "A": "Incorreta. Não há nexo doloso. O pai não assumiu a autoria ou concordou com o plano de morte do filho para ser coautor.",
+      "C": "Incorreta. Não existe participação culposa em crime doloso de terceiro. A conduta tem tipificação expressa especial (Art 13).",
+      "D": "Incorreta. O Estatuto do Desarmamento foca em MENOR DE 18 ANOS (ou deficiente mental). 17 anos atrai o tipo da Omissão de Cautela cabalmente.",
+      "E": "Incorreta. Não existe 'participação culposa em crime doloso' no ordenamento brasileiro (ele não quis ajudar no crime)."
+    }
+  },
+  {
+    "assunto": "Lei Maria da Penha (Lei 11.340/2006)",
+    "enunciado": "Mévio, ex-namorado de Joana, inconformado com o fim do relacionamento, invade as redes sociais dela e publica, para todos os amigos em comum, fotos e mensagens difamatórias chamando-a de prostituta e dizendo que ela transmite doenças, causando terrível sofrimento moral a ela (Cyberbullying/Violência Virtual e ofensa à honra). Segundo pacificada jurisprudência do STJ sobre a Maria da Penha (CC 156.284/PR):",
+    "alternativas": {
+      "A": "Tais condutas na internet não configuram violência doméstica, atraindo a competência da vara comum e não do Juizado da Mulher (JVD).",
+      "B": "A ofensa ocorreu num ambiente cibernético sem coabitação, portanto a Lei Maria da Penha não é aplicável.",
+      "C": "A ofensa à honra via internet (meios cibernéticos) de ex-namorado contra ex-namorada configura violência de gênero (doméstica/familiar), atraindo a aplicação da Lei Maria da Penha e a competência do Juizado de Violência Doméstica (JVD).",
+      "D": "O STJ afasta a Lei Maria da Penha para namoros terminados há mais de 1 ano.",
+      "E": "Sendo crimes contra a honra (difamação e injúria), o caso deverá, obrigatoriamente, tramitar no Juizado Especial Criminal (JECRIM)."
+    },
+    "gabarito": "C",
+    "fundamentacao_correta": "A alternativa C está correta. A Terceira Seção do STJ (Conflito de Competência) consolidou que crimes contra a honra (injúria, calúnia, difamação) praticados pela INTERNET (redes sociais/whatsapp) por ex-cônjuge ou ex-namorado contra mulher, baseados em submissão/vingança pelo fim da relação (gênero), ENQUADRAM-SE na Lei Maria da Penha, pois a violência moral e psicológica transcende o mundo físico. E como há Maria da Penha, atrai-se a competência do JVD (Juizado de Violência Doméstica e Familiar contra a Mulher).",
+    "fundamentacao_incorretas": {
+      "A": "Incorreta. O ambiente virtual é meio de execução da violência moral e psicológica, atraindo a lei de gênero.",
+      "B": "Incorreta. O término da relação e a falta de coabitação não afastam a lei (Súmula 600 do STJ e letra expressa do art. 5º, III).",
+      "D": "Incorreta. Não há limite de prazo (1 ano, etc) se o motivo das agressões ainda guarda nexo com a relação afetiva pregressa.",
+      "E": "Incorreta. O Art. 41 da Lei Maria da Penha afasta integralmente a incidência da Lei 9.099/95 (JECRIM) aos crimes cometidos com violência contra a mulher, não importa a gravidade da pena."
+    }
+  },
+  {
+    "assunto": "Lei de Interceptação Telefônica (Lei 9.296/1996)",
+    "enunciado": "A respeito do procedimento de Interceptação Telefônica previsto na Lei 9.296/96, a lei determina regras rígidas quanto ao trâmite dos autos durante o andamento sigiloso e como a Defesa do réu terá contato com a prova produzida após a denúncia. Assinale a afirmativa correta:",
+    "alternativas": {
+      "A": "Os autos da interceptação apensam-se aos autos principais de imediato, em tramitação conjunta e pública.",
+      "B": "A Defesa tem o direito constitucional de ser informada antes do início do grampo para exercer o contraditório prévio.",
+      "C": "O procedimento de interceptação corre em autos AUTÔNOMOS (em apartado) e sob SIGILO, que serão apensados aos autos do inquérito policial ou do processo apenas PRECEDENDO O RELATÓRIO DA AUTORIDADE, garantindo-se o contraditório diferido (postergado) à Defesa.",
+      "D": "Toda a prova colhida será imediatamente queimada após a condenação para proteger o sigilo telefônico.",
+      "E": "O juiz pode decretar o sigilo eterno, impedindo a Defesa de ouvir os áudios mesmos após a condenação."
+    },
+    "gabarito": "C",
+    "fundamentacao_correta": "A alternativa C está correta. A execução legal (art. 8º da Lei 9.296/96) dispõe que 'A interceptação (...) correrá em AUTOS APARTADOS, apensados aos autos do inquérito policial ou do processo criminal, PRESERVANDO-SE O SIGILO DAS DILIGÊNCIAS'. Ou seja, o grampo corre escondido e sigiloso (contraditório diferido). Somente no final (precedendo o relatório da polícia), ele é juntado aos autos principais para que o MP ofereça denúncia e a Defesa, a partir daí, consiga escutar tudo (Súmula Vinculante 14).",
+    "fundamentacao_incorretas": {
+      "A": "Incorreta. A apensação imediata e pública destruiria o fator surpresa da investigação.",
+      "B": "Incorreta. Contraditório prévio em grampo avisaria o criminoso, tornando a medida inútil. O contraditório aqui é postergado (diferido) para o final.",
+      "D": "Incorreta. A prova integra o arquivo do judiciário em mídia selada para recursos, inutilizando-se (destruição) apenas os áudios imprestáveis que não interessarem à prova após o MP e a defesa concordarem (art 9º).",
+      "E": "Incorreta. A Súmula Vinculante 14 do STF assegura ampla defesa dos documentos já juntados e diligências já findadas (finalizadas)."
+    }
+  },
+  {
+    "assunto": "Estatuto do Desarmamento (Lei 10.826/2003)",
+    "enunciado": "Mévio, colecionador de armas (CAC) com todas as documentações válidas (CRAF e Guia de Tráfego), está se mudando da cidade do Recife/PE para João Pessoa/PB. Ele contrata a Transportadora 'X', empresa que NÃO possui certificação ou autorização do Exército, para levar, dentro de um cofre no caminhão, sua maleta lacrada contendo suas armas de fogo legalizadas. O caminhão é parado pela PRF. De acordo com o Estatuto do Desarmamento:",
+    "alternativas": {
+      "A": "A empresa de mudança comete o crime do art. 16 (porte de restrito) e Mévio responde como mandante do tráfico de armas.",
+      "B": "Não há crime algum, visto que a arma pertence a Mévio, estando legalizada, e o caminhão atua apenas como serviço civil de frete (Extensão do domicílio).",
+      "C": "Comete o crime de Porte Ilegal de Arma de Fogo o motorista da empresa, respondendo Mévio por ter confiado o transporte das armas a uma empresa não autorizada a realizar tráfego de material bélico controlado.",
+      "D": "Apenas Mévio será multado administrativamente pelo Exército.",
+      "E": "É conduta acobertada pelo fato atípico, pois as armas estavam lacradas em cofre."
+    },
+    "gabarito": "C",
+    "fundamentacao_correta": "A alternativa C está correta. A legislação e normativas acessórias determinam que material bélico controlado só pode ser transportado de três formas: pelo próprio dono/possuidor legalizado (com guia de trânsito em seu nome/porte), por empresa de Correios autorizada pelo exército, ou por companhia aérea, todas com anuência da PF/Exército. Ao entregar as armas para um motorista terceiro civil não autorizado, que rodará vias públicas sem estar amparado, o motorista não detém Porte/Guia em nome dele, incidindo no Porte Ilegal (se a arma estiver acessível, embora guardada) ou na cessão irregular. Tício comete o crime (entrega arma a pessoa não autorizada). O fato de estar legalizada na casa de Mévio não o permite terceirizar a guarda da arma para o 'freteiro'.",
+    "fundamentacao_incorretas": {
+      "A": "Incorreta. Mudar de Estado com suas armas (tráfico pressupõe comércio clandestino internacional, não mudança civil) não é tráfico.",
+      "B": "Incorreta. Empresa de frete é via pública/transporte alheio, a arma está circulando desacompanhada do dono titular sem portador apto, incorrendo na esfera penal.",
+      "D": "Incorreta. Além das sanções do Exército, ceder/entregar arma de fogo (Art. 14 ou 16) a pessoa sem autorização (o motorista) é crime expresso.",
+      "E": "Incorreta. Estar no cofre é agravante para dificultar o flagrante, a arma está sendo transportada."
+    }
+  },
+  {
+    "assunto": "Lei de Lavagem de Dinheiro (Lei 9.613/1998)",
+    "enunciado": "A respeito dos sujeitos obrigados a cumprir as regras de compliance e prestar informações ao COAF na identificação de clientes e manutenção de registros (art. 9º da Lei de Lavagem), a lei ampliou enormemente as pessoas e empresas fiscalizadas. Assinale a alternativa que traz um setor que, atualmente, DEVE informar operações financeiras suspeitas de clientes ao COAF sob pena de multas severas:",
+    "alternativas": {
+      "A": "Escolas de Ensino Fundamental privadas.",
+      "B": "Mercearias e Padarias com faturamento inferior a 100 mil anuais.",
+      "C": "Empresas e Corretoras que atuam na comercialização e intermediação de joias, pedras preciosas, imóveis ou bens de luxo.",
+      "D": "Consultórios odontológicos e Clínicas de fisioterapia.",
+      "E": "Obras públicas administradas pelas Prefeituras através do setor de compras."
+    },
+    "gabarito": "C",
+    "fundamentacao_correta": "A alternativa C está correta. O Art. 9º da Lei 9.613/1998 listou um longo rol de 'pessoas sujeitas ao mecanismo de controle' (comunicar coisas suspeitas ao COAF). Não são apenas os bancos. Estão lá: corretoras de imóveis, comércio de joias e pedras preciosas, comércio de artigos de luxo/antiguidades, juntas comerciais, contadores independentes, administradoras de cartão de crédito. Se o cidadão comprar um diamante de 2 milhões no balcão da joalheria com dinheiro vivo, a joalheria TEM o DEVER de comunicar ao COAF, senão responde administrativamente.",
+    "fundamentacao_incorretas": {
+      "A": "Incorreta. Serviços educacionais padrão não compõem a lista das entidades com dever direto de compliance de lavagem (art 9).",
+      "B": "Incorreta. Comércio geral de base alimentar não entra na lista (não é focado em ocultar grandes lucros no varejo baixo).",
+      "D": "Incorreta. Saúde civil não integra a obrigatoriedade dos sujeitos passivos.",
+      "E": "Incorreta. Órgãos da administração não são os 'sujeitos obrigados' pelo art. 9 (eles são auditados pelos Tribunais de Contas)."
+    }
+  },
+  {
+    "assunto": "Crimes de Trânsito (Lei 9.503/1997 - CTB)",
+    "enunciado": "A respeito do crime de Homicídio Culposo no trânsito (art. 302, caput) punido com detenção de 2 a 4 anos e da possibilidade de decretação de Prisão Preventiva durante o inquérito policial, o delegado representa por ela, argumentando que a culpa do condutor foi claríssima. O juiz deverá:",
+    "alternativas": {
+      "A": "Decretar a prisão preventiva, pois a pena máxima de 4 anos preenche exato o limite do art. 313 do CPP.",
+      "B": "Não decretar a prisão preventiva, pois o crime é culposo e a lei processual penal admite preventiva como regra exclusivamente para crimes DOLOSOS (art. 313, I, do CPP).",
+      "C": "Decretar, eis que os crimes do CTB admitem prisão preventiva pela gravidade implícita dos acidentes automobilísticos.",
+      "D": "Decretar a prisão temporária (30 dias) e, posteriormente, a preventiva.",
+      "E": "Prender preventivamente, desde que o réu se recuse a prestar fiança e pagar pensão provisória cível."
+    },
+    "gabarito": "B",
+    "fundamentacao_correta": "A alternativa B está correta. Regra geral e rigorosa de Processo Penal atrelada aos Crimes do CTB: O Art. 313, inciso I, do Código de Processo Penal estipula que a prisão preventiva é admitida SOMENTE nos 'crimes DOLOSOS punidos com pena privativa de liberdade máxima superior a 4 anos'. Crimes CULPOSOS (sem dolo, regra do CTB) NÃO admitem prisão preventiva! Única e rara exceção para prender preventivamente em crime culposo (art 313, § único): dúvida sobre a identidade civil do réu.",
+    "fundamentacao_incorretas": {
+      "A": "Incorreta. O art. 313 exige ser superior a 4 anos E DOLOSO. O homicídio do art. 302 é culposo.",
+      "C": "Incorreta. A gravidade da lesão não anula a exigência do inciso I (ser crime doloso).",
+      "D": "Incorreta. Lei 7.960/89 não elenca nenhum crime do CTB (muito menos culposos) no rol taxativo da Prisão Temporária.",
+      "E": "Incorreta. Se não cabe fiança e recusa (caso ocorresse), o tipo penal culposo ainda assim não vira doloso para forçar a lei."
+    }
+  },
+  {
+    "assunto": "Estatuto da Criança e do Adolescente (Lei 8.069/1990)",
+    "enunciado": "Segundo o ECA, no tocante aos atos de investigação policial, quando um ADOLESCENTE é apreendido em flagrante de ato infracional (ação violenta ou grave ameaça) e levado para a Delegacia de Polícia Especializada, qual autoridade o Delegado de Polícia DEVERÁ acionar imediatamente de forma compulsória?",
+    "alternativas": {
+      "A": "A Corregedoria de Polícia e o Exército.",
+      "B": "O Juiz competente da Vara da Infância e da Juventude, o Ministério Público e a família ou pessoa indicada pelo adolescente.",
+      "C": "Apenas o Conselho Tutelar, pois menores de 18 anos não podem ser enviados ao Juiz criminal e sim aos abrigos sociais.",
+      "D": "Apenas os pais (representantes legais), sem precisar acionar a Justiça, pois até as 24 horas iniciais trata-se de mero termo circunstanciado.",
+      "E": "O Defensor Público-Geral e a Ordem dos Advogados do Brasil (OAB)."
+    },
+    "gabarito": "B",
+    "fundamentacao_correta": "A alternativa B está correta. A letra estrita do ECA e da Constituição impõem proteção e controle redobrado na apreensão do menor. O art. 106 do ECA dita: 'A apreensão de qualquer adolescente e o local onde se encontra recolhido serão INCONTINENTI (imediatamente) COMUNICADOS à autoridade judiciária competente (Juiz) E à família do apreendido ou à pessoa por ele indicada'. O parágrafo único completa que 'será também imediata a comunicação do Ministério Público' que fará o controle externo e dará andamento (art 172).",
+    "fundamentacao_incorretas": {
+      "A": "Incorreta. Não há atuação do Exército na apuração civil/juvenil do adolescente infrator.",
+      "C": "Incorreta. O ato infracional de natureza grave (roubo, homicídio) é tratado pela polícia (DPCA) e pelo Promotor, Conselho Tutelar lida com violação de direitos (menor abandonado, vítima de maus-tratos).",
+      "D": "Incorreta. As autoridades formais do Estado (Juiz e Promotor) devem saber na hora para garantir a regularidade da prisão (apreensão).",
+      "E": "Incorreta. A Defensoria atua, mas a comunicação compulsória inicial imediata descrita na lei foca no Juiz, MP e Família."
+    }
+  },
+  {
+    "assunto": "Abuso de Autoridade (Lei 13.869/2019)",
+    "enunciado": "A nova sistemática dos crimes de abuso de autoridade previu, em seu artigo 5º e seguintes, que a responsabilização penal do agente público é autônoma, porém algumas decisões cíveis ou criminais interferem nela. Analise o caso: O policial João é absolvido de um crime de abuso de autoridade por uma sentença penal criminal transitada em julgado, provando-se conclusivamente que JOÃO AGIU EM LEGÍTIMA DEFESA (excludente de ilicitude, excludente de crime). Como fica o processo Administrativo Disciplinar (PAD) e o processo Cível de indenização contra ele pelo mesmo fato?",
+    "alternativas": {
+      "A": "Os processos Civil e Administrativo prosseguirão normalmente, em virtude da total independência e isolamento das três instâncias no Brasil.",
+      "B": "A absolvição penal que reconhece a 'Legítima Defesa' (excludente de ilicitude) faz coisa julgada nos âmbitos civil e administrativo, ou seja, João será isentado da punição de indenização (cível) e de demissão (administrativa) pelo mesmo fato, por previsão expressa do art. 7º.",
+      "C": "João não será punido no âmbito penal e administrativo, mas deverá indenizar a vítima civilmente, com fulcro na responsabilidade objetiva do Estado.",
+      "D": "João será exonerado obrigatoriamente pela Administração, que não se pauta pelas excludentes penais.",
+      "E": "O juízo cível aplicará o princípio de que excludentes valem só pro crime, mantendo a infração."
+    },
+    "gabarito": "B",
+    "fundamentacao_correta": "A alternativa B está correta. É uma das regras mais importantes da Teoria Geral do Direito incorporada na Lei de Abuso. Regra da independência mitigada. Art. 7º: 'Faz coisa julgada em âmbito cível, assim como no administrativo-disciplinar, a sentença penal que RECONHECER TER SIDO O ATO PRATICADO EM ESTADO DE NECESSIDADE, EM LEGÍTIMA DEFESA, em estrito cumprimento de dever legal ou no exercício regular de direito'. Ou seja: a excludente de ilicitude bate as 3 esferas. (Não confunda com absolvição por 'falta de provas', que não faz coisa julgada nas outras varas).",
+    "fundamentacao_incorretas": {
+      "A": "Incorreta. A independência tem essa EXCEÇÃO legal cabal. Legítima defesa provada trava as 3 esferas.",
+      "C": "Incorreta. Estando amparado na legítima defesa penal (que afasta qualquer ilícito do ato), o dever de indenizar se extingue face ao agressor originário. (Art 65, CPP)",
+      "D": "Incorreta. O PAD é obrigado a absorver a tese e inocentá-lo.",
+      "E": "Incorreta. Legítima defesa (provada no crime) bloqueia a condenação cível."
+    }
+  },
+  {
+    "assunto": "Lei de Crimes Ambientais (Lei 9.605/1998)",
+    "enunciado": "O artigo 54 da Lei de Crimes Ambientais tipifica o crime de 'Causar poluição de qualquer natureza em níveis tais que resultem ou possam resultar em danos à saúde humana, ou que provoquem a mortandade de animais ou a destruição significativa da flora'. Em face da modalidade culposa deste delito, assinale a opção que traz o correto enquadramento e punição na referida Lei (caso de rompimento de barragens por negligência, por exemplo):",
+    "alternativas": {
+      "A": "A Lei 9.605/98 não prevê nenhuma modalidade culposa para poluição, respondendo os engenheiros apenas civil e administrativamente perante o Ibama.",
+      "B": "A conduta culposa configura contravenção penal se não houver morte de seres humanos, e crime doloso caso haja óbitos.",
+      "C": "A Lei 9.605/98 PREVÊ expressamente a figura culposa para o crime de poluição (art. 54, § 1º), cominando-lhe pena de detenção de seis meses a um ano e multa.",
+      "D": "O crime é punido com reclusão de 10 a 20 anos se houver imperícia clara.",
+      "E": "Os responsáveis só podem ser punidos pelo crime culposo se a poluição ultrapassar as fronteiras de 2 estados da federação simultaneamente."
+    },
+    "gabarito": "C",
+    "fundamentacao_correta": "A alternativa C está correta. A Lei de Crimes Ambientais É UMA DAS POUCAS do nosso ordenamento extravagante que trouxe a figura CULPOSA expressamente para muitos dos seus crimes graves (queimadas, pichar - sem intenção - e poluição). O Art. 54, § 1º determina: 'Se o crime é culposo: Pena - detenção, de seis meses a um ano, e multa'. Rompimentos trágicos provocados por imperícia e negligência acionam exatamente este dispositivo em face das empresas/diretores que agiram sem dolo (embora frequentemente o MP tente forçar a tese de dolo eventual na segunda instância).",
+    "fundamentacao_incorretas": {
+      "A": "Incorreta. A lei expressamente prevê e pune o crime ambiental CULPOSO.",
+      "B": "Incorreta. A conduta é definida como Crime. Se houver morte de humanos (quebra da barragem) soma-se em concurso com Homicídio Culposo do Código Penal.",
+      "D": "Incorreta. A pena máxima da culpa ambiental não atinge o alto patamar descrito.",
+      "E": "Incorreta. Não existe requisito de espalhamento interestadual para a configuração da poluição base."
+    }
+  },
+  {
+    "assunto": "Estatuto do Idoso (Lei 10.741/2003)",
+    "enunciado": "A respeito do crime de 'Coação e Assinatura de Documentos', o art. 108 da Lei do Idoso pune o servidor do cartório ou autoridade com fé pública que lavra ato notarial (contrato/procuração) sabendo que o idoso encontra-se sem discernimento de seus atos ou sem representante. Imagine que um tabelião de notas perceba que o idoso no balcão tem Alzheimer avançado, mas aceita propina do sobrinho do idoso e firma a transferência da casa. Qual é o crime cometido pelo Tabelião na seara extravagante:",
+    "alternativas": {
+      "A": "Crime do Estatuto do Idoso de 'Lavrar ato notarial que envolva pessoa idosa sem discernimento' (Art. 108), além de poder responder em concurso pelos crimes de Corrupção/Falsidade.",
+      "B": "Fato atípico perante o Estatuto, respondendo ele apenas pelo código civil.",
+      "C": "Comete apenas prevaricação comum.",
+      "D": "Não comete crime, eis que a fé pública torna seus atos inquestionáveis.",
+      "E": "Configura extorsão simples."
+    },
+    "gabarito": "A",
+    "fundamentacao_correta": "A alternativa A está correta. O Estatuto (Art. 108) impõe severa criminalização (Reclusão de 2 a 4 anos) a uma figura pontual e garantidora do direito de propriedade: O Oficial Público. 'Lavrar ato notarial que envolva pessoa idosa sem discernimento de seus atos, sem a devida representação legal'. Trata-se de CRIME PRÓPRIO, só cometido por tabeliães, notários, oficiais de registro ou escrivães. (Ele age atestando como 'livre e espontânea vontade' algo que ele vê que é um idoso incapacitado mentalmente fazendo).",
+    "fundamentacao_incorretas": {
+      "B": "Incorreta. É conduta criminal (reclusão expressa do art 108).",
+      "C": "Incorreta. Há a atração da lei especial (Estatuto) focada na fraude contra o discernimento do hipervulnerável.",
+      "D": "Incorreta. A fé pública (poder atestar que aquilo é verdade) é justamente o bem agredido quando ele a usa para fraudar documentos e legitimar golpes. Abala-se a segurança registral.",
+      "E": "Incorreta. Ele não ameaça o idoso a pagar nada. Ele apenas usa a caneta pública fraudulenta."
+    }
+  }
+]

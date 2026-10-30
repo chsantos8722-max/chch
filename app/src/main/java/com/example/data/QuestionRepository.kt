@@ -84,6 +84,15 @@ class QuestionRepository(
             questionDao.getRandomQuestionsByDiscipline(disciplineId, limit)
         }
 
+    override suspend fun getRandomQuestions(disciplineId: String?, limit: Int): List<QuestionEntity> =
+        withContext(Dispatchers.IO) {
+            if (disciplineId.isNullOrBlank() || disciplineId == "misto_geral") {
+                questionDao.getRandomQuestionsAllDisciplines(limit)
+            } else {
+                questionDao.getRandomQuestionsByDiscipline(disciplineId, limit)
+            }
+        }
+
     override fun getWrongQuestionsByDiscipline(disciplineId: String): Flow<List<QuestionEntity>> =
         questionDao.getWrongQuestionsByDiscipline(disciplineId)
 
@@ -210,6 +219,15 @@ class QuestionRepository(
         userMistakeDao.markMistakeResolved(questionId)
     }
 
+    override suspend fun toggleMistakeResolved(item: CadernoDeErros): Unit = withContext(Dispatchers.IO) {
+        if (!item.isResolved) {
+            removeWrongAnswer(item.questionId)
+        } else {
+            cadernoDeErrosDao.markMistakeUnresolved(item.questionId)
+            questionDao.recordWrongAnswer(item.questionId)
+        }
+    }
+
     override suspend fun recordCorrectAnswer(questionId: String): Unit = withContext(Dispatchers.IO) {
         questionDao.recordCorrectAnswer(questionId)
     }
@@ -307,8 +325,9 @@ class QuestionRepository(
     }
 
     suspend fun ensureSeeded() = withContext(Dispatchers.IO) {
+        ensureDisciplinesImportanceOrder()
         if (categoryDao.getCategoryCount() > 0 && disciplineDao.getDisciplineCount() > 0 && questionDao.getQuestionCount() > 0) {
-            val portugueseQuestions = questionDao.getQuestionsByDisciplineSync("lingua_portuguesa")
+            val portugueseQuestions = questionDao.getQuestionsByPhaseSync("portugues_fase_1")
             if (portugueseQuestions.isEmpty()) {
                 phaseDao.insertPhases(PortugueseQuestionsSeed.getPhases())
                 questionDao.insertQuestions(PortugueseQuestionsSeed.getQuestions())
@@ -337,8 +356,18 @@ class QuestionRepository(
         )
         categoryDao.insertCategories(listOf(category))
 
-        // 11 Official Disciplines for Carreiras Policiais
+        // 11 Disciplinas Oficiais organizadas por ordem tática de importância
+        // 1º Língua Portuguesa (Base eliminatória e maior peso no concurso)
         val disciplines = listOf(
+            DisciplineEntity(
+                disciplineId = "lingua_portuguesa",
+                categoryId = category.categoryId,
+                title = "Língua Portuguesa",
+                shortName = "Português",
+                description = "Interpretação textual, Sintaxe do período, Crase, Regência e Pontuação",
+                iconName = "auto_stories",
+                displayOrder = 1
+            ),
             DisciplineEntity(
                 disciplineId = "direito_penal",
                 categoryId = category.categoryId,
@@ -346,7 +375,7 @@ class QuestionRepository(
                 shortName = "Penal",
                 description = "Teoria do Crime, Ilicitude, Crimes contra o Patrimônio e Adm. Pública",
                 iconName = "gavel",
-                displayOrder = 1
+                displayOrder = 2
             ),
             DisciplineEntity(
                 disciplineId = "direito_processual_penal",
@@ -355,7 +384,7 @@ class QuestionRepository(
                 shortName = "Proc. Penal",
                 description = "Inquérito Policial, Ação Penal, Prisão em Flagrante e Provas",
                 iconName = "shield",
-                displayOrder = 2
+                displayOrder = 3
             ),
             DisciplineEntity(
                 disciplineId = "direito_constitucional",
@@ -364,7 +393,7 @@ class QuestionRepository(
                 shortName = "Const.",
                 description = "Art. 5º Direitos Fundamentais, Segurança Pública (Art. 144) e Remédios",
                 iconName = "account_balance",
-                displayOrder = 3
+                displayOrder = 4
             ),
             DisciplineEntity(
                 disciplineId = "direito_administrativo",
@@ -373,7 +402,7 @@ class QuestionRepository(
                 shortName = "Adm.",
                 description = "Poderes Administrativos, Responsabilidade Civil do Estado e Improbidade",
                 iconName = "business_center",
-                displayOrder = 4
+                displayOrder = 5
             ),
             DisciplineEntity(
                 disciplineId = "legislacao_extravagante",
@@ -382,15 +411,6 @@ class QuestionRepository(
                 shortName = "Legislação",
                 description = "Desarmamento (Lei 10.826), Abuso de Autoridade (13.869) e Drogas (11.343)",
                 iconName = "menu_book",
-                displayOrder = 5
-            ),
-            DisciplineEntity(
-                disciplineId = "lingua_portuguesa",
-                categoryId = category.categoryId,
-                title = "Língua Portuguesa",
-                shortName = "Português",
-                description = "Interpretação textual, Sintaxe do período, Crase, Regência e Pontuação",
-                iconName = "auto_stories",
                 displayOrder = 6
             ),
             DisciplineEntity(
@@ -653,56 +673,9 @@ class QuestionRepository(
         // 4. Direito Administrativo (Carregado dinamicamente via assets/direito_administrativo)
         // 650 questões divididas em 33 fases progressivas com fundamentação jurídica oficial
 
-        // 5. Legislação Extravagante Phases
-        phases.add(
-            PhaseEntity(
-                id = "leg_fase_1",
-                disciplineId = "legislacao_extravagante",
-                phaseNumber = 1,
-                title = "Fase 01: Leis Especiais Policiais",
-                subtitle = "3 Questões Essenciais",
-                focusDescription = "Estatuto do Desarmamento, Abuso de Autoridade e Lei de Drogas",
-                requiredScorePercent = 70,
-                isUnlocked = true
-            )
-        )
-        phases.add(
-            PhaseEntity(
-                id = "leg_fase_2",
-                disciplineId = "legislacao_extravagante",
-                phaseNumber = 2,
-                title = "Fase 02: Organizações Criminosas e Tortura",
-                subtitle = "Desbloqueio com 70% de acerto",
-                focusDescription = "Lei 12.850/13 e Lei 9.455/97",
-                requiredScorePercent = 70,
-                isUnlocked = false
-            )
-        )
+        // 5. Legislação Extravagante (Carregado dinamicamente via assets/legislacao_extravagante)
+        // 320 questões divididas em 16 fases táticas progressivas
 
-        questions.add(
-            QuestionEntity(
-                questionId = "leg_q1",
-                phaseId = "leg_fase_1",
-                disciplineId = "legislacao_extravagante",
-                statement = "De acordo com a Lei de Abuso de Autoridade (Lei nº 13.869/2019), para a caracterização de crime de abuso de autoridade é indispensável:",
-                alternatives = listOf(
-                    Alternative("A", "A comprovação de negligência ou imperícia na condução do ato administrativo."),
-                    Alternative("B", "A finalidade específica de prejudicar outrem ou beneficiar a si mesmo ou a terceiro, ou, ainda, por mero capricho ou satisfação pessoal."),
-                    Alternative("C", "A ocorrência de prejuízo patrimonial superior a 10 salários mínimos ao erário."),
-                    Alternative("D", "A divergência na interpretação de lei ou na avaliação de fatos e provas."),
-                    Alternative("E", "Que a conduta seja praticada exclusivamente por juízes e promotores.")
-                ),
-                correctLetter = "B",
-                legalBasis = "O Art. 1º, § 1º da Lei 13.869/2019 exige o dolo específico: 'As condutas descritas nesta Lei constituem crime de abuso de autoridade quando praticadas pelo agente com a finalidade específica de prejudicar outrem ou beneficiar a si mesmo ou a terceiro, ou, ainda, por mero capricho ou satisfação pessoal'. Ademais, o § 2º esclarece que a divergência interpretativa não configura abuso.",
-                legalArticleOrPrecedent = "Art. 1º, §§ 1º e 2º da Lei nº 13.869/2019.",
-                wrongAlternativesReasons = mapOf(
-                    "A" to "Não existe modalidade culposa em crime de abuso de autoridade.",
-                    "C" to "A lei não estipula piso de dano patrimonial.",
-                    "D" to "O § 2º veda expressamente o crime de hermenêutica: a divergência na interpretação da lei NÃO configura abuso.",
-                    "E" to "Sujeito ativo pode ser qualquer agente público, inclusive policiais e servidores temporários."
-                )
-            )
-        )
 
         // 6. Língua Portuguesa (65 questões reais divididas em 4 fases progressivas)
         phases.addAll(PortugueseQuestionsSeed.getPhases())
@@ -787,27 +760,50 @@ class QuestionRepository(
 
     private suspend fun loadDynamicDisciplineAssets() {
         val ctx = context ?: return
+        val prefs = ctx.getSharedPreferences("asset_loader_cache", android.content.Context.MODE_PRIVATE)
         try {
             val disciplines = disciplineDao.getAllDisciplinesSync()
             for (discipline in disciplines) {
-                try {
-                    val assetQuestions = AssetQuestionsLoader.loadQuestionsForDiscipline(ctx, discipline.disciplineId)
-                    if (assetQuestions.isNotEmpty()) {
-                        val currentCount = questionDao.getQuestionsByDisciplineCount(discipline.disciplineId)
-                        if (currentCount < assetQuestions.size) {
-                            questionDao.deleteQuestionsByDiscipline(discipline.disciplineId)
-                            phaseDao.deletePhasesByDiscipline(discipline.disciplineId)
-                            val phases = AssetQuestionsLoader.buildPhasesForQuestions(
-                                disciplineId = discipline.disciplineId,
-                                disciplineTitle = discipline.title,
-                                questions = assetQuestions
-                            )
-                            phaseDao.insertPhases(phases)
-                            questionDao.insertQuestions(assetQuestions)
+                val currentCount = questionDao.getQuestionsByDisciplineCount(discipline.disciplineId)
+                val currentSig = AssetQuestionsLoader.getFolderSignature(ctx, discipline.disciplineId)
+                val cachedSig = prefs.getString("sig_${discipline.disciplineId}", null)
+
+                // OTIMIZAÇÃO CRÍTICA: Se a assinatura da pasta não mudou e já existem questões no banco, pula instantaneamente
+                if (currentCount > 0 && cachedSig == currentSig) {
+                    continue
+                }
+
+                val assetQuestions = AssetQuestionsLoader.loadQuestionsForDiscipline(ctx, discipline.disciplineId)
+                if (assetQuestions.isNotEmpty()) {
+                    if (currentCount < assetQuestions.size || cachedSig != currentSig) {
+                        val phases = AssetQuestionsLoader.buildPhasesForQuestions(
+                            disciplineId = discipline.disciplineId,
+                            disciplineTitle = discipline.title,
+                            questions = assetQuestions
+                        )
+                        val existingPhases = phaseDao.getPhasesByDisciplineSync(discipline.disciplineId).associateBy { it.id }
+                        val phasesToInsert = phases.map { newPhase ->
+                            val existing = existingPhases[newPhase.id]
+                            if (existing != null) {
+                                newPhase.copy(
+                                    isUnlocked = existing.isUnlocked || newPhase.isUnlocked,
+                                    completed = existing.completed,
+                                    bestScorePercent = existing.bestScorePercent,
+                                    lastStudyDurationSeconds = existing.lastStudyDurationSeconds
+                                )
+                            } else {
+                                newPhase
+                            }
                         }
+                        if (discipline.disciplineId == "legislacao_extravagante") {
+                            questionDao.deleteQuestionById("leg_q1")
+                            phaseDao.deletePhaseById("leg_fase_1")
+                            phaseDao.deletePhaseById("leg_fase_2")
+                        }
+                        phaseDao.insertPhases(phasesToInsert)
+                        questionDao.insertQuestions(assetQuestions)
                     }
-                } catch (e: Exception) {
-                    android.util.Log.e("QuestionRepository", "Error in loadDynamicDisciplineAssets for ${discipline.disciplineId}", e)
+                    prefs.edit().putString("sig_${discipline.disciplineId}", currentSig).apply()
                 }
             }
         } catch (e: Exception) {
@@ -815,8 +811,40 @@ class QuestionRepository(
         }
     }
 
+    private suspend fun ensureDisciplinesImportanceOrder() {
+        try {
+            val orderMap = mapOf(
+                "lingua_portuguesa" to 1,
+                "direito_penal" to 2,
+                "direito_processual_penal" to 3,
+                "direito_constitucional" to 4,
+                "direito_administrativo" to 5,
+                "legislacao_extravagante" to 6,
+                "informatica" to 7,
+                "raciocinio_logico" to 8,
+                "estatistica" to 9,
+                "contabilidade" to 10,
+                "atualidades" to 11
+            )
+            val existing = disciplineDao.getAllDisciplinesSync()
+            for (disc in existing) {
+                val desiredOrder = orderMap[disc.disciplineId]
+                if (desiredOrder != null && disc.displayOrder != desiredOrder) {
+                    disciplineDao.updateDiscipline(disc.copy(displayOrder = desiredOrder))
+                }
+            }
+        } catch (e: Exception) {
+            android.util.Log.e("QuestionRepository", "Error in ensureDisciplinesImportanceOrder", e)
+        }
+    }
+
     private suspend fun ensureCadernoDeErrosInitialData() {
         try {
+            val prefs = context?.getSharedPreferences("app_seed_prefs", android.content.Context.MODE_PRIVATE)
+            if (prefs?.getBoolean("caderno_initial_cleanup_v2", false) == true) {
+                return
+            }
+
             // Clean up old placeholder IDs if present
             cadernoDeErrosDao.deleteByQuestionId("direito_constitucional_q1")
             cadernoDeErrosDao.deleteByQuestionId("direito_processual_penal_q1")
@@ -830,6 +858,12 @@ class QuestionRepository(
             phaseDao.deletePhaseById("adm_fase_1")
             phaseDao.deletePhaseById("adm_fase_2")
 
+            // Clean up old leg placeholder IDs to let the 320 real questions load
+            questionDao.deleteQuestionById("leg_q1")
+            phaseDao.deletePhaseById("leg_fase_1")
+            phaseDao.deletePhaseById("leg_fase_2")
+
+            prefs?.edit()?.putBoolean("caderno_initial_cleanup_v2", true)?.apply()
         } catch (e: Exception) {
             android.util.Log.e("QuestionRepository", "Error in ensureCadernoDeErrosInitialData", e)
         }
