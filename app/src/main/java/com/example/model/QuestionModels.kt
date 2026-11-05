@@ -37,7 +37,12 @@ data class EditalProgressStats(
 sealed class Screen {
     data object Home : Screen()
     data class PhaseSelection(val disciplineId: String) : Screen()
-    data class Playing(val disciplineId: String, val phaseId: String) : Screen()
+    data class Playing(
+        val disciplineId: String,
+        val phaseId: String,
+        val customQuestions: List<com.example.data.db.entity.QuestionEntity>? = null,
+        val customTitle: String? = null
+    ) : Screen()
     data class PhaseResult(val summary: PhaseSummary) : Screen()
     data object ErrorFlashcards : Screen()
     data object CadernoDeErros : Screen()
@@ -51,5 +56,9 @@ sealed class Screen {
         val disciplineId: String? = null,
         val secondsPerQuestion: Int = 45,
         val questionCount: Int = 15
+    ) : Screen()
+    data class BancoQuestoes(
+        val initialDisciplineId: String? = null,
+        val initialPhaseId: String? = null
     ) : Screen()
 }

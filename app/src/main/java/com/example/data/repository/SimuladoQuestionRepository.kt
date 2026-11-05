@@ -1,5 +1,6 @@
 package com.example.data.repository
 
+import com.example.data.OfflineStorageSummary
 import com.example.data.db.entity.CadernoDeErros
 import com.example.data.db.entity.DisciplineEntity
 import com.example.data.db.entity.PhaseEntity
@@ -66,6 +67,16 @@ interface SimuladoQuestionRepository {
      * Observa todas as questões de uma matéria/disciplina inteira.
      */
     fun getQuestionsByDiscipline(disciplineId: String): Flow<List<QuestionEntity>>
+
+    /**
+     * Observa todas as questões cadastradas de todas as disciplinas do edital.
+     */
+    fun getAllQuestions(): Flow<List<QuestionEntity>>
+
+    /**
+     * Busca síncrona de todas as questões cadastradas para filtros e pasta de questões.
+     */
+    suspend fun getAllQuestionsSync(): List<QuestionEntity>
 
     /**
      * Busca direta de todas as questões cadastradas para uma disciplina específica.
@@ -194,4 +205,41 @@ interface SimuladoQuestionRepository {
      * Busca síncrona dos registros de progresso de uma matéria.
      */
     suspend fun getProgressRecordsByDisciplineSync(disciplineId: String): List<ProgressRecordEntity>
+
+    // --- Persistência de Questões Offline / Baixadas (Room) ---
+
+    /**
+     * Persiste localmente um lote de questões baixadas no SQLite via Room.
+     */
+    suspend fun persistDownloadedQuestions(disciplineId: String, questions: List<QuestionEntity>): Int
+
+    /**
+     * Observa a contagem total de questões salvas e disponíveis offline.
+     */
+    fun getDownloadedQuestionsCount(): Flow<Int>
+
+    /**
+     * Busca síncrona da quantidade de questões baixadas no Room.
+     */
+    suspend fun getDownloadedQuestionsCountSync(): Int
+
+    /**
+     * Observa questões baixadas de uma matéria específica.
+     */
+    fun getDownloadedQuestionsByDiscipline(disciplineId: String): Flow<List<QuestionEntity>>
+
+    /**
+     * Busca síncrona de questões baixadas para uma matéria.
+     */
+    suspend fun getDownloadedQuestionsByDisciplineSync(disciplineId: String): List<QuestionEntity>
+
+    /**
+     * Garante que todas as questões do edital estejam persistidas e marcadas como disponíveis offline.
+     */
+    suspend fun verifyAndEnsureAllQuestionsPersistedOffline(): OfflineStorageSummary
+
+    /**
+     * Observa o resumo reativo do armazenamento offline no Room.
+     */
+    fun observeOfflineSummary(): Flow<OfflineStorageSummary>
 }

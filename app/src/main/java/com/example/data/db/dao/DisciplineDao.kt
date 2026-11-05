@@ -40,4 +40,19 @@ interface DisciplineDao {
 
     @Query("SELECT COUNT(*) FROM disciplines")
     suspend fun getDisciplineCount(): Int
+
+    @Query("""
+        UPDATE disciplines 
+        SET isDownloadedForOffline = :isDownloaded,
+            totalQuestionsCount = :count,
+            lastSyncTimestamp = :lastSync
+        WHERE disciplineId = :disciplineId
+    """)
+    suspend fun updateDisciplineOfflineStatus(disciplineId: String, isDownloaded: Boolean, count: Int, lastSync: Long)
+
+    @Query("UPDATE disciplines SET totalQuestionsCount = :count WHERE disciplineId = :disciplineId")
+    suspend fun updateDisciplineQuestionCount(disciplineId: String, count: Int)
+
+    @Query("SELECT * FROM disciplines WHERE isDownloadedForOffline = 1 ORDER BY displayOrder ASC")
+    fun getOfflineAvailableDisciplines(): Flow<List<DisciplineEntity>>
 }

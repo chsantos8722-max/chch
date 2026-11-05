@@ -1,0 +1,454 @@
+{
+  "questoes": [
+    {
+      "enunciado": "Sobre a Demonstração do Resultado Abrangente (DRA), é correto afirmar que:",
+      "alternativas": {
+        "A": "Substitui a DRE, pois apresenta o resultado completo do período.",
+        "B": "Apresenta o resultado do período (lucro/prejuízo) acrescido dos outros resultados abrangentes (ORA), como AAP, variação cambial de investimento no exterior e ajustes de instrumentos financeiros.",
+        "C": "É obrigatória apenas para companhia fechada.",
+        "D": "É elaborada pelo regime de caixa.",
+        "E": "Não integra o conjunto completo do CPC 26."
+      },
+      "gabarito": "B",
+      "fundamentacao_correta": "A DRA (CPC 26) apresenta o RESULTADO ABRANGENTE total: o lucro/prejuízo do período (da DRE) MAIS os OUTROS RESULTADOS ABRANGENTES (ORA), que são itens que não transitam pela DRE mas afetam o PL (ex.: AAP, variação cambial de investimento no exterior, ajustes de instrumentos financeiros VJORA, reavaliação). Integra o conjunto completo do CPC 26. Não substitui a DRE: complementa.",
+      "fundamentacao_erradas": {
+        "A": "Não substitui a DRE: a DRE continua obrigatória. A DRA é adicional.",
+        "C": "É exigida pelo CPC 26 para todas as entidades que aplicam o conjunto completo, não só companhia fechada.",
+        "D": "É elaborada por COMPETÊNCIA, como as demais (exceto DFC).",
+        "E": "Integra sim o conjunto completo do CPC 26 (BP, DRE, DRA, DMPL, DFC, notas e DVA quando exigido)."
+      }
+    },
+    {
+      "enunciado": "Sobre a DLPA (Demonstração dos Lucros ou Prejuízos Acumulados), é correto afirmar que:",
+      "alternativas": {
+        "A": "É obrigatória pelo CPC 26 e substitui a DMPL.",
+        "B": "É prevista no art. 176 da LSA, mas pode ser substituída pela DMPL quando esta for elaborada.",
+        "C": "É elaborada pelo regime de caixa.",
+        "D": "Apresenta apenas o saldo final de lucros acumulados.",
+        "E": "Foi extinta pela Lei 11.638/2007."
+      },
+      "gabarito": "B",
+      "fundamentacao_correta": "A DLPA está no rol do art. 176 da LSA. Contudo, a DMPL (Demonstração das Mutações do PL) é mais completa e, quando elaborada, SUBSTITUI a DLPA na prática. O CPC 26 exige a DMPL no conjunto completo, e a DLPA deixa de ser apresentada separadamente.",
+      "fundamentacao_erradas": {
+        "A": "A DLPA é da LSA; a DMPL é do CPC 26. A DMPL substitui a DLPA, não o contrário.",
+        "C": "É por COMPETÊNCIA.",
+        "D": "Apresenta as movimentações (saldo inicial, ajustes, lucro/prejuízo, destinações, saldo final).",
+        "E": "Não foi extinta. Continua no rol legal, mas é substituída pela DMPL na prática."
+      }
+    },
+    {
+      "enunciado": "Na DFC, o pagamento de fornecedores é classificado como atividade:",
+      "alternativas": {
+        "A": "Operacional.",
+        "B": "De investimento.",
+        "C": "De financiamento.",
+        "D": "Não afeta a DFC.",
+        "E": "De resultado abrangente."
+      },
+      "gabarito": "A",
+      "fundamentacao_correta": "Pelo CPC 03, as atividades OPERACIONAIS são as principais geradoras de receita: recebimentos de clientes, pagamentos a fornecedores, salários, tributos sobre vendas, etc. O pagamento de fornecedores de mercadorias/serviços operacionais é atividade operacional.",
+      "fundamentacao_erradas": {
+        "B": "Atividades de INVESTIMENTO: compra/venda de imobilizado, intangível, participações. Não é o caso.",
+        "C": "Atividades de FINANCIAMENTO: empréstimos, debêntures, capital, dividendos pagos. Não é o caso.",
+        "D": "Afeta sim: é saída de caixa operacional.",
+        "E": "Resultado abrangente não é classificação da DFC."
+      }
+    },
+    {
+      "enunciado": "Sobre o método indireto da DFC, é correto afirmar que:",
+      "alternativas": {
+        "A": "Parte do lucro líquido e ajusta itens que não afetam o caixa (depreciação, provisões, variações no capital de giro).",
+        "B": "Evidencia apenas as entradas e saídas brutas de caixa.",
+        "C": "É vedado pelo CPC 03.",
+        "D": "Substitui a DRE.",
+        "E": "É exclusivo para atividades de investimento."
+      },
+      "gabarito": "A",
+      "fundamentacao_correta": "No método INDIRETO, parte-se do LUCRO LÍQUIDO e ajustam-se: (i) itens que não afetam o caixa (depreciação, amortização, exaustão, provisões, resultado de equivalência); (ii) variações no capital de giro (clientes, estoques, fornecedores); (iii) itens de investimento/financiamento. É o método mais usado no Brasil.",
+      "fundamentacao_erradas": {
+        "B": "Evidenciar entradas/saídas brutas é o método DIRETO.",
+        "C": "O CPC 03 admite os dois métodos.",
+        "D": "A DFC não substitui a DRE: são demonstrações distintas.",
+        "E": "Aplica-se às atividades OPERACIONAIS; investimento e financiamento são apresentados separadamente."
+      }
+    },
+    {
+      "enunciado": "Sobre caixa e equivalentes de caixa (CPC 03), é correto afirmar que:",
+      "alternativas": {
+        "A": "Incluem aplicações com risco considerável de mudança de valor.",
+        "B": "Incluem caixa, bancos conta movimento e aplicações de liquidez imediata com insignificante risco de mudança de valor, com prazo original de até 3 meses (ou sem prazo, resgatáveis a qualquer momento).",
+        "C": "Incluem apenas o caixa em espécie.",
+        "D": "Incluem depósitos vinculados de longo prazo.",
+        "E": "Incluem ações de outras companhias."
+      },
+      "gabarito": "B",
+      "fundamentacao_correta": "Equivalentes de caixa (CPC 03) são aplicações de CURTO PRAZO (em regra, até 3 meses da aquisição), de alta liquidez, com INSIGNIFICANTE risco de mudança de valor e prontamente conversíveis em caixa. Não entram: ações, aplicações com risco considerável, depósitos vinculados de longo prazo.",
+      "fundamentacao_erradas": {
+        "A": "Risco considerável exclui o equivalente de caixa.",
+        "C": "Vai além do caixa em espécie: inclui bancos e aplicações de liquidez imediata.",
+        "D": "Depósitos vinculados de longo prazo não são equivalentes de caixa (há restrição).",
+        "E": "Ações não são equivalentes de caixa (risco de variação de valor)."
+      }
+    },
+    {
+      "enunciado": "Sobre as ações preferenciais, é correto afirmar que:",
+      "alternativas": {
+        "A": "Conferem direito a voto em todas as assembleias.",
+        "B": "Têm preferência no recebimento de dividendos e/ou no reembolso de capital, podendo ou não ter direito a voto.",
+        "C": "São sempre sem direito a dividendos.",
+        "D": "São obrigatoriamente emitidas em maior quantidade que as ordinárias.",
+        "E": "Não podem ser emitidas por companhia aberta."
+      },
+      "gabarito": "B",
+      "fundamentacao_correta": "As ações PREFERENCIAIS (art. 17, LSA) conferem PREFERÊNCIA no recebimento de DIVIDENDOS (fixo ou mínimo) e/ou no REEMBOLSO de capital, com ou sem direito a voto. As ORDINÁRIAS conferem direito a voto. O limite de emissão de preferenciais sem voto é de 50% do capital (art. 15, §2º, LSA).",
+      "fundamentacao_erradas": {
+        "A": "Podem ser sem direito a voto. Quem tem voto pleno são as ordinárias.",
+        "C": "Têm preferência no recebimento de dividendos (não o contrário).",
+        "D": "O limite é 50% do capital em preferenciais sem voto; não precisam ser maioria.",
+        "E": "Podem ser emitidas por companhia aberta ou fechada."
+      }
+    },
+    {
+      "enunciado": "Sobre a reserva de ágio na emissão de ações, é correto afirmar que pode ser utilizada para:",
+      "alternativas": {
+        "A": "Pagamento de dividendos obrigatórios em qualquer situação.",
+        "B": "Absorção de prejuízos (após lucros e reservas de lucros), resgate/reembolso/compra de ações, incorporação ao capital e pagamento de dividendos a ações preferenciais quando assegurado.",
+        "C": "Apenas aumento de capital.",
+        "D": "Apenas pagamento de dividendos.",
+        "E": "Nenhuma finalidade: é conta inerte."
+      },
+      "gabarito": "B",
+      "fundamentacao_correta": "As reservas de CAPITAL (incluindo ágio na emissão de ações) podem ser usadas para: (i) absorção de prejuízos, após lucros acumulados e reservas de lucros; (ii) resgate, reembolso ou compra de ações; (iii) resgate de partes beneficiárias; (iv) incorporação ao capital social; (v) pagamento de dividendos a ações preferenciais, quando assegurado (art. 200, LSA).",
+      "fundamentacao_erradas": {
+        "A": "O pagamento de dividendos com reserva de capital só é possível para ações preferenciais, quando o estatuto assegurar.",
+        "C": "Não se limita a aumento de capital.",
+        "D": "Não se limita a dividendos.",
+        "E": "Tem finalidades específicas previstas em lei."
+      }
+    },
+    {
+      "enunciado": "Sobre a redução de capital social, é correto afirmar que:",
+      "alternativas": {
+        "A": "É vedada pela LSA em qualquer hipótese.",
+        "B": "Pode ocorrer por devolução aos sócios ou por absorção de prejuízos, observados os procedimentos legais (proteção de credores).",
+        "C": "Só pode ocorrer por absorção de prejuízos.",
+        "D": "Só pode ocorrer por devolução aos sócios.",
+        "E": "Não afeta o PL."
+      },
+      "gabarito": "B",
+      "fundamentacao_correta": "A redução de capital (art. 173, LSA) pode ocorrer por: (i) DEVOLUÇÃO aos sócios (com proteção de credores: publicação de edital, prazo de 60 dias para oposição); (ii) ABSORÇÃO de prejuízos (quando o capital está excessivo em relação ao PL). A redução afeta o PL.",
+      "fundamentacao_erradas": {
+        "A": "É permitida pela LSA, com procedimentos.",
+        "C": "Há duas hipóteses (devolução e absorção de prejuízos).",
+        "D": "Há duas hipóteses.",
+        "E": "Afeta o PL: reduz o capital social."
+      }
+    },
+    {
+      "enunciado": "Sobre a provisão para garantias, é correto afirmar que:",
+      "alternativas": {
+        "A": "É conta do PL.",
+        "B": "É passivo reconhecido quando a entidade tem obrigação presente (legal ou implícita) de reparar produtos vendidos, com saída provável e estimativa confiável.",
+        "C": "É conta retificadora do Ativo.",
+        "D": "É receita antecipada.",
+        "E": "Só pode ser constituída quando já houve reclamação judicial."
+      },
+      "gabarito": "B",
+      "fundamentacao_correta": "Provisão para garantias (CPC 25) é PASSIVO reconhecido quando: (i) há obrigação PRESENTE (legal ou implícita) decorrente de venda com garantia; (ii) saída de recursos PROVÁVEL; (iii) estimativa CONFIÁVEL. Não precisa haver reclamação judicial: a obrigação implícita (prática comercial) já justifica a provisão.",
+      "fundamentacao_erradas": {
+        "A": "É Passivo, não PL.",
+        "C": "Não é retificadora do Ativo: é passivo exigível.",
+        "D": "Não é receita antecipada.",
+        "E": "A obrigação implícita decorrente da prática comercial é suficiente; não exige reclamação."
+      }
+    },
+    {
+      "enunciado": "Sobre eventos subsequentes (CPC 24), é correto afirmar que:",
+      "alternativas": {
+        "A": "Todos os eventos após o balanço ajustam as demonstrações.",
+        "B": "Eventos que ORIGINAM condições já existentes na data do balanço (ajustáveis) são contabilizados; eventos que SURGEM após a data (não ajustáveis) são divulgados em nota, se relevantes.",
+        "C": "Nenhum evento após o balanço afeta as demonstrações.",
+        "D": "Só eventos de falência afetam as demonstrações.",
+        "E": "Eventos subsequentes não são previstos pelo CPC 24."
+      },
+      "gabarito": "B",
+      "fundamentacao_correta": "Pelo CPC 24: eventos AJUSTÁVEIS (que originam condições já existentes na data do balanço, ex.: sentença judicial de processo já em curso) são CONTABILIZADOS. Eventos NÃO AJUSTÁVEIS (que surgem após a data, ex.: incêndio, compra de empresa) são DIVULGADOS em nota explicativa, se relevantes.",
+      "fundamentacao_erradas": {
+        "A": "Só os ajustáveis afetam as demonstrações; os não ajustáveis vão para nota.",
+        "C": "Eventos ajustáveis afetam as demonstrações.",
+        "D": "Outros eventos relevantes também são tratados.",
+        "E": "O CPC 24 trata especificamente de eventos subsequentes."
+      }
+    },
+    {
+      "enunciado": "Sobre os ativos não circulantes mantidos para venda (CPC 31), é correto afirmar que:",
+      "alternativas": {
+        "A": "Continuam sendo depreciados normalmente.",
+        "B": "São classificados no Ativo Circulante e NÃO são depreciados; são mensurados pelo menor entre o valor contábil e o valor justo líquido de despesas de venda.",
+        "C": "São classificados no Ativo Não Circulante.",
+        "D": "Só podem ser vendidos após 12 meses.",
+        "E": "Não existem no Brasil."
+      },
+      "gabarito": "B",
+      "fundamentacao_correta": "Pelo CPC 31, ativos mantidos para venda são: (i) classificados no ATIVO CIRCULANTE (ou grupo de alienação); (ii) NÃO são depreciados (a depreciação cessa); (iii) mensurados pelo MENOR entre o valor contábil e o valor justo líquido de despesas de venda. Devem estar disponíveis para venda imediata e a venda deve ser altamente provável.",
+      "fundamentacao_erradas": {
+        "A": "A depreciação CESSA quando o ativo é classificado como mantido para venda.",
+        "C": "Vão para o ATIVO CIRCULANTE.",
+        "D": "Devem estar disponíveis para venda IMEDIATA.",
+        "E": "O CPC 31 é aplicado no Brasil."
+      }
+    },
+    {
+      "enunciado": "Sobre operações descontinuadas (CPC 26), é correto afirmar que:",
+      "alternativas": {
+        "A": "São apresentadas como receita operacional.",
+        "B": "São apresentadas em montante único na DRE, separadas das operações continuadas, com divulgação do resultado e do ganho/perda na baixa.",
+        "C": "Não existem no Brasil.",
+        "D": "São apresentadas apenas no Balanço Patrimonial.",
+        "E": "Substituem a DRE."
+      },
+      "gabarito": "B",
+      "fundamentacao_correta": "Pelo CPC 26, o resultado de operações DESCONTINUADAS é apresentado em MONTANTE ÚNICO na DRE, separado das operações continuadas. Divulga-se o resultado das operações descontinuadas e o ganho/perda na baixa ou na classificação como mantido para venda.",
+      "fundamentacao_erradas": {
+        "A": "São separadas das operações continuadas, em linha própria.",
+        "C": "É conceito aplicado no Brasil.",
+        "D": "Aparecem na DRE, não apenas no BP.",
+        "E": "Não substituem a DRE."
+      }
+    },
+    {
+      "enunciado": "Sobre a tributação do lucro (IRPJ e CSLL) na DRE, é correto afirmar que:",
+      "alternativas": {
+        "A": "São contabilizados antes do lucro bruto.",
+        "B": "São contabilizados após o resultado operacional e antes das participações estatutárias.",
+        "C": "São contabilizados antes do CMV.",
+        "D": "Não afetam a DRE.",
+        "E": "São contabilizados após as participações estatutárias."
+      },
+      "gabarito": "B",
+      "fundamentacao_correta": "Na DRE (art. 187, LSA), o IRPJ e a CSLL são contabilizados APÓS o resultado operacional e ANTES das PARTICIPAÇÕES estatutárias. A ordem é: resultado operacional → outras receitas/despesas → resultado antes do IR/CSLL → (-) IR/CSLL → (-) participações → lucro líquido.",
+      "fundamentacao_erradas": {
+        "A": "Não são antes do lucro bruto.",
+        "C": "Não são antes do CMV.",
+        "D": "Afetam diretamente a DRE.",
+        "E": "São ANTES das participações (cada participação calcula-se sobre o lucro após IR/CSLL)."
+      }
+    },
+    {
+      "enunciado": "Sobre a combinação de negócios (CPC 15), é correto afirmar que:",
+      "alternativas": {
+        "A": "É vedada no Brasil.",
+        "B": "Deve ser contabilizada pelo método da aquisição: identificação do adquirente, data de aquisição, reconhecimento e mensuração dos ativos líquidos a valor justo e reconhecimento do goodwill ou da compra vantajosa.",
+        "C": "É contabilizada pelo método da pooling of interests (reunião de interesses).",
+        "D": "Não gera goodwill.",
+        "E": "Só se aplica a companhias abertas."
+      },
+      "gabarito": "B",
+      "fundamentacao_correta": "Pelo CPC 15, a combinação de negócios é contabilizada pelo MÉTODO DA AQUISIÇÃO: (i) identificar o ADQUIRENTE; (ii) determinar a DATA DE AQUISIÇÃO; (iii) reconhecer e mensurar os ativos identificáveis adquiridos e os passivos assumidos a VALOR JUSTO; (iv) reconhecer o GOODWILL (se valor pago > valor justo dos ativos líquidos) ou a COMPRA VANTAJOSA (se menor).",
+      "fundamentacao_erradas": {
+        "A": "É prevista e regulada pelo CPC 15.",
+        "C": "O método da pooling of interests não é adotado pelo CPC 15.",
+        "D": "Pode gerar goodwill ou compra vantajosa.",
+        "E": "Aplica-se a todas as entidades que elaboram demonstrações pelo CPC."
+      }
+    },
+    {
+      "enunciado": "Sobre as subvenções governamentais (CPC 07), é correto afirmar que:",
+      "alternativas": {
+        "A": "São sempre reserva de capital.",
+        "B": "São reconhecidas como receita ao longo dos períodos em que a entidade reconhece os custos relacionados, ou como receita diferida no passivo, conforme a natureza.",
+        "C": "São sempre receita imediata.",
+        "D": "São vedadas pela legislação brasileira.",
+        "E": "São sempre despesa."
+      },
+      "gabarito": "B",
+      "fundamentacao_correta": "Pelo CPC 07, subvenções governamentais são reconhecidas como RECEITA ao longo dos períodos em que a entidade reconhece os custos relacionados (regime de competência), ou como RECEITA DIFERIDA no passivo (quando relacionadas a ativo). Doações e subvenções deixaram de ser reserva de capital com a Lei 11.638/2007. Podem ser destinadas a reserva de incentivos fiscais (reserva de lucros) quando para investimento.",
+      "fundamentacao_erradas": {
+        "A": "Deixaram de ser reserva de capital.",
+        "C": "Seguem o regime de competência, ao longo dos custos relacionados.",
+        "D": "São previstas e reguladas pelo CPC 07.",
+        "E": "São receita (ou receita diferida)."
+      }
+    },
+    {
+      "enunciado": "Sobre os custos de empréstimos (CPC 20) e a capitalização de juros, é correto afirmar que:",
+      "alternativas": {
+        "A": "Todos os juros de empréstimos são sempre capitalizados.",
+        "B": "Juros de empréstimos são capitalizados apenas quando relacionados a ATIVO QUALIFICÁVEL (que demanda tempo substancial para ficar pronto para uso/venda).",
+        "C": "A capitalização de juros é vedada pelo CPC 20.",
+        "D": "Só se capitalizam juros de empréstimos de curto prazo.",
+        "E": "A capitalização é opcional em qualquer situação."
+      },
+      "gabarito": "B",
+      "fundamentacao_correta": "Pelo CPC 20, os custos de empréstimos (juros) são capitalizados no custo do ativo APENAS quando relacionados a ATIVO QUALIFICÁVEL: aquele que demanda tempo SUBSTANCIAL para ficar pronto para uso ou venda. Para os demais ativos, os juros vão para despesa. A capitalização é OBRIGATÓRIA quando o ativo é qualificável.",
+      "fundamentacao_erradas": {
+        "A": "Só se capitalizam juros de ativos qualificáveis.",
+        "C": "É permitida e obrigatória para ativos qualificáveis.",
+        "D": "Aplica-se a empréstimos específicos ou gerais relacionados ao ativo qualificável.",
+        "E": "É obrigatória para ativos qualificáveis."
+      }
+    },
+    {
+      "enunciado": "Sobre o Ajuste de Avaliação Patrimonial (AAP), é correto afirmar que:",
+      "alternativas": {
+        "A": "Só pode ter saldo credor.",
+        "B": "Pode ter saldo credor ou devedor e registra contrapartidas de aumentos/diminuições de ativos e passivos avaliados a valor justo, enquanto não transitam pelo resultado.",
+        "C": "É reserva de lucros.",
+        "D": "Transita obrigatoriamente pela DRE.",
+        "E": "É conta retificadora do Ativo."
+      },
+      "gabarito": "B",
+      "fundamentacao_correta": "O AAP é conta do PL que registra as contrapartidas de ajustes a valor justo de ativos e passivos (ex.: instrumentos financeiros disponíveis para venda, cobertura de fluxo de caixa, combinação de negócios) enquanto não transitam pelo resultado. Pode ter saldo CREDOR ou DEVEDOR. Quando o ganho/perda é realizado, o saldo é transferido para o resultado (reclassificação).",
+      "fundamentacao_erradas": {
+        "A": "Pode ser credor ou devedor.",
+        "C": "Não é reserva de lucros: é conta autônoma do PL.",
+        "D": "Não transita pela DRE enquanto não realizado.",
+        "E": "É conta do PL, não retificadora do Ativo."
+      }
+    },
+    {
+      "enunciado": "Sobre os instrumentos financeiros (CPC 48), é correto afirmar que:",
+      "alternativas": {
+        "A": "Todos os instrumentos financeiros são classificados a valor justo no resultado.",
+        "B": "Os ativos financeiros são classificados em custo amortizado, VJORA e valor justo no resultado, conforme o modelo de negócio e as características dos fluxos de caixa.",
+        "C": "Só existem instrumentos financeiros de dívida.",
+        "D": "O CPC 48 foi revogado.",
+        "E": "Apenas as ações são instrumentos financeiros."
+      },
+      "gabarito": "B",
+      "fundamentacao_correta": "O CPC 48 classifica ativos financeiros em três categorias: (i) CUSTO AMORTIZADO; (ii) VJORA; (iii) VALOR JUSTO NO RESULTADO. A classificação depende do MODELO DE NEGÓCIO e das CARACTERÍSTICAS dos fluxos de caixa. Instrumentos financeiros podem ser de dívida ou de patrimônio (ações).",
+      "fundamentacao_erradas": {
+        "A": "Há três categorias.",
+        "C": "Há instrumentos de dívida e de patrimônio.",
+        "D": "Está vigente.",
+        "E": "Ações são apenas uma espécie; há debêntures, empréstimos, derivativos etc."
+      }
+    },
+    {
+      "enunciado": "Sobre o arrendamento mercantil (CPC 06 R2), é correto afirmar que, para o ARRENDATÁRIO:",
+      "alternativas": {
+        "A": "Todo arrendamento é despesa de aluguel.",
+        "B": "Em regra, reconhece ativo de direito de uso e passivo de arrendamento; há exceções para curto prazo (até 12 meses, sem opção de compra) e ativo de baixo valor.",
+        "C": "Só reconhece passivo, sem ativo.",
+        "D": "Só reconhece ativo, sem passivo.",
+        "E": "O CPC 06 R2 foi revogado."
+      },
+      "gabarito": "B",
+      "fundamentacao_correta": "Pelo CPC 06 (R2), o arrendatário reconhece, em regra, ATIVO DE DIREITO DE USO e PASSIVO DE ARRENDAMENTO (pelo valor presente dos pagamentos). Exceções: CURTO PRAZO (até 12 meses, sem opção de compra) e ATIVO DE BAIXO VALOR, que podem ser tratados como despesa.",
+      "fundamentacao_erradas": {
+        "A": "A regra é o reconhecimento de ativo e passivo.",
+        "C": "Reconhece ativo E passivo.",
+        "D": "Reconhece ativo E passivo.",
+        "E": "Está vigente."
+      }
+    },
+    {
+      "enunciado": "Sobre o intangível (CPC 04), é correto afirmar que:",
+      "alternativas": {
+        "A": "Todo intangível é amortizado.",
+        "B": "Intangível com vida útil DEFINIDA é amortizado; com vida útil INDEFINIDA não é amortizado, mas testado anualmente por impairment.",
+        "C": "O goodwill é amortizado anualmente.",
+        "D": "Marcas e patentes não são intangíveis.",
+        "E": "Softwares não são intangíveis."
+      },
+      "gabarito": "B",
+      "fundamentacao_correta": "Pelo CPC 04: intangível com VIDA ÚTIL DEFINIDA é AMORTIZADO ao longo dessa vida útil. Intangível com VIDA ÚTIL INDEFINIDA NÃO é amortizado, mas submetido a teste de IMPAIRMENT anualmente. Goodwill não é amortizado. Marcas, patentes e softwares (quando não parte do hardware) são exemplos de intangíveis.",
+      "fundamentacao_erradas": {
+        "A": "Só o de vida útil definida é amortizado.",
+        "C": "Goodwill não é amortizado.",
+        "D": "São exemplos clássicos de intangíveis.",
+        "E": "Softwares são intangíveis (quando não parte integrante do hardware)."
+      }
+    },
+    {
+      "enunciado": "Sobre o teste de impairment (CPC 01), é correto afirmar que:",
+      "alternativas": {
+        "A": "A perda por impairment é sempre revertida.",
+        "B": "A perda por impairment é reconhecida quando o valor contábil supera o valor recuperável; para o goodwill, a reversão é vedada.",
+        "C": "O valor recuperável é o menor entre valor justo líquido e valor em uso.",
+        "D": "O teste é obrigatório apenas para o imobilizado.",
+        "E": "A perda por impairment é registrada no PL."
+      },
+      "gabarito": "B",
+      "fundamentacao_correta": "A perda por impairment é reconhecida quando o VALOR CONTÁBIL > VALOR RECUPERÁVEL. Para o GOODWILL, a reversão é VEDADA (CPC 01). Para os demais ativos, a reversão é permitida se houver mudança nas estimativas, até o limite do valor que teria se não tivesse havido a perda.",
+      "fundamentacao_erradas": {
+        "A": "Para o goodwill, a reversão é vedada.",
+        "C": "É o MAIOR entre valor justo líquido e valor em uso.",
+        "D": "Aplica-se a diversos ativos, com teste anual obrigatório para goodwill e intangível indefinido.",
+        "E": "A perda vai para o RESULTADO (despesa)."
+      }
+    },
+    {
+      "enunciado": "São exemplos de Passivo Circulante:",
+      "alternativas": {
+        "A": "Fornecedores, salários a pagar, impostos a recolher e empréstimos de curto prazo.",
+        "B": "Financiamentos de longo prazo, debêntures de longo prazo e provisões de longo prazo.",
+        "C": "Capital social, reservas de lucros e ações em tesouraria.",
+        "D": "Imobilizado, intangível e investimentos.",
+        "E": "Caixa, bancos e aplicações financeiras."
+      },
+      "gabarito": "A",
+      "fundamentacao_correta": "Passivo Circulante inclui obrigações com liquidação no ciclo operacional ou em até 12 meses: fornecedores, salários a pagar, impostos a recolher, empréstimos de curto prazo, dividendos a pagar, adiantamentos de clientes (curto prazo) etc.",
+      "fundamentacao_erradas": {
+        "B": "São exemplos de Passivo NÃO Circulante (longo prazo).",
+        "C": "São contas do PL.",
+        "D": "São contas do Ativo Não Circulante.",
+        "E": "São contas do Ativo Circulante."
+      }
+    },
+    {
+      "enunciado": "São exemplos de Passivo Não Circulante:",
+      "alternativas": {
+        "A": "Fornecedores e salários a pagar.",
+        "B": "Empréstimos de longo prazo, debêntures de longo prazo, receitas diferidas e provisões de longo prazo.",
+        "C": "Caixa e bancos.",
+        "D": "Capital social e reservas.",
+        "E": "Clientes e estoques."
+      },
+      "gabarito": "B",
+      "fundamentacao_correta": "Passivo Não Circulante inclui obrigações com liquidação após 12 meses (ou ciclo operacional maior): empréstimos de longo prazo, debêntures de longo prazo, receitas diferidas, provisões de longo prazo, fornecedores de longo prazo etc.",
+      "fundamentacao_erradas": {
+        "A": "São Passivo Circulante.",
+        "C": "São Ativo Circulante.",
+        "D": "São PL.",
+        "E": "São Ativo Circulante."
+      }
+    },
+    {
+      "enunciado": "Sobre a estrutura do Balanço Patrimonial, é correto afirmar que:",
+      "alternativas": {
+        "A": "O Ativo é apresentado em ordem crescente de liquidez.",
+        "B": "O Ativo é apresentado em ordem decrescente de liquidez; o Passivo, em ordem de exigibilidade.",
+        "C": "O Passivo é apresentado em ordem alfabética.",
+        "D": "O PL vem antes do Passivo Circulante.",
+        "E": "O Ativo Não Circulante vem antes do Ativo Circulante."
+      },
+      "gabarito": "B",
+      "fundamentacao_correta": "A regra geral: Ativo em ordem DECRESCENTE de liquidez (do mais líquido ao menos líquido); Passivo em ordem de EXIGIBILIDADE. O CPC 26 admite apresentação por liquidez quando mais confiável e relevante (ex.: instituições financeiras).",
+      "fundamentacao_erradas": {
+        "A": "É decrescente, não crescente.",
+        "C": "Não é alfabética.",
+        "D": "O Passivo Circulante vem antes do PL (que é o último grupo).",
+        "E": "O Ativo Circulante vem antes do Não Circulante."
+      }
+    },
+    {
+      "enunciado": "Sobre a estrutura da DRE pela Lei 6.404/76, é correto afirmar que a sequência é:",
+      "alternativas": {
+        "A": "Receita bruta → deduções → receita líquida → CMV → lucro bruto → despesas operacionais → resultado operacional → outras receitas/despesas → resultado antes do IR/CSLL → IR/CSLL → participações → lucro líquido.",
+        "B": "Receita líquida → CMV → lucro bruto → IR/CSLL → participações → lucro líquido.",
+        "C": "Lucro bruto → receita líquida → CMV → despesas operacionais → lucro líquido.",
+        "D": "Receita bruta → lucro líquido diretamente.",
+        "E": "CMV → receita bruta → lucro bruto → despesas → lucro líquido."
+      },
+      "gabarito": "A",
+      "fundamentacao_correta": "A sequência da DRE (art. 187, LSA) é: receita bruta → deduções (devoluções, abatimentos, descontos incondicionais, impostos sobre vendas) → receita líquida → CMV → lucro bruto → despesas operacionais (vendas, administrativas, financeiras, outras) + outras receitas operacionais → resultado operacional → outras receitas/despesas → resultado antes do IR/CSLL → IR/CSLL → participações → lucro líquido.",
+      "fundamentacao_erradas": {
+        "B": "Omite etapas (receita bruta, deduções, despesas operacionais, resultado operacional).",
+        "C": "A ordem está errada: receita líquida vem antes do CMV.",
+        "D": "Omite todas as etapas intermediárias.",
+        "E": "CMV não vem antes da receita."
+      }
+    }
+  ]
+}

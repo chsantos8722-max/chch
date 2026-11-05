@@ -224,6 +224,44 @@ class SimuladoViewModel(
     }
 
     /**
+     * Inicia uma sessão de estudo abrangente para um assunto ou tópico específico filtrado na Pasta Geral de Questões.
+     */
+    fun startSimuladoCustomTopic(
+        disciplineId: String?,
+        topicTitle: String,
+        questions: List<QuestionEntity>
+    ) {
+        viewModelScope.launch {
+            _uiState.update { it.copy(isLoading = true, errorMessage = null) }
+            try {
+                val disc = if (!disciplineId.isNullOrBlank() && disciplineId != "misto_geral") {
+                    repository.getDisciplineSync(disciplineId)
+                } else null
+
+                val customPhase = PhaseEntity(
+                    id = "custom_topic_${System.currentTimeMillis()}",
+                    disciplineId = disciplineId ?: "misto_geral",
+                    phaseNumber = 0,
+                    title = "Estudo do Dia: $topicTitle",
+                    subtitle = "${questions.size} Questões Focadas",
+                    focusDescription = "Fixação e estudo aprofundado do assunto estudado no dia",
+                    requiredScorePercent = 70,
+                    isUnlocked = true
+                )
+
+                initSimulado(disc, customPhase, questions)
+            } catch (e: Exception) {
+                _uiState.update {
+                    it.copy(
+                        isLoading = false,
+                        errorMessage = "Erro ao iniciar estudo do assunto: ${e.localizedMessage ?: "Tente novamente"}"
+                    )
+                }
+            }
+        }
+    }
+
+    /**
      * Inicia um simulado de revisão a partir das questões erradas no Caderno de Erros de uma disciplina.
      */
     fun startSimuladoFromCadernoDeErros(disciplineId: String) {

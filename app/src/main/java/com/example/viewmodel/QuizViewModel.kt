@@ -3,6 +3,7 @@ package com.example.viewmodel
 import androidx.lifecycle.ViewModel
 import androidx.lifecycle.ViewModelProvider
 import androidx.lifecycle.viewModelScope
+import com.example.data.OfflineStorageSummary
 import com.example.data.QuestionRepository
 import com.example.data.db.entity.CadernoDeErros
 import com.example.data.db.entity.DisciplineEntity
@@ -59,7 +60,10 @@ data class QuizUiState(
     val isDarkMode: Boolean = true,
     val checkInState: com.example.model.DailyCheckInState = com.example.model.DailyCheckInState(),
     val checkInMessage: String? = null,
-    val cachedEditalProgresso: EditalProgressoCompleto? = null
+    val cachedEditalProgresso: EditalProgressoCompleto? = null,
+    val offlineSummary: OfflineStorageSummary = OfflineStorageSummary(),
+    val offlineSyncMessage: String? = null,
+    val allQuestions: List<QuestionEntity> = emptyList()
 ) {
     val currentQuestion: QuestionEntity?
         get() = currentQuestions.getOrNull(currentQuestionIndex)
@@ -124,6 +128,13 @@ class QuizViewModel(
         // Ensure database is seeded with Futuro Policial exam data in background
         viewModelScope.launch(Dispatchers.IO) {
             repository.ensureSeeded()
+        }
+
+        // Observa a persistência offline das questões no Room Database
+        viewModelScope.launch {
+            repository.observeOfflineSummary().collectLatest { summary ->
+                _uiState.update { it.copy(offlineSummary = summary) }
+            }
         }
 
         // Combina disciplinas, fases e histórico de progresso em um fluxo unificado e de alto desempenho
@@ -209,6 +220,13 @@ class QuizViewModel(
                         wrongQuestionsCount = maxOf(it.wrongQuestionsCount, list.size)
                     )
                 }
+            }
+        }
+
+        // Collect all questions for the Banco / Pasta Geral de Questões
+        viewModelScope.launch {
+            repository.getAllQuestions().collectLatest { list ->
+                _uiState.update { it.copy(allQuestions = list) }
             }
         }
     }
@@ -624,6 +642,50 @@ class QuizViewModel(
         _uiState.update { it.copy(screen = Screen.VadeMecum(initialPage = page)) }
     }
 
+    fun openBancoQuestoes(initialDisciplineId: String? = null, initialPhaseId: String? = null) {
+        _uiState.update {
+            it.copy(
+                screen = Screen.BancoQuestoes(
+                    initialDisciplineId = initialDisciplineId,
+                    initialPhaseId = initialPhaseId
+                )
+            )
+        }
+    }
+
+    fun startCustomTopicStudy(
+        disciplineId: String?,
+        topicTitle: String,
+        questions: List<QuestionEntity>
+    ) {
+        _uiState.update {
+            it.copy(
+                screen = Screen.Playing(
+                    disciplineId = disciplineId ?: "misto_geral",
+                    phaseId = "custom_topic_${System.currentTimeMillis()}",
+                    customQuestions = questions,
+                    customTitle = topicTitle
+                )
+            )
+        }
+    }
+
+    fun toggleQuestionBookmark(question: QuestionEntity) {
+        viewModelScope.launch {
+            if (question.isInErrorNotebook) {
+                repository.removeWrongAnswer(question.questionId)
+            } else {
+                repository.recordWrongAnswer(
+                    questionId = question.questionId,
+                    chosenLetter = question.correctLetter,
+                    correctLetter = question.correctLetter,
+                    disciplineId = question.disciplineId,
+                    phaseId = question.phaseId
+                )
+            }
+        }
+    }
+
     fun deleteCadernoErro(item: CadernoDeErros) {
         viewModelScope.launch {
             repository.deleteCadernoErro(item)
@@ -699,6 +761,24 @@ class QuizViewModel(
     private fun stopTimer() {
         timerJob?.cancel()
         timerJob = null
+    }
+
+    fun syncAndVerifyOfflineStorage() {
+        viewModelScope.launch(Dispatchers.IO) {
+            _uiState.update { it.copy(isLoading = true) }
+            val summary = repository.verifyAndEnsureAllQuestionsPersistedOffline()
+            _uiState.update {
+                it.copy(
+                    isLoading = false,
+                    offlineSummary = summary,
+                    offlineSyncMessage = "Armazenamento verificado: ${summary.totalDownloadedQuestions} questões salvas localmente no Room SQLite!"
+                )
+            }
+        }
+    }
+
+    fun dismissOfflineSyncMessage() {
+        _uiState.update { it.copy(offlineSyncMessage = null) }
     }
 
     override fun onCleared() {

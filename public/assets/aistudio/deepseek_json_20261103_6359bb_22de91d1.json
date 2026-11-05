@@ -1,0 +1,400 @@
+{
+  "questoes": [
+    {
+      "enunciado": "Sobre mudança de política contábil (CPC 23), é correto afirmar que a entidade deve aplicá-la:",
+      "alternativas": {
+        "A": "De forma prospectiva, afetando apenas exercícios futuros.",
+        "B": "De forma retrospectiva, ajustando saldos iniciais e reapresentando períodos comparativos, salvo quando impraticável.",
+        "C": "Apenas quando autorizada pelo fisco.",
+        "D": "Somente se houver prejuízo.",
+        "E": "Nunca é permitida a mudança de política contábil."
+      },
+      "gabarito": "B",
+      "fundamentacao_correta": "Pelo CPC 23, a mudança de POLÍTICA contábil é aplicada RETROSPECTIVAMENTE: ajusta-se o saldo inicial do PL do período mais antigo apresentado e reapresentam-se os períodos comparativos, como se a nova política sempre tivesse sido aplicada. Exceção: quando impraticável determinar o efeito retrospectivo. A mudança é permitida se exigida por norma ou se resultar em informação mais confiável e relevante.",
+      "fundamentacao_erradas": {
+        "A": "A aplicação prospectiva é para MUDANÇA DE ESTIMATIVA, não de política.",
+        "C": "A mudança decorre de norma contábil ou de decisão da entidade (para informação mais confiável), não de autorização fiscal.",
+        "D": "Não depende de prejuízo.",
+        "E": "A mudança é permitida em hipóteses legais."
+      }
+    },
+    {
+      "enunciado": "Sobre mudança de estimativa contábil (CPC 23), é correto afirmar que:",
+      "alternativas": {
+        "A": "É aplicada retrospectivamente, reapresentando períodos comparativos.",
+        "B": "É aplicada PROSPECTIVAMENTE, afetando o período da mudança e os futuros, sem reapresentar comparativos.",
+        "C": "É vedada pela legislação brasileira.",
+        "D": "Só pode ocorrer por determinação do fisco.",
+        "E": "É aplicada apenas no PL, sem afetar o resultado."
+      },
+      "gabarito": "B",
+      "fundamentacao_correta": "Pelo CPC 23, a mudança de ESTIMATIVA contábil (ex.: revisão de vida útil, valor residual, provisões) é aplicada PROSPECTIVAMENTE: afeta o período da mudança e os períodos futuros, SEM reapresentar comparativos. Isso ocorre porque a estimativa decorre de nova informação, não de erro.",
+      "fundamentacao_erradas": {
+        "A": "A aplicação retrospectiva é para mudança de política e retificação de erro.",
+        "C": "É permitida e comum.",
+        "D": "Decorre de nova informação, não de determinação fiscal.",
+        "E": "Afeta o resultado (ex.: depreciação) e o PL."
+      }
+    },
+    {
+      "enunciado": "Sobre retificação de erro (CPC 23), é correto afirmar que:",
+      "alternativas": {
+        "A": "É aplicada prospectivamente, sem ajustar exercícios anteriores.",
+        "B": "É aplicada RETROSPECTIVAMENTE, ajustando saldos iniciais e reapresentando períodos comparativos, salvo quando impraticável.",
+        "C": "Nunca é permitida.",
+        "D": "Só pode ser feita no mesmo exercício do erro.",
+        "E": "É registrada diretamente na DRE do período corrente, sem ajustar o PL."
+      },
+      "gabarito": "B",
+      "fundamentacao_correta": "Pelo CPC 23, a retificação de ERRO de exercícios anteriores é aplicada RETROSPECTIVAMENTE: ajusta-se o saldo inicial do PL (conta de Ajustes de Exercícios Anteriores ou diretamente Lucros/Prejuízos Acumulados) e reapresentam-se os comparativos. Exceção: quando impraticável. O erro não é registrado na DRE do período corrente.",
+      "fundamentacao_erradas": {
+        "A": "A aplicação é retrospectiva, não prospectiva.",
+        "C": "A retificação é permitida e exigida.",
+        "D": "Pode ser feita em exercícios posteriores (retificação de exercícios anteriores).",
+        "E": "O ajuste vai ao PL (ajustes de exercícios anteriores), não à DRE corrente."
+      }
+    },
+    {
+      "enunciado": "A conta 'Ajustes de Exercícios Anteriores' é classificada no:",
+      "alternativas": {
+        "A": "Ativo Circulante.",
+        "B": "Passivo Circulante.",
+        "C": "Patrimônio Líquido, como conta transitória (ou diretamente em lucros/prejuízos acumulados, conforme a prática).",
+        "D": "Resultado do Exercício.",
+        "E": "Ativo Não Circulante."
+      },
+      "gabarito": "C",
+      "fundamentacao_correta": "A conta 'Ajustes de Exercícios Anteriores' é conta do PATRIMÔNIO LÍQUIDO, transitória, usada para retificar erros de exercícios anteriores (CPC 23). Após a retificação, seu saldo é transferido para Lucros/Prejuízos Acumulados. Não transita pela DRE do período corrente.",
+      "fundamentacao_erradas": {
+        "A": "Não é Ativo.",
+        "B": "Não é Passivo.",
+        "D": "Não é conta de resultado do período corrente.",
+        "E": "Não é Ativo Não Circulante."
+      }
+    },
+    {
+      "enunciado": "Sobre tributos diferidos (CPC 32), é correto afirmar que um ATIVO FISCAL DIFERIDO surge quando:",
+      "alternativas": {
+        "A": "A entidade paga tributos antecipadamente, sem relação com diferenças temporárias.",
+        "B": "Há diferenças temporárias dedutíveis, prejuízos fiscais ou créditos fiscais não utilizados, desde que seja provável que haja lucro tributável futuro para compensação.",
+        "C": "A entidade tem lucro tributável elevado no período.",
+        "D": "Há diferenças temporárias tributáveis.",
+        "E": "A alíquota do tributo aumenta."
+      },
+      "gabarito": "B",
+      "fundamentacao_correta": "Pelo CPC 32, o ATIVO FISCAL DIFERIDO surge de: (i) diferenças temporárias DEDUTÍVEIS (ex.: provisões não dedutíveis fiscalmente no período, mas dedutíveis quando pagas); (ii) prejuízos fiscais; (iii) créditos fiscais não utilizados. Requer a PROBABILIDADE de lucro tributável futuro para compensação. É mensurado pela alíquota esperada na realização.",
+      "fundamentacao_erradas": {
+        "A": "O ativo fiscal diferido decorre de diferenças temporárias e prejuízos, não de simples pagamento antecipado.",
+        "C": "Lucro elevado não gera ativo diferido; pode gerar passivo diferido.",
+        "D": "Diferenças temporárias TRIBUTÁVEIS geram PASSIVO fiscal diferido.",
+        "E": "A alíquota afeta a mensuração, não a origem."
+      }
+    },
+    {
+      "enunciado": "Sobre tributos diferidos (CPC 32), é correto afirmar que um PASSIVO FISCAL DIFERIDO surge quando:",
+      "alternativas": {
+        "A": "Há diferenças temporárias dedutíveis.",
+        "B": "Há diferenças temporárias TRIBUTÁVEIS (ex.: receita reconhecida contabilmente antes de ser tributada, ou despesa deduzida fiscalmente antes de ser contabilizada).",
+        "C": "A entidade tem prejuízo fiscal.",
+        "D": "Há créditos fiscais não utilizados.",
+        "E": "A alíquota do tributo diminui."
+      },
+      "gabarito": "B",
+      "fundamentacao_correta": "Pelo CPC 32, o PASSIVO FISCAL DIFERIDO surge de diferenças temporárias TRIBUTÁVEIS: situações em que o lucro contábil é maior que o tributável no período (ex.: receita reconhecida contabilmente antes de ser tributada; despesa deduzida fiscalmente antes de ser contabilizada). Será tributado em períodos futuros. Mensura-se pela alíquota esperada.",
+      "fundamentacao_erradas": {
+        "A": "Diferenças dedutíveis geram ATIVO fiscal diferido.",
+        "C": "Prejuízo fiscal gera ATIVO fiscal diferido (se provável compensação).",
+        "D": "Créditos fiscais não utilizados geram ATIVO fiscal diferido.",
+        "E": "A alíquota afeta a mensuração, não a origem."
+      }
+    },
+    {
+      "enunciado": "Sobre diferenças temporárias (CPC 32), é correto afirmar que:",
+      "alternativas": {
+        "A": "São diferenças permanentes entre lucro contábil e tributável.",
+        "B": "São diferenças entre o valor contábil de um ativo/passivo e seu valor fiscal, que se reverterão em períodos futuros, gerando tributos diferidos.",
+        "C": "Nunca geram tributos diferidos.",
+        "D": "São sinônimo de diferenças permanentes.",
+        "E": "Aplicam-se apenas ao IRPJ, não à CSLL."
+      },
+      "gabarito": "B",
+      "fundamentacao_correta": "Pelo CPC 32, diferença TEMPORÁRIA é a diferença entre o VALOR CONTÁBIL de um ativo/passivo e seu VALOR FISCAL, que se REVERTERÁ em períodos futuros, gerando tributo diferido (ativo ou passivo). Distingue-se da diferença PERMANENTE (que nunca se reverte, como multas não dedutíveis). Aplica-se a IRPJ e CSLL.",
+      "fundamentacao_erradas": {
+        "A": "Diferenças permanentes nunca se revertem; temporárias se revertem.",
+        "C": "Geram tributos diferidos.",
+        "D": "São conceitos distintos.",
+        "E": "Aplica-se a ambos os tributos sobre o lucro."
+      }
+    },
+    {
+      "enunciado": "Sobre benefícios a empregados (CPC 33), é correto afirmar que, no plano de CONTRIBUIÇÃO DEFINIDA:",
+      "alternativas": {
+        "A": "A entidade assume o risco atuarial do plano.",
+        "B": "A entidade paga contribuições fixas a uma entidade separada e NÃO tem obrigação de pagar contribuições adicionais se o fundo não tiver ativos suficientes; a despesa é a contribuição devida no período.",
+        "C": "A entidade reconhece provisão atuarial pelo valor presente dos benefícios.",
+        "D": "Não há despesa para a entidade.",
+        "E": "O plano é vedado no Brasil."
+      },
+      "gabarito": "B",
+      "fundamentacao_correta": "No plano de CONTRIBUIÇÃO DEFINIDA, a entidade paga CONTRIBUIÇÕES FIXAS a uma entidade separada (fundo de pensão) e NÃO tem obrigação legal/implícita de pagar contribuições adicionais se o fundo não tiver ativos suficientes. A DESPESA é a contribuição devida no período. O risco atuarial é do empregado.",
+      "fundamentacao_erradas": {
+        "A": "O risco atuarial é do empregado, não da entidade.",
+        "C": "A provisão atuarial é do plano de BENEFÍCIO DEFINIDO.",
+        "D": "Há despesa: a contribuição devida.",
+        "E": "É permitido e comum."
+      }
+    },
+    {
+      "enunciado": "Sobre benefícios a empregados (CPC 33), é correto afirmar que, no plano de BENEFÍCIO DEFINIDO:",
+      "alternativas": {
+        "A": "A entidade paga contribuições fixas e não assume risco atuarial.",
+        "B": "A entidade assume o risco atuarial e reconhece o passivo atuarial (valor presente dos benefícios) líquido dos ativos do plano, com ganhos/perdas atuariais em ORA.",
+        "C": "Não há reconhecimento de passivo.",
+        "D": "A despesa é apenas a contribuição do período.",
+        "E": "O plano é vedado no Brasil."
+      },
+      "gabarito": "B",
+      "fundamentacao_correta": "No plano de BENEFÍCIO DEFINIDO, a entidade assume o RISCO ATUARIAL (de que os ativos do plano não sejam suficientes). Reconhece o PASSIVO ATUARIAL (valor presente das obrigações) LÍQUIDO dos ativos do plano. Ganhos/perdas atuariais vão para OUTROS RESULTADOS ABRANGENTES (ORA) e não são reciclados para o resultado. A despesa inclui serviço corrente, juros e rendimento dos ativos.",
+      "fundamentacao_erradas": {
+        "A": "Isso é o plano de CONTRIBUIÇÃO DEFINIDA.",
+        "C": "Há reconhecimento de passivo atuarial.",
+        "D": "A despesa é mais complexa (serviço, juros, rendimento).",
+        "E": "É permitido e comum."
+      }
+    },
+    {
+      "enunciado": "Sobre demonstrações consolidadas (CPC 36), é correto afirmar que a consolidação é obrigatória quando a entidade:",
+      "alternativas": {
+        "A": "Possui participação de 10% em outra entidade.",
+        "B": "Controla outra entidade (controlada), independentemente do percentual de participação, desde que tenha o poder de dirigir as atividades relevantes.",
+        "C": "Apenas quando possui 100% do capital.",
+        "D": "Apenas quando há participação em coligada.",
+        "E": "Nunca é obrigatória no Brasil."
+      },
+      "gabarito": "B",
+      "fundamentacao_correta": "Pelo CPC 36, a consolidação é obrigatória quando a entidade CONTROLADORA controla outra entidade (CONTROLADA), independentemente do percentual de participação, desde que tenha o PODER de dirigir as atividades relevantes para obter benefícios. O controle pode ser obtido com menos de 50% se houver acordo de acionistas, por exemplo.",
+      "fundamentacao_erradas": {
+        "A": "O percentual isolado não define controle.",
+        "C": "Não exige 100%.",
+        "D": "Coligadas não são consolidadas (são avaliadas por MEP).",
+        "E": "É obrigatória nas condições do CPC 36."
+      }
+    },
+    {
+      "enunciado": "Sobre a mensuração do valor justo (CPC 46), é correto afirmar que a hierarquia de informações (níveis 1, 2 e 3) estabelece que:",
+      "alternativas": {
+        "A": "O nível 1 é o menos confiável e o nível 3 é o mais confiável.",
+        "B": "O nível 1 (preços cotados em mercados ativos) é o mais confiável; o nível 2 (dados observáveis); o nível 3 (dados não observáveis) é o menos confiável.",
+        "C": "Todos os níveis têm a mesma confiabilidade.",
+        "D": "O nível 3 é o preferido.",
+        "E": "O CPC 46 foi revogado."
+      },
+      "gabarito": "B",
+      "fundamentacao_correta": "Pelo CPC 46, a hierarquia do valor justo prioriza: NÍVEL 1 — preços cotados em mercados ativos para ativos/passivos idênticos (mais confiável); NÍVEL 2 — dados observáveis além dos preços cotados (ex.: preços de ativos similares, taxas de juros); NÍVEL 3 — dados NÃO observáveis (menos confiável). A entidade deve maximizar o uso de dados observáveis.",
+      "fundamentacao_erradas": {
+        "A": "Está invertido: nível 1 é o mais confiável.",
+        "C": "Os níveis têm confiabilidade distinta.",
+        "D": "O nível 3 é o menos preferido.",
+        "E": "Está vigente."
+      }
+    },
+    {
+      "enunciado": "Sobre o lucro por ação (CPC 41), é correto afirmar que o lucro básico por ação é calculado por:",
+      "alternativas": {
+        "A": "Lucro líquido dividido pelo número total de ações emitidas, incluindo as em tesouraria.",
+        "B": "Lucro líquido dividido pela quantidade média ponderada de ações ORDINÁRIAS em circulação no período, excluindo as ações em tesouraria.",
+        "C": "Lucro bruto dividido pelo número de acionistas.",
+        "D": "Receita líquida dividida pelo número de ações.",
+        "E": "Não há regra no Brasil."
+      },
+      "gabarito": "B",
+      "fundamentacao_correta": "Pelo CPC 41, o lucro BÁSICO por ação é: lucro líquido atribuível aos acionistas ORDINÁRIOS dividido pela QUANTIDADE MÉDIA PONDERADA de ações ORDINÁRIAS em circulação no período, EXCLUINDO as ações em TESOURARIA. A média ponderada considera as variações de quantidade ao longo do período.",
+      "fundamentacao_erradas": {
+        "A": "Ações em tesouraria são excluídas; usa-se a média ponderada, não o total emitido.",
+        "C": "Usa-se o lucro líquido, não o bruto; e ações ordinárias, não acionistas.",
+        "D": "Usa-se o lucro líquido, não a receita líquida.",
+        "E": "O CPC 41 regula a matéria."
+      }
+    },
+    {
+      "enunciado": "Sobre o lucro diluído por ação (CPC 41), é correto afirmar que:",
+      "alternativas": {
+        "A": "É sempre igual ao lucro básico.",
+        "B": "Considera o efeito de potenciais ações ordinárias (opções, debêntures conversíveis, ações preferenciais conversíveis), aumentando a quantidade de ações e reduzindo o lucro por ação.",
+        "C": "É calculado apenas com ações em tesouraria.",
+        "D": "Não existe no Brasil.",
+        "E": "É sempre maior que o lucro básico."
+      },
+      "gabarito": "B",
+      "fundamentacao_correta": "O lucro DILUÍDO por ação (CPC 41) considera o efeito de POTENCIAIS ações ordinárias (opções, debêntures conversíveis, ações preferenciais conversíveis etc.): a quantidade de ações aumenta (diluição) e o lucro por ação tende a DIMINUIR. É apresentado junto com o lucro básico. Se não houver instrumentos dilutivos, o diluído é igual ao básico.",
+      "fundamentacao_erradas": {
+        "A": "Só é igual quando não há instrumentos dilutivos.",
+        "C": "Ações em tesouraria não entram no cálculo.",
+        "D": "É previsto pelo CPC 41.",
+        "E": "O diluído é, em regra, MENOR ou igual ao básico (nunca maior, por definição de diluição)."
+      }
+    },
+    {
+      "enunciado": "Sobre o índice de liquidez corrente, é correto afirmar que é calculado por:",
+      "alternativas": {
+        "A": "Ativo Circulante dividido pelo Passivo Circulante.",
+        "B": "Ativo Não Circulante dividido pelo Passivo Não Circulante.",
+        "C": "Passivo Circulante dividido pelo Ativo Circulante.",
+        "D": "Patrimônio Líquido dividido pelo Ativo Total.",
+        "E": "Lucro Líquido dividido pela Receita Líquida."
+      },
+      "gabarito": "A",
+      "fundamentacao_correta": "O índice de LIQUIDEZ CORRENTE é: Ativo Circulante / Passivo Circulante. Indica a capacidade de pagar as obrigações de curto prazo com os recursos de curto prazo. Quanto maior, melhor a liquidez (em regra). Ex.: AC = 200, PC = 100 → LC = 2,0.",
+      "fundamentacao_erradas": {
+        "B": "Essa relação não é um índice clássico de liquidez corrente.",
+        "C": "Está invertido (seria o inverso).",
+        "D": "Essa é uma medida de participação do PL no ativo (endividamento).",
+        "E": "Essa é a margem líquida (rentabilidade)."
+      }
+    },
+    {
+      "enunciado": "Sobre o índice de endividamento geral, é correto afirmar que é calculado por:",
+      "alternativas": {
+        "A": "Ativo Circulante dividido pelo Passivo Circulante.",
+        "B": "Capital de terceiros (Passivo Circulante + Passivo Não Circulante) dividido pelo Ativo Total.",
+        "C": "Patrimônio Líquido dividido pelo Ativo Total.",
+        "D": "Lucro Líquido dividido pelo PL.",
+        "E": "Receita Líquida dividida pelo Ativo Total."
+      },
+      "gabarito": "B",
+      "fundamentacao_correta": "O índice de ENDIVIDAMENTO GERAL (ou participação de capitais de terceiros) é: (Passivo Circulante + Passivo Não Circulante) / Ativo Total. Indica o percentual do ativo financiado por capital de terceiros. Complementarmente, a participação do PL é PL / Ativo Total. A soma dos dois é 100%.",
+      "fundamentacao_erradas": {
+        "A": "É a liquidez corrente.",
+        "C": "É a participação do PL (capital próprio).",
+        "D": "É o retorno sobre o PL (ROE).",
+        "E": "É o giro do ativo."
+      }
+    },
+    {
+      "enunciado": "Sobre o retorno sobre o Patrimônio Líquido (ROE), é correto afirmar que é calculado por:",
+      "alternativas": {
+        "A": "Lucro Líquido dividido pelo Patrimônio Líquido.",
+        "B": "Lucro Líquido dividido pelo Ativo Total.",
+        "C": "Receita Líquida dividida pelo PL.",
+        "D": "Ativo Total dividido pelo PL.",
+        "E": "Passivo dividido pelo PL."
+      },
+      "gabarito": "A",
+      "fundamentacao_correta": "O ROE (Return on Equity) é: Lucro Líquido / Patrimônio Líquido. Mede a rentabilidade do capital próprio. Ex.: LL = 50, PL = 500 → ROE = 10%. Quanto maior, melhor (em regra).",
+      "fundamentacao_erradas": {
+        "B": "Essa é a rentabilidade do ativo (ROA).",
+        "C": "Essa é a margem sobre o PL (não é o ROE clássico).",
+        "D": "É uma medida de alavancagem.",
+        "E": "É uma medida de endividamento."
+      }
+    },
+    {
+      "enunciado": "Sobre a divulgação de participações em outras entidades (CPC 51), é correto afirmar que a entidade deve divulgar:",
+      "alternativas": {
+        "A": "Apenas o valor do investimento.",
+        "B": "Informações sobre a natureza, finalidade, situação financeira e riscos das participações, além de restrições e compromissos assumidos.",
+        "C": "Apenas o percentual de participação.",
+        "D": "Apenas o resultado da equivalência.",
+        "E": "Nada, pois é sigiloso."
+      },
+      "gabarito": "B",
+      "fundamentacao_correta": "Pelo CPC 51, a entidade deve divulgar informações que permitam aos usuários avaliar: (i) a NATUREZA, FINALIDADE e SITUAÇÃO FINANCEIRA das participações em outras entidades; (ii) os RISCOS associados; (iii) as RESTRIÇÕES (ex.: impossibilidade de distribuição de dividendos); (iv) os COMPROMISSOS assumidos. Não basta apenas o valor ou o percentual.",
+      "fundamentacao_erradas": {
+        "A": "Insuficiente.",
+        "C": "Insuficiente.",
+        "D": "Insuficiente.",
+        "E": "A divulgação é exigida."
+      }
+    },
+    {
+      "enunciado": "Sobre a equivalência patrimonial (MEP), é correto afirmar que o ágio (goodwill) e a mais-valia reconhecidos no investimento:",
+      "alternativas": {
+        "A": "São amortizados anualmente.",
+        "B": "Não são amortizados; o goodwill é testado por impairment e a mais-valia é amortizada conforme a vida útil dos ativos subjacentes.",
+        "C": "São sempre despesa imediata.",
+        "D": "São reserva de capital.",
+        "E": "Não existem no MEP."
+      },
+      "gabarito": "B",
+      "fundamentacao_correta": "No MEP, o GOODWILL (ágio por expectativa de rentabilidade futura) NÃO é amortizado: é testado por IMPAIRMENT (CPC 01). A MAIS-VALIA (diferença entre valor justo e valor contábil dos ativos da investida) é AMORTIZADA conforme a VIDA ÚTIL dos ativos subjacentes, ajustando o resultado da equivalência.",
+      "fundamentacao_erradas": {
+        "A": "O goodwill não é amortizado.",
+        "C": "São ativados no investimento.",
+        "D": "Não são reserva de capital.",
+        "E": "Existem e são tratados no MEP."
+      }
+    },
+    {
+      "enunciado": "Sobre a operação de leaseback (venda e retorno do arrendamento), é correto afirmar que:",
+      "alternativas": {
+        "A": "O vendedor-arrendatário reconhece receita imediata pelo valor total da venda.",
+        "B": "O vendedor-arrendatário reconhece o ativo de direito de uso e o passivo de arrendamento; o ganho na venda é reconhecido conforme a proporção dos direitos remanescentes (CPC 06 R2).",
+        "C": "A operação é vedada no Brasil.",
+        "D": "Não há reconhecimento de ativo de direito de uso.",
+        "E": "O comprador-arrendador não reconhece o ativo."
+      },
+      "gabarito": "B",
+      "fundamentacao_correta": "No LEASEBACK (venda com retorno do arrendamento), pelo CPC 06 (R2): o VENDEDOR-ARRENDATÁRIO reconhece o ATIVO DE DIREITO DE USO e o PASSIVO de arrendamento. O GANHO na venda é reconhecido apenas na proporção dos DIREITOS remanescentes transferidos ao comprador; se a venda for pelo valor justo, o ganho é reconhecido integralmente (quando não há direitos remanescentes).",
+      "fundamentacao_erradas": {
+        "A": "O reconhecimento imediato do ganho total é vedado quando há direitos remanescentes.",
+        "C": "É permitida e regulada.",
+        "D": "Há reconhecimento de ativo de direito de uso.",
+        "E": "O comprador-arrendador reconhece o ativo (ou o direito a receber arrendamentos)."
+      }
+    },
+    {
+      "enunciado": "Na DFC, a compra de imobilizado à vista é classificada como atividade:",
+      "alternativas": {
+        "A": "Operacional.",
+        "B": "De investimento.",
+        "C": "De financiamento.",
+        "D": "Não afeta a DFC.",
+        "E": "De resultado abrangente."
+      },
+      "gabarito": "B",
+      "fundamentacao_correta": "Pelo CPC 03, a compra de IMOBILIZADO (ativo de longo prazo) é atividade de INVESTIMENTO: saída de caixa para aquisição de ativo de longo prazo. Exemplos: compra/venda de imobilizado, intangível, participações societárias; recebimento de dividendos de coligadas/controladas (em regra).",
+      "fundamentacao_erradas": {
+        "A": "Atividades operacionais envolvem a operação principal.",
+        "C": "Atividades de financiamento envolvem capital de terceiros e próprio.",
+        "D": "Afeta a DFC (saída de caixa).",
+        "E": "Resultado abrangente não é classificação da DFC."
+      }
+    },
+    {
+      "enunciado": "Na DFC, o pagamento de empréstimo bancário de longo prazo é classificado como atividade:",
+      "alternativas": {
+        "A": "Operacional.",
+        "B": "De investimento.",
+        "C": "De financiamento.",
+        "D": "Não afeta a DFC.",
+        "E": "De resultado abrangente."
+      },
+      "gabarito": "C",
+      "fundamentacao_correta": "Pelo CPC 03, o pagamento de EMPRÉSTIMO (principal) é atividade de FINANCIAMENTO: saída de caixa para liquidar capital de terceiros. Também são de financiamento: captação de empréstimos, emissão de debêntures, integralização de capital, pagamento de dividendos.",
+      "fundamentacao_erradas": {
+        "A": "Não é operacional (não é a operação principal).",
+        "B": "Não é investimento (não é aquisição de ativo de longo prazo).",
+        "D": "Afeta a DFC (saída de caixa).",
+        "E": "Resultado abrangente não é classificação da DFC."
+      }
+    },
+    {
+      "enunciado": "Sobre o método direto da DFC, é correto afirmar que:",
+      "alternativas": {
+        "A": "Parte do lucro líquido e ajusta itens que não afetam o caixa.",
+        "B": "Evidencia as entradas e saídas BRUTAS de caixa por atividade (operacional, investimento e financiamento), a partir dos recebimentos e pagamentos efetivos.",
+        "C": "É vedado pelo CPC 03.",
+        "D": "Substitui a DRE.",
+        "E": "É exclusivo para atividades de investimento."
+      },
+      "gabarito": "B",
+      "fundamentacao_correta": "No método DIRETO, a DFC evidencia as ENTRADAS e SAÍDAS BRUTAS de caixa por atividade: recebimentos de clientes, pagamentos a fornecedores, salários, tributos, compra de imobilizado, empréstimos etc. É mais informativo, porém de elaboração mais complexa. O CPC 03 admite tanto o direto quanto o indireto.",
+      "fundamentacao_erradas": {
+        "A": "Essa é a descrição do método INDIRETO.",
+        "C": "É admitido pelo CPC 03.",
+        "D": "A DFC não substitui a DRE.",
+        "E": "Aplica-se às atividades OPERACIONAIS (e também evidencia investimento e financiamento)."
+      }
+    }
+  ]
+}

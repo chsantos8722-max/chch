@@ -25,7 +25,8 @@ import com.example.model.Alternative
     indices = [
         Index(value = ["phaseId"]),
         Index(value = ["disciplineId"]),
-        Index(value = ["isInErrorNotebook"])
+        Index(value = ["isInErrorNotebook"]),
+        Index(value = ["isDownloaded"])
     ]
 )
 data class Questao(
@@ -64,8 +65,22 @@ data class Questao(
     val timesAnsweredCorrectly: Int = 0,
 
     @ColumnInfo(name = "timesAnsweredWrongly")
-    val timesAnsweredWrongly: Int = 0
+    val timesAnsweredWrongly: Int = 0,
+
+    @ColumnInfo(name = "isDownloaded", defaultValue = "1")
+    val isDownloaded: Boolean = true,
+
+    @ColumnInfo(name = "downloadedAt", defaultValue = "0")
+    val downloadedAt: Long = 0L,
+
+    @ColumnInfo(name = "sourceType", defaultValue = "'local'")
+    val sourceType: String = "local"
 ) {
+    @get:Ignore
+    val baixadaOffline: Boolean get() = isDownloaded
+
+    @get:Ignore
+    val dataDownload: Long get() = downloadedAt
     @get:Ignore
     val id: String get() = questionId
 

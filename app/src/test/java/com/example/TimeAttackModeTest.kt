@@ -91,7 +91,10 @@ class TimeAttackModeTest {
         override suspend fun getQuestionsByPhaseSync(phaseId: String): List<QuestionEntity> = sampleQuestions
         override fun getQuestionsByDiscipline(disciplineId: String): Flow<List<QuestionEntity>> = flowOf(sampleQuestions)
         override suspend fun getQuestionsByDisciplineSync(disciplineId: String): List<QuestionEntity> = sampleQuestions
+        override fun getAllQuestions(): Flow<List<QuestionEntity>> = flowOf(sampleQuestions)
+        override suspend fun getAllQuestionsSync(): List<QuestionEntity> = sampleQuestions
         override suspend fun getRandomQuestionsForDiscipline(disciplineId: String, limit: Int): List<QuestionEntity> = sampleQuestions
+        override suspend fun getRandomQuestions(disciplineId: String?, limit: Int): List<QuestionEntity> = sampleQuestions
         override fun getWrongQuestionsByDiscipline(disciplineId: String): Flow<List<QuestionEntity>> = flowOf(emptyList())
         override fun getWrongQuestions(): Flow<List<QuestionEntity>> = flowOf(emptyList())
         override fun getCadernoDeErros(): Flow<List<com.example.data.db.entity.CadernoDeErros>> = flowOf(emptyList())
@@ -110,6 +113,15 @@ class TimeAttackModeTest {
         override suspend fun deleteCadernoErro(item: com.example.data.db.entity.CadernoDeErros) {}
         override suspend fun clearAllCadernoDeErros() {}
         override fun getAllDisciplines(): Flow<List<DisciplineEntity>> = flowOf(listOf(sampleDiscipline))
+        override suspend fun persistDownloadedQuestions(disciplineId: String, questions: List<QuestionEntity>): Int = questions.size
+        override fun getDownloadedQuestionsCount(): Flow<Int> = flowOf(sampleQuestions.size)
+        override suspend fun getDownloadedQuestionsCountSync(): Int = sampleQuestions.size
+        override fun getDownloadedQuestionsByDiscipline(disciplineId: String): Flow<List<QuestionEntity>> = flowOf(sampleQuestions)
+        override suspend fun getDownloadedQuestionsByDisciplineSync(disciplineId: String): List<QuestionEntity> = sampleQuestions
+        override suspend fun verifyAndEnsureAllQuestionsPersistedOffline(): com.example.data.OfflineStorageSummary =
+            com.example.data.OfflineStorageSummary(totalDownloadedQuestions = sampleQuestions.size, totalDisciplinesReady = 1, isFullyOfflineReady = true)
+        override fun observeOfflineSummary(): Flow<com.example.data.OfflineStorageSummary> =
+            flowOf(com.example.data.OfflineStorageSummary(totalDownloadedQuestions = sampleQuestions.size, totalDisciplinesReady = 1, isFullyOfflineReady = true))
     }
 
     @Before

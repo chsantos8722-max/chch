@@ -1,0 +1,454 @@
+{
+  "questoes": [
+    {
+      "enunciado": "Sobre as características qualitativas de melhoria da informação contábil (CPC 00 – R2), é correto afirmar que:",
+      "alternativas": {
+        "A": "Comparabilidade significa que todas as entidades devem usar os mesmos métodos contábeis, ou seja, comparabilidade é sinônimo de uniformidade.",
+        "B": "Consistência é a utilização dos mesmos métodos para os mesmos itens, ao longo do tempo, e ajuda a atingir a comparabilidade, mas não se confunde com ela.",
+        "C": "Informação complexa deve ser excluída das demonstrações, pois fere a compreensibilidade.",
+        "D": "Tempestividade e verificabilidade são características qualitativas fundamentais.",
+        "E": "A materialidade é uma característica qualitativa de melhoria autônoma, distinta da relevância."
+      },
+      "gabarito": "B",
+      "fundamentacao_correta": "O CPC 00 (R2) define consistência como o uso dos mesmos métodos para os mesmos itens, dentro da entidade e ao longo do tempo, ou entre entidades. A consistência é MEIO para atingir a comparabilidade, não a própria comparabilidade. Comparabilidade é a qualidade que permite ao usuário identificar semelhanças e diferenças entre itens; pode haver comparabilidade mesmo com métodos diferentes (desde que divulgados), e a entidade pode mudar de método se a nova política for mais relevante — com divulgação. Consistência e comparabilidade são conceitos próximos, mas distintos; a banca explora justamente essa confusão.",
+      "fundamentacao_erradas": {
+        "A": "Comparabilidade NÃO é uniformidade. Uniformidade exigiria que todas as entidades usassem os mesmos métodos, o que eliminaria informação relevante (entidades têm realidades distintas). Comparabilidade permite métodos diferentes, desde que divulgados e compreensíveis, para que o usuário identifique semelhanças e diferenças. A banca mistura os dois conceitos.",
+        "C": "A compreensibilidade NÃO autoriza excluir informação complexa. Se a informação for relevante, deve ser apresentada — mesmo que complexa. O CPC 00 é expresso: informações sobre fenômenos complexos não devem ser excluídas apenas porque são difíceis de entender.",
+        "D": "Tempestividade e verificabilidade são características de MELHORIA. As FUNDAMENTAIS são apenas duas: relevância e representação fidedigna. A banca troca as categorias.",
+        "E": "Materialidade NÃO é característica autônoma: é um ASPECTO da relevância. A informação é material quando sua omissão ou distorção influencia decisões. O CPC 00 trata materialidade dentro da relevância, não como característica de melhoria."
+      }
+    },
+    {
+      "enunciado": "Se houver conflito entre a Estrutura Conceitual (CPC 00) e um pronunciamento técnico específico (por exemplo, CPC 16 – Estoques), a solução é:",
+      "alternativas": {
+        "A": "Aplicar sempre a Estrutura Conceitual, que prevalece sobre qualquer pronunciamento.",
+        "B": "Aplicar o pronunciamento específico, que prevalece sobre a Estrutura Conceitual.",
+        "C": "Aplicar a norma mais antiga, pelo princípio da hierarquia temporal.",
+        "D": "Não registrar o fato, pois há lacuna normativa.",
+        "E": "Aplicar a norma mais benéfica ao contribuinte, por analogia ao direito tributário."
+      },
+      "gabarito": "B",
+      "fundamentacao_correta": "O CPC 00 (R2), em seu item 1.3 (e correlatos), estabelece que, em caso de conflito entre a Estrutura Conceitual e um pronunciamento específico, PREVALECE O PRONUNCIAMENTO ESPECÍFICO. A Estrutura Conceitual orienta o desenvolvimento das normas e serve de base para julgamentos quando não há norma específica; mas, havendo pronunciamento aplicável, ele tem primazia. A banca cobra muito essa regra de hierarquia.",
+      "fundamentacao_erradas": {
+        "A": "A Estrutura Conceitual NÃO prevalece sobre pronunciamento específico. Ela é um arcabouço conceitual de orientação, não uma norma de sobreposição. O item 1.3 do CPC 00 é expresso em sentido contrário.",
+        "C": "Não existe regra de 'norma mais antiga' na hierarquia contábil. O critério é: específico prevalece sobre geral (Estrutura Conceitual).",
+        "D": "Não há lacuna: o próprio CPC 00 resolve o conflito, determinando a prevalência do específico.",
+        "E": "Não se aplica analogia ao direito tributário. A contabilidade segue hierarquia própria (CPC 00 → pronunciamentos específicos), sem princípio de 'norma mais benéfica'."
+      }
+    },
+    {
+      "enunciado": "Sobre a DRE, é correto afirmar que o IPI:",
+      "alternativas": {
+        "A": "Integra a receita bruta de vendas, pois é tributo 'por dentro'.",
+        "B": "Não integra a receita bruta de vendas, pois é tributo 'por fora', sendo destacado à parte.",
+        "C": "É dedução da receita bruta, assim como o ICMS, o PIS e a COFINS.",
+        "D": "É despesa operacional, classificada após o lucro bruto.",
+        "E": "Integra o custo das mercadorias vendidas (CMV), reduzindo o lucro bruto."
+      },
+      "gabarito": "B",
+      "fundamentacao_correta": "O IPI é tributo FEDERAL 'por fora': não está embutido no preço da mercadoria, sendo destacado e somado ao valor da nota. Por isso, NÃO integra a receita bruta de vendas. Já ICMS, PIS e COFINS são 'por dentro': estão embutidos no preço e, por isso, integram a receita bruta, sendo DEDUZIDOS para se chegar à receita líquida. A banca explora a diferença entre tributos 'por dentro' e 'por fora'.",
+      "fundamentacao_erradas": {
+        "A": "IPI é 'por fora', não 'por dentro'. Quem é 'por dentro' são ICMS, PIS e COFINS. A banca inverte os conceitos.",
+        "C": "IPI NÃO é dedução da receita bruta. As deduções são: devoluções, abatimentos, descontos incondicionais, ICMS, ISS, PIS, COFINS. O IPI fica fora da receita bruta — nem soma, nem deduz.",
+        "D": "O IPI não é despesa operacional. Ele é destacado na nota e não transita pela DRE do vendedor (salvo situações específicas de não recuperabilidade, que não é a regra).",
+        "E": "O IPI não integra o CMV. O CMV inclui tributos NÃO RECUPERÁVEIS sobre compras; o IPI, em regra, é recuperável para indústria/equiparada. Para o comerciante varejista, o IPI da compra não é recuperável e integra o custo — mas isso é regra de custo, não de receita bruta."
+      }
+    },
+    {
+      "enunciado": "Uma empresa tinha estoque inicial de R$ 10.000, compras líquidas de R$ 50.000 e estoque final de R$ 15.000. O CMV é de:",
+      "alternativas": {
+        "A": "R$ 35.000.",
+        "B": "R$ 40.000.",
+        "C": "R$ 45.000.",
+        "D": "R$ 55.000.",
+        "E": "R$ 75.000."
+      },
+      "gabarito": "C",
+      "fundamentacao_correta": "A fórmula do CMV é: CMV = Estoque Inicial + Compras Líquidas − Estoque Final. Aplicando: 10.000 + 50.000 − 15.000 = 45.000. Compras líquidas já excluem tributos recuperáveis, descontos comerciais e abatimentos, e incluem frete e seguro sobre compras. O CMV é a contrapartida da baixa de estoque na venda e vai na DRE, reduzindo o lucro bruto.",
+      "fundamentacao_erradas": {
+        "A": "R$ 35.000 resultaria de Estoque Inicial + Estoque Final (10.000 + 15.000 + 10.000?), ou de erro de sinal. Não corresponde à fórmula.",
+        "B": "R$ 40.000 resultaria de 50.000 − 10.000 (compras − estoque inicial), fórmula incorreta.",
+        "D": "R$ 55.000 resultaria de 10.000 + 50.000 − 5.000 (erro na leitura do estoque final).",
+        "E": "R$ 75.000 resultaria de 10.000 + 50.000 + 15.000 (somar em vez de subtrair o estoque final)."
+      }
+    },
+    {
+      "enunciado": "Sobre a ordem de dedução das participações estatutárias na DRE, é correto afirmar que:",
+      "alternativas": {
+        "A": "A primeira participação a ser deduzida é a dos empregados, seguida pela dos administradores.",
+        "B": "A ordem é: debenturistas, empregados, administradores, partes beneficiárias e fundo de assistência/previdência, cada uma reduzindo a base da seguinte.",
+        "C": "Todas as participações são calculadas sobre o lucro líquido final, sem redução sucessiva.",
+        "D": "As participações são calculadas antes do IR/CSLL, sobre o lucro bruto.",
+        "E": "A participação dos debenturistas é calculada após a dos administradores."
+      },
+      "gabarito": "B",
+      "fundamentacao_correta": "A ordem legal (art. 187, Lei 6.404/76) é: (1) debenturistas; (2) empregados; (3) administradores; (4) partes beneficiárias; (5) fundo de assistência/previdência. Cada participação é calculada sobre o lucro remanescente após a dedução das anteriores (bases sucessivas). Antes das participações, deduzem-se prejuízos acumulados e IR/CSLL. Macete: 'DEA-PA-FA'.",
+      "fundamentacao_erradas": {
+        "A": "Empregados NÃO são a primeira. A primeira é a dos debenturistas. A ordem é rígida e a banca explora a troca de posições.",
+        "C": "As participações são calculadas sobre bases SUCESSIVAS: cada uma reduz a base da seguinte. Calcular todas sobre o lucro final é erro clássico.",
+        "D": "As participações são calculadas APÓS o IR/CSLL e após a dedução de prejuízos acumulados, não sobre o lucro bruto.",
+        "E": "Debenturistas vêm ANTES dos administradores. A alternativa inverte a ordem legal."
+      }
+    },
+    {
+      "enunciado": "Sobre as ações em tesouraria, é correto afirmar que:",
+      "alternativas": {
+        "A": "São classificadas no Ativo Circulante, pois são aplicações de recursos.",
+        "B": "São conta redutora do Patrimônio Líquido, não conferindo direito a voto nem a dividendos.",
+        "C": "São conta de receita, pois representam ganho na recompra de ações.",
+        "D": "São conta retificadora do Passivo, de natureza devedora.",
+        "E": "São classificadas no Passivo Não Circulante, como obrigação com acionistas."
+      },
+      "gabarito": "B",
+      "fundamentacao_correta": "Ações em tesouraria são ações da própria companhia recompradas. São conta REDUTORA do PL (natureza devedora), reduzindo o patrimônio. Enquanto em tesouraria, não conferem direito a voto nem a dividendos. Ganho na alienação posterior vai para reserva de capital (ágio); perda reduz a reserva que serviu de lastro. Custos de transação na compra aumentam o custo das ações; na venda reduzem o resultado da transação no PL.",
+      "fundamentacao_erradas": {
+        "A": "Não são Ativo. Apesar de representarem 'aplicação de recursos', a essência é redução do capital próprio — por isso são redutoras do PL (art. 182, §5º, LSA).",
+        "C": "Não são receita. A recompra não gera resultado; o ganho na alienação posterior vai para reserva de capital, não para a DRE.",
+        "D": "São retificadoras do PL, não do Passivo. Retificadoras do Passivo/PL devedoras incluem ações em tesouraria, capital a integralizar e juros passivos a transcorrer — mas o grupo é PL, não Passivo.",
+        "E": "Não são passivo. Não há obrigação de transferir recursos a terceiros; é a própria companhia recomprando suas ações, reduzindo o PL."
+      }
+    },
+    {
+      "enunciado": "NÃO é reserva de capital, conforme a Lei 6.404/76:",
+      "alternativas": {
+        "A": "Ágio na emissão de ações.",
+        "B": "Produto da alienação de partes beneficiárias.",
+        "C": "Produto da alienação de bônus de subscrição.",
+        "D": "Prêmio na emissão de debêntures.",
+        "E": "Alienação de partes beneficiárias e ágio na emissão de ações são ambas reservas de capital."
+      },
+      "gabarito": "D",
+      "fundamentacao_correta": "O prêmio na emissão de DEBÊNTURES é, atualmente, RESERVA DE LUCROS (pois transita pelo resultado como receita — o prêmio é apropriado ao resultado ao longo do prazo da debênture como redução da despesa financeira; ao final, vai para reserva de lucros). NÃO é reserva de capital. As reservas de capital atuais são: (i) ágio na emissão de ações; (ii) produto da alienação de partes beneficiárias; (iii) produto da alienação de bônus de subscrição. Doações e subvenções governamentais também deixaram de ser reservas de capital.",
+      "fundamentacao_erradas": {
+        "A": "O ágio na emissão de ações É reserva de capital (art. 182, §1º, 'a', LSA). A alternativa não serve como resposta.",
+        "B": "O produto da alienação de partes beneficiárias É reserva de capital (art. 182, §1º, 'b').",
+        "C": "O produto da alienação de bônus de subscrição É reserva de capital (art. 182, §1º, 'c').",
+        "E": "Essa alternativa está correta ao afirmar que ambos são reservas de capital — mas o enunciado pede o que NÃO é reserva de capital. Portanto, a alternativa não atende ao comando."
+      }
+    },
+    {
+      "enunciado": "Sobre a absorção de prejuízos acumulados, a ordem legal é:",
+      "alternativas": {
+        "A": "Reservas de capital, reservas de lucros, reserva legal e lucros acumulados.",
+        "B": "Lucros acumulados, reservas de lucros, reserva legal e reservas de capital (esta facultativa).",
+        "C": "Reserva legal, reservas de capital, lucros acumulados e reservas de lucros.",
+        "D": "Reservas de lucros, lucros acumulados e reservas de capital, apenas.",
+        "E": "Qualquer ordem, pois o PL é fungível e não há hierarquia legal."
+      },
+      "gabarito": "B",
+      "fundamentacao_correta": "A ordem legal de absorção de prejuízos (art. 189, LSA) é: (1) lucros acumulados; (2) reservas de lucros; (3) reserva legal; (4) reservas de capital (uso FACULTATIVO, após as demais). Macete: 'A LUA RELUZ AO RELENTO NA CAPITAL' (Lucros Acumulados → Reservas de Lucros → Reserva Legal → Reservas de Capital). A reserva legal só é usada após as reservas de lucros; as reservas de capital têm uso facultativo.",
+      "fundamentacao_erradas": {
+        "A": "Inverte a ordem: reservas de capital não vêm primeiro; são o último recurso (e facultativo).",
+        "C": "Inverte: reserva legal não é a primeira. Primeiro usam-se lucros acumulados.",
+        "D": "Omite a reserva legal e coloca reservas de capital sem o caráter facultativo. Ordem incorreta.",
+        "E": "Existe hierarquia legal expressa (art. 189, LSA). O PL não é fungível para esse fim: há ordem obrigatória."
+      }
+    },
+    {
+      "enunciado": "Sobre a conta 'Lucros Acumulados' em sociedades anônimas, é correto afirmar que:",
+      "alternativas": {
+        "A": "Pode permanecer no balanço patrimonial indefinidamente, desde que haja lucro.",
+        "B": "É transitória: não pode permanecer no balanço final da S.A., devendo ser destinada a reservas ou distribuída como dividendo.",
+        "C": "É vedada a sua existência em qualquer momento do exercício social.",
+        "D": "Só pode existir em companhias fechadas, sendo vedada nas abertas.",
+        "E": "Substitui a reserva legal quando esta atinge 20% do capital social."
+      },
+      "gabarito": "B",
+      "fundamentacao_correta": "A conta Lucros Acumulados é TRANSITÓRIA na S.A. O art. 198 da LSA veda que o saldo permaneça no balanço final do exercício — deve ser destinado a reservas de lucros ou distribuído como dividendo. Já a conta PREJUÍZOS ACUMULADOS pode permanecer (não há vedação legal). A banca costuma cobrar essa diferença.",
+      "fundamentacao_erradas": {
+        "A": "A LSA VEDA expressamente a permanência de lucros acumulados no balanço final (art. 198). É conta de trânsito.",
+        "C": "É vedada apenas a permanência no BALANÇO FINAL. Durante o exercício, pode existir. Ao final, deve ser destinada.",
+        "D": "A vedação vale para TODAS as S.A. (abertas e fechadas). Não há distinção nesse ponto.",
+        "E": "A reserva legal não é substituída por lucros acumulados. Quando a reserva legal atinge 20% do capital realizado, deixa-se de constituí-la — mas isso não transforma lucros acumulados em reserva legal."
+      }
+    },
+    {
+      "enunciado": "Sobre os gastos com emissão de ações, é correto afirmar que:",
+      "alternativas": {
+        "A": "São despesa operacional, reconhecida na DRE no momento da emissão.",
+        "B": "Não são despesa: reduzem o capital social ou a reserva de capital, conforme o caso.",
+        "C": "São ativados como intangível e amortizados em 5 anos.",
+        "D": "São classificados como reserva de lucros.",
+        "E": "São receita financeira, pois se referem à captação de recursos."
+      },
+      "gabarito": "B",
+      "fundamentacao_correta": "Os gastos com emissão de ações (custos de transação: taxas, honorários, publicações) NÃO transitam pela DRE. Pelo CPC 08 (e prática correlata), são deduzidos do capital social ou da reserva de capital (ágio) gerada na emissão. Se não houver reserva suficiente, reduzem o capital. Trata-se de transação com sócios (natureza de PL), não de despesa.",
+      "fundamentacao_erradas": {
+        "A": "Não são despesa. A DRE não é afetada: o registro é no PL (redutor do capital ou da reserva de capital).",
+        "C": "Não são intangível. Não há ativo identificável gerado; são custos de transação de natureza patrimonial.",
+        "D": "Não são reserva de lucros. Reduzem capital/reserva de capital, não constituem reserva.",
+        "E": "Não são receita. Captar recursos não gera receita; gerar gastos para captar tampouco. A banca explora a lógica cotidiana (dinheiro entrando = receita), que não se aplica a transações com sócios."
+      }
+    },
+    {
+      "enunciado": "Sobre a classificação de empréstimos no passivo (CPC 26), é correto afirmar que:",
+      "alternativas": {
+        "A": "Empréstimo de curto prazo é sempre Passivo Circulante, sem exceção.",
+        "B": "Empréstimo de curto prazo pode ser classificado no Passivo Não Circulante se a entidade tiver direito unilateral de refinanciar (roll over) por pelo menos 12 meses após o período de reporte.",
+        "C": "Empréstimo de longo prazo é sempre Passivo Não Circulante, sem exceção.",
+        "D": "Empréstimo de longo prazo pode ser classificado no Ativo Circulante, se houver garantia real.",
+        "E": "Todos os empréstimos são classificados no Passivo Não Circulante, por determinação legal."
+      },
+      "gabarito": "B",
+      "fundamentacao_correta": "Pelo CPC 26 (itens 69 a 76), um passivo é CIRCULANTE quando: (i) liquidação no ciclo operacional normal; (ii) mantido para negociação; (iii) liquidação até 12 meses após o reporte; (iv) não há direito incondicional de diferir por pelo menos 12 meses. Se a entidade tem DIREITO UNILATERAL de refinanciar (roll over) por pelo menos 12 meses, o empréstimo de curto prazo pode ser classificado no NÃO CIRCULANTE. A banca cobra essa exceção.",
+      "fundamentacao_erradas": {
+        "A": "Há exceção: o direito unilateral de roll over desloca o empréstimo de curto prazo para o PNC. A banca explora o 'sempre'.",
+        "C": "Há exceção: se houver quebra de COVENANT (cláusula de contrato que antecipa o vencimento), o empréstimo de longo prazo pode virar Passivo Circulante. A banca explora o 'sempre'.",
+        "D": "Empréstimo é passivo, nunca ativo. Garantia real não muda a natureza da obrigação.",
+        "E": "A classificação depende do prazo e das condições contratuais, não de determinação legal genérica."
+      }
+    },
+    {
+      "enunciado": "Sobre a quebra de covenant em empréstimo de longo prazo, é correto afirmar que:",
+      "alternativas": {
+        "A": "Não altera a classificação, pois o prazo original prevalece.",
+        "B": "Pode tornar o empréstimo exigível de imediato, reclassificando-o para o Passivo Circulante.",
+        "C": "Transforma o empréstimo em Patrimônio Líquido.",
+        "D": "Gera receita financeira imediata.",
+        "E": "É vedada pela Lei 6.404/76, que proíbe cláusulas de vencimento antecipado."
+      },
+      "gabarito": "B",
+      "fundamentacao_correta": "Covenant é cláusula contratual que impõe condições (índices financeiros, por exemplo). Sua quebra pode tornar a dívida EXIGÍVEL DE IMEDIATO (vencimento antecipado). Nesse caso, o empréstimo antes classificado no PNC passa a ser Passivo CIRCULANTE, pois não há mais direito incondicional de diferir por 12 meses. A banca cobra a relação entre quebra de covenant e reclassificação.",
+      "fundamentacao_erradas": {
+        "A": "O prazo original não prevalece: a quebra antecipa a exigibilidade, alterando a classificação.",
+        "C": "Não se transforma em PL. Continua sendo passivo exigível — apenas reclassificado para o circulante.",
+        "D": "Não gera receita. A quebra de covenant é evento negativo para a entidade, não receita.",
+        "E": "A LSA não proíbe cláusulas de vencimento antecipado. Covenants são comuns em contratos de empréstimo e não têm vedação legal."
+      }
+    },
+    {
+      "enunciado": "Sobre receitas diferidas no passivo, é correto afirmar que:",
+      "alternativas": {
+        "A": "Substituíram o grupo 'Resultado de Exercícios Futuros', extinto, e ficam no Passivo Não Circulante.",
+        "B": "São receitas já ganhas, registradas no Ativo.",
+        "C": "São despesas antecipadas, registradas no Ativo Circulante.",
+        "D": "São reservas de lucros do PL.",
+        "E": "Foram extintas junto com o grupo 'Resultado de Exercícios Futuros'."
+      },
+      "gabarito": "A",
+      "fundamentacao_correta": "Com a Lei 11.941/2009, o grupo 'Resultado de Exercícios Futuros' (REF) foi EXTINTO. Seu saldo migrou para RECEITAS DIFERIDAS, no PASSIVO NÃO CIRCULANTE. São receitas recebidas antecipadamente, ainda não ganhas (ex.: aluguel recebido antecipadamente por vários anos). São apropriadas ao resultado por competência, à medida que o serviço é prestado ou o bem é entregue.",
+      "fundamentacao_erradas": {
+        "B": "Não são receitas ganhas — são recebidas antecipadamente, ainda não ganhas. Por isso ficam no passivo (obrigação de entregar) e não no ativo.",
+        "C": "Despesas antecipadas são ativo; receitas antecipadas são passivo. A banca inverte os polos.",
+        "D": "Não são reservas de lucros. São obrigações (passivo exigível), não PL.",
+        "E": "A extinção foi do grupo REF, não das receitas diferidas. As receitas diferidas permanecem no PNC."
+      }
+    },
+    {
+      "enunciado": "Sobre ativos contingentes, é correto afirmar que:",
+      "alternativas": {
+        "A": "São contabilizados quando a probabilidade de ganho é provável.",
+        "B": "Não são contabilizados; divulgam-se em notas explicativas quando prováveis e, se praticamente certos, deixam de ser contingentes e são reconhecidos.",
+        "C": "São sempre contabilizados, independentemente da probabilidade.",
+        "D": "São contabilizados apenas quando remotos.",
+        "E": "São classificados no Passivo Não Circulante, como obrigação com terceiros."
+      },
+      "gabarito": "B",
+      "fundamentacao_correta": "Pelo CPC 25, ativos contingentes NÃO são contabilizados (princípio da prudência: não antecipar lucros). Divulgam-se em notas explicativas quando PROVÁVEIS; se REMOTOS, dispensa-se divulgação. Se o ganho se tornar PRATICAMENTE CERTO, deixa de ser contingente e passa a ser reconhecido como ativo (direito). A banca explora a diferença entre provável (divulga) e praticamente certo (reconhece).",
+      "fundamentacao_erradas": {
+        "A": "Ativo contingente NÃO é contabilizado, nem quando provável. Provável → apenas divulgação. Só se reconhece quando praticamente certo.",
+        "C": "Não são sempre contabilizados. A regra é NÃO contabilizar enquanto contingentes.",
+        "D": "Se remoto, dispensa-se até a divulgação. E nunca se contabiliza por ser remoto.",
+        "E": "Ativo contingente é potencial ativo, não passivo. Se fosse passivo, seria passivo contingente."
+      }
+    },
+    {
+      "enunciado": "Sobre o custo de aquisição do imobilizado (CPC 27), é correto afirmar que NÃO integra o custo:",
+      "alternativas": {
+        "A": "Preço de aquisição.",
+        "B": "Impostos não recuperáveis.",
+        "C": "Frete e manuseio do comprador.",
+        "D": "Treinamento de empregados para operar a máquina.",
+        "E": "Estimativa de desmontagem e restauração do local, a valor presente."
+      },
+      "gabarito": "D",
+      "fundamentacao_correta": "O custo do imobilizado inclui: preço de aquisição, impostos não recuperáveis, frete e manuseio do comprador, instalação e montagem, testes, honorários profissionais e estimativa de desmontagem/restauração a valor presente. NÃO inclui: descontos comerciais, frete do vendedor, propaganda, TREINAMENTO, custos administrativos e realocação/reinstalação. Treinamento é despesa do período.",
+      "fundamentacao_erradas": {
+        "A": "Preço de aquisição integra o custo — é o núcleo do custo.",
+        "B": "Impostos não recuperáveis integram o custo (diferente dos recuperáveis, que são destacados).",
+        "C": "Frete e manuseio do comprador integram o custo. Frete do VENDEDOR é que não integra.",
+        "E": "A estimativa de desmontagem/restauração, a valor presente, integra o custo (obrigação associada ao ativo)."
+      }
+    },
+    {
+      "enunciado": "Sobre ativo qualificável e capitalização de juros (CPC 20), é correto afirmar que:",
+      "alternativas": {
+        "A": "Todo ativo do imobilizado é qualificável, pois leva tempo para ser construído.",
+        "B": "Ativo qualificável é aquele que demanda tempo substancial para ficar pronto para uso ou venda, permitindo a capitalização dos juros do financiamento.",
+        "C": "Juros de financiamento são sempre despesa, vedada a capitalização.",
+        "D": "A capitalização de juros é obrigatória para todos os ativos, inclusive estoques de produção rápida.",
+        "E": "Ativo qualificável é sinônimo de ativo intangível com vida útil indefinida."
+      },
+      "gabarito": "B",
+      "fundamentacao_correta": "Ativo QUALIFICÁVEL (CPC 20) é aquele que demanda tempo SUBSTANCIAL para ficar pronto para uso ou venda (ex.: construção de fábrica, navio, usina). Nesses casos, os juros do financiamento específico (ou a taxa média dos empréstimos gerais) podem ser CAPITALIZADOS no custo do ativo, durante o período de construção. Não é todo imobilizado que é qualificável — apenas os que demandam tempo substancial.",
+      "fundamentacao_erradas": {
+        "A": "Nem todo imobilizado é qualificável. Um computador comprado pronto não demanda tempo substancial — não é qualificável.",
+        "C": "A capitalização é permitida (e obrigatória, quando o ativo é qualificável) pelo CPC 20. Não é vedada.",
+        "D": "A capitalização só vale para ativos qualificáveis. Estoques de produção rápida não são qualificáveis.",
+        "E": "Ativo qualificável é conceito ligado a tempo de maturação, aplicável a imobilizado, intangível e estoques que demandem tempo substancial — não é sinônimo de intangível indefinido."
+      }
+    },
+    {
+      "enunciado": "Sobre o teste de impairment (CPC 01), é correto afirmar que:",
+      "alternativas": {
+        "A": "O valor recuperável é o menor entre o valor justo líquido de despesas de venda e o valor em uso.",
+        "B": "O valor recuperável é o maior entre o valor justo líquido de despesas de venda e o valor em uso.",
+        "C": "Se o valor contábil for menor que o valor recuperável, reconhece-se perda.",
+        "D": "O teste é obrigatório apenas para o imobilizado, nunca para o intangível.",
+        "E": "O teste é feito apenas quando há indícios de perda, nunca anualmente."
+      },
+      "gabarito": "B",
+      "fundamentacao_correta": "O valor RECUPERÁVEL é o MAIOR entre: (i) valor justo líquido das despesas de venda e (ii) valor em uso. Se o valor CONTÁBIL superar o recuperável, reconhece-se PERDA por desvalorização (impairment). Se o contábil for menor, nada se faz. Teste obrigatório ANUAL para: goodwill, intangível com vida útil indefinida e intangível ainda não disponível para uso.",
+      "fundamentacao_erradas": {
+        "A": "É o MAIOR, não o menor. A lógica é que a entidade recupera o maior benefício possível entre vender e usar.",
+        "C": "Se o contábil for MENOR, não há perda (o ativo está saudável). A perda surge quando o contábil SUPERA o recuperável.",
+        "D": "O teste se aplica também ao intangível (e ao goodwill), com obrigatoriedade anual para certos casos.",
+        "E": "Além dos indícios, há teste ANUAL obrigatório para goodwill, intangível indefinido e intangível não disponível para uso."
+      }
+    },
+    {
+      "enunciado": "Sobre a depreciação acelerada por turnos, é correto afirmar que os fatores aplicáveis são:",
+      "alternativas": {
+        "A": "2 turnos: 1,5; 3 turnos: 2,0.",
+        "B": "2 turnos: 2,0; 3 turnos: 3,0.",
+        "C": "2 turnos: 1,2; 3 turnos: 1,5.",
+        "D": "2 turnos: 1,0; 3 turnos: 1,5.",
+        "E": "A depreciação acelerada por turnos foi revogada pela Lei 6.404/76."
+      },
+      "gabarito": "A",
+      "fundamentacao_correta": "A depreciação acelerada por turnos (IN SRF 162/1998) aplica fatores multiplicadores à taxa de depreciação: 2 turnos de 8h → fator 1,5; 3 turnos de 8h → fator 2,0. Exemplo: bem com taxa de 10% a.a. → 2 turnos = 15% a.a.; 3 turnos = 20% a.a. A banca cobra os fatores.",
+      "fundamentacao_erradas": {
+        "B": "Os fatores são 1,5 e 2,0 — não 2,0 e 3,0. A banca inflaciona os números.",
+        "C": "Fatores incorretos. A IN 162/1998 fixa 1,5 e 2,0.",
+        "D": "Fator de 2 turnos é 1,5, não 1,0 (1,0 seria sem aceleração).",
+        "E": "A depreciação acelerada por turnos continua vigente (IN SRF 162/1998). Não foi revogada pela LSA."
+      }
+    },
+    {
+      "enunciado": "Sobre o Realizável a Longo Prazo (RLP), é correto afirmar que:",
+      "alternativas": {
+        "A": "Inclui apenas direitos realizáveis após o término do exercício seguinte.",
+        "B": "Inclui direitos realizáveis após o término do exercício seguinte E direitos derivados de vendas, adiantamentos ou empréstimos a coligadas/controladas, diretores, acionistas ou participantes do lucro, quando NÃO usuais, mesmo que de curto prazo.",
+        "C": "Inclui apenas empréstimos a coligadas, sempre, independentemente de habitualidade.",
+        "D": "Inclui despesas antecipadas de qualquer prazo.",
+        "E": "Foi extinto pela Lei 11.941/2009."
+      },
+      "gabarito": "B",
+      "fundamentacao_correta": "O RLP (art. 179, II, LSA) inclui: (i) direitos realizáveis após o término do exercício seguinte; (ii) direitos derivados de vendas, adiantamentos ou empréstimos a sociedades coligadas/controladas, diretores, acionistas ou participantes do lucro, que NÃO constituam negócios usuais na exploração do objeto da companhia — mesmo que de curto prazo. A 'não usualidade' é a chave: se for usual (ex.: venda normal a cliente coligada), classifica-se conforme o prazo (AC ou RLP).",
+      "fundamentacao_erradas": {
+        "A": "Omite a segunda hipótese (operações não usuais com partes relacionadas), que é justamente a mais cobrada.",
+        "C": "Empréstimos a coligadas só vão para o RLP quando NÃO USUAIS. Se forem usuais, seguem a regra geral de prazo. O 'sempre' está errado.",
+        "D": "Despesas antecipadas vão para o Ativo Circulante (se benefício até 12 meses) ou para o RLP/ANC (se benefício após 12 meses) — não para o RLP 'de qualquer prazo'.",
+        "E": "O que foi extinto foi o grupo 'Resultado de Exercícios Futuros' (REF) e o 'Ativo Diferido', não o RLP."
+      }
+    },
+    {
+      "enunciado": "Sobre a equivalência patrimonial (MEP) em investimentos avaliados por esse método, é correto afirmar que:",
+      "alternativas": {
+        "A": "Dividendos recebidos da investida aumentam o valor do investimento.",
+        "B": "Dividendos recebidos da investida REDUZEM o valor do investimento, pois representam distribuição de lucro já reconhecido por MEP.",
+        "C": "O MEP é aplicável a todos os investimentos, inclusive os de caráter especulativo.",
+        "D": "O MEP reconhece o resultado da investida apenas quando há distribuição de dividendos.",
+        "E": "O MEP é vedado pela Lei 6.404/76."
+      },
+      "gabarito": "B",
+      "fundamentacao_correta": "Pelo MEP, o investidor reconhece o resultado da investida na proporção da participação (Resultado MEP = Resultado da investida × % participação). Quando a investida distribui dividendos, como o lucro já foi reconhecido por MEP, o dividendo NÃO é receita — REDUZ o valor do investimento. É um fato permutativo: sai do investimento (Ativo) e entra caixa/clientes (Ativo).",
+      "fundamentacao_erradas": {
+        "A": "Dividendos no MEP REDUZEM o investimento, não aumentam. Aumentar seria dupla contagem do lucro já reconhecido.",
+        "C": "O MEP aplica-se a coligadas, controladas, sociedades do mesmo grupo ou sob controle comum (art. 248, LSA). Não se aplica a investimentos especulativos (avaliados a valor justo).",
+        "D": "O MEP reconhece o resultado da investida quando ELA APURA o resultado, independentemente de distribuição. A distribuição só reduz o investimento.",
+        "E": "O MEP é PREVISTO pela LSA (art. 248) e pelo CPC 18. Não é vedado — é obrigatório nas hipóteses legais."
+      }
+    },
+    {
+      "enunciado": "Sobre goodwill, mais-valia e compra vantajosa em combinação de negócios, é correto afirmar que:",
+      "alternativas": {
+        "A": "Goodwill é a diferença entre o valor justo dos ativos líquidos e o valor contábil.",
+        "B": "Mais-valia é a diferença entre o valor pago e o valor justo dos ativos líquidos.",
+        "C": "Compra vantajosa (goodwill negativo) é reconhecida imediatamente no resultado do período.",
+        "D": "Goodwill é amortizado sistematicamente em até 10 anos.",
+        "E": "Goodwill é classificado no Passivo Não Circulante."
+      },
+      "gabarito": "C",
+      "fundamentacao_correta": "Compra vantajosa (ou ganho por compra vantajosa) ocorre quando o valor PAGO é MENOR que o valor justo dos ativos líquidos adquiridos. Pelo CPC 15, essa diferença é reconhecida IMEDIATAMENTE no RESULTADO do período (receita). É o 'goodwill negativo'. Não pode ser tratada como passivo ou receita diferida.",
+      "fundamentacao_erradas": {
+        "A": "Essa é a definição de MAIS-VALIA (diferença entre valor justo e valor contábil dos ativos líquidos). Goodwill = valor pago − valor justo dos ativos líquidos.",
+        "B": "Essa é a definição de GOODWILL. Mais-valia = valor justo − valor contábil. A banca inverte as definições.",
+        "D": "Goodwill NÃO é amortizado (CPC 15/CPC 01). Sujeito apenas ao teste de impairment.",
+        "E": "Goodwill é ATIVO (intangível), não passivo. Representa expectativa de rentabilidade futura."
+      }
+    },
+    {
+      "enunciado": "Sobre propriedade para investimento x imobilizado, é correto afirmar que:",
+      "alternativas": {
+        "A": "Se o imóvel é mantido para auferir aluguel como FIM, é propriedade para investimento; se o aluguel é MEIO para a atividade, é imobilizado.",
+        "B": "Todo imóvel alugado é classificado como imobilizado, sem exceção.",
+        "C": "Propriedade para investimento é sempre avaliada pelo custo, vedado o valor justo.",
+        "D": "Propriedade para investimento é classificada no Ativo Circulante.",
+        "E": "Imobilizado e propriedade para investimento são sinônimos pelo CPC 28."
+      },
+      "gabarito": "A",
+      "fundamentacao_correta": "Pelo CPC 28, propriedade para investimento é o imóvel mantido para auferir ALUGUEL, valorização de capital ou ambos — quando o aluguel é o FIM (a entidade não usa o imóvel na operação). Se o imóvel é usado na produção/administração e o aluguel é apenas MEIO (ex.: indústria que aluga galpão ocioso), classifica-se como IMOBILIZADO. A distinção é a finalidade.",
+      "fundamentacao_erradas": {
+        "B": "Nem todo imóvel alugado é imobilizado: depende da finalidade. Se o aluguel é fim, é propriedade para investimento.",
+        "C": "O CPC 28 permite valor justo (com variações no resultado) ou custo, à escolha da entidade como política contábil.",
+        "D": "Propriedade para investimento é ATIVO NÃO CIRCULANTE (grupo Investimentos), não circulante.",
+        "E": "São conceitos distintos. Propriedade para investimento tem finalidade de renda/valorização; imobilizado é usado na operação."
+      }
+    },
+    {
+      "enunciado": "Sobre gastos internos com intangível (CPC 04), é correto afirmar que:",
+      "alternativas": {
+        "A": "Pesquisa e desenvolvimento são sempre ativados, pois geram benefícios futuros.",
+        "B": "Gastos com PESQUISA são sempre despesa; gastos com DESENVOLVIMENTO podem ser ativados se atenderem aos critérios do CPC 04.",
+        "C": "Pesquisa pode ser ativada; desenvolvimento é sempre despesa.",
+        "D": "Ambos são sempre despesa, vedada a ativação.",
+        "E": "Ambos são sempre ativados, vedada a despesa."
+      },
+      "gabarito": "B",
+      "fundamentacao_correta": "Pelo CPC 04, gastos com PESQUISA são reconhecidos como DESPESA quando incorridos (não há certeza de benefícios futuros). Gastos com DESENVOLVIMENTO podem ser ATIVADOS se a entidade demonstrar: viabilidade técnica, intenção de concluir, capacidade de usar/vender, geração de benefícios futuros prováveis, disponibilidade de recursos e mensuração confiável dos gastos. A banca cobra a assimetria: pesquisa = despesa; desenvolvimento = pode ativar.",
+      "fundamentacao_erradas": {
+        "A": "Pesquisa NÃO é ativada. A regra é despesa. Só desenvolvimento pode ser ativado, e sob condições.",
+        "C": "Está invertido: pesquisa = despesa; desenvolvimento = pode ativar.",
+        "D": "Desenvolvimento PODE ser ativado se atender aos critérios. A vedação total está errada.",
+        "E": "Pesquisa NÃO pode ser ativada. A ativação total está errada."
+      }
+    },
+    {
+      "enunciado": "Sobre o Ajuste a Valor Presente (AVP), é correto afirmar que:",
+      "alternativas": {
+        "A": "É aplicável apenas ao Ativo, nunca ao Passivo.",
+        "B": "No longo prazo, o ajuste é sempre feito; no curto prazo, apenas se o efeito for relevante.",
+        "C": "Substitui o regime de competência, pois antecipa receitas.",
+        "D": "É vedado pela Lei 6.404/76.",
+        "E": "Aplica-se apenas a operações com o exterior."
+      },
+      "gabarito": "B",
+      "fundamentacao_correta": "O AVP (CPC 12 e Lei 6.404/76, art. 183 e 184) separa o valor da transação dos juros embutidos. Regra: no LONGO PRAZO, o ajuste é SEMPRE feito; no CURTO PRAZO, apenas se o efeito for RELEVANTE. Aplica-se a Ativo e Passivo. A contrapartida é conta redutora do ativo ou do passivo, e os juros são apropriados ao resultado por competência.",
+      "fundamentacao_erradas": {
+        "A": "Aplica-se também ao PASSIVO (ex.: fornecedores a longo prazo, empréstimos). A banca restringe indevidamente.",
+        "C": "O AVP é APLICAÇÃO do regime de competência, não substituição. Ele segrega juros e os apropria ao longo do tempo.",
+        "D": "É previsto pela LSA (arts. 183 e 184) e pelo CPC 12. Não é vedado.",
+        "E": "Aplica-se a qualquer operação de longo prazo (ou curto prazo relevante), não só com o exterior."
+      }
+    },
+    {
+      "enunciado": "Sobre a conta 'Duplicatas Descontadas', é correto afirmar que:",
+      "alternativas": {
+        "A": "É conta redutora do Ativo (clientes), pois antecipa o recebimento.",
+        "B": "É PASSIVO EXIGÍVEL, pois a empresa transferiu o título ao banco e mantém obrigação (em regra, de regresso) até o recebimento pelo sacado.",
+        "C": "É receita financeira, pois gera entrada de caixa.",
+        "D": "É conta de despesa operacional.",
+        "E": "É classificada no Patrimônio Líquido, como reserva."
+      },
+      "gabarito": "B",
+      "fundamentacao_correta": "Pelo CPC 48 (e entendimento consolidado), na operação de desconto de duplicatas, a empresa transfere o título ao banco, mas em regra mantém obrigação de regresso caso o cliente não pague. Por isso, a conta 'Duplicatas Descontadas' é classificada como PASSIVO EXIGÍVEL. Os encargos a transcorrer são retificadores desse passivo. No momento inicial, não se reconhece despesa: apropria-se por competência.",
+      "fundamentacao_erradas": {
+        "A": "A classificação como redutora do Ativo era aceita no passado, mas foi superada. Hoje prevalece o PASSIVO (há obrigação de regresso).",
+        "C": "Não é receita. A entrada de caixa é fruto de financiamento, não de receita.",
+        "D": "Não é despesa. A despesa (juros/encargos) é apropriada por competência ao longo do prazo.",
+        "E": "Não é PL. É obrigação com o banco (passivo exigível)."
+      }
+    }
+  ]
+}

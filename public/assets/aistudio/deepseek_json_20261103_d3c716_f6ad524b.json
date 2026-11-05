@@ -1,0 +1,454 @@
+{
+  "questoes": [
+    {
+      "enunciado": "Sobre o inventário periódico e a Conta Mista Mercadorias, é correto afirmar que:",
+      "alternativas": {
+        "A": "O CMV é conhecido a cada venda, pois o controle é contínuo.",
+        "B": "A Conta Mista Mercadorias recebe débito pelo estoque inicial e pelas compras, e crédito pelas vendas; o CMV só é conhecido ao final do período por contagem física.",
+        "C": "A Conta Mista Mercadorias é conta apenas de resultado, sem relação com o estoque.",
+        "D": "O inventário periódico permite apurar o CMV sem contagem física, por meio do razão.",
+        "E": "A Conta Mista Mercadorias é obrigatória no inventário permanente."
+      },
+      "gabarito": "B",
+      "fundamentacao_correta": "No inventário PERIÓDICO, não há controle contínuo do estoque. Usa-se a CONTA MISTA MERCADORIAS: debita-se o estoque inicial e as compras; credita-se as vendas. Ao final, por contagem física, apura-se o estoque final e calcula-se o CMV pela fórmula CMV = EI + Compras − EF. A conta é chamada 'mista' porque mistura conta patrimonial (estoque) e de resultado (CMV/vendas). O CMV só é conhecido no fim do período.",
+      "fundamentacao_erradas": {
+        "A": "O controle contínuo é característica do inventário PERMANENTE, não do periódico.",
+        "C": "A conta é MISTA: tem natureza patrimonial (estoque) e de resultado (vendas/CMV). Não é só de resultado.",
+        "D": "O periódico EXIGE contagem física para apurar o estoque final. Sem ela, não há CMV.",
+        "E": "No inventário PERMANENTE, o estoque é controlado continuamente e a conta mista não é usada (usa-se conta desdobrada de estoque e CMV a cada venda)."
+      }
+    },
+    {
+      "enunciado": "Sobre o CMV no inventário permanente, é correto afirmar que:",
+      "alternativas": {
+        "A": "É apurado apenas no fim do período, por contagem física.",
+        "B": "É reconhecido a cada venda, com baixa simultânea do estoque.",
+        "C": "É vedado pela legislação brasileira.",
+        "D": "Só pode ser usado em conjunto com a conta mista mercadorias.",
+        "E": "Não afeta o resultado, pois é conta patrimonial."
+      },
+      "gabarito": "B",
+      "fundamentacao_correta": "No inventário PERMANENTE, há controle contínuo: a cada venda, reconhece-se a receita (D Caixa/Clientes / C Receita de Vendas) E baixa-se o estoque com reconhecimento do CMV (D CMV / C Estoque). O CMV é conta de RESULTADO (despesa), que reduz o lucro bruto na DRE. Permite apurar o resultado a qualquer momento.",
+      "fundamentacao_erradas": {
+        "A": "A apuração apenas no fim do período é característica do PERIÓDICO. No permanente, o CMV é contínuo.",
+        "C": "É método permitido e amplamente utilizado.",
+        "D": "No permanente, não se usa a conta mista; usa-se conta desdobrada de estoque.",
+        "E": "O CMV é conta de RESULTADO (despesa), afeta o lucro bruto e o lucro líquido."
+      }
+    },
+    {
+      "enunciado": "Sobre a compra de mercadoria para revenda de indústria, com IPI e ICMS, é correto afirmar que:",
+      "alternativas": {
+        "A": "IPI, ICMS, PIS e COFINS são todos recuperáveis para o comerciante varejista.",
+        "B": "O IPI NÃO é recuperável para o comerciante varejista; ICMS, PIS e COFINS são recuperáveis. O IPI não entra na base do ICMS, mas entra na base do PIS/COFINS.",
+        "C": "Todos os tributos integram o custo do estoque, sem exceção.",
+        "D": "O ICMS não é recuperável; apenas o IPI é.",
+        "E": "IPI e ICMS são 'por dentro', e PIS/COFINS 'por fora'."
+      },
+      "gabarito": "B",
+      "fundamentacao_correta": "Para o comerciante VAREJISTA (não equiparado a industrial), o IPI da compra NÃO é recuperável — integra o custo do estoque. ICMS, PIS e COFINS são recuperáveis. Detalhe técnico: o IPI não integra a base de cálculo do ICMS (não há 'IPI na base do ICMS'), mas INTEGRA a base do PIS/COFINS. A banca cobra essa assimetria.",
+      "fundamentacao_erradas": {
+        "A": "O IPI não é recuperável para o varejista. Apenas indústria/equiparada recupera IPI conforme destinação.",
+        "C": "Recuperáveis NÃO integram o custo. A regra é a separação.",
+        "D": "Está invertido: ICMS é recuperável na revenda; IPI não é para o varejista.",
+        "E": "IPI é 'por fora'; ICMS, PIS e COFINS são 'por dentro'."
+      }
+    },
+    {
+      "enunciado": "Sobre a compra de imobilizado e a recuperação de tributos, é correto afirmar que:",
+      "alternativas": {
+        "A": "O ICMS sobre imobilizado é recuperável integralmente no mês da compra.",
+        "B": "O ICMS sobre imobilizado é recuperável em 1/48 por mês; PIS/COFINS são recuperáveis imediatamente na não cumulatividade.",
+        "C": "Nenhum tributo é recuperável na compra de imobilizado.",
+        "D": "PIS/COFINS sobre imobilizado são recuperáveis em 1/48 por mês.",
+        "E": "O IPI sobre imobilizado nunca entra na base do ICMS/PIS/COFINS."
+      },
+      "gabarito": "B",
+      "fundamentacao_correta": "Pela Lei 10.637/2002 e 10.833/2003 e LC 87/96: o ICMS sobre imobilizado é recuperável em 48 parcelas mensais (1/48). PIS/COFINS, no regime não cumulativo, são recuperáveis IMEDIATAMENTE (no mês da aquisição). O IPI, quando não recuperável, ENTRA na base do ICMS e do PIS/COFINS do imobilizado.",
+      "fundamentacao_erradas": {
+        "A": "A recuperação do ICMS sobre imobilizado é parcelada em 1/48, não integral.",
+        "C": "Há recuperação: ICMS em 1/48; PIS/COFINS imediatos (não cumulativo).",
+        "D": "O parcelamento em 1/48 é do ICMS. PIS/COFINS são imediatos.",
+        "E": "O IPI, quando NÃO recuperável, integra sim a base do ICMS e do PIS/COFINS do imobilizado."
+      }
+    },
+    {
+      "enunciado": "Sobre a exclusão do ICMS da base de cálculo do PIS/COFINS (STF, 2017/2021), é correto afirmar que:",
+      "alternativas": {
+        "A": "O ICMS sempre compôs a base do PIS/COFINS e continua compondo.",
+        "B": "O STF decidiu que o ICMS não deve compor a base do PIS/COFINS; em questões antigas pode aparecer a regra anterior, mas a partir de 2017/2021 exclui-se o ICMS.",
+        "C": "O STF vedou a cobrança de PIS/COFINS sobre qualquer receita.",
+        "D": "A decisão do STF não tem efeito para concursos.",
+        "E": "O ICMS-ST é o único excluído da base; o ICMS próprio permanece."
+      },
+      "gabarito": "B",
+      "fundamentacao_correta": "No RE 574.706 (Tema 69), o STF decidiu que o ICMS destacado NÃO integra a base de cálculo do PIS/COFINS (tese fixada em 2017, modulada em 2021). Em questões antigas de concurso, pode aparecer a regra anterior (ICMS na base). A banca atual costuma cobrar a exclusão. Atente ao marco temporal: a partir de 2017/2021, exclui-se o ICMS.",
+      "fundamentacao_erradas": {
+        "A": "A regra foi alterada pelo STF. O ICMS não compõe mais a base (com modulação).",
+        "C": "O STF não vedou PIS/COFINS sobre receita; apenas excluiu o ICMS da base.",
+        "D": "Decisões do STF em repercussão geral vinculam e são cobradas em concursos.",
+        "E": "A decisão trata do ICMS próprio destacado, não apenas do ICMS-ST."
+      }
+    },
+    {
+      "enunciado": "Sobre a estrutura da DRE pela Lei 6.404/76, é correto afirmar que:",
+      "alternativas": {
+        "A": "A DRE começa pela receita líquida, conforme o CPC 26.",
+        "B": "A DRE começa pela receita bruta de vendas, da qual se deduzem devoluções, abatimentos, descontos incondicionais e impostos sobre vendas, chegando à receita líquida.",
+        "C": "A DRE não admite deduções da receita bruta.",
+        "D": "A DRE é elaborada pelo regime de caixa.",
+        "E": "A DRE apresenta apenas o lucro líquido, sem detalhamento."
+      },
+      "gabarito": "B",
+      "fundamentacao_correta": "Pela Lei 6.404/76 (art. 187), a DRE inicia pela RECEITA BRUTA de vendas, deduzindo: devoluções/cancelamentos, abatimentos, descontos incondicionais/comerciais, impostos sobre vendas (ICMS, ISS, PIS, COFINS) e, para algumas bancas, AVP de clientes. Chega-se à RECEITA LÍQUIDA. O CPC 26, por sua vez, costuma iniciar pela receita líquida, mas a LSA é a base legal.",
+      "fundamentacao_erradas": {
+        "A": "Pelo CPC 26, é comum iniciar pela receita líquida, mas a LSA (art. 187) inicia pela receita bruta. A banca pode cobrar a literalidade da LSA.",
+        "C": "A DRE admite e exige deduções da receita bruta para chegar à líquida.",
+        "D": "A DRE é por COMPETÊNCIA. Apenas a DFC é por caixa.",
+        "E": "A DRE detalha receita bruta, deduções, CMV, lucro bruto, despesas operacionais, resultado operacional, IR/CSLL, participações e lucro líquido."
+      }
+    },
+    {
+      "enunciado": "Sobre a DMPL, é correto afirmar que:",
+      "alternativas": {
+        "A": "É obrigatória pela Lei 6.404/76 no rol do art. 176.",
+        "B": "Não consta do rol do art. 176 da LSA, mas integra o conjunto completo de demonstrações pelo CPC 26.",
+        "C": "Substitui a DLPA em todas as situações.",
+        "D": "É elaborada pelo regime de caixa.",
+        "E": "Apresenta apenas o lucro líquido do período."
+      },
+      "gabarito": "B",
+      "fundamentacao_correta": "A DMPL NÃO está no rol do art. 176 da LSA (que lista BP, DLPA, DRE, DFC e DVA para companhia aberta). Contudo, o CPC 26 a inclui no conjunto completo de demonstrações contábeis. Na prática, a DMPL substitui a DLPA quando elaborada, pois evidencia todas as mutações do PL (lucro, reservas, dividendos, AAP, ações em tesouraria, integralizações).",
+      "fundamentacao_erradas": {
+        "A": "A DMPL NÃO consta do art. 176. A DLPA é que está no rol legal.",
+        "C": "A DMPL pode substituir a DLPA na prática, mas não é obrigatório em todas as situações pela LSA (é do CPC 26).",
+        "D": "A DMPL é por COMPETÊNCIA. Apenas a DFC é por caixa.",
+        "E": "A DMPL evidencia TODAS as mutações do PL, não apenas o lucro."
+      }
+    },
+    {
+      "enunciado": "Sobre a DFC, é correto afirmar que:",
+      "alternativas": {
+        "A": "É elaborada pelo regime de competência, como as demais demonstrações.",
+        "B": "É elaborada pelo regime de caixa e pode ser apresentada pelo método direto ou indireto.",
+        "C": "Só admite o método direto.",
+        "D": "Só admite o método indireto.",
+        "E": "É obrigatória para todas as companhias, sem exceção."
+      },
+      "gabarito": "B",
+      "fundamentacao_correta": "A DFC é a ÚNICA demonstração por REGIME DE CAIXA. Pode ser apresentada pelo método DIRETO (evidencia entradas e saídas brutas de caixa por atividade) ou INDIRETO (parte do lucro líquido e ajusta itens que não afetam caixa — depreciação, provisões, variações no capital de giro). O CPC 26 e o CPC 03 admitem ambos; o Brasil usa mais o indireto.",
+      "fundamentacao_erradas": {
+        "A": "A DFC é por CAIXA. As demais são por competência.",
+        "C": "O método indireto é admitido e o mais usado no Brasil.",
+        "D": "O método direto também é admitido.",
+        "E": "Há exceção: companhia fechada com PL inferior a R$ 2.000.000,00 é dispensada da DFC."
+      }
+    },
+    {
+      "enunciado": "Sobre a DVA, é correto afirmar que:",
+      "alternativas": {
+        "A": "É obrigatória para todas as companhias, abertas e fechadas.",
+        "B": "É obrigatória apenas para COMPANHIA ABERTA, pela LSA.",
+        "C": "Foi extinta pela Lei 11.638/2007.",
+        "D": "É elaborada pelo regime de caixa.",
+        "E": "Substituiu a DFC."
+      },
+      "gabarito": "B",
+      "fundamentacao_correta": "Pelo art. 176, V, da LSA, a DVA é obrigatória apenas para COMPANHIA ABERTA. Evidencia a geração e distribuição do valor adicionado (riqueza criada pela entidade e sua distribuição entre empregados, governo, financiadores e acionistas). É elaborada por COMPETÊNCIA.",
+      "fundamentacao_erradas": {
+        "A": "Companhia FECHADA não é obrigada à DVA pela LSA.",
+        "C": "A DVA foi tornada obrigatória para companhia aberta pela Lei 11.638/2007 — não extinta.",
+        "D": "É por COMPETÊNCIA, como as demais (exceto DFC).",
+        "E": "A DVA não substituiu a DFC. São demonstrações distintas."
+      }
+    },
+    {
+      "enunciado": "Sobre a apresentação do Balanço Patrimonial pelo CPC 26, é correto afirmar que:",
+      "alternativas": {
+        "A": "O Ativo deve ser sempre apresentado na ordem de exigibilidade.",
+        "B": "O Ativo é apresentado em ordem decrescente de liquidez; o Passivo, em ordem de exigibilidade. Pode haver apresentação por liquidez quando mais confiável e relevante, e base mista em casos específicos.",
+        "C": "O Ativo é apresentado em ordem crescente de liquidez e o Passivo em ordem alfabética.",
+        "D": "O CPC 26 veda a apresentação por liquidez.",
+        "E": "O Balanço é demonstração dinâmica, que evidencia o resultado do período."
+      },
+      "gabarito": "B",
+      "fundamentacao_correta": "A regra geral é: Ativo em ordem DECRESCENTE de liquidez (do mais líquido ao menos líquido); Passivo em ordem de EXIGIBILIDADE. O CPC 26 admite apresentação por LIQUIDEZ quando essa apresentação for mais confiável e relevante (ex.: instituições financeiras), e admite base MISTA em casos específicos. O Balanço é demonstração ESTÁTICA (foto).",
+      "fundamentacao_erradas": {
+        "A": "Exigibilidade é ordem do PASSIVO, não do Ativo.",
+        "C": "O Ativo é DECRESCENTE de liquidez, não crescente. E o Passivo não é alfabético.",
+        "D": "O CPC 26 ADMITE a apresentação por liquidez em situações específicas.",
+        "E": "O Balanço é ESTÁTICO. A DRE é que é dinâmica (vídeo)."
+      }
+    },
+    {
+      "enunciado": "Sobre o ciclo operacional e a classificação de passivos, é correto afirmar que:",
+      "alternativas": {
+        "A": "Obrigações operacionais com prazo superior a 12 meses são sempre Passivo Não Circulante.",
+        "B": "Obrigações operacionais podem ser classificadas no Passivo Circulante mesmo com prazo superior a 12 meses, quando o ciclo operacional for maior que 12 meses.",
+        "C": "O ciclo operacional não influencia a classificação.",
+        "D": "Todo passivo com prazo superior a 12 meses é Não Circulante, sem exceção.",
+        "E": "O ciclo operacional só se aplica ao Ativo."
+      },
+      "gabarito": "B",
+      "fundamentacao_correta": "Pelo CPC 26, um passivo é CIRCULANTE quando a entidade espera liquidá-lo no CICLO OPERACIONAL NORMAL (mesmo que este seja superior a 12 meses), ou quando é mantido para negociação, ou quando é liquidado até 12 meses, ou quando não há direito incondicional de diferir por 12 meses. O ciclo operacional pode ser superior a 12 meses (ex.: construção naval, agricultura).",
+      "fundamentacao_erradas": {
+        "A": "O prazo de 12 meses não é absoluto: o ciclo operacional pode prevalecer.",
+        "C": "O ciclo operacional é critério expresso do CPC 26.",
+        "D": "Há exceção do ciclo operacional e do direito de roll over.",
+        "E": "O ciclo operacional aplica-se ao Ativo E ao Passivo."
+      }
+    },
+    {
+      "enunciado": "Sobre a folha de pagamento, é correto afirmar que:",
+      "alternativas": {
+        "A": "O INSS do empregado é despesa da empresa, assim como o INSS patronal.",
+        "B": "O INSS patronal e o FGTS são despesas da empresa; o INSS do empregado é retenção (não é despesa da empresa).",
+        "C": "O FGTS é retenção do empregado.",
+        "D": "As férias e o 13º não precisam ser provisionados.",
+        "E": "O vale-transporte é integralmente despesa da empresa, sem desconto do empregado."
+      },
+      "gabarito": "B",
+      "fundamentacao_correta": "INSS PATRONAL e FGTS são encargos da EMPRESA (despesa). O INSS do EMPREGADO é RETENÇÃO: desconta-se do salário e se recolhe aos cofres públicos — não é despesa da empresa. Férias e 13º devem ser PROVISIONADOS mensalmente (1/12 + encargos). Vale-transporte: desconto de até 6% do salário; a diferença é despesa da empresa.",
+      "fundamentacao_erradas": {
+        "A": "O INSS do empregado NÃO é despesa da empresa — é retenção.",
+        "C": "O FGTS é encargo do EMPREGADOR (8% sobre a remuneração), não retenção do empregado.",
+        "D": "Férias e 13º DEVEM ser provisionados mensalmente por competência.",
+        "E": "O vale-transporte admite desconto de até 6% do salário do empregado; apenas a diferença é despesa da empresa."
+      }
+    },
+    {
+      "enunciado": "Sobre o vale-transporte, é correto afirmar que:",
+      "alternativas": {
+        "A": "É integralmente despesa da empresa, vedado qualquer desconto do empregado.",
+        "B": "A empresa pode descontar até 6% do salário do empregado; a diferença é despesa da empresa.",
+        "C": "A empresa pode descontar até 50% do salário.",
+        "D": "O vale-transporte é receita da empresa.",
+        "E": "É vedado pela legislação trabalhista."
+      },
+      "gabarito": "B",
+      "fundamentacao_correta": "Pela Lei 7.418/1985, a empresa pode descontar do empregado até 6% do salário básico; o que exceder esse percentual é DESPESA da empresa. O benefício é obrigatório e não tem natureza salarial (não integra a remuneração para fins trabalhistas).",
+      "fundamentacao_erradas": {
+        "A": "O desconto de até 6% é permitido.",
+        "C": "O limite é 6%, não 50%.",
+        "D": "É despesa (ou benefício) da empresa, não receita.",
+        "E": "É previsto em lei e obrigatório."
+      }
+    },
+    {
+      "enunciado": "Sobre o capital a integralizar, é correto afirmar que:",
+      "alternativas": {
+        "A": "É conta do Ativo, pois representa direito da empresa.",
+        "B": "É conta REDUTORA do PL, de natureza devedora, que se refere à parcela do capital subscrito ainda não realizada.",
+        "C": "É conta do Passivo, natureza credora.",
+        "D": "É receita da empresa.",
+        "E": "É reserva de capital."
+      },
+      "gabarito": "B",
+      "fundamentacao_correta": "O capital a integralizar é conta REDUTORA do PL (natureza DEVEDORA). Surge na subscrição: D Capital a Integralizar / C Capital Social. Representa a parcela subscrita e ainda não realizada pelos sócios. À medida que os sócios integralizam, baixa-se: D Caixa / C Capital a Integralizar. Capital Realizado = Capital Subscrito − Capital a Integralizar.",
+      "fundamentacao_erradas": {
+        "A": "Não é Ativo: é conta de PL (redutora). Apesar de representar 'direito' da empresa contra os sócios, a técnica contábil a classifica como redutora do PL.",
+        "C": "Não é Passivo. É redutora do PL.",
+        "D": "Não é receita (integralização não é receita, pelo Princípio da Entidade).",
+        "E": "Não é reserva de capital. É redutora do capital subscrito."
+      }
+    },
+    {
+      "enunciado": "Sobre o Ajuste de Avaliação Patrimonial (AAP), é correto afirmar que:",
+      "alternativas": {
+        "A": "Só pode ter saldo credor.",
+        "B": "Pode ter saldo credor ou devedor e registra contrapartidas de aumentos/diminuições de ativos e passivos avaliados a valor justo, enquanto não transitam pelo resultado.",
+        "C": "É reserva de lucros.",
+        "D": "Transita obrigatoriamente pela DRE.",
+        "E": "É conta retificadora do Ativo."
+      },
+      "gabarito": "B",
+      "fundamentacao_correta": "O AAP é conta do PL que registra as contrapartidas de ajustes a valor justo de ativos e passivos (ex.: instrumentos financeiros disponíveis para venda, cobertura de fluxo de caixa, combinação de negócios) enquanto não transitam pelo resultado. Pode ter saldo CREDOR ou DEVEDOR. Quando o ganho/perda é realizado, o saldo é transferido para o resultado (reclassificação).",
+      "fundamentacao_erradas": {
+        "A": "Pode ser credor ou devedor, conforme a variação a valor justo.",
+        "C": "Não é reserva de lucros. É conta autônoma do PL.",
+        "D": "O AAP NÃO transita pela DRE enquanto não realizado. Fica no PL (ORA).",
+        "E": "Não é retificadora do Ativo. É conta do PL."
+      }
+    },
+    {
+      "enunciado": "Sobre a alienação de ações em tesouraria com GANHO, é correto afirmar que:",
+      "alternativas": {
+        "A": "O ganho é receita na DRE.",
+        "B": "O ganho é registrado em RESERVA DE CAPITAL (ágio), não transitando pela DRE.",
+        "C": "O ganho é reserva de lucros.",
+        "D": "O ganho reduz o capital social.",
+        "E": "O ganho é passivo exigível."
+      },
+      "gabarito": "B",
+      "fundamentacao_correta": "Pela Lei 6.404/76 e CPC, o ganho na alienação de ações em tesouraria é registrado em RESERVA DE CAPITAL (ágio na alienação de ações), pois se trata de transação com sócios (natureza de PL), não de receita. A perda, por sua vez, reduz a reserva que serviu de lastro (ou o capital, se insuficiente).",
+      "fundamentacao_erradas": {
+        "A": "Não é receita: transação com sócios não transita pela DRE.",
+        "C": "Não é reserva de lucros. É reserva de CAPITAL.",
+        "D": "O ganho não reduz capital — aumenta reserva de capital.",
+        "E": "Não é passivo. É conta de PL."
+      }
+    },
+    {
+      "enunciado": "Sobre a reserva de incentivos fiscais, é correto afirmar que:",
+      "alternativas": {
+        "A": "É reserva de capital, formada por doações e subvenções.",
+        "B": "É reserva de lucros relacionada a doações/subvenções governamentais para investimento; pode ser excluída da base do dividendo obrigatório e deve ser recomposta quando houver lucros.",
+        "C": "É obrigatória em 5% do lucro líquido.",
+        "D": "Não pode ser usada para absorver prejuízos.",
+        "E": "Substitui a reserva legal."
+      },
+      "gabarito": "B",
+      "fundamentacao_correta": "A reserva de incentivos fiscais (art. 195-A, LSA) é reserva de LUCROS relacionada a doações/subvenções governamentais para INVESTIMENTO. Pode ser EXCLUÍDA da base do dividendo obrigatório. Uso: absorver prejuízos (após as demais reservas de lucros, exceto a legal) ou aumentar capital. Deve ser RECOMPOSTA quando a entidade auferir lucros.",
+      "fundamentacao_erradas": {
+        "A": "Doações/subvenções deixaram de ser reserva de capital (com a Lei 11.638/2007). Hoje são reserva de lucros (incentivos fiscais) ou receita diferida.",
+        "C": "Não há percentual fixo. Reserva legal é 5% do LL.",
+        "D": "Pode absorver prejuízos, após as demais reservas de lucros (exceto a legal).",
+        "E": "Não substitui a reserva legal. São reservas distintas."
+      }
+    },
+    {
+      "enunciado": "Sobre a reserva de retenção de lucros, é correto afirmar que:",
+      "alternativas": {
+        "A": "É baseada em orçamento de capital aprovado pela assembleia e tem prazo de até 5 anos, salvo projeto maior.",
+        "B": "É obrigatória em 5% do lucro líquido.",
+        "C": "Substitui a reserva legal.",
+        "D": "Não pode ser usada para investimentos.",
+        "E": "É reserva de capital."
+      },
+      "gabarito": "A",
+      "fundamentacao_correta": "A reserva de retenção de lucros (art. 196, LSA) é baseada em ORÇAMENTO DE CAPITAL aprovado pela assembleia, com prazo de até 5 anos, salvo projeto de maior duração. Justifica-se pela necessidade de financiar investimentos. É reserva de LUCROS.",
+      "fundamentacao_erradas": {
+        "B": "Não tem percentual fixo. O percentual de 5% é da reserva legal.",
+        "C": "Não substitui a reserva legal.",
+        "D": "É justamente para financiar investimentos previstos no orçamento de capital.",
+        "E": "É reserva de LUCROS, não de capital."
+      }
+    },
+    {
+      "enunciado": "Sobre a reserva especial para dividendos não distribuídos, é correto afirmar que:",
+      "alternativas": {
+        "A": "É constituída quando o dividendo é compatível com a situação financeira.",
+        "B": "É constituída quando o dividendo obrigatório é INCOMPATÍVEL com a situação financeira da companhia; o valor fica no PL até poder ser pago.",
+        "C": "É reserva de capital.",
+        "D": "É obrigatória em 25% do lucro.",
+        "E": "Substitui a reserva legal."
+      },
+      "gabarito": "B",
+      "fundamentacao_correta": "A reserva especial para dividendos não distribuídos (art. 202, III, LSA) é constituída quando o dividendo obrigatório é INCOMPATÍVEL com a situação FINANCEIRA da companhia. O valor fica no PL (reserva de lucros) até que a situação financeira permita o pagamento. Se não for paga em 3 anos, deve ser revertida.",
+      "fundamentacao_erradas": {
+        "A": "A constituição ocorre justamente quando é INCOMPATÍVEL (situação financeira desfavorável).",
+        "C": "É reserva de LUCROS.",
+        "D": "Não tem percentual fixo.",
+        "E": "Não substitui a reserva legal."
+      }
+    },
+    {
+      "enunciado": "Sobre as notas explicativas, é correto afirmar que:",
+      "alternativas": {
+        "A": "São facultativas e podem ser omitidas a critério da administração.",
+        "B": "Devem apresentar base de preparação, políticas contábeis, informações exigidas não apresentadas em outro local, informações adicionais relevantes, critérios de avaliação e eventos subsequentes.",
+        "C": "Substituem as demonstrações contábeis.",
+        "D": "São elaboradas pelo regime de caixa.",
+        "E": "São obrigatórias apenas para companhia aberta."
+      },
+      "gabarito": "B",
+      "fundamentacao_correta": "As notas explicativas (CPC 26) integram o conjunto completo e devem apresentar: base de preparação e políticas contábeis; informações exigidas que não constem em outro local; informações adicionais relevantes; critérios de avaliação; gestão de riscos; eventos subsequentes etc. São OBRIGATÓRIAS para todas as entidades que elaboram demonstrações pelo CPC 26.",
+      "fundamentacao_erradas": {
+        "A": "São obrigatórias, não facultativas.",
+        "C": "Complementam as demonstrações; não as substituem.",
+        "D": "São elaboradas por COMPETÊNCIA (as demonstrações são por competência, exceto DFC).",
+        "E": "São exigidas para todas as entidades que aplicam o CPC 26, não só companhia aberta."
+      }
+    },
+    {
+      "enunciado": "Sobre as doações e subvenções governamentais (CPC 07), é correto afirmar que:",
+      "alternativas": {
+        "A": "São sempre reserva de capital.",
+        "B": "Podem ser reconhecidas como receita ao longo do período em que a entidade reconhece os custos relacionados, ou como receita diferida no passivo, conforme a natureza.",
+        "C": "São sempre receita imediata.",
+        "D": "São vedadas pela legislação brasileira.",
+        "E": "São sempre despesa."
+      },
+      "gabarito": "B",
+      "fundamentacao_correta": "Pelo CPC 07, subvenções governamentais são reconhecidas como RECEITA ao longo dos períodos em que a entidade reconhece os custos relacionados (regime de competência), ou como RECEITA DIFERIDA no passivo (quando relacionadas a ativo). Doações e subvenções deixaram de ser reserva de capital com a Lei 11.638/2007. Podem ser destinadas a reserva de incentivos fiscais (reserva de lucros) quando para investimento.",
+      "fundamentacao_erradas": {
+        "A": "Deixaram de ser reserva de capital. Hoje são receita (ou receita diferida), podendo ir para reserva de incentivos fiscais.",
+        "C": "Não são receita imediata: seguem o regime de competência, ao longo dos custos relacionados.",
+        "D": "São previstas e reguladas pelo CPC 07.",
+        "E": "Não são despesa: são receita (ou receita diferida)."
+      }
+    },
+    {
+      "enunciado": "Sobre o ativo contingente, é correto afirmar que:",
+      "alternativas": {
+        "A": "É contabilizado quando provável.",
+        "B": "Não é contabilizado; divulga-se quando provável e, se praticamente certo, deixa de ser contingente e é reconhecido.",
+        "C": "É contabilizado quando remoto.",
+        "D": "É sempre divulgado, independentemente da probabilidade.",
+        "E": "É conta do Passivo Não Circulante."
+      },
+      "gabarito": "B",
+      "fundamentacao_correta": "Ativo contingente (CPC 25) NÃO é contabilizado (prudência: não antecipar lucros). Divulga-se em notas explicativas quando PROVÁVEL; se REMOTO, dispensa-se a divulgação. Se o ganho se tornar PRATICAMENTE CERTO, deixa de ser contingente e é reconhecido como ativo.",
+      "fundamentacao_erradas": {
+        "A": "Não se contabiliza ativo contingente, nem quando provável (apenas divulga).",
+        "C": "Se remoto, dispensa-se até a divulgação. Nunca se contabiliza.",
+        "D": "Se remoto, dispensa-se a divulgação.",
+        "E": "É potencial ATIVO, não passivo."
+      }
+    },
+    {
+      "enunciado": "Sobre o JCP (Juros sobre Capital Próprio), é correto afirmar que:",
+      "alternativas": {
+        "A": "É despesa financeira para fins contábeis.",
+        "B": "Tem natureza de distribuição de lucro, semelhante a dividendos, não sendo despesa financeira para fins contábeis.",
+        "C": "É receita financeira.",
+        "D": "É reserva de capital.",
+        "E": "É passivo contingente."
+      },
+      "gabarito": "B",
+      "fundamentacao_correta": "O JCP tem natureza de DISTRIBUIÇÃO DE LUCRO, semelhante a dividendos. Para fins CONTÁBEIS (CPC), NÃO é despesa financeira: reduz o PL (lucros acumulados). Para fins TRIBUTÁRIOS, é dedutível (Lei 9.249/1995), mas essa é uma regra fiscal, não contábil. A banca cobra a natureza contábil de distribuição de lucro.",
+      "fundamentacao_erradas": {
+        "A": "Contabilmente, NÃO é despesa financeira: é distribuição de lucro. A dedutibilidade é apenas fiscal.",
+        "C": "Não é receita. É saída de recursos do PL.",
+        "D": "Não é reserva de capital. Reduz o PL via lucros acumulados.",
+        "E": "Não é passivo contingente."
+      }
+    },
+    {
+      "enunciado": "Sobre a variação cambial de passivos em moeda estrangeira, é correto afirmar que:",
+      "alternativas": {
+        "A": "Não afeta o resultado.",
+        "B": "Os passivos são convertidos pela taxa de fechamento; variação positiva (redução do passivo) é receita financeira e negativa (aumento) é despesa financeira.",
+        "C": "Os passivos são convertidos pela taxa histórica, sem variação.",
+        "D": "A variação cambial é sempre reserva de capital.",
+        "E": "A variação cambial de passivos é vedada pela LSA."
+      },
+      "gabarito": "B",
+      "fundamentacao_correta": "Passivos em moeda estrangeira são convertidos pela TAXA DE FECHAMENTO (CPC 02). A variação cambial afeta o RESULTADO: se a taxa cai, o passivo diminui → receita financeira (variação positiva); se a taxa sobe, o passivo aumenta → despesa financeira (variação negativa). Exceção: importação de imobilizado tem regra específica (até o desembaraço, integra o custo).",
+      "fundamentacao_erradas": {
+        "A": "Afeta o resultado (receita ou despesa financeira), salvo regra específica (importação de imobilizado).",
+        "C": "A conversão é pela taxa de FECHAMENTO, não histórica.",
+        "D": "Não é reserva de capital. Transita pelo resultado.",
+        "E": "É prevista e regulada (CPC 02), não vedada."
+      }
+    },
+    {
+      "enunciado": "Sobre arrendamentos (CPC 06 R2) para o arrendatário, é correto afirmar que:",
+      "alternativas": {
+        "A": "Todo arrendamento é registrado como despesa de aluguel, sem ativo ou passivo.",
+        "B": "Em regra, reconhece-se ativo de direito de uso e passivo de arrendamento, com exceções para curto prazo (até 12 meses, sem opção de compra) e ativo de baixo valor.",
+        "C": "O arrendatário só reconhece despesa, nunca ativo.",
+        "D": "O CPC 06 R2 foi revogado.",
+        "E": "O arrendamento é sempre classificado no Ativo Circulante."
+      },
+      "gabarito": "B",
+      "fundamentacao_correta": "Pelo CPC 06 (R2), o arrendatário reconhece, em regra, ATIVO DE DIREITO DE USO e PASSIVO DE ARRENDAMENTO (pelo valor presente dos pagamentos). Exceções: arrendamentos de CURTO PRAZO (até 12 meses, sem opção de compra) e de ATIVO DE BAIXO VALOR (ex.: computadores, móveis), que podem ser tratados como despesa.",
+      "fundamentacao_erradas": {
+        "A": "A regra é o reconhecimento de ativo e passivo, não apenas despesa.",
+        "C": "O arrendatário reconhece ativo de direito de uso e passivo de arrendamento.",
+        "D": "O CPC 06 (R2) está vigente (alinhado ao IFRS 16).",
+        "E": "O ativo de direito de uso é classificado conforme a natureza do bem (imobilizado, em regra), podendo ser Não Circulante."
+      }
+    }
+  ]
+}

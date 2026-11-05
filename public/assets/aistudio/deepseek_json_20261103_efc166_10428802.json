@@ -1,0 +1,490 @@
+{
+  "questoes": [
+    {
+      "enunciado": "Na DRE, o IPI destacado na nota fiscal do vendedor:",
+      "alternativas": {
+        "A": "Integra a receita bruta, pois compõe o valor da operação.",
+        "B": "Não integra a receita bruta, pois é tributo 'por fora', sendo destacado à parte.",
+        "C": "É dedução da receita bruta, como o ICMS.",
+        "D": "É despesa operacional, após o lucro bruto.",
+        "E": "É receita financeira."
+      },
+      "gabarito": "B",
+      "fundamentacao_correta": "O IPI é tributo FEDERAL 'por fora': não está embutido no preço, sendo destacado e somado ao valor da nota. Por isso, NÃO integra a receita bruta de vendas. Quem integra a receita bruta e é deduzido para se chegar à líquida são ICMS, ISS, PIS e COFINS ('por dentro'). A banca cobra a assimetria entre tributos 'por dentro' e 'por fora'.",
+      "fundamentacao_erradas": {
+        "A": "IPI não integra a receita bruta. A banca explora a confusão com o valor da nota.",
+        "C": "IPI não é dedução. As deduções são: devoluções, abatimentos, descontos incondicionais e ICMS/ISS/PIS/COFINS.",
+        "D": "O IPI não é despesa operacional do vendedor. Ele é destacado e não transita pela DRE (salvo regra específica de não recuperabilidade, que não é a regra).",
+        "E": "Não é receita financeira."
+      }
+    },
+    {
+      "enunciado": "Sobre o lucro bruto e o resultado operacional, é correto afirmar que:",
+      "alternativas": {
+        "A": "São sinônimos.",
+        "B": "O lucro bruto é a receita líquida menos o CMV; o resultado operacional é o lucro bruto menos as despesas operacionais (vendas, administrativas, financeiras etc.) mais outras receitas operacionais.",
+        "C": "O lucro bruto é obtido após a dedução das despesas administrativas.",
+        "D": "O resultado operacional é obtido antes do CMV.",
+        "E": "O lucro bruto inclui o resultado financeiro."
+      },
+      "gabarito": "B",
+      "fundamentacao_correta": "Lucro bruto = receita líquida − CMV. Resultado operacional = lucro bruto − despesas operacionais (vendas, administrativas, financeiras líquidas, outras despesas) + outras receitas operacionais. O lucro bruto mede o resultado da atividade principal após o custo; o operacional mede o resultado da operação após todas as despesas operacionais.",
+      "fundamentacao_erradas": {
+        "A": "São conceitos distintos e aparecem em linhas diferentes da DRE.",
+        "C": "O lucro bruto NÃO deduz despesas administrativas. Essas vêm depois, para chegar ao resultado operacional.",
+        "D": "O CMV é deduzido ANTES, para se chegar ao lucro bruto.",
+        "E": "O resultado financeiro é deduzido depois do lucro bruto, para compor o resultado operacional."
+      }
+    },
+    {
+      "enunciado": "Sobre a natureza da conta 'Despesa de Depreciação' e da conta 'Depreciação Acumulada', é correto afirmar que:",
+      "alternativas": {
+        "A": "Ambas são contas patrimoniais.",
+        "B": "A Despesa de Depreciação é conta de resultado (natureza devedora, DRE); a Depreciação Acumulada é conta retificadora do Ativo (natureza credora, Balanço).",
+        "C": "Ambas são contas de resultado.",
+        "D": "A Despesa de Depreciação é retificadora do Ativo; a Depreciação Acumulada é despesa.",
+        "E": "Ambas são contas do Passivo."
+      },
+      "gabarito": "B",
+      "fundamentacao_correta": "A DESPESA de depreciação é conta de RESULTADO (natureza devedora), apresentada na DRE, reduzindo o lucro. A DEPRECIAÇÃO ACUMULADA é conta retificadora do ATIVO (natureza credora), apresentada no Balanço, reduzindo o valor contábil do bem. A banca explora a confusão entre a despesa e a conta acumulada.",
+      "fundamentacao_erradas": {
+        "A": "A despesa é de resultado; só a acumulada é patrimonial.",
+        "C": "Só a despesa é de resultado. A acumulada é patrimonial.",
+        "D": "Está invertido.",
+        "E": "Nenhuma das duas é do Passivo."
+      }
+    },
+    {
+      "enunciado": "Sobre a reserva legal, é correto afirmar que ela pode deixar de ser constituída quando:",
+      "alternativas": {
+        "A": "A reserva legal atinge 20% do capital social realizado.",
+        "B": "A reserva legal somada às reservas de capital atinge 30% do capital social.",
+        "C": "O lucro líquido supera 50% do capital social.",
+        "D": "A companhia é aberta.",
+        "E": "Nunca pode deixar de ser constituída."
+      },
+      "gabarito": "B",
+      "fundamentacao_correta": "Há dois limites: (i) OBRIGATÓRIO — 20% do capital social realizado (a reserva legal não pode ultrapassar esse valor); (ii) FACULTATIVO — quando reserva legal + reservas de capital ≥ 30% do capital social, a companhia PODE deixar de constituir a reserva legal no exercício. A banca cobra os dois limites.",
+      "fundamentacao_erradas": {
+        "A": "20% é o limite OBRIGATÓRIO. Atingido esse valor, não se constitui mais. Mas o limite FACULTATIVO (30% com reservas de capital) é hipótese distinta.",
+        "C": "Não há esse critério na LSA.",
+        "D": "A regra vale para todas as S.A., abertas ou fechadas.",
+        "E": "Há hipóteses legais de dispensa."
+      }
+    },
+    {
+      "enunciado": "Sobre a reserva de incentivos fiscais, é correto afirmar que:",
+      "alternativas": {
+        "A": "É reserva de capital, formada por doações e subvenções.",
+        "B": "É reserva de lucros relacionada a doações/subvenções governamentais para investimento; pode ser excluída da base do dividendo obrigatório e deve ser recomposta quando houver lucros.",
+        "C": "É obrigatória em 5% do lucro líquido.",
+        "D": "Não pode ser usada para absorver prejuízos.",
+        "E": "Substitui a reserva legal."
+      },
+      "gabarito": "B",
+      "fundamentacao_correta": "A reserva de incentivos fiscais (art. 195-A, LSA) é reserva de LUCROS relacionada a doações/subvenções governamentais para INVESTIMENTO. Pode ser EXCLUÍDA da base do dividendo obrigatório. Uso: absorver prejuízos (após as demais reservas de lucros, exceto a legal) ou aumentar capital. Deve ser RECOMPOSTA quando a entidade auferir lucros.",
+      "fundamentacao_erradas": {
+        "A": "Doações/subvenções deixaram de ser reserva de capital (Lei 11.638/2007). Hoje são reserva de lucros (incentivos fiscais) ou receita diferida.",
+        "C": "Não há percentual fixo. Reserva legal é 5% do LL.",
+        "D": "Pode absorver prejuízos, após as demais reservas de lucros (exceto a legal).",
+        "E": "Não substitui a reserva legal."
+      }
+    },
+    {
+      "enunciado": "Sobre a reserva de retenção de lucros, é correto afirmar que:",
+      "alternativas": {
+        "A": "É baseada em orçamento de capital aprovado pela assembleia e tem prazo de até 5 anos, salvo projeto maior.",
+        "B": "É obrigatória em 5% do lucro líquido.",
+        "C": "Substitui a reserva legal.",
+        "D": "Não pode ser usada para investimentos.",
+        "E": "É reserva de capital."
+      },
+      "gabarito": "A",
+      "fundamentacao_correta": "A reserva de retenção de lucros (art. 196, LSA) é baseada em ORÇAMENTO DE CAPITAL aprovado pela assembleia, com prazo de até 5 anos, salvo projeto de maior duração. Justifica-se pela necessidade de financiar investimentos. É reserva de LUCROS.",
+      "fundamentacao_erradas": {
+        "B": "Não tem percentual fixo. O percentual de 5% é da reserva legal.",
+        "C": "Não substitui a reserva legal.",
+        "D": "É justamente para financiar investimentos previstos no orçamento.",
+        "E": "É reserva de LUCROS."
+      }
+    },
+    {
+      "enunciado": "Sobre o pagamento de dividendos obrigatórios, é correto afirmar que:",
+      "alternativas": {
+        "A": "É despesa financeira, reduzindo o resultado do exercício.",
+        "B": "É registrado no passivo (Dividendos a Pagar) contra Lucros Acumulados, na data do balanço, sem afetar a DRE.",
+        "C": "É receita da companhia.",
+        "D": "Aumenta o PL.",
+        "E": "É reserva de capital."
+      },
+      "gabarito": "B",
+      "fundamentacao_correta": "Os dividendos obrigatórios são registrados no PASSIVO (Dividendos a Pagar) na data do BALANÇO, contra Lucros Acumulados (PL). NÃO transitam pela DRE (não são despesa). Reduzem o PL. O lançamento é: D Lucros Acumulados / C Dividendos a Pagar.",
+      "fundamentacao_erradas": {
+        "A": "Não são despesa: são distribuição de lucro (redução do PL).",
+        "C": "Não são receita da companhia que distribui.",
+        "D": "Reduzem o PL.",
+        "E": "Não são reserva de capital."
+      }
+    },
+    {
+      "enunciado": "Sobre a base de cálculo do dividendo obrigatório quando o estatuto é omisso, é correto afirmar que corresponde a:",
+      "alternativas": {
+        "A": "25% do lucro líquido, sem ajustes.",
+        "B": "50% do lucro líquido ajustado (LL − reserva legal − reserva de contingências + reversão de contingências − reservas de incentivos fiscais − reserva de prêmio de debêntures).",
+        "C": "5% do lucro líquido, igual à reserva legal.",
+        "D": "100% do lucro líquido, sem ajustes.",
+        "E": "Não há regra legal quando o estatuto é omisso."
+      },
+      "gabarito": "B",
+      "fundamentacao_correta": "Se o estatuto for OMISSO, aplica-se o art. 202, II, LSA: dividendo = 50% do LUCRO LÍQUIDO AJUSTADO. O ajuste deduz: reserva legal, reserva de contingências, reserva de incentivos fiscais e reserva de prêmio de debêntures; soma reversão de contingências. Se o estatuto for posteriormente fixado, o mínimo será de 25% do lucro ajustado.",
+      "fundamentacao_erradas": {
+        "A": "25% é o mínimo quando o estatuto é FIXADO depois de omisso.",
+        "C": "5% é o percentual da reserva legal.",
+        "D": "Não se distribui 100% do lucro líquido sem ajustes.",
+        "E": "Há regra expressa no art. 202, II, LSA."
+      }
+    },
+    {
+      "enunciado": "Sobre a natureza da provisão, é correto afirmar que:",
+      "alternativas": {
+        "A": "É conta do PL.",
+        "B": "É passivo de prazo ou valor incerto, reconhecido quando há obrigação presente, saída provável de recursos e estimativa confiável.",
+        "C": "É conta retificadora do Ativo.",
+        "D": "É receita antecipada.",
+        "E": "É reserva de lucros."
+      },
+      "gabarito": "B",
+      "fundamentacao_correta": "Provisão (CPC 25) é passivo de prazo ou valor INCERTO. É reconhecida quando os três critérios são atendidos: (i) obrigação presente (legal ou implícita); (ii) saída PROVÁVEL de recursos; (iii) estimativa CONFIÁVEL. É contabilizada como passivo, com contrapartida em despesa.",
+      "fundamentacao_erradas": {
+        "A": "É Passivo, não PL.",
+        "C": "Não é retificadora do Ativo: é passivo exigível.",
+        "D": "Não é receita antecipada.",
+        "E": "Não é reserva de lucros."
+      }
+    },
+    {
+      "enunciado": "Sobre a divulgação de passivos contingentes, é correto afirmar que:",
+      "alternativas": {
+        "A": "São sempre divulgados, independentemente da probabilidade.",
+        "B": "São divulgados em notas explicativas quando a saída for POSSÍVEL; se REMOTA, dispensa-se a divulgação.",
+        "C": "São contabilizados quando prováveis.",
+        "D": "São contabilizados quando possíveis.",
+        "E": "São sempre divulgados, mas nunca contabilizados."
+      },
+      "gabarito": "B",
+      "fundamentacao_correta": "Passivo contingente NÃO é contabilizado. Divulga-se em notas explicativas quando a saída for POSSÍVEL. Se REMOTA, dispensa-se a divulgação. Se PROVÁVEL (e atendidos os três critérios), deixa de ser contingente e vira PROVISÃO (contabilizada).",
+      "fundamentacao_erradas": {
+        "A": "Se remoto, dispensa-se a divulgação.",
+        "C": "Se provável, vira provisão — mas isso não é 'passivo contingente contabilizado'.",
+        "D": "Se possível, apenas se divulga (não se contabiliza).",
+        "E": "Se provável, contabiliza-se como provisão."
+      }
+    },
+    {
+      "enunciado": "Sobre o ativo contingente, é correto afirmar que:",
+      "alternativas": {
+        "A": "É contabilizado quando provável.",
+        "B": "Não é contabilizado; divulga-se quando provável e, se praticamente certo, deixa de ser contingente e é reconhecido.",
+        "C": "É contabilizado quando remoto.",
+        "D": "É sempre divulgado, independentemente da probabilidade.",
+        "E": "É conta do Passivo Não Circulante."
+      },
+      "gabarito": "B",
+      "fundamentacao_correta": "Ativo contingente (CPC 25) NÃO é contabilizado (prudência: não antecipar lucros). Divulga-se em notas explicativas quando PROVÁVEL; se REMOTO, dispensa-se a divulgação. Se o ganho se tornar PRATICAMENTE CERTO, deixa de ser contingente e é reconhecido como ativo.",
+      "fundamentacao_erradas": {
+        "A": "Não se contabiliza ativo contingente, nem quando provável.",
+        "C": "Se remoto, dispensa-se até a divulgação.",
+        "D": "Se remoto, dispensa-se a divulgação.",
+        "E": "É potencial ATIVO, não passivo."
+      }
+    },
+    {
+      "enunciado": "Sobre o valor recuperável no teste de impairment (CPC 01), é correto afirmar que é:",
+      "alternativas": {
+        "A": "O menor entre o valor justo líquido de despesas de venda e o valor em uso.",
+        "B": "O maior entre o valor justo líquido de despesas de venda e o valor em uso.",
+        "C": "Sempre o valor justo.",
+        "D": "Sempre o valor em uso.",
+        "E": "O valor contábil."
+      },
+      "gabarito": "B",
+      "fundamentacao_correta": "O valor RECUPERÁVEL é o MAIOR entre: (i) valor justo líquido das despesas de venda; e (ii) valor em uso. A lógica é que a entidade recupera o maior benefício possível entre vender e usar. Se o valor CONTÁBIL superar o recuperável, reconhece-se perda por impairment.",
+      "fundamentacao_erradas": {
+        "A": "É o MAIOR, não o menor.",
+        "C": "Não é sempre o valor justo: considera-se também o valor em uso.",
+        "D": "Não é sempre o valor em uso: considera-se também o valor justo.",
+        "E": "O valor contábil é comparado ao recuperável; não é o recuperável."
+      }
+    },
+    {
+      "enunciado": "Sobre a depreciação de bem do imobilizado, é correto afirmar que ela:",
+      "alternativas": {
+        "A": "Cessa quando o ativo fica ocioso.",
+        "B": "Inicia quando o ativo está disponível para uso e cessa quando classificado como mantido para venda ou baixado; não cessa por ociosidade.",
+        "C": "Inicia na data da compra, ainda que o bem não esteja instalado.",
+        "D": "Cessa quando o ativo é totalmente depreciado, voltando a depreciar se houver reavaliação.",
+        "E": "É sempre calculada pelo método da soma dos dígitos."
+      },
+      "gabarito": "B",
+      "fundamentacao_correta": "A depreciação INICIA quando o ativo está DISPONÍVEL PARA USO (pronto para operar) e CESSA quando classificado como mantido para venda (CPC 31) ou baixado. NÃO CESSA por ociosidade. Métodos aceitos: linear, soma dos dígitos, unidades produzidas, horas trabalhadas.",
+      "fundamentacao_erradas": {
+        "A": "A ociosidade NÃO interrompe a depreciação.",
+        "C": "Inicia quando disponível para uso, não na compra.",
+        "D": "Após totalmente depreciado, não volta a depreciar (salvo reavaliação, que é outro instituto).",
+        "E": "O linear é o mais comum; a soma dos dígitos é apenas um dos métodos."
+      }
+    },
+    {
+      "enunciado": "Sobre o teste de impairment obrigatório anual, ele se aplica a:",
+      "alternativas": {
+        "A": "Todos os ativos do imobilizado, sem exceção.",
+        "B": "Goodwill, intangível com vida útil indefinida e intangível ainda não disponível para uso.",
+        "C": "Apenas ao imobilizado.",
+        "D": "Apenas ao intangível.",
+        "E": "Apenas ao ativo diferido."
+      },
+      "gabarito": "B",
+      "fundamentacao_correta": "O CPC 01 exige teste de RECUPERABILIDADE ANUAL (independentemente de indícios) para: (i) GOODWILL; (ii) INTANGÍVEL com vida útil INDEFINIDA; (iii) INTANGÍVEL ainda NÃO DISPONÍVEL PARA USO. Para os demais ativos, o teste é feito quando houver INDÍCIOS de desvalorização.",
+      "fundamentacao_erradas": {
+        "A": "Para o imobilizado em geral, o teste é por indícios, não anual obrigatório.",
+        "C": "Não se restringe ao imobilizado.",
+        "D": "Não se restringe ao intangível (inclui goodwill).",
+        "E": "O ativo diferido foi extinto."
+      }
+    },
+    {
+      "enunciado": "Sobre o Realizável a Longo Prazo (RLP), é correto afirmar que inclui:",
+      "alternativas": {
+        "A": "Apenas direitos realizáveis após o término do exercício seguinte.",
+        "B": "Direitos realizáveis após o término do exercício seguinte E direitos derivados de vendas, adiantamentos ou empréstimos a coligadas/controladas, diretores, acionistas ou participantes do lucro, quando NÃO usuais, mesmo que de curto prazo.",
+        "C": "Apenas empréstimos a coligadas, sempre.",
+        "D": "Apenas despesas antecipadas.",
+        "E": "Apenas aplicações financeiras."
+      },
+      "gabarito": "B",
+      "fundamentacao_correta": "O RLP (art. 179, II, LSA) inclui: (i) direitos realizáveis após o término do exercício seguinte; (ii) direitos derivados de vendas, adiantamentos ou empréstimos a sociedades coligadas/controladas, diretores, acionistas ou participantes do lucro, que NÃO constituam negócios usuais na exploração do objeto da companhia — mesmo que de curto prazo. A 'não usualidade' é a chave.",
+      "fundamentacao_erradas": {
+        "A": "Omite a segunda hipótese (operações não usuais com partes relacionadas).",
+        "C": "Empréstimos a coligadas só vão para o RLP quando NÃO USUAIS.",
+        "D": "Despesas antecipadas vão para o AC ou ANC conforme o prazo, mas não são a única hipótese de RLP.",
+        "E": "Aplicações financeiras não são a única hipótese de RLP."
+      }
+    },
+    {
+      "enunciado": "Sobre o MEP (Equivalência Patrimonial), é correto afirmar que ele é aplicável a:",
+      "alternativas": {
+        "A": "Todos os investimentos, inclusive especulativos.",
+        "B": "Coligadas, controladas, sociedades do mesmo grupo ou sob controle comum.",
+        "C": "Apenas controladas.",
+        "D": "Apenas coligadas.",
+        "E": "Apenas investimentos no exterior."
+      },
+      "gabarito": "B",
+      "fundamentacao_correta": "O MEP (art. 248, LSA, e CPC 18) aplica-se a: coligadas, controladas, sociedades do mesmo grupo ou sob controle comum. Não se aplica a investimentos especulativos (avaliados a valor justo) nem a outros investimentos permanentes irrelevantes.",
+      "fundamentacao_erradas": {
+        "A": "Investimentos especulativos são avaliados a valor justo, não por MEP.",
+        "C": "Não se restringe a controladas.",
+        "D": "Não se restringe a coligadas.",
+        "E": "Não se restringe a investimentos no exterior."
+      }
+    },
+    {
+      "enunciado": "Sobre a contabilização de dividendos recebidos de investida avaliada por MEP, é correto afirmar que:",
+      "alternativas": {
+        "A": "São receita imediata.",
+        "B": "Reduzem o valor do investimento, pois representam distribuição de lucro já reconhecido por MEP.",
+        "C": "Aumentam o valor do investimento.",
+        "D": "São despesa financeira.",
+        "E": "Não afetam o investimento."
+      },
+      "gabarito": "B",
+      "fundamentacao_correta": "Pelo MEP, o lucro da investida já foi reconhecido pelo investidor na proporção da participação. Quando a investida distribui dividendos, NÃO há nova receita: o dividendo REDUZ o valor do investimento. Lançamento: D Caixa / C Investimento (MEP). É fato permutativo.",
+      "fundamentacao_erradas": {
+        "A": "Não é receita: o lucro já foi reconhecido por MEP.",
+        "C": "Reduzem o investimento, não aumentam.",
+        "D": "Não é despesa.",
+        "E": "Afetam sim: reduzem o investimento."
+      }
+    },
+    {
+      "enunciado": "Sobre o goodwill em combinação de negócios, é correto afirmar que:",
+      "alternativas": {
+        "A": "É amortizado anualmente.",
+        "B": "Não é amortizado, mas é submetido ao teste de impairment anualmente ou sempre que houver indícios.",
+        "C": "É despesa imediata.",
+        "D": "É reserva de lucros.",
+        "E": "É passivo."
+      },
+      "gabarito": "B",
+      "fundamentacao_correta": "O goodwill (CPC 15/CPC 01) NÃO é amortizado. É submetido ao teste de RECUPERABILIDADE (impairment) anualmente ou sempre que houver indícios de perda. Se o valor contábil superar o recuperável, reconhece-se perda. Goodwill é ativo intangível.",
+      "fundamentacao_erradas": {
+        "A": "Não é amortizado.",
+        "C": "É ativado, não despesa imediata.",
+        "D": "É ativo, não reserva.",
+        "E": "É ativo, não passivo."
+      }
+    },
+    {
+      "enunciado": "Sobre a propriedade para investimento (CPC 28), é correto afirmar que:",
+      "alternativas": {
+        "A": "Todo imóvel alugado é classificado como imobilizado.",
+        "B": "Se o imóvel é mantido para auferir aluguel como FIM, é propriedade para investimento; se o aluguel é MEIO para a atividade, é imobilizado.",
+        "C": "É sempre avaliada pelo custo, vedado o valor justo.",
+        "D": "É classificada no Ativo Circulante.",
+        "E": "É sinônimo de imobilizado."
+      },
+      "gabarito": "B",
+      "fundamentacao_correta": "Pelo CPC 28, propriedade para investimento é o imóvel mantido para auferir ALUGUEL, valorização de capital ou ambos — quando o aluguel é o FIM. Se o imóvel é usado na operação e o aluguel é apenas MEIO (ex.: indústria que aluga galpão ocioso), classifica-se como IMOBILIZADO.",
+      "fundamentacao_erradas": {
+        "A": "Nem todo imóvel alugado é imobilizado: depende da finalidade.",
+        "C": "O CPC 28 permite valor justo ou custo.",
+        "D": "É Ativo Não Circulante (Investimentos).",
+        "E": "São conceitos distintos."
+      }
+    },
+    {
+      "enunciado": "Sobre gastos internos com intangível, é correto afirmar que:",
+      "alternativas": {
+        "A": "Pesquisa e desenvolvimento são sempre ativados.",
+        "B": "Gastos com PESQUISA são sempre despesa; gastos com DESENVOLVIMENTO podem ser ativados se atenderem aos critérios.",
+        "C": "Pesquisa pode ser ativada; desenvolvimento é sempre despesa.",
+        "D": "Ambos são sempre despesa.",
+        "E": "Ambos são sempre ativados."
+      },
+      "gabarito": "B",
+      "fundamentacao_correta": "Pelo CPC 04: PESQUISA = sempre DESPESA. DESENVOLVIMENTO = pode ser ATIVADO se atender aos critérios (viabilidade técnica, intenção de concluir, capacidade de uso/venda, benefícios futuros prováveis, recursos disponíveis e mensuração confiável).",
+      "fundamentacao_erradas": {
+        "A": "Pesquisa não é ativada.",
+        "C": "Está invertido.",
+        "D": "Desenvolvimento pode ser ativado.",
+        "E": "Pesquisa não pode ser ativada."
+      }
+    },
+    {
+      "enunciado": "Sobre o Ajuste a Valor Presente (AVP), é correto afirmar que:",
+      "alternativas": {
+        "A": "É aplicável apenas ao Ativo.",
+        "B": "No longo prazo, o ajuste é sempre feito; no curto prazo, apenas se o efeito for relevante.",
+        "C": "Substitui o regime de competência.",
+        "D": "É vedado pela LSA.",
+        "E": "Aplica-se apenas a operações com o exterior."
+      },
+      "gabarito": "B",
+      "fundamentacao_correta": "O AVP (CPC 12) separa o valor da transação dos juros embutidos. Regra: LONGO PRAZO = ajuste SEMPRE; CURTO PRAZO = ajuste se RELEVANTE. Aplica-se a Ativo e Passivo. A contrapartida é conta redutora, e os juros são apropriados por competência.",
+      "fundamentacao_erradas": {
+        "A": "Aplica-se também ao Passivo.",
+        "C": "É aplicação do regime de competência.",
+        "D": "É previsto pela LSA e pelo CPC 12.",
+        "E": "Aplica-se a qualquer operação de longo prazo (ou curto prazo relevante)."
+      }
+    },
+    {
+      "enunciado": "Sobre a conta 'Duplicatas Descontadas', é correto afirmar que:",
+      "alternativas": {
+        "A": "É redutora do Ativo (clientes).",
+        "B": "É Passivo Exigível, com encargos a transcorrer retificadores do passivo e despesa apropriada por competência.",
+        "C": "É receita financeira.",
+        "D": "É despesa operacional.",
+        "E": "É PL."
+      },
+      "gabarito": "B",
+      "fundamentacao_correta": "Pelo CPC 48, a conta 'Duplicatas Descontadas' é PASSIVO EXIGÍVEL (há obrigação de regresso). Os encargos a transcorrer são retificadores do passivo. A despesa de juros é apropriada por COMPETÊNCIA.",
+      "fundamentacao_erradas": {
+        "A": "A classificação como redutora do Ativo foi superada.",
+        "C": "Não é receita.",
+        "D": "Não é despesa: os juros são apropriados por competência.",
+        "E": "Não é PL: é obrigação com o banco."
+      }
+    },
+    {
+      "enunciado": "Sobre a contabilização inicial de empréstimos, é correto afirmar que:",
+      "alternativas": {
+        "A": "Reconhece-se o passivo pelo valor bruto, sem encargos a transcorrer.",
+        "B": "Reconhece-se caixa pelo valor líquido recebido, encargos a transcorrer (retificadora do passivo) e empréstimos a pagar pelo valor total.",
+        "C": "Reconhece-se receita imediata.",
+        "D": "Reconhece-se despesa imediata pelos juros totais.",
+        "E": "O empréstimo é classificado no PL."
+      },
+      "gabarito": "B",
+      "fundamentacao_correta": "Na contabilização inicial: D Caixa (valor LÍQUIDO recebido) / D Encargos a Transcorrer (retificadora do passivo) / C Empréstimos a Pagar (valor TOTAL). Os juros são apropriados por COMPETÊNCIA.",
+      "fundamentacao_erradas": {
+        "A": "Os encargos a transcorrer devem ser segregados.",
+        "C": "Empréstimo não é receita.",
+        "D": "Os juros são apropriados por competência.",
+        "E": "É Passivo, não PL."
+      }
+    },
+    {
+      "enunciado": "Sobre a variação cambial de passivos em moeda estrangeira, é correto afirmar que:",
+      "alternativas": {
+        "A": "Não afeta o resultado.",
+        "B": "Os passivos são convertidos pela taxa de fechamento; variação positiva (redução do passivo) é receita financeira e negativa (aumento) é despesa financeira.",
+        "C": "Os passivos são convertidos pela taxa histórica.",
+        "D": "A variação cambial é sempre reserva de capital.",
+        "E": "É vedada pela LSA."
+      },
+      "gabarito": "B",
+      "fundamentacao_correta": "Passivos em moeda estrangeira são convertidos pela TAXA DE FECHAMENTO (CPC 02). A variação afeta o RESULTADO: se a taxa cai, o passivo diminui → receita financeira; se sobe, o passivo aumenta → despesa financeira. Exceção: importação de imobilizado (até o desembaraço, integra o custo).",
+      "fundamentacao_erradas": {
+        "A": "Afeta o resultado, salvo regra específica.",
+        "C": "A conversão é pela taxa de fechamento.",
+        "D": "Transita pelo resultado.",
+        "E": "É prevista e regulada."
+      }
+    },
+    {
+      "enunciado": "Sobre o JCP (Juros sobre Capital Próprio), é correto afirmar que:",
+      "alternativas": {
+        "A": "É despesa financeira para fins contábeis.",
+        "B": "Tem natureza de distribuição de lucro, semelhante a dividendos, não sendo despesa financeira para fins contábeis.",
+        "C": "É receita financeira.",
+        "D": "É reserva de capital.",
+        "E": "É passivo contingente."
+      },
+      "gabarito": "B",
+      "fundamentacao_correta": "O JCP tem natureza de DISTRIBUIÇÃO DE LUCRO, semelhante a dividendos. Para fins CONTÁBEIS, NÃO é despesa financeira: reduz o PL (lucros acumulados). Para fins TRIBUTÁRIOS, é dedutível (Lei 9.249/1995) — regra fiscal, não contábil.",
+      "fundamentacao_erradas": {
+        "A": "Contabilmente, não é despesa financeira.",
+        "C": "Não é receita.",
+        "D": "Não é reserva de capital.",
+        "E": "Não é passivo contingente."
+      }
+    },
+    {
+      "enunciado": "Sobre as aplicações financeiras pelo CPC 48, é correto afirmar que as classificações possíveis são:",
+      "alternativas": {
+        "A": "Apenas custo amortizado.",
+        "B": "Custo amortizado, valor justo por meio de outros resultados abrangentes (VJORA) e valor justo por meio do resultado.",
+        "C": "Apenas valor justo por meio do resultado.",
+        "D": "Apenas VJORA.",
+        "E": "Apenas custo histórico."
+      },
+      "gabarito": "B",
+      "fundamentacao_correta": "O CPC 48 classifica os ativos financeiros em três categorias: (i) CUSTO AMORTIZADO; (ii) VJORA; (iii) VALOR JUSTO POR MEIO DO RESULTADO. A classificação depende do modelo de negócio e das características dos fluxos de caixa.",
+      "fundamentacao_erradas": {
+        "A": "Custo amortizado é apenas uma das categorias.",
+        "C": "Valor justo no resultado é apenas uma das categorias.",
+        "D": "VJORA é apenas uma das categorias.",
+        "E": "Custo histórico não é categoria do CPC 48 para ativos financeiros."
+      }
+    },
+    {
+      "enunciado": "Sobre o valor realizável líquido (VRL) dos estoques, é correto afirmar que é:",
+      "alternativas": {
+        "A": "O preço de venda estimado, sem deduções.",
+        "B": "O preço de venda estimado menos os custos para conclusão e as despesas necessárias para venda.",
+        "C": "O valor justo de mercado.",
+        "D": "O custo histórico corrigido.",
+        "E": "O valor em uso."
+      },
+      "gabarito": "B",
+      "fundamentacao_correta": "O VRL (CPC 16) é o preço de venda ESTIMADO menos os CUSTOS para conclusão e as DESPESAS necessárias para venda. Não se confunde com VALOR JUSTO (mercado) — o VRL é específico da entidade. Os estoques são mensurados pelo MENOR entre custo e VRL.",
+      "fundamentacao_erradas": {
+        "A": "O VRL deduz custos de conclusão e despesas de venda.",
+        "C": "Valor justo é conceito distinto.",
+        "D": "Custo histórico corrigido não é VRL.",
+        "E": "Valor em uso é conceito do CPC 01 (impairment)."
+      }
+    }
+  ]
+}

@@ -101,6 +101,20 @@ class MainActivity : ComponentActivity() {
                                     },
                                     onOpenVadeMecum = { page ->
                                         viewModel.openVadeMecum(page)
+                                    },
+                                    onOpenTimeAttack = { discId, secs, count ->
+                                        viewModel.openTimeAttack(discId, secs, count)
+                                    },
+                                    offlineSummary = uiState.offlineSummary,
+                                    onSyncOrVerifyOffline = {
+                                        viewModel.syncAndVerifyOfflineStorage()
+                                    },
+                                    offlineSyncMessage = uiState.offlineSyncMessage,
+                                    onDismissOfflineSyncMessage = {
+                                        viewModel.dismissOfflineSyncMessage()
+                                    },
+                                    onOpenBancoQuestoes = {
+                                        viewModel.openBancoQuestoes()
                                     }
                                 )
                             }
@@ -115,19 +129,34 @@ class MainActivity : ComponentActivity() {
                                     },
                                     onBackClick = {
                                         viewModel.backToHome()
+                                    },
+                                    onOpenBancoQuestoes = { discId ->
+                                        viewModel.openBancoQuestoes(discId)
                                     }
                                 )
                             }
 
                             is Screen.Playing -> {
-                                androidx.compose.runtime.LaunchedEffect(targetScreen.disciplineId, targetScreen.phaseId) {
-                                    simuladoViewModel.startSimulado(targetScreen.disciplineId, targetScreen.phaseId)
+                                androidx.compose.runtime.LaunchedEffect(targetScreen.disciplineId, targetScreen.phaseId, targetScreen.customQuestions) {
+                                    if (targetScreen.customQuestions != null && targetScreen.customQuestions.isNotEmpty()) {
+                                        simuladoViewModel.startSimuladoCustomTopic(
+                                            disciplineId = targetScreen.disciplineId,
+                                            topicTitle = targetScreen.customTitle ?: "Estudo do Dia",
+                                            questions = targetScreen.customQuestions
+                                        )
+                                    } else {
+                                        simuladoViewModel.startSimulado(targetScreen.disciplineId, targetScreen.phaseId)
+                                    }
                                 }
 
                                 QuizPlayScreen(
                                     viewModel = simuladoViewModel,
                                     onBackClick = {
-                                        viewModel.backToPhaseSelection()
+                                        if (targetScreen.customQuestions != null) {
+                                            viewModel.openBancoQuestoes(targetScreen.disciplineId)
+                                        } else {
+                                            viewModel.backToPhaseSelection()
+                                        }
                                     },
                                     onPhaseFinished = { summary ->
                                         viewModel.showPhaseResult(summary)
@@ -215,6 +244,49 @@ class MainActivity : ComponentActivity() {
                                 VadeMecumScreen(
                                     initialPage = targetScreen.initialPage,
                                     isAppDarkMode = isDarkMode,
+                                    onBackClick = {
+                                        viewModel.backToHome()
+                                    }
+                                )
+                            }
+
+                            is Screen.TimeAttack -> {
+                                val targetDiscipline = targetScreen.disciplineId ?: uiState.selectedDiscipline?.disciplineId ?: "contabilidade"
+                                val targetPhase = uiState.phases.firstOrNull()?.id ?: "${targetDiscipline}_fase_1"
+                                androidx.compose.runtime.LaunchedEffect(targetDiscipline, targetPhase) {
+                                    simuladoViewModel.setQuestionTimeLimit(targetScreen.secondsPerQuestion)
+                                    simuladoViewModel.startSimulado(targetDiscipline, targetPhase)
+                                }
+
+                                QuizPlayScreen(
+                                    viewModel = simuladoViewModel,
+                                    onBackClick = {
+                                        viewModel.backToHome()
+                                    },
+                                    onPhaseFinished = { summary ->
+                                        viewModel.showPhaseResult(summary)
+                                    }
+                                )
+                            }
+
+                            is Screen.BancoQuestoes -> {
+                                com.example.ui.screens.BancoQuestoesScreen(
+                                    allQuestions = uiState.allQuestions,
+                                    disciplines = uiState.disciplines,
+                                    allPhases = uiState.allPhases,
+                                    initialDisciplineId = targetScreen.initialDisciplineId,
+                                    initialPhaseId = targetScreen.initialPhaseId,
+                                    isDarkMode = isDarkMode,
+                                    onStartTopicStudy = { topicTitle, questions ->
+                                        viewModel.startCustomTopicStudy(
+                                            disciplineId = targetScreen.initialDisciplineId,
+                                            topicTitle = topicTitle,
+                                            questions = questions
+                                        )
+                                    },
+                                    onToggleBookmarkError = { question ->
+                                        viewModel.toggleQuestionBookmark(question)
+                                    },
                                     onBackClick = {
                                         viewModel.backToHome()
                                     }

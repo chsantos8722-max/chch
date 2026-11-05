@@ -1,0 +1,479 @@
+{
+  "questoes": [
+    {
+      "id": 1,
+      "enunciado": "O objeto de estudo da Contabilidade é:",
+      "alternativas": {
+        "A": "O patrimônio das entidades, entendido como o conjunto de bens, direitos e obrigações.",
+        "B": "Exclusivamente o lucro apurado pelas empresas ao final do exercício.",
+        "C": "As receitas e despesas decorrentes da atividade operacional.",
+        "D": "O fluxo de caixa gerado pelas operações de compra e venda.",
+        "E": "A pessoa física dos sócios e administradores da entidade."
+      },
+      "gabarito": "A",
+      "fundamentacao_correta": "A Contabilidade é uma ciência social aplicada cujo objeto é o PATRIMÔNIO das entidades, compreendido como o conjunto de bens (máquinas, dinheiro, imóveis), direitos (duplicatas a receber, créditos) e obrigações (fornecedores, empréstimos, salários a pagar). Todo o arcabouço contábil — contas, lançamentos, demonstrações — gira em torno da captação, registro e controle dessas variações patrimoniais. A finalidade é fornecer informação útil ao usuário, mas o OBJETO é o patrimônio. A doutrina clássica (Hilário Franco, por exemplo) define a Contabilidade como ciência que estuda o patrimônio e suas variações.",
+      "fundamentacao_erradas": {
+        "B": "Lucro é o RESULTADO da confrontação entre receitas e despesas, sendo consequência — não objeto — da Contabilidade. O objeto é mais amplo: o patrimônio como um todo (Ativo, Passivo e PL). O lucro é apenas uma das variações do PL.",
+        "C": "Receitas e despesas são contas de RESULTADO, que compõem o desempenho do período. Elas afetam o PL e, portanto, o patrimônio, mas não são o objeto em si. A banca costuma confundir objeto (patrimônio) com finalidade (informação para decisão) ou com contas de resultado.",
+        "D": "Fluxo de caixa é um recorte específico (regime de caixa) apresentado na DFC. Não representa o patrimônio, apenas a movimentação de disponibilidades. É uma demonstração, não o objeto da ciência contábil.",
+        "E": "A pessoa dos sócios NÃO se confunde com a entidade em razão do Princípio da Entidade. A Contabilidade estuda o patrimônio da ENTIDADE, não o dos sócios. Transações entre sócios e empresa são tratadas como operações da entidade, não como receita/despesa pessoal dos sócios."
+      }
+    },
+    {
+      "id": 2,
+      "enunciado": "A equação fundamental do patrimônio pode ser expressa por:",
+      "alternativas": {
+        "A": "Ativo = Passivo − Patrimônio Líquido.",
+        "B": "Ativo + Passivo = Patrimônio Líquido.",
+        "C": "Ativo = Passivo + Patrimônio Líquido.",
+        "D": "Patrimônio Líquido = Ativo + Passivo.",
+        "E": "Passivo = Ativo + Patrimônio Líquido."
+      },
+      "gabarito": "C",
+      "fundamentacao_correta": "A equação fundamental é Ativo = Passivo + PL, também interpretada como Aplicações de Recursos = Origens de Recursos. O Ativo representa onde os recursos foram aplicados (caixa, estoque, imobilizado); Passivo e PL representam de onde vieram (capital de terceiros e capital próprio). Como toda aplicação tem uma origem, os dois lados sempre se igualam. É a base do método das partidas dobradas.",
+      "fundamentacao_erradas": {
+        "A": "Essa equação está invertida. Se Ativo = Passivo − PL, então PL seria Passivo − Ativo, o que contraria a definição de PL como participação residual (Ativo − Passivo). Em situação normal (PL positivo), essa equação resultaria em valor incorreto.",
+        "B": "Essa forma somaria passivo ao ativo, o que não faz sentido conceitual: Ativo e Passivo são lados opostos do balanço, não se somam. O PL é a DIFERENÇA (Ativo − Passivo), não a soma.",
+        "D": "Essa equação inverteria os polos: coloca o PL como soma de Ativo + Passivo, quando o PL é justamente o RESÍDUO (Ativo − Passivo). Se PL = Ativo + Passivo, a igualdade fundamental seria violada.",
+        "E": "Mesma inversão: Passivo não é soma de Ativo + PL. O Passivo é apenas uma das ORIGENS de recursos, ao lado do PL. A soma das origens (Passivo + PL) é que iguala o Ativo."
+      }
+    },
+    {
+      "id": 3,
+      "enunciado": "Uma entidade apresenta Ativo de R$ 50.000,00 e Passivo de R$ 80.000,00. Nessa situação, é correto afirmar que:",
+      "alternativas": {
+        "A": "O Patrimônio Líquido é positivo em R$ 30.000,00 e a situação é superavitária.",
+        "B": "O Patrimônio Líquido é nulo e a situação é neutra.",
+        "C": "O Patrimônio Líquido é negativo em R$ 30.000,00, configurando passivo a descoberto.",
+        "D": "A situação é própria, pois o Ativo iguala o PL.",
+        "E": "O Passivo é menor que o Ativo, gerando lucro imediato de R$ 30.000,00."
+      },
+      "gabarito": "C",
+      "fundamentacao_correta": "Aplicando a equação fundamental: PL = Ativo − Passivo = 50.000 − 80.000 = −30.000. Quando o Passivo (obrigações) supera o Ativo (bens e direitos), o PL é NEGATIVO, situação chamada de PASSIVO A DESCOBERTO ou situação líquida deficitária/negativa. Significa que as dívidas consomem todo o patrimônio e ainda sobram obrigações sem cobertura. Não há lucro nessa situação — lucro é resultado de receitas > despesas, não de comparação estática de Ativo e Passivo.",
+      "fundamentacao_erradas": {
+        "A": "O PL positivo ocorre quando Ativo > Passivo (situação superavitária). Aqui o Passivo (80.000) é MAIOR que o Ativo (50.000), logo o PL é negativo. A banca induz ao erro quem inverte a subtração.",
+        "B": "PL nulo ocorre quando Ativo = Passivo (situação nula), o que não é o caso: 50.000 ≠ 80.000.",
+        "D": "Situação própria ocorre quando Ativo = PL, ou seja, Passivo = 0 (empresa sem capital de terceiros). Aqui há Passivo de 80.000, logo não é situação própria.",
+        "E": "Lucro é resultado do confronto entre receitas e despesas no período (regime de competência), não da simples comparação estática entre Ativo e Passivo. A diferença negativa de 30.000 é PL negativo, não lucro. A banca explora a confusão entre variação patrimonial e resultado."
+      }
+    },
+    {
+      "id": 4,
+      "enunciado": "A contratação de um empregado, por si só, é classificada como:",
+      "alternativas": {
+        "A": "Fato contábil permutativo, pois troca um elemento patrimonial por outro.",
+        "B": "Fato contábil modificativo, pois aumenta o Passivo da entidade.",
+        "C": "Fato contábil misto, pois envolve permuta e modificação simultâneas.",
+        "D": "Ato administrativo, pois não altera imediatamente o patrimônio da entidade.",
+        "E": "Fato contábil que aumenta o Patrimônio Líquido por gerar expectativa de receita futura."
+      },
+      "gabarito": "D",
+      "fundamentacao_correta": "A contratação de empregado é um ATO administrativo (ou ato contábil): é um evento relevante na gestão, mas não altera imediatamente a composição do patrimônio (Ativo, Passivo ou PL). Só se torna fato contábil quando gera efeitos patrimoniais concretos — por exemplo, quando o empregado trabalha e surge a obrigação de pagar salários (aí sim há fato: D Despesa de Salários / C Salários a Pagar). Outros exemplos de atos: assinatura de fiança, aval, contratação de seguro (antes do pagamento), emissão de nota promissória sem entrega de recursos.",
+      "fundamentacao_erradas": {
+        "A": "Fato permutativo exige troca entre elementos patrimoniais sem alterar o PL (ex.: compra de mercadoria à vista: sai caixa, entra estoque). A contratação não troca elementos patrimoniais — não há lançamento contábil no momento da contratação.",
+        "B": "Fato modificativo altera o PL por envolver receita ou despesa. A contratação, isoladamente, não gera receita nem despesa: não há despesa de salário até o serviço ser prestado (regime de competência).",
+        "C": "Fato misto combina permuta e modificação. Não é o caso: a contratação não produz nenhum lançamento contábil imediato.",
+        "E": "Expectativa de receita futura não é receita reconhecida; pelo regime de competência, receita só existe quando ganha. Além disso, a contratação gera, em regra, DESPESA futura (salários), não receita. A banca explora a confusão entre ato e fato."
+      }
+    },
+    {
+      "id": 5,
+      "enunciado": "Assinale a alternativa que apresenta conta que aumenta por DÉBITO:",
+      "alternativas": {
+        "A": "Fornecedores (Passivo Circulante).",
+        "B": "Capital Social (Patrimônio Líquido).",
+        "C": "Receita de Vendas (Resultado).",
+        "D": "Caixa (Ativo Circulante).",
+        "E": "Reserva Legal (Patrimônio Líquido)."
+      },
+      "gabarito": "D",
+      "fundamentacao_correta": "Contas do ATIVO têm natureza DEVEDORA: aumentam por débito e diminuem por crédito. Caixa é conta do Ativo Circulante (Disponibilidades), logo aumenta por débito. Regra mnemônica: A-D (Ativo e Despesa aumentam com Débito); P-P-R (Passivo, PL e Receita aumentam com Crédito). Aumentar o caixa é débito; diminuir é crédito.",
+      "fundamentacao_erradas": {
+        "A": "Fornecedores é conta do PASSIVO (obrigação com terceiros), natureza CREDORA: aumenta por crédito (quando a empresa compra a prazo) e diminui por débito (quando paga).",
+        "B": "Capital Social é conta do PL, natureza CREDORA: aumenta por crédito (integralização/subscrição) e diminui por débito (redução de capital, devolução).",
+        "C": "Receita de Vendas é conta de RESULTADO, natureza CREDORA: aumenta por crédito (reconhecimento da venda) e diminui por débito (estorno, devolução).",
+        "E": "Reserva Legal é conta do PL (reserva de lucros), natureza CREDORA: aumenta por crédito (constituição com 5% do lucro líquido) e diminui por débito (utilização para absorver prejuízo ou aumentar capital)."
+      }
+    },
+    {
+      "id": 6,
+      "enunciado": "A conta 'Depreciação Acumulada' é classificada como:",
+      "alternativas": {
+        "A": "Conta de despesa, natureza devedora, apresentada na DRE.",
+        "B": "Conta retificadora do Ativo, natureza credora, apresentada no Balanço Patrimonial.",
+        "C": "Conta retificadora do Passivo, natureza devedora, apresentada no Passivo Não Circulante.",
+        "D": "Conta de resultado, natureza credora, apresentada na DRE.",
+        "E": "Conta patrimonial do Passivo, natureza credora, apresentada no Passivo Circulante."
+      },
+      "gabarito": "B",
+      "fundamentacao_correta": "Depreciação Acumulada é conta RETIFICADORA do Ativo Imobilizado: fica no Ativo, mas com natureza CREDORA (contrária à do grupo), reduzindo o valor contábil do bem. É a contrapartida credora do lançamento de depreciação (D Despesa de Depreciação / C Depreciação Acumulada). Aparece no Balanço Patrimonial, deduzida do imobilizado (ex.: Máquinas R$ 100.000 − Depreciação Acumulada R$ 20.000 = valor contábil líquido R$ 80.000).",
+      "fundamentacao_erradas": {
+        "A": "A DESPESA de depreciação é conta de resultado, natureza devedora, apresentada na DRE. Já a DEPRECIAÇÃO ACUMULADA é conta patrimonial retificadora do Ativo, natureza credora. A banca explora a confusão entre a despesa (DRE) e a conta acumulada (BP).",
+        "C": "A conta não retifica o Passivo. É retificadora do ATIVO. Contas retificadoras do Passivo/PL (natureza devedora) são, por exemplo, juros passivos a transcorrer, ações em tesouraria, capital a integralizar.",
+        "D": "Não é conta de resultado — é conta patrimonial. A contrapartida (Despesa de Depreciação) é que vai na DRE.",
+        "E": "Não pertence ao Passivo. Pertence ao Ativo Imobilizado como conta redutora. A banca explora a semelhança entre 'natureza credora' (correta) e 'grupo Passivo' (incorreto)."
+      }
+    },
+    {
+      "id": 7,
+      "enunciado": "Sobre o método das partidas dobradas, é correto afirmar que:",
+      "alternativas": {
+        "A": "Todo débito tem um crédito de igual valor, de modo que a soma dos débitos é sempre igual à soma dos créditos.",
+        "B": "É possível registrar um débito sem o crédito correspondente, desde que o histórico justifique.",
+        "C": "A soma dos débitos é sempre maior que a soma dos créditos, pois o Ativo supera o Passivo.",
+        "D": "Foi criado no século XXI e substituiu o método das partidas simples.",
+        "E": "É sinônimo de regime de caixa, pois registra apenas entradas e saídas de numerário."
+      },
+      "gabarito": "A",
+      "fundamentacao_correta": "O método das partidas dobradas (também chamado de método veneziano, atribuído a Luca Pacioli em 1494) determina que todo lançamento tenha um débito e um crédito de IGUAL valor. Consequências: (i) soma dos débitos = soma dos créditos; (ii) não há débito sem crédito correspondente; (iii) mantém a igualdade Ativo = Passivo + PL. É a base de toda a escrituração contábil.",
+      "fundamentacao_erradas": {
+        "B": "O método VEDA débito sem crédito correspondente de igual valor. Um lançamento só é válido se houver débito(s) e crédito(s) de mesmo total. Histórico não supre a falta da contrapartida — se houver, o balancete não fecha.",
+        "C": "A igualdade é exatamente o contrário: soma dos débitos = soma dos créditos. O fato de o Ativo superar o Passivo não implica débitos maiores, pois o PL (também credor) entra na equação. O balancete só fecha quando débitos = créditos.",
+        "D": "O método é muito anterior ao século XXI: foi sistematizado por Luca Pacioli em 1494 (século XV). A banca explora erro grosseiro de data.",
+        "E": "Partidas dobradas é método de ESCRITURAÇÃO (débito/crédito), aplicável a TODOS os fatos patrimoniais, inclusive os que não movimentam caixa (ex.: compra a prazo). Regime de caixa é critério de RECONHECIMENTO (só quando há efetivo recebimento/pagamento). São conceitos distintos."
+      }
+    },
+    {
+      "id": 8,
+      "enunciado": "Um lançamento contábil que apresenta DOIS débitos e UM crédito é classificado como:",
+      "alternativas": {
+        "A": "Primeira fórmula (1 débito e 1 crédito).",
+        "B": "Segunda fórmula (1 débito e 2 ou mais créditos).",
+        "C": "Terceira fórmula (2 ou mais débitos e 1 crédito).",
+        "D": "Quarta fórmula (2 ou mais débitos e 2 ou mais créditos).",
+        "E": "Quinta fórmula (lançamento composto sem limite de contas)."
+      },
+      "gabarito": "C",
+      "fundamentacao_correta": "As fórmulas de lançamento seguem o macete 11, 12, 21, 22 (débitos × créditos): 1ª = 1 débito e 1 crédito; 2ª = 1 débito e 2 ou mais créditos; 3ª = 2 ou mais débitos e 1 crédito; 4ª = 2 ou mais débitos e 2 ou mais créditos. Dois débitos e um crédito configuram a 3ª fórmula (2×1). Exemplo: integralização de capital em dinheiro e imóvel — D Caixa, D Imóveis / C Capital a Integralizar.",
+      "fundamentacao_erradas": {
+        "A": "1ª fórmula é 1 débito e 1 crédito (1×1). Ex.: compra à vista. Não se aplica ao caso (há 2 débitos).",
+        "B": "2ª fórmula é 1 débito e 2 ou mais créditos (1×2 ou 1×n). Ex.: pagamento de fornecedor com parte em dinheiro e parte em cheque. Invertida em relação ao caso.",
+        "D": "4ª fórmula exige 2 ou mais débitos E 2 ou mais créditos (2×2 ou n×n). Aqui há apenas 1 crédito.",
+        "E": "Não existe 'quinta fórmula' na doutrina clássica. As fórmulas vão de 1ª a 4ª. A banca cria alternativa fictícia para confundir quem não decorou o macete."
+      }
+    },
+    {
+      "id": 9,
+      "enunciado": "Sobre o balancete de verificação, é correto afirmar que:",
+      "alternativas": {
+        "A": "É elaborado a partir do Livro Diário e detecta todos os erros de escrituração.",
+        "B": "É obrigatório por força da Lei 6.404/76 para todas as sociedades anônimas.",
+        "C": "É elaborado a partir do Livro Razão, verifica a igualdade entre débitos e créditos, mas NÃO detecta todos os erros.",
+        "D": "Só pode ser apresentado com 2 colunas (débito e crédito).",
+        "E": "É uma demonstração contábil obrigatória que integra o conjunto do CPC 26."
+      },
+      "gabarito": "C",
+      "fundamentacao_correta": "O balancete é demonstrativo AUXILIAR elaborado a partir do LIVRO RAZÃO (que possui os saldos por conta). Sua função é verificar a igualdade matemática débitos = créditos. Não é obrigatório pela legislação societária e NÃO detecta todos os erros: se houver troca de conta de MESMA natureza (ex.: débito em Caixa quando deveria ser em Bancos), os totais permanecem iguais e o erro passa. Pode ter 2, 4, 6 ou 8 colunas; o de 8 colunas mostra saldos anteriores, movimento, saldos do período e saldos atuais.",
+      "fundamentacao_erradas": {
+        "A": "É elaborado a partir do RAZÃO (que tem saldos por conta), não do Diário (que é cronológico). E não detecta todos os erros — erros de mesma natureza, omissões e compensações passam despercebidos.",
+        "B": "Não é obrigatório pela Lei 6.404/76. É instrumento de controle interno. A obrigatoriedade é do Diário (e do Razão em certas situações, como lucro real).",
+        "D": "Pode ter 2, 4, 6 ou 8 colunas. O de 8 colunas é o mais completo (saldo anterior, movimento do período, saldo do período e saldo atual).",
+        "E": "Não integra o conjunto completo do CPC 26 (BP, DRE, DRA, DMPL, DFC, notas explicativas e DVA quando exigido). É demonstrativo auxiliar, não demonstração contábil obrigatória."
+      }
+    },
+    {
+      "id": 10,
+      "enunciado": "Sobre o regime de competência, é correto afirmar que:",
+      "alternativas": {
+        "A": "Receitas e despesas são reconhecidas quando efetivamente recebidas ou pagas.",
+        "B": "Receitas e despesas são reconhecidas quando ganhas e incorridas, independentemente de recebimento ou pagamento.",
+        "C": "É utilizado exclusivamente na DFC, sendo as demais demonstrações elaboradas pelo regime de caixa.",
+        "D": "Não é aceito pela Lei 6.404/76, que impõe o regime de caixa.",
+        "E": "Aplica-se apenas às receitas, ficando as despesas sujeitas ao regime de caixa."
+      },
+      "gabarito": "B",
+      "fundamentacao_correta": "Pelo regime de competência, a receita é reconhecida quando GANHA (fato gerador) e a despesa quando INCORRIDA, independentemente do recebimento ou pagamento. É a regra da Lei 6.404/76 (art. 177) e do CPC 26. Exemplo: venda a prazo em dezembro — receita reconhecida em dezembro, mesmo que o recebimento ocorra em janeiro. Despesa de salário de dezembro é reconhecida em dezembro, mesmo que paga em janeiro.",
+      "fundamentacao_erradas": {
+        "A": "Essa é a definição do REGIME DE CAIXA, usado apenas em situações específicas (DFC). No Brasil, a regra geral é competência.",
+        "C": "Está invertido: todas as demonstrações são por COMPETÊNCIA, EXCETO a DFC, que é por CAIXA. A banca costuma trocar os polos.",
+        "D": "A Lei 6.404/76 (art. 177) determina expressamente o regime de competência para a escrituração. O regime de caixa é exceção (DFC).",
+        "E": "O regime de competência aplica-se a RECEITAS E DESPESAS, simetricamente. Não há regime híbrido: ambos seguem o mesmo critério."
+      }
+    },
+    {
+      "id": 11,
+      "enunciado": "Ao final do período, se as receitas superarem as despesas, a conta ARE (Apuração do Resultado do Exercício) apresentará:",
+      "alternativas": {
+        "A": "Saldo devedor, indicando prejuízo do exercício.",
+        "B": "Saldo credor, indicando lucro do exercício.",
+        "C": "Saldo nulo, pois receitas e despesas se anulam.",
+        "D": "Saldo credor, indicando prejuízo do exercício.",
+        "E": "Saldo devedor, indicando lucro do exercício."
+      },
+      "gabarito": "B",
+      "fundamentacao_correta": "Na ARE, as receitas são transferidas por débito e as despesas por crédito (encerramento). Se receitas > despesas, o saldo da ARE é CREDOR, indicando LUCRO. Esse saldo é então transferido para Lucros ou Prejuízos Acumulados no PL (D ARE / C Lucros Acumulados). Se despesas > receitas, a ARE fica com saldo DEVEDOR (prejuízo).",
+      "fundamentacao_erradas": {
+        "A": "Saldo devedor na ARE indica PREJUÍZO, não lucro. Ocorre quando despesas > receitas.",
+        "C": "Saldo nulo só ocorre quando receitas = despesas (resultado nulo). Não é o caso do enunciado.",
+        "D": "O saldo credor indica LUCRO, não prejuízo. A banca explora a confusão entre natureza do saldo e o resultado que ele representa.",
+        "E": "O saldo devedor indica PREJUÍZO, não lucro. A banca inverte a correlação saldo/resultado."
+      }
+    },
+    {
+      "id": 12,
+      "enunciado": "De acordo com o art. 176 da Lei 6.404/76, são demonstrações contábeis obrigatórias para as sociedades por ações:",
+      "alternativas": {
+        "A": "Balanço Patrimonial, DLPA, DRE, DFC e DVA (sendo a DVA obrigatória apenas para companhia aberta).",
+        "B": "Apenas Balanço Patrimonial e DRE.",
+        "C": "Apenas Balanço Patrimonial, DRE e DFC.",
+        "D": "Balanço Patrimonial, DRE, DLPA e DOAR.",
+        "E": "Balanço Patrimonial, DRE, DMPL e DFC, sendo a DMPL obrigatória por lei."
+      },
+      "gabarito": "A",
+      "fundamentacao_correta": "O art. 176 da Lei 6.404/76 lista: (i) Balanço Patrimonial; (ii) Demonstração dos Lucros ou Prejuízos Acumulados (DLPA); (iii) DRE; (iv) DFC; (v) DVA, esta última obrigatória apenas para COMPANHIA ABERTA. A companhia fechada com PL inferior a R$ 2.000.000,00 é dispensada da DFC. A DOAR foi extinta. A DMPL não é exigida pela LSA, embora integre o conjunto completo pelo CPC 26.",
+      "fundamentacao_erradas": {
+        "B": "A LSA exige mais que BP e DRE: também DLPA, DFC e, para companhia aberta, DVA.",
+        "C": "Além de BP, DRE e DFC, a LSA exige a DLPA e, para companhia aberta, a DVA.",
+        "D": "A DOAR foi extinta (substituída pela DFC). A alternativa mistura demonstração inexistente com omissão da DFC.",
+        "E": "A DMPL NÃO é obrigatória pela LSA (é exigida pelo CPC 26 no conjunto completo, mas não consta do rol do art. 176). Além disso, a alternativa omite a DLPA e a DVA (esta para companhia aberta)."
+      }
+    },
+    {
+      "id": 13,
+      "enunciado": "A única demonstração contábil elaborada pelo regime de caixa é:",
+      "alternativas": {
+        "A": "Demonstração do Resultado do Exercício (DRE).",
+        "B": "Balanço Patrimonial (BP).",
+        "C": "Demonstração dos Fluxos de Caixa (DFC).",
+        "D": "Demonstração das Mutações do Patrimônio Líquido (DMPL).",
+        "E": "Demonstração do Valor Adicionado (DVA)."
+      },
+      "gabarito": "C",
+      "fundamentacao_correta": "A DFC é a ÚNICA demonstração elaborada pelo regime de CAIXA, pois seu objetivo é evidenciar as movimentações efetivas de caixa e equivalentes (entradas e saídas). Todas as demais (BP, DRE, DMPL, DVA, DRA) seguem o regime de COMPETÊNCIA. A banca cobra muito essa exceção.",
+      "fundamentacao_erradas": {
+        "A": "A DRE é por COMPETÊNCIA: receitas ganhas e despesas incorridas, independentemente de recebimento/pagamento.",
+        "B": "O BP é estático (foto) e reflete saldos por competência — não evidencia fluxo de caixa.",
+        "D": "A DMPL é por COMPETÊNCIA: evidencia as mutações do PL (lucro, reservas, dividendos, AAP, ações em tesouraria), não fluxo de caixa.",
+        "E": "A DVA é por COMPETÊNCIA: evidencia a geração e distribuição do valor adicionado, com base em receitas e insumos do período."
+      }
+    },
+    {
+      "id": 14,
+      "enunciado": "Pelo CPC 26, um ativo é classificado como CIRCULANTE quando:",
+      "alternativas": {
+        "A": "Sempre que for realizável em até 12 meses, sem qualquer outra hipótese.",
+        "B": "Espera-se realizá-lo, vendê-lo ou consumi-lo no ciclo operacional normal; OU está mantido para negociação; OU espera-se realizá-lo em até 12 meses; OU é caixa ou equivalente de caixa.",
+        "C": "Apenas quando se tratar de caixa ou equivalente de caixa.",
+        "D": "Quando for mantido para uso na produção de mercadorias ou serviços.",
+        "E": "Quando for ativo intangível com vida útil indefinida."
+      },
+      "gabarito": "B",
+      "fundamentacao_correta": "O CPC 26 estabelece QUATRO hipóteses (alternativas entre si) para classificação no circulante: (i) espera-se realizar, vender ou consumir no ciclo operacional normal; (ii) está mantido para negociação; (iii) espera-se realizar em até 12 meses após o período de reporte; (iv) é caixa ou equivalente de caixa (salvo restrição de troca/uso por pelo menos 12 meses). Basta UMA delas. A LSA, por sua vez, usa redação semelhante (disponibilidades, direitos realizáveis no curso do exercício seguinte, despesas do exercício seguinte).",
+      "fundamentacao_erradas": {
+        "A": "A regra dos 12 meses é apenas UMA das hipóteses. O ciclo operacional pode ser superior a 12 meses e, ainda assim, o ativo ser circulante. Além disso, caixa e equivalentes são circulantes independentemente de prazo.",
+        "C": "Caixa é apenas uma das hipóteses. Estoques, clientes, despesas antecipadas e ativos mantidos para negociação também são circulantes.",
+        "D": "Ativo mantido para uso na produção é, em regra, IMOBILIZADO (não circulante), pois se espera utilizá-lo por mais de um período.",
+        "E": "Intangível com vida útil indefinida é classificado no ATIVO NÃO CIRCULANTE (grupo Intangível), e não no circulante."
+      }
+    },
+    {
+      "id": 15,
+      "enunciado": "NÃO é classificada como disponibilidade:",
+      "alternativas": {
+        "A": "Caixa.",
+        "B": "Bancos conta movimento.",
+        "C": "Aplicações de liquidez imediata com insignificante risco de mudança de valor.",
+        "D": "Banco em liquidação.",
+        "E": "Numerário em trânsito."
+      },
+      "gabarito": "D",
+      "fundamentacao_correta": "Disponibilidades são os recursos de liquidez imediata: caixa, bancos conta movimento, numerário em trânsito e aplicações de liquidez imediata com insignificante risco de mudança de valor (ex.: CDB com liquidez diária). NÃO entram: banco em liquidação (a instituição não honrará os valores — deve ser reclassificado, em regra, para perdas ou para contas a receber com provisão), depósitos vinculados de curto prazo (há restrição) e aplicações com risco considerável.",
+      "fundamentacao_erradas": {
+        "A": "Caixa é a disponibilidade por excelência.",
+        "B": "Bancos conta movimento é disponibilidade clássica.",
+        "C": "Aplicações de liquidez imediata com insignificante risco são equivalentes de caixa, logo disponibilidades.",
+        "E": "Numerário em trânsito (ex.: valores entre a matriz e a filial) é disponibilidade, pois está à disposição da entidade."
+      }
+    },
+    {
+      "id": 16,
+      "enunciado": "Pelo CPC 16, os estoques devem ser mensurados pelo:",
+      "alternativas": {
+        "A": "Maior valor entre o custo e o valor justo.",
+        "B": "Menor valor entre o custo e o valor realizável líquido.",
+        "C": "Custo histórico, sempre, vedado qualquer ajuste.",
+        "D": "Valor de mercado, sempre, vedado o uso do custo.",
+        "E": "Maior valor entre o valor justo e o valor em uso."
+      },
+      "gabarito": "B",
+      "fundamentacao_correta": "O CPC 16 determina que os estoques sejam mensurados pelo MENOR entre o CUSTO e o VALOR REALIZÁVEL LÍQUIDO (VRL). VRL = preço de venda estimado − custos para conclusão − despesas necessárias para venda. Se o VRL for menor que o custo (ex.: obsolescência, queda de preço), reconhece-se perda por desvalorização. Não se confunde com VALOR JUSTO (valor de mercado, específico do mercado) — o VRL é específico da entidade.",
+      "fundamentacao_erradas": {
+        "A": "A regra é o MENOR, não o maior. O maior superaria o benefício econômico esperado.",
+        "C": "O custo é a base, mas há ajuste obrigatório ao VRL quando este for menor (teste de recuperabilidade específico do CPC 16).",
+        "D": "O custo é a base de mensuração; o valor de mercado (VRL) só entra se FOR MENOR que o custo. Não se usa exclusivamente o mercado.",
+        "E": "Essa é a regra do CPC 01 (impairment) para ativos em geral, não do CPC 16 para estoques."
+      }
+    },
+    {
+      "id": 17,
+      "enunciado": "O método de avaliação de estoques PROIBIDO pela legislação brasileira é:",
+      "alternativas": {
+        "A": "PEPS (Primeiro que Entra, Primeiro que Sai).",
+        "B": "UEPS (Último que Entra, Primeiro que Sai).",
+        "C": "Custo médio ponderado móvel.",
+        "D": "Custo específico.",
+        "E": "Método do varejo."
+      },
+      "gabarito": "B",
+      "fundamentacao_correta": "O UEPS é VEDADO pela legislação brasileira (art. 295 do RIR/2018 e CPC 16) porque, em economia inflacionária, reduz artificialmente o lucro e, por consequência, a tributação. Pode ser usado apenas para fins GERENCIAIS. Os métodos aceitos: PEPS, custo médio ponderado (fixo ou móvel) e custo específico (para bens não intercambiáveis).",
+      "fundamentacao_erradas": {
+        "A": "PEPS é permitido e, em inflação, gera menor CMV, maior estoque final e maior lucro.",
+        "C": "Custo médio ponderado é permitido, sendo o método mais comum. Se a questão não especificar, usa-se a média ponderada MÓVEL.",
+        "D": "Custo específico é permitido para bens não intercambiáveis (aeronaves, navios, automóveis, obras de arte).",
+        "E": "O método do varejo é permitido para varejistas, quando há margem fixa e controle por preço de venda."
+      }
+    },
+    {
+      "id": 18,
+      "enunciado": "Sobre IPI e ICMS nas operações com mercadorias, é correto afirmar que:",
+      "alternativas": {
+        "A": "O IPI é 'por dentro' e o ICMS é 'por fora'.",
+        "B": "Ambos são 'por dentro', integrando o preço da mercadoria.",
+        "C": "O IPI é 'por fora' (não integra o preço, somando-se a ele) e o ICMS é 'por dentro' (já embutido no preço).",
+        "D": "Ambos são 'por fora', somando-se ao preço.",
+        "E": "O IPI é estadual e o ICMS é federal."
+      },
+      "gabarito": "C",
+      "fundamentacao_correta": "O IPI é tributo FEDERAL 'por fora': não está incluso no preço da mercadoria, sendo somado ao valor da nota (destacado à parte). O ICMS é tributo ESTADUAL 'por dentro': já está embutido no preço da mercadoria, compondo a base de cálculo. O mesmo vale para PIS/COFINS (federais, 'por dentro'). Por isso, o IPI NÃO integra a receita bruta, mas ICMS, PIS e COFINS integram (são deduções).",
+      "fundamentacao_erradas": {
+        "A": "Inverte os conceitos: IPI é 'por fora', ICMS é 'por dentro'.",
+        "B": "Apenas ICMS, PIS e COFINS são 'por dentro'. O IPI é 'por fora'.",
+        "D": "Apenas o IPI é 'por fora'. Os demais são 'por dentro'.",
+        "E": "Inverte a competência: IPI é FEDERAL e ICMS é ESTADUAL. A banca explora a confusão de entes tributantes."
+      }
+    },
+    {
+      "id": 19,
+      "enunciado": "São características qualitativas FUNDAMENTAIS da informação contábil, segundo o CPC 00 (R2):",
+      "alternativas": {
+        "A": "Comparabilidade e tempestividade.",
+        "B": "Relevância e representação fidedigna.",
+        "C": "Compreensibilidade e verificabilidade.",
+        "D": "Materialidade e consistência.",
+        "E": "Tempestividade e relevância."
+      },
+      "gabarito": "B",
+      "fundamentacao_correta": "O CPC 00 (R2) divide as características qualitativas em FUNDAMENTAIS e DE MELHORIA. Fundamentais: (i) RELEVÂNCIA (capaz de fazer diferença nas decisões; abrange valor preditivo, valor confirmatório e materialidade) e (ii) REPRESENTAÇÃO FIDEDIGNA (completa, neutra e isenta de erros). De melhoria: comparabilidade, capacidade de verificação, tempestividade e compreensibilidade.",
+      "fundamentacao_erradas": {
+        "A": "Comparabilidade e tempestividade são características de MELHORIA, não fundamentais.",
+        "C": "Compreensibilidade e verificabilidade são de MELHORIA.",
+        "D": "Materialidade é ASPECTO da relevância (não é característica autônoma); consistência é meio para atingir comparabilidade, não característica fundamental. A banca explora o erro de tratar materialidade como característica autônoma.",
+        "E": "Tempestividade é de MELHORIA. Só a relevância é fundamental nessa combinação."
+      }
+    },
+    {
+      "id": 20,
+      "enunciado": "Sobre o tratamento dos descontos na DRE, é correto afirmar que:",
+      "alternativas": {
+        "A": "O desconto incondicional (comercial) deduz a receita bruta; o desconto condicional (financeiro) é despesa financeira.",
+        "B": "Ambos os descontos deduzem a receita bruta.",
+        "C": "Ambos os descontos são despesas financeiras.",
+        "D": "O desconto comercial é despesa financeira; o financeiro deduz a receita bruta.",
+        "E": "Nenhum desconto afeta a DRE, pois são registrados diretamente no PL."
+      },
+      "gabarito": "A",
+      "fundamentacao_correta": "Desconto INCONDICIONAL (comercial) é concedido no momento da negociação, sem condição — deduz a RECEITA BRUTA (junto com devoluções, abatimentos e impostos sobre vendas). Desconto CONDICIONAL (financeiro) depende de evento posterior (ex.: pagamento antecipado) — é tratado como DESPESA FINANCEIRA. A banca explora a confusão entre os dois tipos.",
+      "fundamentacao_erradas": {
+        "B": "Apenas o incondicional deduz a receita bruta. O condicional é despesa financeira.",
+        "C": "Apenas o condicional é despesa financeira. O incondicional deduz a receita bruta.",
+        "D": "Está invertido: comercial deduz receita bruta; financeiro é despesa.",
+        "E": "Ambos afetam a DRE — o incondicional como dedução da receita bruta; o condicional como despesa financeira."
+      }
+    },
+    {
+      "id": 21,
+      "enunciado": "Sobre a reserva legal, é correto afirmar que é constituída com:",
+      "alternativas": {
+        "A": "5% do lucro líquido, até o limite de 20% do capital social realizado.",
+        "B": "10% do lucro líquido, até o limite de 30% do capital social.",
+        "C": "5% da receita bruta, sem limite.",
+        "D": "20% do lucro líquido, até o limite de 5% do capital social.",
+        "E": "25% do lucro líquido, até o limite de 50% do capital social."
+      },
+      "gabarito": "A",
+      "fundamentacao_correta": "A reserva legal é constituída com 5% do lucro líquido do exercício, até atingir 20% do capital social REALIZADO (limite obrigatório). Há limite FACULTATIVO: a companhia pode deixar de constituir quando reserva legal + reservas de capital ≥ 30% do capital social. Uso: compensar prejuízos ou aumentar capital. Não pode ser distribuída como dividendo.",
+      "fundamentacao_erradas": {
+        "B": "Os percentuais estão errados: 5% do LL e 20% do capital realizado (não 10% e 30%).",
+        "C": "A base é o LUCRO LÍQUIDO, não a receita bruta, e há limite de 20% do capital realizado.",
+        "D": "Percentuais invertidos: 5% do LL e 20% do capital realizado.",
+        "E": "Percentuais incorretos: 5% e 20% são os corretos (25% é o mínimo de dividendo se o estatuto for omisso, e 50% é base do dividendo omisso — a banca mistura temas)."
+      }
+    },
+    {
+      "id": 22,
+      "enunciado": "Sobre os dividendos, é correto afirmar que:",
+      "alternativas": {
+        "A": "São despesa financeira e reduzem o resultado do exercício.",
+        "B": "Não são despesa; reduzem o PL; os obrigatórios são registrados no passivo na data do balanço.",
+        "C": "São receita da companhia que os distribui.",
+        "D": "Aumentam o PL, pois representam distribuição de lucro.",
+        "E": "São classificados como reserva de capital."
+      },
+      "gabarito": "B",
+      "fundamentacao_correta": "Dividendos NÃO são despesa (não transitam pela DRE) — são distribuição de lucro aos sócios, reduzindo o PL. Os dividendos OBRIGATÓRIOS são registrados no PASSIVO na data do balanço (D Lucros Acumulados / C Dividendos a Pagar). Os adicionais declarados após o período vão apenas em nota explicativa; os declarados antes do fechamento permanecem no PL até aprovação. A banca explora a confusão com despesa.",
+      "fundamentacao_erradas": {
+        "A": "Dividendo não é despesa financeira — é distribuição de lucro. Não afeta a DRE; reduz diretamente o PL.",
+        "C": "Não é receita da companhia que distribui. É saída de recursos do PL. Poderia ser receita para o ACIONISTA (que recebe), mas nunca para a companhia.",
+        "D": "Dividendo DIMINUI o PL, pois representa saída de recursos do patrimônio para os sócios.",
+        "E": "Não é reserva de capital. Reservas de capital têm origem em transações com sócios (ágio, alienação de partes beneficiárias, bônus de subscrição) — não em distribuição de lucro."
+      }
+    },
+    {
+      "id": 23,
+      "enunciado": "Sobre provisões e passivos contingentes, é correto afirmar que:",
+      "alternativas": {
+        "A": "O passivo contingente é contabilizado quando a saída de recursos for provável.",
+        "B": "A provisão é contabilizada quando há obrigação presente, saída provável de recursos e estimativa confiável; o passivo contingente não é contabilizado, mas divulgado quando possível.",
+        "C": "A provisão nunca é contabilizada, apenas divulgada em notas explicativas.",
+        "D": "Ambos são sempre contabilizados, independentemente da probabilidade.",
+        "E": "O passivo contingente se contabiliza e a provisão apenas se divulga."
+      },
+      "gabarito": "B",
+      "fundamentacao_correta": "Pelo CPC 25: PROVISÃO é passivo de prazo ou valor incerto, reconhecido quando há (i) obrigação presente (legal ou implícita), (ii) saída PROVÁVEL de recursos e (iii) estimativa CONFIÁVEL. É CONTABILIZADA. PASSIVO CONTINGENTE é obrigação POSSÍVEL (ou presente que não atende aos critérios de reconhecimento). NÃO é contabilizado; divulga-se em nota explicativa quando possível; se REMOTA, dispensa-se a divulgação.",
+      "fundamentacao_erradas": {
+        "A": "Passivo contingente NÃO é contabilizado, mesmo quando provável (se provável, vira provisão — desde que atenda aos três critérios). A banca explora a confusão entre provável (provisão) e possível (contingente).",
+        "C": "A provisão é exatamente o que SE contabiliza. Quem não se contabiliza é o passivo contingente.",
+        "D": "Só a provisão é contabilizada. O passivo contingente não é, e o ativo contingente também não (só divulga se provável; se praticamente certo, deixa de ser contingente e é reconhecido).",
+        "E": "Está invertido: provisão se contabiliza; passivo contingente se divulga."
+      }
+    },
+    {
+      "id": 24,
+      "enunciado": "Sobre a depreciação de bens do imobilizado, é correto afirmar que:",
+      "alternativas": {
+        "A": "Cessa quando o ativo fica ocioso, pois não há geração de benefícios.",
+        "B": "Inicia quando o ativo está disponível para uso e não cessa por ociosidade, cessando quando classificado como mantido para venda ou baixado.",
+        "C": "É sempre calculada pelo método da soma dos dígitos, vedados os demais.",
+        "D": "Não se aplica ao imobilizado, apenas ao intangível.",
+        "E": "É receita financeira, pois recupera o custo do bem ao longo do tempo."
+      },
+      "gabarito": "B",
+      "fundamentacao_correta": "A depreciação INICIA quando o ativo está disponível para uso (pronto para operar) e CESSA quando o ativo é classificado como mantido para venda (CPC 31) ou quando é baixado. NÃO CESSA por ociosidade — a perda de valor por uso/tempo/deterioração continua. Métodos aceitos: linear (quotas constantes), soma dos dígitos, unidades produzidas, horas trabalhadas. Revisão de vida útil e valor residual: pelo menos anualmente, com efeito prospectivo (mudança de estimativa contábil).",
+      "fundamentacao_erradas": {
+        "A": "A ociosidade NÃO interrompe a depreciação. O bem continua perdendo valor com o tempo, independentemente do uso.",
+        "C": "O método da soma dos dígitos é apenas UM dos aceitos. O mais comum é o linear. A banca explora a ideia de exclusividade.",
+        "D": "A depreciação aplica-se ao IMOBILIZADO (ativo tangível). No intangível com vida útil definida, tem-se AMORTIZAÇÃO; em recursos minerais/florestais, EXAUSTÃO.",
+        "E": "Depreciação é DESPESA (ou custo, se o bem for usado na produção), não receita. Reconhecida por competência, com contrapartida em Depreciação Acumulada (retificadora do Ativo)."
+      }
+    },
+    {
+      "id": 25,
+      "enunciado": "Sobre o goodwill (ágio por expectativa de rentabilidade futura) reconhecido em combinação de negócios, é correto afirmar que:",
+      "alternativas": {
+        "A": "É amortizado anualmente pelo prazo de 10 anos.",
+        "B": "Não é amortizado, mas é submetido ao teste de recuperabilidade (impairment) anualmente ou sempre que houver indícios de perda.",
+        "C": "É contabilizado como despesa imediata no momento da aquisição.",
+        "D": "É classificado como reserva de lucros no Patrimônio Líquido.",
+        "E": "É conta do Passivo Não Circulante, pois representa obrigação com os sócios da investida."
+      },
+      "gabarito": "B",
+      "fundamentacao_correta": "O goodwill é a diferença positiva entre o valor pago e o valor justo dos ativos líquidos adquiridos (Goodwill = Valor pago − Valor justo dos ativos líquidos). Pelo CPC 15 e CPC 01, NÃO é amortizado. É submetido ao teste de RECUPERABILIDADE (impairment) anualmente ou sempre que houver indícios. Se o valor contábil superar o valor recuperável, reconhece-se perda. Goodwill é classificado no Ativo Não Circulante (Intangível, em regra).",
+      "fundamentacao_erradas": {
+        "A": "Goodwill NÃO é amortizado desde a adoção do CPC 15 (2008/2010). A amortização sistemática foi substituída pelo teste de impairment.",
+        "C": "O goodwill é ATIVADO (intangível), não despesa imediata. Só vira despesa quando há perda por impairment.",
+        "D": "Goodwill é ATIVO, não reserva de lucros. Não pertence ao PL.",
+        "E": "Não é passivo. É ativo intangível, representando benefícios econômicos futuros esperados da combinação de negócios."
+      }
+    }
+  ]
+}

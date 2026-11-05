@@ -27,7 +27,10 @@ data class DisciplineEntity(
     val shortName: String,
     val description: String,
     val iconName: String = "law",
-    val displayOrder: Int = 0
+    val displayOrder: Int = 0,
+    val isDownloadedForOffline: Boolean = true,
+    val totalQuestionsCount: Int = 0,
+    val lastSyncTimestamp: Long = 0L
 )
 
 data class DisciplineWithPhases(

@@ -1,0 +1,436 @@
+{
+  "questoes": [
+    {
+      "enunciado": "Sobre o plano de contas, é correto afirmar que costuma conter:",
+      "alternativas": {
+        "A": "Apenas o elenco de contas.",
+        "B": "Elenco de contas, manual de contas e modelos de demonstrações contábeis.",
+        "C": "Apenas o manual de contas.",
+        "D": "Apenas os modelos de demonstrações contábeis.",
+        "E": "Apenas o balancete de verificação."
+      },
+      "gabarito": "B",
+      "fundamentacao_correta": "O plano de contas é o conjunto de contas da entidade para uniformizar registros. Costuma conter: (i) ELENCO DE CONTAS (lista hierárquica das contas); (ii) MANUAL DE CONTAS (descrição da função, natureza e funcionamento de cada conta); (iii) MODELOS DE DEMONSTRAÇÕES CONTÁBEIS (estrutura para apresentação). É instrumento de organização interna, não obrigatório por lei em formato único.",
+      "fundamentacao_erradas": {
+        "A": "O elenco é apenas uma das partes. Faltam o manual e os modelos.",
+        "C": "O manual é apenas uma das partes. Faltam o elenco e os modelos.",
+        "D": "Os modelos são apenas uma das partes. Faltam o elenco e o manual.",
+        "E": "O balancete é demonstrativo AUXILIAR, elaborado a partir do Razão. Não integra o plano de contas."
+      }
+    },
+    {
+      "enunciado": "Sobre o balancete de 8 colunas, é correto afirmar que apresenta:",
+      "alternativas": {
+        "A": "Apenas saldo anterior e saldo atual.",
+        "B": "Saldo anterior, movimento do período (débito e crédito), saldo do período (débito e crédito) e saldo atual (débito e crédito).",
+        "C": "Apenas movimento e saldo atual.",
+        "D": "Apenas as contas patrimoniais.",
+        "E": "Apenas as contas de resultado."
+      },
+      "gabarito": "B",
+      "fundamentacao_correta": "O balancete de 8 colunas apresenta: (i) saldo ANTERIOR (débito e crédito); (ii) MOVIMENTO do período (débito e crédito); (iii) saldo do PERÍODO (débito e crédito); (iv) saldo ATUAL (débito e crédito). Total de 8 colunas. É o mais completo. O de 2 colunas tem só saldo atual; o de 4, saldo anterior + movimento.",
+      "fundamentacao_erradas": {
+        "A": "O de 2 colunas tem apenas saldo atual; o de 4, saldo anterior + movimento. O de 8 é o mais completo.",
+        "C": "Faltam saldo anterior e saldo do período.",
+        "D": "Inclui contas patrimoniais E de resultado.",
+        "E": "Inclui contas patrimoniais E de resultado."
+      }
+    },
+    {
+      "enunciado": "Sobre o Livro Caixa, é correto afirmar que:",
+      "alternativas": {
+        "A": "É obrigatório para todas as empresas, independentemente do regime tributário.",
+        "B": "Registra entradas e saídas de numerário e é obrigatório em alguns regimes, como o Simples Nacional.",
+        "C": "Substitui o Livro Diário em todas as situações.",
+        "D": "É elaborado a partir do Livro Razão.",
+        "E": "É obrigatório apenas para sociedades anônimas."
+      },
+      "gabarito": "B",
+      "fundamentacao_correta": "O Livro Caixa registra entradas e saídas de NUMERÁRIO (dinheiro). É obrigatório em alguns regimes, como o SIMPLES NACIONAL (para controle do faturamento e das retiradas). Não substitui o Diário (que registra TODOS os fatos, inclusive os que não movimentam caixa).",
+      "fundamentacao_erradas": {
+        "A": "Não é obrigatório para todas as empresas. Depende do regime (ex.: Lucro Real exige Diário e Razão; Simples exige Caixa).",
+        "C": "O Caixa registra apenas numerário. O Diário registra todos os fatos. Não há substituição.",
+        "D": "O Caixa é livro de registro primário (como o Diário), não derivado do Razão.",
+        "E": "Não é exclusivo de S.A. Aplicável a diversos regimes."
+      }
+    },
+    {
+      "enunciado": "São livros obrigatórios para as sociedades anônimas, além do Diário:",
+      "alternativas": {
+        "A": "Apenas o Razão.",
+        "B": "Registro de ações nominativas, transferência de ações nominativas, atas de assembleias, atas de reuniões do conselho, livro de presença de acionistas e livro de partes beneficiárias.",
+        "C": "Apenas o Livro Caixa.",
+        "D": "Apenas o Livro de Apuração do Lucro Real (LALUR).",
+        "E": "Apenas o Livro de Inventário."
+      },
+      "gabarito": "B",
+      "fundamentacao_correta": "Além do Diário (e do Razão em certas situações), a LSA exige livros societários específicos para S.A.: registro de ações nominativas, transferência de ações nominativas, atas de assembleias gerais, atas de reuniões do conselho de administração, livro de presença de acionistas e livro de partes beneficiárias. São exigências societárias, distintas das fiscais.",
+      "fundamentacao_erradas": {
+        "A": "O Razão é exigido em certas situações (ITG 2000, IR), mas há outros livros societários específicos.",
+        "C": "O Caixa não é o único. Há os livros societários específicos.",
+        "D": "O LALUR é livro FISCAL (Lucro Real), não societário.",
+        "E": "O Inventário é livro fiscal/auxiliar, não o único societário."
+      }
+    },
+    {
+      "enunciado": "Sobre o método do varejo para avaliação de estoques, é correto afirmar que:",
+      "alternativas": {
+        "A": "É usado para bens não intercambiáveis, como aeronaves.",
+        "B": "É usado em varejo, com margem fixa; o estoque final é obtido dividindo-se o preço de venda por (1 + margem).",
+        "C": "É proibido pela legislação brasileira.",
+        "D": "Substitui o inventário permanente.",
+        "E": "É sinônimo de custo específico."
+      },
+      "gabarito": "B",
+      "fundamentacao_correta": "O método do VAREJO (CPC 16, item 22) é usado por varejistas que têm grande variedade de itens com margens semelhantes. O estoque final é estimado a partir do preço de VENDA, dividindo-se por (1 + margem). Ex.: estoque a preço de venda R$ 120.000, margem 20% → custo = 120.000 / 1,20 = R$ 100.000. É permitido quando o resultado se aproxima do custo.",
+      "fundamentacao_erradas": {
+        "A": "Bens não intercambiáveis usam CUSTO ESPECÍFICO.",
+        "C": "É permitido pelo CPC 16, com condições.",
+        "D": "É técnica de avaliação, não substitui o controle permanente (pode ser usado com ele).",
+        "E": "Custo específico é para bens únicos; varejo é para grande variedade com margem uniforme."
+      }
+    },
+    {
+      "enunciado": "Sobre a contabilização de compra de mercadoria com ICMS de 18%, no valor de R$ 10.000, é correto afirmar que o lançamento é:",
+      "alternativas": {
+        "A": "D Estoque 10.000 / C Caixa 10.000.",
+        "B": "D Estoque 8.200 / D ICMS a Recuperar 1.800 / C Caixa 10.000.",
+        "C": "D Estoque 10.000 / D ICMS a Recuperar 1.800 / C Caixa 11.800.",
+        "D": "D ICMS a Recuperar 10.000 / C Estoque 10.000.",
+        "E": "D Despesa com ICMS 1.800 / C Caixa 1.800."
+      },
+      "gabarito": "B",
+      "fundamentacao_correta": "Compra de mercadoria para revenda com ICMS recuperável de 18%: o ICMS é DESTACADO do custo. Estoque = 10.000 − 1.800 = 8.200. Lançamento: D Estoque 8.200 / D ICMS a Recuperar 1.800 / C Caixa (ou Fornecedores) 10.000. O ICMS a recuperar é Ativo (crédito fiscal).",
+      "fundamentacao_erradas": {
+        "A": "Ignora o ICMS recuperável: o estoque seria 8.200, não 10.000.",
+        "C": "Soma indevidamente o ICMS ao caixa. O caixa/fornecedor é 10.000 (valor pago).",
+        "D": "Inverte os polos e os valores. O ICMS é 1.800, não 10.000.",
+        "E": "Na COMPRA, o ICMS é recuperável (Ativo), não despesa. Despesa com ICMS ocorre na VENDA (ou no consumo)."
+      }
+    },
+    {
+      "enunciado": "Sobre a apuração do ICMS, é correto afirmar que:",
+      "alternativas": {
+        "A": "Soma-se o ICMS a recuperar ao ICMS a recolher.",
+        "B": "Confronta-se o ICMS a recuperar (crédito) com o ICMS a recolher (débito); recolhe-se a diferença se o a recolher for maior.",
+        "C": "Recolhe-se sempre o valor total do ICMS a recolher, sem compensação.",
+        "D": "O ICMS a recuperar é sempre despesa.",
+        "E": "O ICMS a recolher é sempre ativo."
+      },
+      "gabarito": "B",
+      "fundamentacao_correta": "A apuração do ICMS é feita por CONFRONTO: ICMS sobre VENDAS (a recolher) − ICMS sobre COMPRAS (a recuperar). Se a recolher > a recuperar, recolhe-se a diferença. Se a recuperar > a recolher, o saldo fica como crédito para o período seguinte. O ICMS a recolher é Passivo; o ICMS a recuperar é Ativo.",
+      "fundamentacao_erradas": {
+        "A": "Não se somam: confrontam-se (compensação).",
+        "C": "A compensação é a regra da não cumulatividade.",
+        "D": "O ICMS a recuperar é Ativo (crédito fiscal), não despesa.",
+        "E": "O ICMS a recolher é Passivo, não Ativo."
+      }
+    },
+    {
+      "enunciado": "Sobre a baixa de cliente incobrável com PDD já constituída, é correto afirmar que:",
+      "alternativas": {
+        "A": "Gera despesa no momento da baixa.",
+        "B": "É feita por D PDD / C Clientes, sem afetar o resultado (a despesa já foi reconhecida na constituição).",
+        "C": "Gera receita no momento da baixa.",
+        "D": "É feita por D Despesa com PDD / C Clientes.",
+        "E": "É vedada pela legislação."
+      },
+      "gabarito": "B",
+      "fundamentacao_correta": "Quando a PDD já foi constituída (despesa reconhecida anteriormente), a baixa do cliente incobrável é: D PDD (retificadora do Ativo) / C Clientes (Ativo). Não afeta o resultado, pois a despesa já foi reconhecida por competência na constituição. Se houver recuperação posterior, é receita (D Caixa / C Recuperação de Perdas).",
+      "fundamentacao_erradas": {
+        "A": "A despesa foi reconhecida na CONSTITUIÇÃO da PDD, não na baixa.",
+        "C": "Não há receita na baixa. Receita só surge em recuperação posterior.",
+        "D": "Esse lançamento seria feito se NÃO houvesse PDD constituída (baixa direta). Com PDD, usa-se a conta PDD.",
+        "E": "É procedimento contábil normal e permitido."
+      }
+    },
+    {
+      "enunciado": "Sobre a depreciação de bens usados, é correto afirmar que a vida útil será o MAIOR prazo entre:",
+      "alternativas": {
+        "A": "Metade da vida útil do bem novo e a vida útil restante.",
+        "B": "O dobro da vida útil do bem novo e a vida útil restante.",
+        "C": "Um quarto da vida útil do bem novo e a vida útil restante.",
+        "D": "A vida útil do bem novo e a vida útil restante.",
+        "E": "Não há regra específica para bens usados."
+      },
+      "gabarito": "A",
+      "fundamentacao_correta": "Pela IN SRF 162/1998, para bens USADOS adquiridos, a vida útil será o MAIOR prazo entre: (i) METADE da vida útil do bem novo; e (ii) a VIDA ÚTIL RESTANTE do bem (prazo remanescente entre a aquisição e o fim da vida útil total). A taxa de depreciação é calculada com base nesse prazo.",
+      "fundamentacao_erradas": {
+        "B": "O dobro não é o critério. O limite mínimo é a metade da vida útil do novo.",
+        "C": "Um quarto não é o critério.",
+        "D": "A vida útil do novo serve de referência para a METADE, não como prazo integral.",
+        "E": "Há regra expressa na IN SRF 162/1998."
+      }
+    },
+    {
+      "enunciado": "Sobre a amortização de intangível com vida útil definida, é correto afirmar que:",
+      "alternativas": {
+        "A": "É vedada pelo CPC 04.",
+        "B": "É reconhecida ao longo da vida útil definida, com base em método sistemático (ex.: linear), iniciando quando o ativo está disponível para uso.",
+        "C": "Só pode ser feita pelo método da soma dos dígitos.",
+        "D": "É sempre despesa imediata, independentemente da vida útil.",
+        "E": "Não cessa quando o ativo é baixado."
+      },
+      "gabarito": "B",
+      "fundamentacao_correta": "Intangível com VIDA ÚTIL DEFINIDA é AMORTIZADO ao longo dessa vida útil, por método sistemático (linear é o mais comum), a partir do momento em que está disponível para uso. Intangível com vida útil INDEFINIDA não é amortizado, mas testado anualmente por impairment.",
+      "fundamentacao_erradas": {
+        "A": "A amortização é obrigatória para vida útil definida.",
+        "C": "O método linear é o mais comum; outros são admitidos.",
+        "D": "A amortização é sistemática ao longo da vida útil, não despesa imediata.",
+        "E": "A amortização CESSA quando o ativo é baixado ou classificado como mantido para venda."
+      }
+    },
+    {
+      "enunciado": "Sobre a exaustão, é correto afirmar que se aplica a:",
+      "alternativas": {
+        "A": "Softwares e patentes.",
+        "B": "Recursos minerais/florestais ou bens aplicados na exploração.",
+        "C": "Máquinas e equipamentos industriais.",
+        "D": "Imóveis de renda.",
+        "E": "Aplicações financeiras."
+      },
+      "gabarito": "B",
+      "fundamentacao_correta": "A EXAUSTÃO é a redução do valor de RECURSOS MINERAIS e FLORESTAIS (ou bens aplicados na exploração) pela extração/consumo desses recursos. Amortização é para intangíveis; depreciação, para tangíveis do imobilizado; exaustão, para recursos naturais exploráveis.",
+      "fundamentacao_erradas": {
+        "A": "Softwares e patentes são intangíveis → AMORTIZAÇÃO.",
+        "C": "Máquinas e equipamentos → DEPRECIAÇÃO.",
+        "D": "Imóveis de renda → DEPRECIAÇÃO (se imobilizado).",
+        "E": "Aplicações financeiras não sofrem exaustão."
+      }
+    },
+    {
+      "enunciado": "Sobre a contabilização inicial de empréstimos, é correto afirmar que:",
+      "alternativas": {
+        "A": "Reconhece-se o passivo pelo valor bruto, sem encargos a transcorrer.",
+        "B": "Reconhece-se caixa pelo valor líquido recebido, encargos a transcorrer (retificadora do passivo) e empréstimos a pagar pelo valor total.",
+        "C": "Reconhece-se receita imediata pelo valor do empréstimo.",
+        "D": "Reconhece-se despesa imediata pelos juros totais.",
+        "E": "O empréstimo é classificado no PL."
+      },
+      "gabarito": "B",
+      "fundamentacao_correta": "Na contabilização inicial de empréstimo: D Caixa (valor LÍQUIDO recebido, já deduzidos custos de transação) / D Encargos a Transcorrer (retificadora do passivo) / C Empréstimos a Pagar (valor TOTAL). Os juros são apropriados ao resultado por COMPETÊNCIA, ao longo do prazo, reduzindo a conta 'Encargos a Transcorrer'.",
+      "fundamentacao_erradas": {
+        "A": "Os encargos a transcorrer devem ser segregados (retificadora do passivo).",
+        "C": "Empréstimo não é receita: é entrada de recursos com obrigação de devolução (passivo).",
+        "D": "Os juros são apropriados por competência, não no momento inicial.",
+        "E": "Empréstimo é PASSIVO EXIGÍVEL, não PL."
+      }
+    },
+    {
+      "enunciado": "Sobre o desconto de duplicatas, é correto afirmar que:",
+      "alternativas": {
+        "A": "A conta 'Duplicatas Descontadas' é redutora do Ativo (Clientes).",
+        "B": "A conta 'Duplicatas Descontadas' é Passivo Exigível; os encargos a transcorrer são retificadores do passivo e a despesa é apropriada por competência.",
+        "C": "A operação gera receita imediata.",
+        "D": "Os encargos são reconhecidos como despesa imediata, no momento do desconto.",
+        "E": "A operação é vedada pela legislação brasileira."
+      },
+      "gabarito": "B",
+      "fundamentacao_correta": "Pelo CPC 48 e entendimento consolidado, a conta 'Duplicatas Descontadas' é PASSIVO EXIGÍVEL (há obrigação de regresso). Os encargos a transcorrer são RETIFICADORES do passivo. A despesa de juros é apropriada por COMPETÊNCIA, ao longo do prazo. No momento inicial, não se reconhece despesa total.",
+      "fundamentacao_erradas": {
+        "A": "A classificação como redutora do Ativo (Clientes) foi superada. Prevalece o PASSIVO.",
+        "C": "Não gera receita: gera entrada de caixa com obrigação (passivo).",
+        "D": "Os encargos são apropriados por competência, não de uma vez.",
+        "E": "A operação é permitida e comum no mercado financeiro."
+      }
+    },
+    {
+      "enunciado": "Sobre a conciliação bancária, é correto afirmar que:",
+      "alternativas": {
+        "A": "É facultativa e pode ser dispensada a critério da administração.",
+        "B": "É procedimento obrigatório que confronta o saldo contábil (Razão) com o saldo do extrato bancário, identificando divergências.",
+        "C": "Só pode começar pelo extrato bancário.",
+        "D": "Só pode começar pelo Razão.",
+        "E": "Substitui o Livro Caixa."
+      },
+      "gabarito": "B",
+      "fundamentacao_correta": "A conciliação bancária é procedimento OBRIGATÓRIO de controle interno: confronta o saldo da conta 'Bancos' (Razão) com o saldo do EXTRATO bancário. Divergências podem decorrer de cheques em trânsito, depósitos não compensados, tarifas não registradas, etc. Pode começar pelo Razão ou pelo extrato — o objetivo é conciliar os dois saldos.",
+      "fundamentacao_erradas": {
+        "A": "É obrigatória como controle interno (boa prática e exigência de auditoria).",
+        "C": "Pode começar pelo Razão ou pelo extrato, indiferentemente.",
+        "D": "Pode começar pelo extrato também.",
+        "E": "Não substitui o Livro Caixa: é procedimento de conferência."
+      }
+    },
+    {
+      "enunciado": "Sobre os dividendos adicionais declarados APÓS o período contábil, é correto afirmar que:",
+      "alternativas": {
+        "A": "São contabilizados no passivo do período encerrado.",
+        "B": "Não são contabilizados no período encerrado; são divulgados em nota explicativa.",
+        "C": "São contabilizados como despesa do período.",
+        "D": "São contabilizados como receita.",
+        "E": "São vedados pela LSA."
+      },
+      "gabarito": "B",
+      "fundamentacao_correta": "Dividendos ADICIONAIS declarados APÓS o período contábil (após o fechamento do balanço) NÃO são contabilizados no período encerrado (evento subsequente que não ajusta). São divulgados em NOTA EXPLICATIVA. Já os declarados ANTES do fechamento ficam no PL (reserva especial) até aprovação.",
+      "fundamentacao_erradas": {
+        "A": "Não entram no passivo do período encerrado (não são obrigação na data do balanço).",
+        "C": "Dividendo não é despesa.",
+        "D": "Dividendo não é receita.",
+        "E": "São permitidos pela LSA (art. 202)."
+      }
+    },
+    {
+      "enunciado": "Sobre o dividendo obrigatório quando o estatuto fixa percentual superior ao mínimo legal, é correto afirmar que:",
+      "alternativas": {
+        "A": "Prevalece o mínimo legal de 25%.",
+        "B": "Prevalece o percentual estatutário, desde que respeitado o mínimo legal.",
+        "C": "Prevalece sempre 50%.",
+        "D": "O percentual é livre, sem mínimo legal.",
+        "E": "O estatuto não pode fixar percentual."
+      },
+      "gabarito": "B",
+      "fundamentacao_correta": "Se o estatuto fixa percentual, prevalece o ESTATUTÁRIO, desde que respeitado o mínimo legal (25% do lucro ajustado, se o estatuto for omisso e fixado posteriormente). O estatuto pode fixar percentual superior. Se omisso, aplica-se 50%; se fixado depois, mínimo de 25%.",
+      "fundamentacao_erradas": {
+        "A": "O mínimo de 25% só se aplica quando o estatuto é fixado posteriormente ao omisso. Se o estatuto fixa percentual maior, prevalece.",
+        "C": "50% é a regra do estatuto OMISSO, não sempre.",
+        "D": "Há mínimo legal (25%) quando o estatuto é fixado depois.",
+        "E": "O estatuto PODE fixar percentual (art. 202, I, LSA)."
+      }
+    },
+    {
+      "enunciado": "Sobre o ágio na emissão de ações, é correto afirmar que:",
+      "alternativas": {
+        "A": "É receita da empresa.",
+        "B": "É reserva de capital, correspondente à diferença entre o preço de emissão e o valor nominal da ação.",
+        "C": "É despesa financeira.",
+        "D": "É reserva de lucros.",
+        "E": "É redutor do capital social."
+      },
+      "gabarito": "B",
+      "fundamentacao_correta": "O ágio na emissão de ações é a diferença entre o PREÇO de emissão e o VALOR NOMINAL da ação. É classificado como RESERVA DE CAPITAL (art. 182, §1º, 'a', LSA). Não transita pela DRE (é transação com sócios).",
+      "fundamentacao_erradas": {
+        "A": "Não é receita: é transação com sócios (natureza de PL).",
+        "C": "Não é despesa.",
+        "D": "É reserva de CAPITAL, não de lucros.",
+        "E": "Aumenta o PL via reserva de capital; não reduz o capital."
+      }
+    },
+    {
+      "enunciado": "Sobre o bônus de subscrição, é correto afirmar que:",
+      "alternativas": {
+        "A": "É título que confere ao titular o direito de subscrever ações da companhia, e o produto de sua alienação é reserva de capital.",
+        "B": "É uma ação preferencial.",
+        "C": "É uma debênture.",
+        "D": "É reserva de lucros.",
+        "E": "É conta de despesa."
+      },
+      "gabarito": "A",
+      "fundamentacao_correta": "O BÔNUS DE SUBSCRIÇÃO é título que confere ao seu titular o DIREITO de subscrever ações da companhia (em condições definidas). O produto da ALIENAÇÃO dos bônus é RESERVA DE CAPITAL (art. 182, §1º, 'c', LSA).",
+      "fundamentacao_erradas": {
+        "B": "Não é ação. É título que dá direito a subscrever ações.",
+        "C": "Não é debênture (título de dívida).",
+        "D": "É reserva de CAPITAL.",
+        "E": "Não é despesa."
+      }
+    },
+    {
+      "enunciado": "Sobre as partes beneficiárias, é correto afirmar que:",
+      "alternativas": {
+        "A": "São ações ordinárias.",
+        "B": "São títulos que conferem direito a participação nos lucros, sem conferir status de acionista, e o produto de sua alienação é reserva de capital.",
+        "C": "São debêntures.",
+        "D": "São reservas de lucros.",
+        "E": "São despesas financeiras."
+      },
+      "gabarito": "B",
+      "fundamentacao_correta": "As PARTES BENEFICIÁRIAS são títulos que conferem aos titulares direito a PARTICIPAÇÃO nos lucros da companhia, sem lhes atribuir a condição de ACIONISTA. O produto da alienação é RESERVA DE CAPITAL (art. 182, §1º, 'b', LSA). Não podem ser emitidas por companhia fechada (salvo exceções).",
+      "fundamentacao_erradas": {
+        "A": "Não são ações: não conferem status de acionista (sem voto, sem direito a acionista).",
+        "C": "Não são debêntures (títulos de dívida).",
+        "D": "São reserva de CAPITAL.",
+        "E": "Não são despesa."
+      }
+    },
+    {
+      "enunciado": "Sobre o deságio na emissão de debêntures, é correto afirmar que:",
+      "alternativas": {
+        "A": "É receita imediata.",
+        "B": "É redutor do passivo, apropriado ao resultado como despesa financeira ao longo do prazo.",
+        "C": "É reserva de capital.",
+        "D": "É reserva de lucros.",
+        "E": "É redutor do PL."
+      },
+      "gabarito": "B",
+      "fundamentacao_correta": "O DESÁGIO na emissão de debêntures (título vendido por valor inferior ao nominal) é REDUTOR do passivo (conta retificadora). A diferença é apropriada ao RESULTADO como DESPESA FINANCEIRA ao longo do prazo da debênture, por competência.",
+      "fundamentacao_erradas": {
+        "A": "Não é receita: é despesa financeira apropriada ao longo do prazo.",
+        "C": "Não é reserva de capital.",
+        "D": "Não é reserva de lucros.",
+        "E": "É redutor do PASSIVO, não do PL."
+      }
+    },
+    {
+      "enunciado": "Sobre os gastos de colocação de debêntures, é correto afirmar que:",
+      "alternativas": {
+        "A": "São despesa imediata.",
+        "B": "São custos de transação, integrados aos encargos financeiros (apropriados ao resultado ao longo do prazo).",
+        "C": "São reserva de capital.",
+        "D": "São ativo intangível.",
+        "E": "São redutores do PL."
+      },
+      "gabarito": "B",
+      "fundamentacao_correta": "Os gastos de colocação de debêntures (custos de transação: taxas, honorários, publicações) são integrados aos ENCARGOS FINANCEIROS e apropriados ao RESULTADO ao longo do prazo da debênture, por competência. Reduzem o valor líquido captado. Não são despesa imediata.",
+      "fundamentacao_erradas": {
+        "A": "São apropriados ao longo do prazo (regime de competência).",
+        "C": "Não são reserva de capital.",
+        "D": "Não são intangível: são custos de transação do passivo.",
+        "E": "Não são redutores do PL: integram os encargos financeiros."
+      }
+    },
+    {
+      "enunciado": "Sobre a reversão de provisão, é correto afirmar que:",
+      "alternativas": {
+        "A": "É receita, reconhecida na DRE.",
+        "B": "É receita (reversão), reconhecida no resultado, quando a obrigação deixa de existir ou a saída de recursos deixa de ser provável.",
+        "C": "É despesa.",
+        "D": "É reserva de capital.",
+        "E": "É vedada pelo CPC 25."
+      },
+      "gabarito": "B",
+      "fundamentacao_correta": "Pelo CPC 25, a reversão de provisão ocorre quando a obrigação deixa de existir ou a saída de recursos deixa de ser PROVÁVEL. É reconhecida como RECEITA no resultado (D Provisão / C Receita de Reversão). Se a provisão for usada (pagamento), é baixa (D Provisão / C Caixa).",
+      "fundamentacao_erradas": {
+        "A": "É receita, sim, mas não se reconhece 'na DRE' como receita operacional; é receita de reversão (outras receitas).",
+        "C": "Reversão é receita, não despesa.",
+        "D": "Não é reserva de capital: transita pelo resultado.",
+        "E": "É prevista pelo CPC 25."
+      }
+    },
+    {
+      "enunciado": "Sobre o AVP (Ajuste a Valor Presente) de clientes no curto prazo, é correto afirmar que:",
+      "alternativas": {
+        "A": "É sempre feito, independentemente da relevância.",
+        "B": "É feito apenas se o efeito for RELEVANTE.",
+        "C": "É vedado no curto prazo.",
+        "D": "É vedado no longo prazo.",
+        "E": "Substitui a receita bruta."
+      },
+      "gabarito": "B",
+      "fundamentacao_correta": "Pelo CPC 12, no LONGO PRAZO o AVP é SEMPRE feito; no CURTO PRAZO, apenas se o efeito for RELEVANTE. O AVP segrega o valor da transação dos juros embutidos. A contrapartida é conta redutora do ativo (clientes) ou do passivo. A receita é reconhecida pelo valor presente, e os juros são apropriados por competência.",
+      "fundamentacao_erradas": {
+        "A": "No curto prazo, o ajuste só é feito se relevante.",
+        "C": "No curto prazo, pode ser feito (se relevante).",
+        "D": "No longo prazo, é sempre feito.",
+        "E": "O AVP ajusta a receita (reduz a valor presente), mas não a substitui."
+      }
+    },
+    {
+      "enunciado": "Sobre a conta 'Adiantamento a Fornecedores' com prazo superior a 12 meses, é correto afirmar que:",
+      "alternativas": {
+        "A": "Permanece no Ativo Circulante, independentemente do prazo.",
+        "B": "É reclassificada para o Ativo Não Circulante (Realizável a Longo Prazo), pois o direito será realizado após 12 meses.",
+        "C": "É reclassificada para o Passivo.",
+        "D": "É despesa imediata.",
+        "E": "É reserva de capital."
+      },
+      "gabarito": "B",
+      "fundamentacao_correta": "O adiantamento a fornecedores é ATIVO (direito a receber mercadoria/serviço). Se o prazo de realização for superior a 12 meses (ou ao ciclo operacional, se maior), é classificado no ATIVO NÃO CIRCULANTE (Realizável a Longo Prazo). Se dentro de 12 meses, permanece no Circulante.",
+      "fundamentacao_erradas": {
+        "A": "O prazo influencia a classificação: acima de 12 meses, vai para o ANC.",
+        "C": "É Ativo, não Passivo.",
+        "D": "Não é despesa: é direito a mercadoria/serviço (Ativo).",
+        "E": "Não é reserva de capital: é Ativo."
+      }
+    }
+  ]
+}

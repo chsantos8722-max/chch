@@ -28,6 +28,7 @@ import androidx.compose.material.icons.automirrored.filled.ArrowBack
 import androidx.compose.material.icons.filled.Analytics
 import androidx.compose.material.icons.filled.Bolt
 import androidx.compose.material.icons.filled.CheckCircle
+import androidx.compose.material.icons.filled.FolderSpecial
 import androidx.compose.material.icons.filled.Info
 import androidx.compose.material.icons.filled.Lock
 import androidx.compose.material.icons.filled.PlayArrow
@@ -76,6 +77,7 @@ fun PhaseSelectionScreen(
     materiaAproveitamento: MateriaAproveitamento? = null,
     onSelectPhase: (String) -> Unit,
     onBackClick: () -> Unit,
+    onOpenBancoQuestoes: (String?) -> Unit = {},
     modifier: Modifier = Modifier
 ) {
     BackHandler {
@@ -148,6 +150,17 @@ fun PhaseSelectionScreen(
                             )
                         }
                     }
+
+                    IconButton(
+                        onClick = { onOpenBancoQuestoes(discipline?.disciplineId) },
+                        modifier = Modifier.testTag("btn_open_folder_discipline")
+                    ) {
+                        Icon(
+                            imageVector = Icons.Default.FolderSpecial,
+                            contentDescription = "Pasta Geral de Questões",
+                            tint = PoliceGold
+                        )
+                    }
                 },
                 colors = TopAppBarDefaults.topAppBarColors(
                     containerColor = MaterialTheme.colorScheme.background
@@ -177,6 +190,54 @@ fun PhaseSelectionScreen(
                     phases = phases,
                     onStartHighPressure = { phaseId -> onSelectPhase(phaseId) }
                 )
+            }
+
+            // Indicador de Persistência Local Room (Offline Ready)
+            item {
+                Surface(
+                    shape = RoundedCornerShape(8.dp),
+                    color = TacticalSurfaceVariant.copy(alpha = 0.6f),
+                    border = BorderStroke(0.5.dp, PoliceSuccess.copy(alpha = 0.4f)),
+                    modifier = Modifier.fillMaxWidth()
+                ) {
+                    Row(
+                        modifier = Modifier.padding(horizontal = 12.dp, vertical = 8.dp),
+                        verticalAlignment = Alignment.CenterVertically,
+                        horizontalArrangement = Arrangement.SpaceBetween
+                    ) {
+                        Row(verticalAlignment = Alignment.CenterVertically) {
+                            Icon(
+                                imageVector = Icons.Default.CheckCircle,
+                                contentDescription = null,
+                                tint = PoliceSuccess,
+                                modifier = Modifier.size(16.dp)
+                            )
+                            Spacer(modifier = Modifier.width(8.dp))
+                            Text(
+                                text = "Questões salvas no Room Database",
+                                style = MaterialTheme.typography.labelSmall.copy(
+                                    fontWeight = FontWeight.SemiBold,
+                                    color = TextPrimary
+                                )
+                            )
+                        }
+
+                        Surface(
+                            shape = RoundedCornerShape(4.dp),
+                            color = PoliceSuccess.copy(alpha = 0.2f)
+                        ) {
+                            Text(
+                                text = "OFFLINE OK",
+                                style = MaterialTheme.typography.labelSmall.copy(
+                                    fontWeight = FontWeight.Bold,
+                                    fontSize = 10.sp,
+                                    color = PoliceSuccess
+                                ),
+                                modifier = Modifier.padding(horizontal = 6.dp, vertical = 2.dp)
+                            )
+                        }
+                    }
+                }
             }
 
             // Section Header

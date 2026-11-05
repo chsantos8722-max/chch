@@ -75,8 +75,52 @@ interface QuestionDao {
     @Query("SELECT COUNT(*) FROM questions")
     suspend fun getQuestionCount(): Int
 
+    @Query("SELECT * FROM questions ORDER BY disciplineId, phaseId ASC")
+    fun getAllQuestions(): Flow<List<QuestionEntity>>
+
+    @Query("SELECT * FROM questions ORDER BY disciplineId, phaseId ASC")
+    suspend fun getAllQuestionsSync(): List<QuestionEntity>
+
     @Query("SELECT COUNT(*) FROM questions WHERE disciplineId = :disciplineId")
     suspend fun getQuestionsByDisciplineCount(disciplineId: String): Int
+
+    // --- Persistência e Consulta de Questões Offline / Baixadas ---
+
+    @Insert(onConflict = OnConflictStrategy.REPLACE)
+    suspend fun insertDownloadedQuestions(questions: List<QuestionEntity>)
+
+    @Query("SELECT * FROM questions WHERE isDownloaded = 1")
+    fun getAllDownloadedQuestions(): Flow<List<QuestionEntity>>
+
+    @Query("SELECT * FROM questions WHERE isDownloaded = 1")
+    suspend fun getAllDownloadedQuestionsSync(): List<QuestionEntity>
+
+    @Query("SELECT * FROM questions WHERE disciplineId = :disciplineId AND isDownloaded = 1")
+    fun getDownloadedQuestionsByDiscipline(disciplineId: String): Flow<List<QuestionEntity>>
+
+    @Query("SELECT * FROM questions WHERE disciplineId = :disciplineId AND isDownloaded = 1")
+    suspend fun getDownloadedQuestionsByDisciplineSync(disciplineId: String): List<QuestionEntity>
+
+    @Query("SELECT * FROM questions WHERE phaseId = :phaseId AND isDownloaded = 1")
+    suspend fun getDownloadedQuestionsByPhaseSync(phaseId: String): List<QuestionEntity>
+
+    @Query("SELECT COUNT(*) FROM questions WHERE isDownloaded = 1")
+    fun getDownloadedQuestionsCount(): Flow<Int>
+
+    @Query("SELECT COUNT(*) FROM questions WHERE isDownloaded = 1")
+    suspend fun getDownloadedQuestionsCountSync(): Int
+
+    @Query("SELECT COUNT(*) FROM questions WHERE disciplineId = :disciplineId AND isDownloaded = 1")
+    suspend fun getDownloadedCountByDisciplineSync(disciplineId: String): Int
+
+    @Query("SELECT COUNT(*) FROM questions WHERE disciplineId = :disciplineId AND isDownloaded = 1")
+    fun getDownloadedCountByDiscipline(disciplineId: String): Flow<Int>
+
+    @Query("UPDATE questions SET isDownloaded = 1, downloadedAt = :timestamp WHERE disciplineId = :disciplineId")
+    suspend fun markDisciplineDownloaded(disciplineId: String, timestamp: Long)
+
+    @Query("UPDATE questions SET isDownloaded = 1, downloadedAt = :timestamp WHERE questionId IN (:questionIds)")
+    suspend fun markQuestionsDownloaded(questionIds: List<String>, timestamp: Long)
 
     @Query("DELETE FROM questions WHERE questionId = :questionId")
     suspend fun deleteQuestionById(questionId: String)

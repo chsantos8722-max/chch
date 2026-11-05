@@ -30,6 +30,7 @@ class QuestionRepository(
     private val progressRecordDao = database.progressRecordDao()
     private val userMistakeDao = database.userMistakeDao()
     private val cadernoDeErrosDao = database.cadernoDeErrosDao()
+    val offlineManager = OfflineQuestionPersistenceManager(database, context)
 
     override fun getAllDisciplines(): Flow<List<DisciplineEntity>> =
         disciplineDao.getAllDisciplines()
@@ -77,6 +78,14 @@ class QuestionRepository(
     override suspend fun getQuestionsByDisciplineSync(disciplineId: String): List<QuestionEntity> =
         withContext(Dispatchers.IO) {
             questionDao.getQuestionsByDisciplineSync(disciplineId)
+        }
+
+    override fun getAllQuestions(): Flow<List<QuestionEntity>> =
+        questionDao.getAllQuestions()
+
+    override suspend fun getAllQuestionsSync(): List<QuestionEntity> =
+        withContext(Dispatchers.IO) {
+            questionDao.getAllQuestionsSync()
         }
 
     override suspend fun getRandomQuestionsForDiscipline(disciplineId: String, limit: Int): List<QuestionEntity> =
@@ -324,6 +333,31 @@ class QuestionRepository(
         userMistakeDao.markAllResolved()
     }
 
+    override suspend fun persistDownloadedQuestions(disciplineId: String, questions: List<QuestionEntity>): Int =
+        offlineManager.persistDownloadedQuestions(disciplineId, questions)
+
+    override fun getDownloadedQuestionsCount(): Flow<Int> =
+        questionDao.getDownloadedQuestionsCount()
+
+    override suspend fun getDownloadedQuestionsCountSync(): Int =
+        withContext(Dispatchers.IO) {
+            questionDao.getDownloadedQuestionsCountSync()
+        }
+
+    override fun getDownloadedQuestionsByDiscipline(disciplineId: String): Flow<List<QuestionEntity>> =
+        questionDao.getDownloadedQuestionsByDiscipline(disciplineId)
+
+    override suspend fun getDownloadedQuestionsByDisciplineSync(disciplineId: String): List<QuestionEntity> =
+        withContext(Dispatchers.IO) {
+            questionDao.getDownloadedQuestionsByDisciplineSync(disciplineId)
+        }
+
+    override suspend fun verifyAndEnsureAllQuestionsPersistedOffline(): OfflineStorageSummary =
+        offlineManager.verifyAndEnsureAllQuestionsPersistedOffline()
+
+    override fun observeOfflineSummary(): Flow<OfflineStorageSummary> =
+        offlineManager.observeOfflineSummary()
+
     suspend fun ensureSeeded() = withContext(Dispatchers.IO) {
         ensureDisciplinesImportanceOrder()
         if (categoryDao.getCategoryCount() > 0 && disciplineDao.getDisciplineCount() > 0 && questionDao.getQuestionCount() > 0) {
@@ -344,6 +378,7 @@ class QuestionRepository(
             }
             loadDynamicDisciplineAssets()
             ensureCadernoDeErrosInitialData()
+            offlineManager.verifyAndEnsureAllQuestionsPersistedOffline()
             return@withContext
         }
 
@@ -693,6 +728,7 @@ class QuestionRepository(
                 "direito_constitucional",
                 "direito_administrativo",
                 "legislacao_extravagante",
+                "contabilidade",
                 "lingua_portuguesa",
                 "informatica"
             )
@@ -756,6 +792,7 @@ class QuestionRepository(
         questionDao.insertQuestions(questions)
         loadDynamicDisciplineAssets()
         ensureCadernoDeErrosInitialData()
+        offlineManager.verifyAndEnsureAllQuestionsPersistedOffline()
     }
 
     private suspend fun loadDynamicDisciplineAssets() {
@@ -799,6 +836,11 @@ class QuestionRepository(
                             questionDao.deleteQuestionById("leg_q1")
                             phaseDao.deletePhaseById("leg_fase_1")
                             phaseDao.deletePhaseById("leg_fase_2")
+                        } else if (discipline.disciplineId == "contabilidade") {
+                            questionDao.deleteQuestionById("contabilidade_q1")
+                            questionDao.deleteQuestionById("contabilidade_asset_1_1")
+                            phaseDao.deletePhaseById("contabilidade_fase_1")
+                            phaseDao.deletePhaseById("contabilidade_fase_2")
                         }
                         phaseDao.insertPhases(phasesToInsert)
                         questionDao.insertQuestions(assetQuestions)
@@ -841,7 +883,7 @@ class QuestionRepository(
     private suspend fun ensureCadernoDeErrosInitialData() {
         try {
             val prefs = context?.getSharedPreferences("app_seed_prefs", android.content.Context.MODE_PRIVATE)
-            if (prefs?.getBoolean("caderno_initial_cleanup_v2", false) == true) {
+            if (prefs?.getBoolean("caderno_initial_cleanup_v3", false) == true) {
                 return
             }
 
@@ -863,7 +905,13 @@ class QuestionRepository(
             phaseDao.deletePhaseById("leg_fase_1")
             phaseDao.deletePhaseById("leg_fase_2")
 
-            prefs?.edit()?.putBoolean("caderno_initial_cleanup_v2", true)?.apply()
+            // Clean up old contabilidade placeholder IDs to let the 246 real questions load
+            questionDao.deleteQuestionById("contabilidade_q1")
+            questionDao.deleteQuestionById("contabilidade_asset_1_1")
+            phaseDao.deletePhaseById("contabilidade_fase_1")
+            phaseDao.deletePhaseById("contabilidade_fase_2")
+
+            prefs?.edit()?.putBoolean("caderno_initial_cleanup_v3", true)?.apply()
         } catch (e: Exception) {
             android.util.Log.e("QuestionRepository", "Error in ensureCadernoDeErrosInitialData", e)
         }

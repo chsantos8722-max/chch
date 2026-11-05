@@ -1,0 +1,436 @@
+{
+  "questoes": [
+    {
+      "enunciado": "Sobre o Princípio da Continuidade, é correto afirmar que:",
+      "alternativas": {
+        "A": "Pressupõe que a entidade continuará em operação no futuro previsível, justificando a avaliação de ativos e passivos nessa condição.",
+        "B": "Determina o encerramento imediato das atividades em caso de prejuízo.",
+        "C": "Impede a avaliação de ativos a valor justo.",
+        "D": "Aplica-se apenas a companhias abertas.",
+        "E": "Foi revogado pelo CPC 00 (R2)."
+      },
+      "gabarito": "A",
+      "fundamentacao_correta": "O Princípio da Continuidade (Resolução CFC 750/1993) pressupõe que a ENTIDADE continuará em OPERAÇÃO no futuro previsível (não há intenção nem necessidade de liquidação, cessação ou redução material). Isso justifica a avaliação de ativos e passivos nessa condição de continuidade, e não a valores de liquidação. Se houver indícios de descontinuidade, os critérios de avaliação devem ser revistos.",
+      "fundamentacao_erradas": {
+        "B": "Prejuízo isolado não determina encerramento. A continuidade é a regra, salvo evidências concretas de descontinuidade.",
+        "C": "Não impede avaliação a valor justo. A continuidade convive com os critérios de mensuração previstos nos CPCs.",
+        "D": "Aplica-se a todas as entidades, não apenas companhias abertas.",
+        "E": "O CPC 00 (R2) reforça a continuidade como premissa fundamental (item 3.9). Não foi revogada."
+      }
+    },
+    {
+      "enunciado": "Sobre o Princípio da Oportunidade, é correto afirmar que:",
+      "alternativas": {
+        "A": "Exige o registro de receitas apenas quando recebidas em dinheiro.",
+        "B": "Refere-se ao momento em que se deve registrar a variação patrimonial, de forma tempestiva e íntegra, independentemente de recebimento ou pagamento.",
+        "C": "Permite omitir informações irrelevantes.",
+        "D": "Aplica-se apenas ao Ativo.",
+        "E": "Foi substituído pelo regime de caixa."
+      },
+      "gabarito": "B",
+      "fundamentacao_correta": "O Princípio da Oportunidade (art. 6º da Resolução CFC 750/1993) determina que o registro das variações patrimoniais deve ser feito no MOMENTO em que ocorrem, de forma TEMPESTIVA e ÍNTEGRA, independentemente de recebimento ou pagamento. É a base conceitual do regime de competência. Refere-se ao TEMPO do registro.",
+      "fundamentacao_erradas": {
+        "A": "Não exige recebimento em dinheiro. O registro é pelo fato gerador (competência).",
+        "C": "A integridade é exigida. Materialidade é conceito distinto (CPC 00).",
+        "D": "Aplica-se a TODAS as variações patrimoniais (ativo, passivo, PL, receitas, despesas).",
+        "E": "O regime de competência é a aplicação prática do Princípio da Oportunidade, não o regime de caixa."
+      }
+    },
+    {
+      "enunciado": "Sobre o Princípio do Registro pelo Valor Original, é correto afirmar que:",
+      "alternativas": {
+        "A": "Os componentes patrimoniais devem ser registrados pelo valor de mercado atualizado a cada mês.",
+        "B": "Os componentes patrimoniais devem ser registrados pelos valores originais das transações, expressos em moeda nacional, admitindo-se ajustes previstos em lei (ex.: AVP, impairment).",
+        "C": "É vedado qualquer ajuste posterior ao registro original.",
+        "D": "Aplica-se apenas ao Passivo.",
+        "E": "Foi revogado pelo CPC 00 (R2)."
+      },
+      "gabarito": "B",
+      "fundamentacao_correta": "O Princípio do Registro pelo Valor Original (art. 7º da Resolução CFC 750/1993) determina que os componentes do patrimônio sejam registrados pelos VALORES ORIGINAIS das transações, em moeda nacional. Admite-se a atualização por ajustes previstos em lei ou normas (ex.: AVP, impairment, variação cambial, equivalência patrimonial).",
+      "fundamentacao_erradas": {
+        "A": "O valor original é a base; atualizações são exceções previstas.",
+        "C": "Admite ajustes previstos em lei/normas (AVP, impairment etc.).",
+        "D": "Aplica-se a ativos, passivos e PL.",
+        "E": "Continua vigente como princípio contábil."
+      }
+    },
+    {
+      "enunciado": "Sobre o Princípio da Prudência (ou Conservadorismo), é correto afirmar que:",
+      "alternativas": {
+        "A": "Determina que se escolha, entre alternativas igualmente válidas, o maior valor para o Ativo e o menor para o Passivo.",
+        "B": "Determina que se escolha, entre alternativas igualmente válidas, o menor valor para o Ativo e o maior para o Passivo, quando houver dúvida, sem criar provisões excessivas ou ocultar resultados.",
+        "C": "Permite antecipar receitas.",
+        "D": "Foi revogado pela Lei 11.638/2007.",
+        "E": "Aplica-se apenas ao Ativo."
+      },
+      "gabarito": "B",
+      "fundamentacao_correta": "O Princípio da Prudência (art. 10 da Resolução CFC 750/1993) determina a escolha do MENOR valor para o ATIVO e do MAIOR para o PASSIVO, quando houver dúvida entre alternativas igualmente válidas. O objetivo é evitar a antecipação de lucros e a superavaliação. NÃO permite criar provisões excessivas ou omitir resultados — a prudência é temperada pela representação fidedigna (CPC 00).",
+      "fundamentacao_erradas": {
+        "A": "Está invertido: menor ativo e maior passivo.",
+        "C": "A prudência VEDA antecipar receitas.",
+        "D": "Continua vigente como princípio contábil.",
+        "E": "Aplica-se a ativos E passivos."
+      }
+    },
+    {
+      "enunciado": "Sobre o Princípio da Competência, é correto afirmar que:",
+      "alternativas": {
+        "A": "As receitas e despesas devem ser reconhecidas no momento do recebimento ou pagamento.",
+        "B": "As receitas e despesas devem ser reconhecidas no período em que ocorrerem, simultaneamente, quando se correlacionarem, independentemente de recebimento ou pagamento.",
+        "C": "Aplica-se apenas às despesas.",
+        "D": "É aplicável apenas à DFC.",
+        "E": "Foi substituído pelo regime de caixa pela Lei 6.404/76."
+      },
+      "gabarito": "B",
+      "fundamentacao_correta": "O Princípio da Competência (art. 9º da Resolução CFC 750/1993) determina que as receitas e despesas sejam reconhecidas no PERÍODO em que ocorrerem, SIMULTANEAMENTE quando se correlacionarem (confronto entre receita e despesa), independentemente de recebimento ou pagamento. É a base da DRE e do art. 177 da LSA.",
+      "fundamentacao_erradas": {
+        "A": "Esse é o regime de CAIXA, exceção (DFC).",
+        "C": "Aplica-se a receitas E despesas.",
+        "D": "A DFC é a EXCEÇÃO (regime de caixa). O princípio aplica-se às demais demonstrações.",
+        "E": "A LSA (art. 177) DETERMINA o regime de competência."
+      }
+    },
+    {
+      "enunciado": "Sobre o CPC 47 (Receita de Contrato com Cliente), é correto afirmar que a receita é reconhecida:",
+      "alternativas": {
+        "A": "No momento da assinatura do contrato, pelo valor total.",
+        "B": "Quando (ou à medida que) a entidade satisfaz a obrigação de desempenho, transferindo o controle do bem ou serviço ao cliente.",
+        "C": "Apenas quando o pagamento é recebido em dinheiro.",
+        "D": "No momento da entrega física, independentemente da transferência de controle.",
+        "E": "Sempre de forma linear, pelo prazo do contrato."
+      },
+      "gabarito": "B",
+      "fundamentacao_correta": "Pelo CPC 47, a receita é reconhecida quando (ou à medida que) a entidade SATISFAZ a OBRIGAÇÃO DE DESEMPENHO, transferindo o CONTROLE do bem ou serviço ao cliente. O modelo é: (i) identificar o contrato; (ii) identificar as obrigações de desempenho; (iii) determinar o preço da transação; (iv) alocar o preço às obrigações; (v) reconhecer a receita quando a obrigação é satisfeita.",
+      "fundamentacao_erradas": {
+        "A": "A assinatura não gera receita. É necessário satisfazer a obrigação de desempenho.",
+        "C": "O recebimento não é critério. O critério é a transferência de controle (competência).",
+        "D": "O critério é a TRANSFERÊNCIA DE CONTROLE, não apenas a entrega física.",
+        "E": "O reconhecimento depende da satisfação da obrigação, não de prazo linear."
+      }
+    },
+    {
+      "enunciado": "Sobre o CPC 29 (Ativo Biológico), é correto afirmar que:",
+      "alternativas": {
+        "A": "É mensurado pelo custo histórico, vedado o valor justo.",
+        "B": "É mensurado pelo valor justo menos os custos de venda, com variações reconhecidas no resultado do período.",
+        "C": "É mensurado pelo valor realizável líquido, como os estoques.",
+        "D": "É classificado no Ativo Circulante obrigatoriamente.",
+        "E": "Aplica-se apenas a animais, não a plantas."
+      },
+      "gabarito": "B",
+      "fundamentacao_correta": "Pelo CPC 29, o ativo biológico (animal ou planta vivos) é mensurado pelo VALOR JUSTO menos os CUSTOS DE VENDA, tanto no reconhecimento inicial quanto nas datas de balanço. As VARIAÇÕES no valor justo são reconhecidas no RESULTADO do período. Exceção: quando o valor justo não é confiavelmente mensurável, usa-se o custo (raro).",
+      "fundamentacao_erradas": {
+        "A": "A regra é o valor justo; o custo é exceção.",
+        "C": "O VRL é regra dos ESTOQUES (CPC 16), não do ativo biológico.",
+        "D": "Pode ser Circulante ou Não Circulante, conforme o ciclo de produção.",
+        "E": "Aplica-se a animais E plantas (ex.: rebanho, lavoura, floresta)."
+      }
+    },
+    {
+      "enunciado": "Sobre as debêntures conversíveis em ações, é correto afirmar que:",
+      "alternativas": {
+        "A": "São sempre classificadas no PL.",
+        "B": "Possuem componente de passivo (obrigação de pagar juros/principal) e componente de PL (opção de conversão em ações), que devem ser segregados no reconhecimento inicial.",
+        "C": "São sempre classificadas no Passivo Circulante.",
+        "D": "Não geram despesa financeira.",
+        "E": "São vedadas pela LSA."
+      },
+      "gabarito": "B",
+      "fundamentacao_correta": "Pelo CPC 48, debêntures CONVERSÍVEIS em ações são instrumentos financeiros COMPOSTOS: o componente de PASSIVO (obrigação contratual de pagar juros/principal) e o componente de PL (opção de conversão em ações) devem ser SEGREGADOS no reconhecimento inicial, mensurados separadamente. Juros são apropriados como despesa financeira.",
+      "fundamentacao_erradas": {
+        "A": "Não são sempre PL: há componente de passivo.",
+        "C": "A classificação depende do prazo do componente de passivo (circulante ou não circulante).",
+        "D": "O componente de passivo gera despesa financeira.",
+        "E": "São previstas na LSA (art. 57 e seguintes)."
+      }
+    },
+    {
+      "enunciado": "Sobre a DVA (Demonstração do Valor Adicionado), é correto afirmar que evidencia:",
+      "alternativas": {
+        "A": "Apenas o lucro líquido do período.",
+        "B": "A riqueza criada pela entidade (receitas menos insumos adquiridos de terceiros) e sua distribuição entre empregados, governo, financiadores e acionistas.",
+        "C": "Apenas os dividendos pagos.",
+        "D": "O fluxo de caixa operacional.",
+        "E": "A posição patrimonial em determinada data."
+      },
+      "gabarito": "B",
+      "fundamentacao_correta": "A DVA evidencia a RIQUEZA CRIADA pela entidade (valor adicionado = receitas − insumos adquiridos de terceiros) e sua DISTRIBUIÇÃO: empregados (salários), governo (tributos), financiadores (juros), acionistas (dividendos/lucros retidos). É obrigatória apenas para COMPANHIA ABERTA (art. 176, V, LSA).",
+      "fundamentacao_erradas": {
+        "A": "Vai além do lucro: mostra a geração e distribuição do valor adicionado.",
+        "C": "Dividendos são apenas uma das distribuições.",
+        "D": "Fluxo de caixa é objeto da DFC.",
+        "E": "Posição patrimonial é objeto do Balanço Patrimonial."
+      }
+    },
+    {
+      "enunciado": "Sobre a DMPL, é correto afirmar que:",
+      "alternativas": {
+        "A": "Substitui a DRE.",
+        "B": "Evidencia as mutações de TODAS as contas do PL (capital, reservas, AAP, ações em tesouraria, lucros/prejuízos acumulados), incluindo integralizações, lucro, destinações, dividendos e ajustes.",
+        "C": "Apresenta apenas o saldo final do PL.",
+        "D": "É elaborada pelo regime de caixa.",
+        "E": "É vedada pela LSA."
+      },
+      "gabarito": "B",
+      "fundamentacao_correta": "A DMPL evidencia as MUTAÇÕES de todas as contas do PL: capital social, reservas de capital, AAP, reservas de lucros, ações em tesouraria e lucros/prejuízos acumulados. Mostra integralizações, lucro do período, destinações, dividendos, ajustes de exercícios anteriores, entre outros. Integra o conjunto completo do CPC 26 e, na prática, substitui a DLPA.",
+      "fundamentacao_erradas": {
+        "A": "Não substitui a DRE: a DRE continua obrigatória.",
+        "C": "Mostra todas as mutações, não apenas o saldo final.",
+        "D": "É por COMPETÊNCIA.",
+        "E": "Integra o conjunto do CPC 26, mesmo não estando no rol do art. 176."
+      }
+    },
+    {
+      "enunciado": "Uma empresa vende mercadoria a prazo por R$ 10.000, com recebimento em 2 anos. A taxa de juros implícita é de 10% ao ano. O Ajuste a Valor Presente (AVP) da receita, no momento da venda, será de aproximadamente:",
+      "alternativas": {
+        "A": "R$ 1.000,00.",
+        "B": "R$ 1.735,54.",
+        "C": "R$ 2.000,00.",
+        "D": "R$ 10.000,00.",
+        "E": "Não há AVP, pois a venda é a prazo."
+      },
+      "gabarito": "B",
+      "fundamentacao_correta": "O valor presente de R$ 10.000 em 2 anos a 10% a.a. é: VP = 10.000 / (1,10)² = 10.000 / 1,21 = R$ 8.264,46. O AVP = 10.000 − 8.264,46 = R$ 1.735,54. A receita é reconhecida pelo valor presente (R$ 8.264,46); o AVP (R$ 1.735,54) é conta redutora de clientes, apropriada como receita financeira ao longo dos 2 anos, por competência.",
+      "fundamentacao_erradas": {
+        "A": "R$ 1.000,00 seria 10% de 10.000 em 1 ano, não 2 anos compostos.",
+        "C": "R$ 2.000,00 seria 20% simples (10% × 2), sem juros compostos.",
+        "D": "R$ 10.000,00 é o valor nominal (a prazo), não o valor presente.",
+        "E": "O AVP é justamente aplicado em vendas a prazo relevantes (longo prazo: sempre)."
+      }
+    },
+    {
+      "enunciado": "Sobre o valor residual na depreciação, é correto afirmar que:",
+      "alternativas": {
+        "A": "É o valor de venda do bem no momento da aquisição.",
+        "B": "É o valor estimado que a entidade obteria com a venda do ativo, após deduzir as despesas estimadas de venda, caso o ativo já tivesse a idade e a condição esperadas para o fim de sua vida útil.",
+        "C": "É sempre zero no Brasil.",
+        "D": "Não é considerado no cálculo da depreciação.",
+        "E": "É a metade do valor de aquisição."
+      },
+      "gabarito": "B",
+      "fundamentacao_correta": "O valor RESIDUAL (CPC 27) é o valor estimado que a entidade obteria com a VENDA do ativo, após deduzir as despesas de venda, caso o ativo já tivesse a idade e a condição esperadas para o FIM de sua vida útil. É a base do cálculo: Valor Depreciável = Custo − Valor Residual. Deve ser revisado pelo menos anualmente.",
+      "fundamentacao_erradas": {
+        "A": "Não é o valor de venda atual: é a estimativa para o FIM da vida útil.",
+        "C": "Não é sempre zero: depende da estimativa para cada ativo.",
+        "D": "É considerado: compõe a fórmula do valor depreciável.",
+        "E": "Não há regra de metade: depende da estimativa."
+      }
+    },
+    {
+      "enunciado": "Sobre as reservas de capital, é correto afirmar que NÃO podem ser utilizadas para:",
+      "alternativas": {
+        "A": "Absorção de prejuízos, após lucros e reservas de lucros.",
+        "B": "Resgate, reembolso ou compra de ações.",
+        "C": "Incorporação ao capital social.",
+        "D": "Pagamento de dividendos obrigatórios a ações ordinárias em qualquer situação.",
+        "E": "Pagamento de dividendos a ações preferenciais, quando assegurado."
+      },
+      "gabarito": "D",
+      "fundamentacao_correta": "Pelo art. 200 da LSA, as reservas de capital podem ser usadas para: (i) absorção de prejuízos, após lucros e reservas de lucros; (ii) resgate, reembolso ou compra de ações; (iii) resgate de partes beneficiárias; (iv) incorporação ao capital; (v) pagamento de dividendos a AÇÕES PREFERENCIAIS, quando assegurado. NÃO podem ser usadas para pagar dividendos obrigatórios a ações ORDINÁRIAS em qualquer situação.",
+      "fundamentacao_erradas": {
+        "A": "É uma das finalidades permitidas.",
+        "B": "É uma das finalidades permitidas.",
+        "C": "É uma das finalidades permitidas.",
+        "E": "É uma das finalidades permitidas (dividendos a preferenciais, quando assegurado)."
+      }
+    },
+    {
+      "enunciado": "Sobre a declaração de dividendos, é correto afirmar que:",
+      "alternativas": {
+        "A": "A declaração gera despesa no momento em que ocorre.",
+        "B": "A declaração cria a obrigação (passivo) e reduz o PL (lucros acumulados), sem afetar a DRE.",
+        "C": "A declaração aumenta o PL.",
+        "D": "A declaração é receita da companhia.",
+        "E": "A declaração não produz efeitos contábeis."
+      },
+      "gabarito": "B",
+      "fundamentacao_correta": "A declaração de dividendos cria a OBRIGAÇÃO (Passivo — Dividendos a Pagar) e REDUZ o PL (Lucros Acumulados). NÃO afeta a DRE (não é despesa). Lançamento: D Lucros Acumulados / C Dividendos a Pagar. Quando pagos: D Dividendos a Pagar / C Caixa.",
+      "fundamentacao_erradas": {
+        "A": "Não é despesa: é distribuição de lucro.",
+        "C": "Reduz o PL, não aumenta.",
+        "D": "Não é receita da companhia.",
+        "E": "Produz efeitos: reduz PL e cria passivo."
+      }
+    },
+    {
+      "enunciado": "Sobre os Juros sobre Capital Próprio (JCP), é correto afirmar que, para fins contábeis:",
+      "alternativas": {
+        "A": "São despesa financeira, reduzindo o lucro.",
+        "B": "Têm natureza de distribuição de lucro, reduzindo o PL, sem transitar pela DRE.",
+        "C": "São receita financeira.",
+        "D": "São reserva de capital.",
+        "E": "São passivo contingente."
+      },
+      "gabarito": "B",
+      "fundamentacao_correta": "Contabilmente, o JCP é DISTRIBUIÇÃO DE LUCRO (como dividendos): reduz o PL (lucros acumulados) e não transita pela DRE. Para fins TRIBUTÁRIOS, é dedutível (Lei 9.249/1995), mas essa é uma regra fiscal. A banca cobra a natureza contábil de distribuição de lucro.",
+      "fundamentacao_erradas": {
+        "A": "Contabilmente, não é despesa financeira.",
+        "C": "Não é receita.",
+        "D": "Não é reserva de capital.",
+        "E": "Não é passivo contingente."
+      }
+    },
+    {
+      "enunciado": "Sobre o teste de impairment, é correto afirmar que a reversão da perda é:",
+      "alternativas": {
+        "A": "Sempre permitida, para qualquer ativo.",
+        "B": "Permitida para os ativos em geral (exceto goodwill), até o limite do valor que teria se não tivesse havido a perda, quando houver mudança nas estimativas.",
+        "C": "Vedada para todos os ativos.",
+        "D": "Permitida apenas para o goodwill.",
+        "E": "Não se aplica ao Brasil."
+      },
+      "gabarito": "B",
+      "fundamentacao_correta": "Pelo CPC 01, a reversão da perda por impairment é PERMITIDA para os ativos em geral (exceto GOODWILL, cuja reversão é VEDADA), quando houver MUDANÇA nas estimativas usadas para determinar o valor recuperável. O limite da reversão é o valor que o ativo teria se não tivesse havido a perda (valor contábil líquido de depreciação/amortização).",
+      "fundamentacao_erradas": {
+        "A": "Para o goodwill, a reversão é vedada.",
+        "C": "A reversão é permitida para os demais ativos.",
+        "D": "É vedada justamente para o goodwill.",
+        "E": "O CPC 01 é aplicado no Brasil."
+      }
+    },
+    {
+      "enunciado": "Sobre o software como ativo intangível, é correto afirmar que:",
+      "alternativas": {
+        "A": "É sempre classificado no imobilizado.",
+        "B": "É intangível quando não é parte integrante do hardware; se for parte integrante (embarcado), é tratado como imobilizado.",
+        "C": "Nunca é ativado, sendo sempre despesa.",
+        "D": "É sempre ativado, mesmo quando adquirido para uso interno.",
+        "E": "Não é ativo, pois não tem substância física."
+      },
+      "gabarito": "B",
+      "fundamentacao_correta": "Pelo CPC 04, o software é INTANGÍVEL quando NÃO é parte integrante do hardware (não embarcado). Se for PARTE INTEGRANTE do hardware (software embarcado, essencial ao funcionamento do equipamento), é tratado como IMOBILIZADO. O critério é a relação com o hardware.",
+      "fundamentacao_erradas": {
+        "A": "Só é imobilizado quando embarcado no hardware.",
+        "C": "Pode ser ativado (adquirido ou desenvolvido com critérios).",
+        "D": "Adquirido para uso interno pode ser ativado se atender aos critérios.",
+        "E": "A ausência de substância física é justamente a característica do intangível."
+      }
+    },
+    {
+      "enunciado": "Sobre o fundo de comércio (goodwill) adquirido, é correto afirmar que:",
+      "alternativas": {
+        "A": "É amortizado anualmente.",
+        "B": "É ativo intangível, não amortizado, sujeito a teste de impairment.",
+        "C": "É conta do PL.",
+        "D": "É passivo exigível.",
+        "E": "É despesa imediata."
+      },
+      "gabarito": "B",
+      "fundamentacao_correta": "O fundo de comércio adquirido (goodwill) é ATIVO INTANGÍVEL, NÃO amortizado, sujeito a teste de IMPAIRMENT (CPC 01) anualmente ou sempre que houver indícios. Representa a expectativa de rentabilidade futura. Não se confunde com o fundo de comércio internamente gerado (que não é ativado).",
+      "fundamentacao_erradas": {
+        "A": "Não é amortizado desde a adoção do CPC 15/CPC 01.",
+        "C": "É ativo, não PL.",
+        "D": "É ativo, não passivo.",
+        "E": "É ativado, não despesa imediata."
+      }
+    },
+    {
+      "enunciado": "Sobre as contas redutoras (retificadoras), é correto afirmar que:",
+      "alternativas": {
+        "A": "Têm sempre a mesma natureza do grupo em que estão inseridas.",
+        "B": "Têm natureza CONTRÁRIA ao grupo em que estão inseridas: retificadoras do Ativo têm natureza credora; retificadoras do Passivo/PL têm natureza devedora.",
+        "C": "Não existem no Brasil.",
+        "D": "São sempre contas de resultado.",
+        "E": "São sempre contas do PL."
+      },
+      "gabarito": "B",
+      "fundamentacao_correta": "Contas retificadoras têm natureza CONTRÁRIA ao grupo: retificadoras do ATIVO têm natureza CREDORA (ex.: depreciação acumulada, PDD, AVP de clientes); retificadoras do PASSIVO/PL têm natureza DEVEDORA (ex.: juros passivos a transcorrer, ações em tesouraria, capital a integralizar). Reduzem o saldo do grupo.",
+      "fundamentacao_erradas": {
+        "A": "A natureza é contrária.",
+        "C": "Existem e são amplamente usadas.",
+        "D": "São contas patrimoniais (Ativo, Passivo ou PL).",
+        "E": "Podem ser do Ativo, do Passivo ou do PL."
+      }
+    },
+    {
+      "enunciado": "Sobre as contas de resultado, é correto afirmar que:",
+      "alternativas": {
+        "A": "Têm natureza permanente e não são encerradas.",
+        "B": "Têm natureza temporária e são encerradas ao final do período, transferindo o saldo para a ARE e, depois, para o PL.",
+        "C": "São apenas contas de receita.",
+        "D": "São apenas contas de despesa.",
+        "E": "Não afetam o PL."
+      },
+      "gabarito": "B",
+      "fundamentacao_correta": "Contas de RESULTADO (receitas e despesas) são TEMPORÁRIAS: são encerradas ao final do período, transferindo o saldo para a ARE (Apuração do Resultado do Exercício). O saldo da ARE é transferido para o PL (Lucros/Prejuízos Acumulados). No novo período, começam zeradas.",
+      "fundamentacao_erradas": {
+        "A": "São temporárias, não permanentes. São encerradas.",
+        "C": "Incluem receitas E despesas.",
+        "D": "Incluem receitas E despesas.",
+        "E": "Afetam o PL via resultado do exercício."
+      }
+    },
+    {
+      "enunciado": "Sobre os erros detectáveis pelo balancete de verificação, é correto afirmar que ele NÃO detecta:",
+      "alternativas": {
+        "A": "Erros de soma na escrituração.",
+        "B": "Lançamentos com débito e crédito de valores diferentes.",
+        "C": "Troca de conta de mesma natureza (ex.: débito em Caixa quando deveria ser em Bancos).",
+        "D": "Omissão de lançamento que afete apenas um lado.",
+        "E": "Erros de transporte de saldo."
+      },
+      "gabarito": "C",
+      "fundamentacao_correta": "O balancete NÃO detecta erros que mantêm a igualdade débito = crédito. Exemplo clássico: troca de conta de MESMA NATUREZA (débito em Caixa quando deveria ser em Bancos) — os totais continuam iguais, e o balancete fecha normalmente. Outros erros não detectados: omissão de lançamento completo, lançamento em duplicidade, compensação de erros. Erros de soma e valores diferentes entre débito e crédito SÃO detectados.",
+      "fundamentacao_erradas": {
+        "A": "Erros de soma SÃO detectados (o balancete não fecha).",
+        "B": "Valores diferentes entre débito e crédito SÃO detectados.",
+        "D": "A omissão de lançamento que afete apenas um lado SÃO detectada (desequilíbrio).",
+        "E": "Erros de transporte de saldo SÃO detectados (desequilíbrio)."
+      }
+    },
+    {
+      "enunciado": "São exemplos de fatos contábeis PERMUTATIVOS:",
+      "alternativas": {
+        "A": "Venda de mercadoria com lucro e pagamento de salários.",
+        "B": "Compra de mercadoria à vista e pagamento de fornecedores.",
+        "C": "Reconhecimento de receita de aluguel e de despesa de juros.",
+        "D": "Constituição de PDD e depreciação.",
+        "E": "Venda de imobilizado com prejuízo."
+      },
+      "gabarito": "B",
+      "fundamentacao_correta": "Fatos PERMUTATIVOS trocam elementos patrimoniais sem alterar o PL. Exemplos: compra de mercadoria à vista (sai caixa, entra estoque), pagamento de fornecedores (sai caixa, reduz passivo). O total do Ativo pode até mudar, mas o PL não é afetado.",
+      "fundamentacao_erradas": {
+        "A": "Venda com lucro é MISTO (receita + baixa de estoque); pagamento de salários é MODIFICATIVO (despesa).",
+        "C": "Reconhecimento de receita e despesa são MODIFICATIVOS (alteram o PL).",
+        "D": "Constituição de PDD e depreciação são MODIFICATIVOS (despesa).",
+        "E": "Venda com prejuízo é MISTO."
+      }
+    },
+    {
+      "enunciado": "São exemplos de fatos contábeis MODIFICATIVOS:",
+      "alternativas": {
+        "A": "Compra de mercadoria à vista e pagamento de fornecedores.",
+        "B": "Reconhecimento de receita de aluguel e de despesa de salários.",
+        "C": "Venda de mercadoria com lucro.",
+        "D": "Integralização de capital em dinheiro.",
+        "E": "Compra de imobilizado a prazo."
+      },
+      "gabarito": "B",
+      "fundamentacao_correta": "Fatos MODIFICATIVOS alteram o PL por envolver receita ou despesa. Exemplos: receita de aluguel (aumenta PL) e despesa de salários (reduz PL). Não há troca de elementos patrimoniais (ou a troca é secundária).",
+      "fundamentacao_erradas": {
+        "A": "São permutativos (trocas entre ativos/passivos, sem alterar PL).",
+        "C": "É misto (receita + baixa de estoque).",
+        "D": "É permutativo (sai capital a integralizar do PL, entra caixa no Ativo).",
+        "E": "É permutativo (entra imobilizado no Ativo, entra fornecedores no Passivo)."
+      }
+    },
+    {
+      "enunciado": "Sobre o regime de caixa, é correto afirmar que:",
+      "alternativas": {
+        "A": "É a regra geral da Contabilidade brasileira.",
+        "B": "É utilizado na DFC e em situações específicas, reconhecendo receitas quando recebidas e despesas quando pagas.",
+        "C": "É vedado pela Lei 6.404/76 em qualquer situação.",
+        "D": "Aplica-se à DRE e ao Balanço Patrimonial.",
+        "E": "Substitui o regime de competência na apuração do lucro."
+      },
+      "gabarito": "B",
+      "fundamentacao_correta": "O regime de CAIXA reconhece receitas quando RECEBIDAS e despesas quando PAGAS. É usado na DFC (Demonstração dos Fluxos de Caixa) e em situações específicas (ex.: pequenas entidades, controle de caixa). NÃO é a regra geral: a Lei 6.404/76 (art. 177) determina o regime de COMPETÊNCIA.",
+      "fundamentacao_erradas": {
+        "A": "A regra geral é a COMPETÊNCIA.",
+        "C": "É admitido em situações específicas (DFC).",
+        "D": "A DRE e o BP são por COMPETÊNCIA.",
+        "E": "Não substitui a competência na apuração do lucro."
+      }
+    }
+  ]
+}

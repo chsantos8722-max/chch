@@ -43,6 +43,7 @@ import com.example.ui.components.TimeAttackConfigDialog
 import androidx.compose.material.icons.filled.Close
 import androidx.compose.material.icons.filled.Computer
 import androidx.compose.material.icons.filled.DarkMode
+import androidx.compose.material.icons.filled.FolderSpecial
 import androidx.compose.material.icons.filled.Gavel
 import androidx.compose.material.icons.filled.LightMode
 import androidx.compose.material.icons.filled.LockOpen
@@ -105,6 +106,7 @@ import com.example.model.EditalProgressoCompleto
 import com.example.model.PatenteProgressoCalculator
 import com.example.model.Regra70Calculator
 import com.example.model.Regra70DominioStats
+import com.example.data.OfflineStorageSummary
 import com.example.ui.components.DailyCheckInCard
 import com.example.ui.components.DominioRegra70Card
 import com.example.ui.components.EditalOficialDialog
@@ -112,6 +114,7 @@ import com.example.ui.components.FasesAbertasCard
 import com.example.ui.components.FasesVencidasCard
 import com.example.ui.components.InsigniaMilitarPlatina
 import com.example.ui.components.ModuleProgressTrackerCard
+import com.example.ui.components.OfflinePersistenceStatusCard
 import com.example.ui.components.PatenteCard
 import com.example.ui.components.QuadroDeMedalhasDialog
 import com.example.data.MedalhasManager
@@ -120,11 +123,16 @@ import com.example.model.MedalhasCalculator
 import androidx.compose.ui.platform.LocalContext
 import androidx.compose.runtime.collectAsState
 import androidx.compose.ui.text.style.TextAlign
+import androidx.compose.ui.text.style.TextOverflow
 import com.example.ui.theme.PoliceBlue
 import com.example.ui.theme.PoliceError
 import com.example.ui.theme.PoliceGold
+import com.example.ui.theme.PoliceGoldDark
 import com.example.ui.theme.PoliceGoldLight
 import com.example.ui.theme.PoliceSuccess
+import com.example.ui.theme.TacticalSurface
+import com.example.ui.theme.TextPrimary
+import com.example.ui.theme.TextSecondary
 
 @Composable
 fun HomeScreen(
@@ -151,7 +159,12 @@ fun HomeScreen(
     onPerformCheckIn: () -> Unit = {},
     onDismissCheckInMessage: () -> Unit = {},
     onDismissTodayCheckIn: () -> Unit = {},
-    onOpenTimeAttack: (disciplineId: String?, secondsPerQuestion: Int, questionCount: Int) -> Unit = { _, _, _ -> }
+    onOpenTimeAttack: (disciplineId: String?, secondsPerQuestion: Int, questionCount: Int) -> Unit = { _, _, _ -> },
+    offlineSummary: OfflineStorageSummary = OfflineStorageSummary(),
+    onSyncOrVerifyOffline: () -> Unit = {},
+    offlineSyncMessage: String? = null,
+    onDismissOfflineSyncMessage: () -> Unit = {},
+    onOpenBancoQuestoes: () -> Unit = {}
 ) {
     var showThemeSelector by rememberSaveable { mutableStateOf(false) }
     var showPatenteCard by rememberSaveable { mutableStateOf(false) }
@@ -388,6 +401,36 @@ fun HomeScreen(
                     modifier = Modifier
                         .padding(horizontal = 12.dp, vertical = 4.dp)
                         .testTag("drawer_vade_mecum_item")
+                )
+
+                // Pasta de Todas as Questões (Filtro por Assunto)
+                NavigationDrawerItem(
+                    icon = { Icon(Icons.Default.FolderSpecial, contentDescription = null, tint = PoliceGold) },
+                    label = { Text("Pasta de Todas as Questões", fontWeight = FontWeight.Bold) },
+                    badge = {
+                        Surface(
+                            shape = RoundedCornerShape(4.dp),
+                            color = PoliceGold.copy(alpha = 0.2f)
+                        ) {
+                            Text(
+                                text = "Banco Geral",
+                                style = MaterialTheme.typography.labelSmall.copy(
+                                    color = if (isDarkMode) PoliceGoldLight else PoliceGold,
+                                    fontWeight = FontWeight.Bold,
+                                    fontSize = 10.sp
+                                ),
+                                modifier = Modifier.padding(horizontal = 6.dp, vertical = 2.dp)
+                            )
+                        }
+                    },
+                    selected = false,
+                    onClick = {
+                        scope.launch { drawerState.close() }
+                        onOpenBancoQuestoes()
+                    },
+                    modifier = Modifier
+                        .padding(horizontal = 12.dp, vertical = 4.dp)
+                        .testTag("drawer_banco_questoes_item")
                 )
 
                 // Quadro de Medalhas & Patentes do Exército
@@ -768,6 +811,14 @@ fun HomeScreen(
                 )
             }
 
+            // Pasta Geral de Todas as Questões (Filtro por Assunto Estudado no Dia)
+            item {
+                BancoQuestoesBanner(
+                    onOpenBancoQuestoes = onOpenBancoQuestoes,
+                    isDarkMode = isDarkMode
+                )
+            }
+
             // Banner do Caderno de Erros (Acesso rápido e direto ao registro de erros)
             item {
                 ErrorNotebookBanner(
@@ -775,6 +826,14 @@ fun HomeScreen(
                     onOpenCaderno = onOpenCadernoDeErros,
                     onOpenFlashcards = onOpenErrorFlashcards,
                     isDarkMode = isDarkMode
+                )
+            }
+
+            // Status da Persistência de Questões Offline (Room SQLite)
+            item {
+                OfflinePersistenceStatusCard(
+                    summary = offlineSummary,
+                    onSyncOrVerify = onSyncOrVerifyOffline
                 )
             }
 
@@ -1975,6 +2034,109 @@ private fun ErrorNotebookBanner(
                             )
                         )
                     }
+                }
+            }
+        }
+    }
+}
+
+@Composable
+private fun BancoQuestoesBanner(
+    onOpenBancoQuestoes: () -> Unit,
+    isDarkMode: Boolean
+) {
+    Card(
+        modifier = Modifier
+            .fillMaxWidth()
+            .clickable(onClick = onOpenBancoQuestoes)
+            .testTag("banner_banco_questoes"),
+        shape = RoundedCornerShape(16.dp),
+        colors = CardDefaults.cardColors(
+            containerColor = if (isDarkMode) TacticalSurface else Color.White
+        ),
+        border = BorderStroke(1.5.dp, PoliceGold.copy(alpha = 0.6f))
+    ) {
+        Row(
+            modifier = Modifier
+                .fillMaxWidth()
+                .padding(16.dp),
+            verticalAlignment = Alignment.CenterVertically,
+            horizontalArrangement = Arrangement.SpaceBetween
+        ) {
+            Row(
+                verticalAlignment = Alignment.CenterVertically,
+                modifier = Modifier.weight(1f)
+            ) {
+                Surface(
+                    modifier = Modifier.size(44.dp),
+                    shape = CircleShape,
+                    color = PoliceGold.copy(alpha = 0.2f)
+                ) {
+                    Box(contentAlignment = Alignment.Center) {
+                        Icon(
+                            imageVector = Icons.Default.FolderSpecial,
+                            contentDescription = "Pasta Geral de Questões",
+                            tint = PoliceGold,
+                            modifier = Modifier.size(24.dp)
+                        )
+                    }
+                }
+
+                Spacer(modifier = Modifier.width(12.dp))
+
+                Column {
+                    Row(verticalAlignment = Alignment.CenterVertically) {
+                        Text(
+                            text = "Pasta de Todas as Questões",
+                            style = MaterialTheme.typography.titleMedium.copy(
+                                fontWeight = FontWeight.Bold,
+                                color = if (isDarkMode) TextPrimary else Color(0xFF1E293B)
+                            )
+                        )
+                        Spacer(modifier = Modifier.width(6.dp))
+                        Surface(
+                            shape = RoundedCornerShape(4.dp),
+                            color = PoliceGold.copy(alpha = 0.2f)
+                        ) {
+                            Text(
+                                text = "NOVO",
+                                modifier = Modifier.padding(horizontal = 6.dp, vertical = 2.dp),
+                                style = MaterialTheme.typography.labelSmall.copy(
+                                    fontWeight = FontWeight.ExtraBold,
+                                    color = PoliceGold,
+                                    fontSize = 10.sp
+                                )
+                            )
+                        }
+                    }
+
+                    Spacer(modifier = Modifier.height(2.dp))
+
+                    Text(
+                        text = "Filtre pelo assunto estudado no dia para treino focado",
+                        style = MaterialTheme.typography.bodySmall.copy(
+                            color = if (isDarkMode) TextSecondary else Color(0xFF64748B)
+                        ),
+                        maxLines = 1,
+                        overflow = TextOverflow.Ellipsis
+                    )
+                }
+            }
+
+            Spacer(modifier = Modifier.width(8.dp))
+
+            Surface(
+                shape = CircleShape,
+                color = PoliceGoldDark,
+                modifier = Modifier.size(36.dp)
+            ) {
+                Box(contentAlignment = Alignment.Center) {
+                    Icon(
+                        imageVector = Icons.AutoMirrored.Filled.ArrowForward,
+                        contentDescription = "Abrir pasta de questões",
+                        tint = Color.White,
+                        modifier = Modifier.size(20.dp)
+                    )
                 }
             }
         }

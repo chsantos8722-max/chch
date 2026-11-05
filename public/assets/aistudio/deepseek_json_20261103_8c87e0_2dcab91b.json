@@ -1,0 +1,454 @@
+{
+  "questoes": [
+    {
+      "enunciado": "Sobre o Princípio da Entidade, é correto afirmar que:",
+      "alternativas": {
+        "A": "O patrimônio da entidade confunde-se com o dos sócios, pois ambos formam uma única unidade econômica.",
+        "B": "Separa o patrimônio da entidade do patrimônio dos sócios, de modo que transações entre sócios e empresa não são receitas nem despesas desta.",
+        "C": "Aplica-se apenas a sociedades anônimas, não às demais formas societárias.",
+        "D": "Impede que o sócio receba distribuição de lucros.",
+        "E": "Determina que a contabilidade seja feita apenas pelo regime de caixa."
+      },
+      "gabarito": "B",
+      "fundamentacao_correta": "O Princípio da Entidade (Resolução CFC 750/1993) estabelece a autonomia patrimonial: o patrimônio da entidade NÃO se confunde com o dos sócios. A empresa é uma entidade autônoma em relação aos sócios. Por isso, transações entre sócios e empresa (integralização de capital, distribuição de dividendos, empréstimos dos sócios) NÃO são receitas nem despesas da entidade: são operações de natureza patrimonial (PL). Esse princípio é a base conceitual da separação entre a pessoa jurídica e as pessoas físicas dos sócios.",
+      "fundamentacao_erradas": {
+        "A": "É exatamente o oposto: o princípio determina a SEPARAÇÃO, não a confusão. A entidade e os sócios são universos patrimoniais distintos.",
+        "C": "O princípio aplica-se a TODAS as entidades, de qualquer natureza ou porte: sociedades anônimas, limitadas, microempresas, associações, entidades sem fins lucrativos etc.",
+        "D": "O princípio não impede a distribuição de lucros — apenas a trata como operação de PL (redução de lucros acumulados contra passivo de dividendos a pagar), não como despesa. A distribuição é legítima.",
+        "E": "O princípio da entidade não tem relação com regime de caixa ou competência. São conceitos distintos. O regime de competência decorre de outra norma (art. 177 da LSA e CPC 26)."
+      }
+    },
+    {
+      "enunciado": "São funções da Contabilidade:",
+      "alternativas": {
+        "A": "Função administrativa (controlar o patrimônio) e função econômica (apurar o lucro ou prejuízo, o rédito).",
+        "B": "Função de escrituração e função de auditoria, apenas.",
+        "C": "Função social e função tributária, exclusivamente.",
+        "D": "Função de registro e função de análise das demonstrações, apenas.",
+        "E": "Função de controle interno e função de compliance, apenas."
+      },
+      "gabarito": "A",
+      "fundamentacao_correta": "A doutrina aponta duas funções clássicas: (i) ADMINISTRATIVA — controlar o patrimônio, por meio de registro, escrituração e demonstrações, permitindo ao gestor tomar decisões; (ii) ECONÔMICA — apurar o rédito (lucro ou prejuízo) do exercício, evidenciando o desempenho econômico. Escrituração e auditoria são TÉCNICAS contábeis, não funções.",
+      "fundamentacao_erradas": {
+        "B": "Escrituração e auditoria são TÉCNICAS contábeis (ao lado da elaboração de demonstrações e da análise). Não são as funções clássicas.",
+        "C": "Função social e tributária são desdobramentos modernos, mas não as funções clássicas. A doutrina tradicional fala em administrativa e econômica.",
+        "D": "Registro e análise são técnicas, não funções. A análise das demonstrações é uma das quatro técnicas contábeis.",
+        "E": "Controle interno e compliance são mecanismos de governança, não as funções clássicas da ciência contábil."
+      }
+    },
+    {
+      "enunciado": "São técnicas contábeis:",
+      "alternativas": {
+        "A": "Escrituração, elaboração das demonstrações contábeis, auditoria e análise das demonstrações contábeis.",
+        "B": "Débito, crédito, lançamento e balancete.",
+        "C": "Regime de caixa, regime de competência, provisão e accrual.",
+        "D": "Ativo, passivo, PL e resultado.",
+        "E": "Partidas dobradas, partidas simples, método veneziano e método das partidas mistas."
+      },
+      "gabarito": "A",
+      "fundamentacao_correta": "As quatro TÉCNICAS contábeis são: (i) ESCRITURAÇÃO (registro dos fatos); (ii) ELABORAÇÃO DAS DEMONSTRAÇÕES CONTÁBEIS (BP, DRE, DFC etc.); (iii) AUDITORIA (verificação da fidedignidade); (iv) ANÁLISE DAS DEMONSTRAÇÕES CONTÁBEIS (interpretação para tomada de decisão). São ferramentas; não se confundem com objeto (patrimônio), finalidade (informação útil) ou funções (administrativa e econômica).",
+      "fundamentacao_erradas": {
+        "B": "Débito, crédito, lançamento e balancete são ELEMENTOS da escrituração, não técnicas contábeis.",
+        "C": "Regimes e provisões são conceitos/normas, não técnicas.",
+        "D": "Ativo, passivo, PL e resultado são GRUPOS patrimoniais/de resultado (elementos das demonstrações), não técnicas.",
+        "E": "Partidas dobradas é MÉTODO de escrituração; os demais são conceitos correlatos. Não são as técnicas clássicas."
+      }
+    },
+    {
+      "enunciado": "Uma entidade tem Ativo de R$ 100.000 e Passivo de R$ 100.000. A situação líquida é:",
+      "alternativas": {
+        "A": "Positiva (superavitária), com PL positivo.",
+        "B": "Negativa (deficitária), com PL negativo.",
+        "C": "Nula, com PL igual a zero.",
+        "D": "Própria, com Passivo igual a zero.",
+        "E": "Indeterminada, pois faltam dados."
+      },
+      "gabarito": "C",
+      "fundamentacao_correta": "PL = Ativo − Passivo = 100.000 − 100.000 = 0. Quando Ativo = Passivo, tem-se situação líquida NULA: o capital próprio foi totalmente absorvido pelas obrigações. A entidade não tem riqueza própria (PL = 0), mas também não está em passivo a descoberto.",
+      "fundamentacao_erradas": {
+        "A": "Situação positiva ocorre quando Ativo > Passivo (PL > 0). Aqui são iguais.",
+        "B": "Situação negativa ocorre quando Ativo < Passivo (PL < 0). Aqui são iguais.",
+        "D": "Situação própria ocorre quando Ativo = PL, ou seja, Passivo = 0. Aqui o Passivo é 100.000.",
+        "E": "Os dados são suficientes: Ativo, Passivo e a equação fundamental determinam o PL."
+      }
+    },
+    {
+      "enunciado": "A compra de mercadorias à vista é classificada como:",
+      "alternativas": {
+        "A": "Fato contábil modificativo, pois altera o PL.",
+        "B": "Fato contábil permutativo, pois troca um elemento do Ativo por outro, sem alterar o PL.",
+        "C": "Fato contábil misto, pois envolve permuta e modificação.",
+        "D": "Ato administrativo, pois não gera lançamento.",
+        "E": "Fato contábil modificativo, pois reduz o caixa."
+      },
+      "gabarito": "B",
+      "fundamentacao_correta": "Na compra de mercadorias à vista: sai dinheiro do Caixa (Ativo diminui) e entra Mercadorias/Estoque (Ativo aumenta), pelo mesmo valor. A troca é entre dois elementos do ATIVO, sem afetar o PL. Logo, é fato PERMUTATIVO. Lançamento: D Mercadorias / C Caixa.",
+      "fundamentacao_erradas": {
+        "A": "Modificativo exige alteração do PL (receita ou despesa). Aqui não há receita nem despesa: apenas troca de ativos.",
+        "C": "Misto combina permuta e modificação. Aqui só há permuta.",
+        "D": "Há lançamento contábil (D Mercadorias / C Caixa). Não é mero ato administrativo.",
+        "E": "Reduzir o caixa, por si só, não torna o fato modificativo. O critério é a alteração do PL, que não ocorre aqui."
+      }
+    },
+    {
+      "enunciado": "A venda de mercadorias, com lucro, é classificada como:",
+      "alternativas": {
+        "A": "Fato permutativo, pois troca mercadoria por dinheiro.",
+        "B": "Fato modificativo, pois aumenta o PL pela receita (e pode haver baixa de estoque).",
+        "C": "Fato misto, quando envolve receita e baixa de estoque simultaneamente.",
+        "D": "Ato administrativo, pois não gera lançamento.",
+        "E": "Sempre fato permutativo, independentemente do resultado."
+      },
+      "gabarito": "C",
+      "fundamentacao_correta": "A venda com lucro envolve: (i) entrada de caixa/clientes (Ativo aumenta) e reconhecimento de receita (PL aumenta) — modificação; (ii) baixa do estoque (Ativo diminui) e reconhecimento de CMV (PL diminui) — outra modificação. No conjunto, é fato MISTO, pois combina permuta (troca de estoque por dinheiro) e modificação (receita e despesa). A doutrina clássica trata a venda com lucro como fato misto. Se fosse venda pelo custo (sem lucro), seria permutativo.",
+      "fundamentacao_erradas": {
+        "A": "Permutativo puro seria apenas troca sem alterar o PL (ex.: venda pelo valor de custo, sem lucro). Com lucro, há modificação também.",
+        "B": "A venda com lucro envolve também baixa de estoque e CMV, caracterizando MISTO, não apenas modificativo. Modificativo puro seria, por exemplo, receita de aluguel sem baixa de ativo.",
+        "D": "Há lançamentos (D Caixa/Clientes / C Receita de Vendas; D CMV / C Estoque). Não é ato administrativo.",
+        "E": "Só seria permutativo se não houvesse resultado (venda pelo custo). Com lucro, é misto."
+      }
+    },
+    {
+      "enunciado": "São contas ANALÍTICAS:",
+      "alternativas": {
+        "A": "Contas que resumem outras contas e NÃO recebem lançamentos.",
+        "B": "Contas detalhadas que RECEBEM lançamentos.",
+        "C": "Contas que só existem no Livro Diário.",
+        "D": "Contas de resultado apenas.",
+        "E": "Contas retificadoras, exclusivamente."
+      },
+      "gabarito": "B",
+      "fundamentacao_correta": "Contas ANALÍTICAS são as mais detalhadas do plano de contas e são as que efetivamente RECEBEM lançamentos. Já as SINTÉTICAS resumem outras contas e NÃO recebem lançamentos — apenas totalizam os saldos das analíticas. Exemplo: 'Caixa' (analítica) recebe lançamento; 'Ativo Circulante' (sintética) só soma os saldos. Quanto maior o nível hierárquico, mais sintética; quanto menor, mais analítica.",
+      "fundamentacao_erradas": {
+        "A": "Essa é a definição de contas SINTÉTICAS. Analíticas são o oposto: detalhadas e receptoras de lançamentos.",
+        "C": "A distinção analítica/sintética não depende do livro. Aparece no plano de contas e no Razão.",
+        "D": "Podem ser patrimoniais ou de resultado. Não há exclusividade.",
+        "E": "Contas retificadoras podem ser analíticas ou sintéticas. A classificação é independente."
+      }
+    },
+    {
+      "enunciado": "Sobre as teorias das contas, é correto afirmar que a teoria adotada atualmente é a:",
+      "alternativas": {
+        "A": "Personalista, que trata as contas como pessoas fictícias.",
+        "B": "Materialista, que divide em contas integrais e diferenciais.",
+        "C": "Patrimonialista, que divide em contas patrimoniais (Ativo, Passivo, PL) e de resultado (Receitas e Despesas).",
+        "D": "Contratualista, baseada em direitos e obrigações contratuais.",
+        "E": "Mista, que combina personalista e materialista."
+      },
+      "gabarito": "C",
+      "fundamentacao_correta": "A teoria PATRIMONIALISTA é a adotada no Brasil: classifica as contas em PATRIMONIAIS (Ativo, Passivo e PL) e DE RESULTADO (Receitas e Despesas). É a base da estrutura do Balanço Patrimonial e da DRE. As teorias personalista e materialista são históricas e não utilizadas na prática atual.",
+      "fundamentacao_erradas": {
+        "A": "Teoria personalista é histórica: contas como pessoas fictícias (proprietários, correspondentes, consignatários). Não é a adotada.",
+        "B": "Teoria materialista divide em contas integrais (ativo/passivo) e diferenciais (PL, receitas, despesas). Não é a adotada no Brasil.",
+        "D": "Teoria contratualista não é uma das três clássicas (personalista, materialista, patrimonialista).",
+        "E": "A doutrina não adota uma teoria mista — adota a patrimonialista."
+      }
+    },
+    {
+      "enunciado": "A retificação de lançamento que consiste em fazer o lançamento inverso, anulando totalmente o registro incorreto, é chamada de:",
+      "alternativas": {
+        "A": "Transferência.",
+        "B": "Complementação.",
+        "C": "Estorno.",
+        "D": "Ressalva.",
+        "E": "Reversão."
+      },
+      "gabarito": "C",
+      "fundamentacao_correta": "O ESTORNO é o lançamento inverso que anula integralmente o lançamento incorreto. Exemplo: se foi feito D Caixa / C Receita indevidamente, o estorno é D Receita / C Caixa. As demais formas: TRANSFERÊNCIA (transpõe para a conta correta, mantendo o lançamento original), COMPLEMENTAÇÃO (aumenta ou reduz o valor) e RESSALVA (correção antes do encerramento, com 'digo', 'ou melhor', 'em tempo').",
+      "fundamentacao_erradas": {
+        "A": "Transferência corrige o destino, não anula o lançamento original.",
+        "B": "Complementação ajusta o VALOR, não anula o lançamento.",
+        "D": "Ressalva é correção textual dentro do próprio lançamento (com 'digo', 'ou melhor').",
+        "E": "Reversão é termo usado em provisões (reversão de provisão), não em retificação de lançamento."
+      }
+    },
+    {
+      "enunciado": "Sobre o Livro Diário e o Livro Razão, é correto afirmar que:",
+      "alternativas": {
+        "A": "O Diário é facultativo e o Razão é obrigatório em todas as situações.",
+        "B": "O Diário é obrigatório, cronológico e registra todos os fatos; o Razão é organizado por conta e evidencia saldos e movimentações.",
+        "C": "Ambos são organizados por conta, diferenciando-se apenas pelo formato.",
+        "D": "O Razão é obrigatório por força da Lei 6.404/76 para todas as S.A.",
+        "E": "O Diário é elaborado a partir do Razão."
+      },
+      "gabarito": "B",
+      "fundamentacao_correta": "O LIVRO DIÁRIO é obrigatório, cronológico e registra TODOS os fatos contábeis (é o principal livro). O LIVRO RAZÃO é organizado POR CONTA, evidenciando saldos e movimentações. A obrigatoriedade do Razão é discutida: em sentido estrito, é facultativo, mas a ITG 2000 o menciona como obrigatório e a legislação do IR exige para lucro real. O balancete é elaborado a partir do Razão.",
+      "fundamentacao_erradas": {
+        "A": "Inverte: o Diário é o obrigatório por excelência; o Razão é facultativo em sentido estrito (com exigências específicas).",
+        "C": "O Diário é cronológico (por data), não por conta. Apenas o Razão é organizado por conta.",
+        "D": "A LSA não exige o Razão expressamente. A exigência vem de normas fiscais (IR) e da ITG 2000.",
+        "E": "É o Balancete que se elabora a partir do Razão. O Diário é a fonte primária, não derivado do Razão."
+      }
+    },
+    {
+      "enunciado": "O nascimento de bezerros em uma fazenda, não previsto inicialmente, é classificado como:",
+      "alternativas": {
+        "A": "Superveniência ativa, com reconhecimento de receita.",
+        "B": "Superveniência passiva, com reconhecimento de despesa.",
+        "C": "Insubsistência ativa, com reconhecimento de receita.",
+        "D": "Insubsistência passiva, com reconhecimento de despesa.",
+        "E": "Fato permutativo, sem afetar o resultado."
+      },
+      "gabarito": "A",
+      "fundamentacao_correta": "SUPERVENIÊNCIA ATIVA é fato inesperado que AUMENTA o patrimônio, gerando RECEITA. Exemplo clássico: nascimento de rebanho (bezerros) em fazenda. Não estava previsto; surge um novo ativo sem contrapartida de passivo, aumentando o PL. Lançamento: D Estoque/Ativo Biológico / C Receita (superveniência ativa).",
+      "fundamentacao_erradas": {
+        "B": "Superveniência passiva DIMINUI o patrimônio (ex.: julgamento desfavorável inesperado), gerando despesa. Não é o caso.",
+        "C": "Insubsistência ativa/do passivo é quando um PASSIVO deixa de existir (ex.: perdão de dívida), gerando receita. Não é o caso (não havia passivo).",
+        "D": "Insubsistência passiva/do ativo é quando um ATIVO deixa de existir (ex.: morte de animal), gerando despesa. Não é o caso.",
+        "E": "Há aumento de ativo sem contrapartida — logo, afeta o resultado (receita). Não é permutativo puro."
+      }
+    },
+    {
+      "enunciado": "A morte de um animal do rebanho, não prevista, é classificada como:",
+      "alternativas": {
+        "A": "Superveniência ativa.",
+        "B": "Superveniência passiva.",
+        "C": "Insubsistência ativa.",
+        "D": "Insubsistência passiva (do ativo), com reconhecimento de despesa.",
+        "E": "Fato permutativo."
+      },
+      "gabarito": "D",
+      "fundamentacao_correta": "INSUBSISTÊNCIA PASSIVA (ou do ativo) ocorre quando um ATIVO deixa de existir, gerando DESPESA. Exemplo clássico: morte de animal do rebanho. O ativo desaparece sem contrapartida, reduzindo o PL. Lançamento: D Despesa (perda) / C Estoque/Ativo Biológico.",
+      "fundamentacao_erradas": {
+        "A": "Superveniência ativa AUMENTA o patrimônio (ex.: nascimento de animal). Aqui há redução.",
+        "B": "Superveniência passiva é fato inesperado que reduz o patrimônio por surgimento de PASSIVO (ex.: julgamento desfavorável). Aqui não surge passivo: o ativo desaparece.",
+        "C": "Insubsistência ativa é quando um PASSIVO deixa de existir (ex.: perdão de dívida), gerando receita. Não é o caso.",
+        "E": "Há redução de ativo sem contrapartida — afeta o resultado (despesa). Não é permutativo."
+      }
+    },
+    {
+      "enunciado": "Sobre o adiantamento recebido de clientes, é correto afirmar que:",
+      "alternativas": {
+        "A": "É classificado no Ativo, pois a empresa recebeu dinheiro.",
+        "B": "É classificado no Passivo, pois a empresa tem obrigação de entregar mercadoria/serviço.",
+        "C": "É receita imediata, pois o dinheiro já entrou.",
+        "D": "É redutora do Ativo.",
+        "E": "É reserva de lucros."
+      },
+      "gabarito": "B",
+      "fundamentacao_correta": "Adiantamento de clientes é PASSIVO: a empresa recebeu recursos antecipadamente e tem OBRIGAÇÃO de entregar mercadoria ou prestar serviço. Pelo regime de competência, a receita só é reconhecida quando a obrigação é cumprida. Lançamento: D Caixa / C Adiantamento de Clientes (Passivo). Quando entrega, D Adiantamento de Clientes / C Receita.",
+      "fundamentacao_erradas": {
+        "A": "A entrada de dinheiro não determina a classificação no Ativo. Como há obrigação de entregar, prevalece o Passivo.",
+        "C": "Não é receita imediata: pelo regime de competência, a receita surge quando o serviço é prestado/mercadoria entregue.",
+        "D": "Não é redutora do Ativo. É passivo exigível.",
+        "E": "Não é PL. É obrigação com terceiros (clientes)."
+      }
+    },
+    {
+      "enunciado": "Sobre o adiantamento a fornecedores, é correto afirmar que:",
+      "alternativas": {
+        "A": "É classificado no Passivo, pois a empresa deve receber a mercadoria.",
+        "B": "É classificado no Ativo, pois a empresa tem direito de receber mercadoria/serviço.",
+        "C": "É despesa antecipada.",
+        "D": "É receita antecipada.",
+        "E": "É redutora do Passivo."
+      },
+      "gabarito": "B",
+      "fundamentacao_correta": "Adiantamento a fornecedores é ATIVO: a empresa pagou antecipadamente e tem DIREITO de receber a mercadoria ou serviço. É um direito (Ativo). Lançamento: D Adiantamento a Fornecedores / C Caixa. Quando recebe a mercadoria: D Estoque / C Adiantamento a Fornecedores (e eventual complemento).",
+      "fundamentacao_erradas": {
+        "A": "Não é Passivo: a empresa não deve nada; ao contrário, tem direito. Passivo seria adiantamento DE clientes.",
+        "C": "Despesa antecipada é gasto já pago relativo a benefício futuro (ex.: seguro). Adiantamento a fornecedor é direito a mercadoria, não despesa.",
+        "D": "Receita antecipada seria adiantamento DE clientes. Aqui é adiantamento A fornecedores.",
+        "E": "Não retifica passivo. É ativo."
+      }
+    },
+    {
+      "enunciado": "Sobre as despesas antecipadas, é correto afirmar que:",
+      "alternativas": {
+        "A": "São classificadas no Passivo, pois representam obrigação.",
+        "B": "São classificadas no Ativo, sendo apropriadas ao resultado por competência ao longo do benefício.",
+        "C": "São despesa imediata, independentemente do período de benefício.",
+        "D": "São receita antecipada.",
+        "E": "São reserva de capital."
+      },
+      "gabarito": "B",
+      "fundamentacao_correta": "Despesas antecipadas são gastos já PAGOS, mas cujo benefício ainda não foi usufruído (ex.: seguro pago anualmente, aluguel pago antecipadamente). Ficam no ATIVO (Circulante se benefício até 12 meses; Não Circulante se além) e são apropriadas ao resultado por COMPETÊNCIA, à medida que o benefício é consumido. Lançamento inicial: D Despesa Antecipada / C Caixa; apropriação mensal: D Despesa / C Despesa Antecipada.",
+      "fundamentacao_erradas": {
+        "A": "Não são Passivo: não há obrigação de transferir recurso a terceiros. Ao contrário, há direito a benefício futuro (Ativo).",
+        "C": "Pelo regime de competência, a despesa é reconhecida conforme o benefício é usufruído, não no pagamento.",
+        "D": "Receita antecipada é o oposto: dinheiro recebido antes de entregar (Passivo).",
+        "E": "Não é PL. É ativo."
+      }
+    },
+    {
+      "enunciado": "Sobre a PDD (Perdas Estimadas com Clientes), é correto afirmar que:",
+      "alternativas": {
+        "A": "É conta de despesa, natureza devedora, apresentada na DRE.",
+        "B": "É conta retificadora do Ativo (Clientes), natureza credora; sua constituição gera despesa (na DRE).",
+        "C": "É conta do Passivo, natureza credora.",
+        "D": "É conta do PL, natureza devedora.",
+        "E": "É conta de receita, natureza credora."
+      },
+      "gabarito": "B",
+      "fundamentacao_correta": "A PDD é conta RETIFICADORA DO ATIVO (reduz Clientes/Duplicatas a Receber), natureza CREDORA. Sua CONSTITUIÇÃO gera DESPESA (D Despesa com PDD / C PDD). A baixa do cliente incobrável é D PDD / C Clientes (sem afetar resultado). A banca explora a confusão entre a conta PDD (patrimonial) e a despesa com PDD (resultado).",
+      "fundamentacao_erradas": {
+        "A": "A DESPESA com PDD é conta de resultado. A PDD em si é patrimonial, retificadora do Ativo.",
+        "C": "Não é Passivo: é redutora do Ativo. Natureza credora, mas grupo Ativo.",
+        "D": "Não é PL. É redutora do Ativo.",
+        "E": "Não é receita. Constituir PDD é despesa; reverter PDD é receita."
+      }
+    },
+    {
+      "enunciado": "Em economia inflacionária, o método PEPS (Primeiro que Entra, Primeiro que Sai) gera, em comparação ao UEPS:",
+      "alternativas": {
+        "A": "Maior CMV, menor estoque final e menor lucro.",
+        "B": "Menor CMV, maior estoque final e maior lucro.",
+        "C": "CMV, estoque e lucro iguais ao UEPS.",
+        "D": "Menor CMV, menor estoque final e maior lucro.",
+        "E": "Maior CMV, maior estoque final e menor lucro."
+      },
+      "gabarito": "B",
+      "fundamentacao_correta": "No PEPS, saem primeiro as unidades mais ANTIGAS (de custo menor em inflação). Logo, o CMV é MENOR, o estoque final fica com as unidades mais RECENTES (custo maior) — estoque final MAIOR — e o LUCRO é MAIOR. No UEPS, é o oposto: CMV maior, estoque final menor, lucro menor. Por isso o UEPS é proibido no Brasil (reduziria artificialmente o lucro e a tributação).",
+      "fundamentacao_erradas": {
+        "A": "Essa é a descrição do UEPS, não do PEPS.",
+        "C": "Os métodos geram resultados diferentes em cenário de preços variáveis (inflação).",
+        "D": "No PEPS, o estoque final é MAIOR (unidades recentes, mais caras). A alternativa erra nesse ponto.",
+        "E": "Essa combinação não corresponde a nenhum dos métodos em inflação."
+      }
+    },
+    {
+      "enunciado": "Sobre os tributos recuperáveis nas compras de mercadorias para revenda, é correto afirmar que:",
+      "alternativas": {
+        "A": "Todos os tributos (IPI, ICMS, PIS, COFINS) são recuperáveis para qualquer adquirente.",
+        "B": "Tributos recuperáveis NÃO integram o custo do estoque; tributos não recuperáveis integram.",
+        "C": "Todos os tributos integram o custo do estoque, pois são gastos da compra.",
+        "D": "Apenas o IPI é recuperável; ICMS, PIS e COFINS integram o custo.",
+        "E": "Tributos recuperáveis são reconhecidos como receita imediata."
+      },
+      "gabarito": "B",
+      "fundamentacao_correta": "Tributos RECUPERÁVEIS (ICMS, PIS, COFINS e, para indústria, IPI) são destacados e não integram o custo do estoque — vão para contas de tributos a recuperar (Ativo). Tributos NÃO recuperáveis integram o custo do estoque. Exemplo: compra de R$ 10.000 com ICMS 18% recuperável: D Estoque 8.200 / D ICMS a Recuperar 1.800 / C Caixa 10.000.",
+      "fundamentacao_erradas": {
+        "A": "A recuperabilidade depende do adquirente e da destinação. Ex.: IPI na revenda por comerciante varejista não é recuperável; ICMS em compra de imobilizado tem regra específica.",
+        "C": "Recuperáveis NÃO integram o custo — são destacados. A banca explora a lógica cotidiana (foi gasto, logo é custo), que não se aplica.",
+        "D": "Está invertido: ICMS, PIS e COFINS são recuperáveis na revenda; IPI normalmente NÃO é recuperável para comerciante varejista.",
+        "E": "Tributos recuperáveis não são receita: são créditos fiscais (Ativo) que serão compensados na apuração dos tributos devidos."
+      }
+    },
+    {
+      "enunciado": "Sobre a reserva estatutária, é correto afirmar que:",
+      "alternativas": {
+        "A": "É criada pela lei e deve indicar finalidade, critérios de cálculo e limite máximo.",
+        "B": "É criada pelo ESTATUTO, que deve indicar finalidade, critérios de cálculo e limite máximo.",
+        "C": "Não precisa de indicação de critérios, pois é de livre criação pela administração.",
+        "D": "Substitui a reserva legal quando esta atinge 20% do capital social.",
+        "E": "É reserva de capital, não de lucros."
+      },
+      "gabarito": "B",
+      "fundamentacao_correta": "A reserva estatutária é criada pelo ESTATUTO social (art. 194, LSA), que deve indicar obrigatoriamente: (i) finalidade; (ii) critérios de cálculo; (iii) limite máximo. Sem esses três elementos, é considerada nula. É reserva de LUCROS, não de capital.",
+      "fundamentacao_erradas": {
+        "A": "A criação é pelo ESTATUTO, não pela lei. A lei autoriza; o estatuto cria.",
+        "C": "Os três requisitos (finalidade, critério, limite) são obrigatórios.",
+        "D": "A reserva legal não é substituída; ela simplesmente deixa de ser constituída ao atingir 20% do capital realizado.",
+        "E": "É reserva de LUCROS. Reservas de capital são ágio, alienação de partes beneficiárias e bônus de subscrição."
+      }
+    },
+    {
+      "enunciado": "Sobre a reserva para contingências, é correto afirmar que:",
+      "alternativas": {
+        "A": "É o mesmo que provisão para contingências, com reconhecimento de passivo.",
+        "B": "É reserva de lucros destinada a compensar perda provável futura e estimável; não se confunde com provisão.",
+        "C": "É reserva de capital, formada por ágio.",
+        "D": "Nunca pode ser revertida.",
+        "E": "É constituída obrigatoriamente em 5% do lucro líquido."
+      },
+      "gabarito": "B",
+      "fundamentacao_correta": "A reserva para contingências (art. 195, LSA) é reserva de LUCROS destinada a compensar, em exercício futuro, PERDA PROVÁVEL E ESTIMÁVEL. NÃO se confunde com PROVISÃO (que é passivo, reconhecida no resultado). A reserva é revertida quando cessar a razão ou ocorrer a perda. Não é obrigatória nem tem percentual fixo.",
+      "fundamentacao_erradas": {
+        "A": "São institutos distintos: PROVISÃO é passivo com despesa; RESERVA para contingências é PL, com destinação de lucro.",
+        "C": "É reserva de LUCROS, não de capital.",
+        "D": "É revertida quando cessar a razão de sua constituição ou ocorrer a perda.",
+        "E": "Não há obrigatoriedade nem percentual fixo. A reserva legal é que tem 5% do LL."
+      }
+    },
+    {
+      "enunciado": "Sobre a reserva de lucros a realizar, é correto afirmar que:",
+      "alternativas": {
+        "A": "É constituída quando o lucro é integralmente realizado financeiramente.",
+        "B": "É constituída quando o dividendo obrigatório excede a parcela realizada financeiramente do lucro; pode ser usada para pagar dividendo obrigatório ou absorver prejuízos.",
+        "C": "É reserva de capital, formada por ágio na emissão de ações.",
+        "D": "Substitui a reserva legal.",
+        "E": "É vedada pela Lei 6.404/76."
+      },
+      "gabarito": "B",
+      "fundamentacao_correta": "A reserva de lucros a realizar (art. 197, LSA) é constituída quando o dividendo obrigatório EXCEDE a parcela do lucro já REALIZADA FINANCEIRAMENTE (ex.: lucro por equivalência patrimonial em controlada que ainda não distribuiu dividendos). Finalidade: evitar distribuir dividendo sobre lucro ainda não disponível em caixa. Uso: pagamento do dividendo obrigatório ou absorção de prejuízos. Revertida quando o lucro se realizar.",
+      "fundamentacao_erradas": {
+        "A": "É constituída exatamente quando o lucro NÃO é realizado financeiramente (ou não integralmente), para preservar a liquidez.",
+        "C": "É reserva de LUCROS, não de capital.",
+        "D": "Não substitui a reserva legal. São reservas distintas.",
+        "E": "É PREVISTA expressamente pela LSA (art. 197). Não é vedada."
+      }
+    },
+    {
+      "enunciado": "Sobre a base de cálculo do dividendo obrigatório quando o estatuto é omisso, é correto afirmar que corresponde a:",
+      "alternativas": {
+        "A": "25% do lucro líquido, sem ajustes.",
+        "B": "50% do lucro líquido ajustado (LL − reserva legal − reserva de contingências + reversão de contingências − reservas de incentivos fiscais − reserva de prêmio de debêntures).",
+        "C": "5% do lucro líquido, igual à reserva legal.",
+        "D": "100% do lucro líquido, sem ajustes.",
+        "E": "Não há regra legal quando o estatuto é omisso."
+      },
+      "gabarito": "B",
+      "fundamentacao_correta": "Se o estatuto for OMISSO, aplica-se o art. 202, II, LSA: dividendo = 50% do LUCRO LÍQUIDO AJUSTADO. O ajuste deduz: reserva legal, reserva de contingências, reserva de incentivos fiscais e reserva de prêmio de debêntures; e soma a reversão de contingências. Se o estatuto for posteriormente fixado, o mínimo será de 25% do lucro ajustado.",
+      "fundamentacao_erradas": {
+        "A": "25% é o mínimo quando o estatuto é FIXADO depois de omisso, não a base quando omisso.",
+        "C": "5% é o percentual da reserva legal, não do dividendo.",
+        "D": "Não se distribui 100% do lucro líquido sem ajustes.",
+        "E": "Há regra expressa no art. 202, II, da LSA."
+      }
+    },
+    {
+      "enunciado": "Sobre as provisões, é correto afirmar que são reconhecidas quando há:",
+      "alternativas": {
+        "A": "Apenas obrigação presente, sem necessidade de estimativa confiável.",
+        "B": "Obrigação presente (legal ou implícita), saída de recursos PROVÁVEL e estimativa CONFIÁVEL.",
+        "C": "Obrigação POSSÍVEL, saída remota e estimativa confiável.",
+        "D": "Apenas estimativa confiável, independentemente da probabilidade.",
+        "E": "Apenas obrigação presente e saída possível, sem estimativa."
+      },
+      "gabarito": "B",
+      "fundamentacao_correta": "Pelo CPC 25, a provisão é reconhecida quando os TRÊS critérios são atendidos cumulativamente: (i) obrigação PRESENTE (legal ou implícita) decorrente de evento passado; (ii) saída de recursos PROVÁVEL; (iii) estimativa CONFIÁVEL do valor. Se faltar um, não há provisão (pode ser passivo contingente, que não se contabiliza).",
+      "fundamentacao_erradas": {
+        "A": "A estimativa confiável é obrigatória. Sem ela, não se reconhece a provisão.",
+        "C": "Se a saída é POSSÍVEL (não provável), não há provisão — é passivo contingente, que só se divulga.",
+        "D": "A probabilidade é critério essencial. Sem saída provável, não há provisão.",
+        "E": "Saída POSSÍVEL não gera provisão (apenas divulgação). E a estimativa é obrigatória."
+      }
+    },
+    {
+      "enunciado": "Sobre o prêmio na emissão de debêntures, é correto afirmar que:",
+      "alternativas": {
+        "A": "É receita imediata no momento da emissão.",
+        "B": "É receita diferida no passivo, apropriada ao resultado ao longo do prazo como REDUÇÃO da despesa financeira.",
+        "C": "É reserva de capital, sem trânsito pelo resultado.",
+        "D": "É despesa financeira imediata.",
+        "E": "É redutor do capital social."
+      },
+      "gabarito": "B",
+      "fundamentacao_correta": "O prêmio na emissão de debêntures é registrado como RECEITA DIFERIDA no PASSIVO e apropriado ao RESULTADO ao longo do prazo da debênture como REDUÇÃO da despesa financeira (ou seja, diminui o encargo). Ao final, transita pelo resultado e compõe reserva de LUCROS (não de capital, desde a Lei 11.638/2007).",
+      "fundamentacao_erradas": {
+        "A": "Não é receita imediata. Pelo regime de competência, é apropriado ao longo do prazo.",
+        "C": "NÃO é reserva de capital (deixou de ser com a Lei 11.638/2007). Transita pelo resultado e vai para reserva de lucros.",
+        "D": "Não é despesa. É receita diferida que REDUZ a despesa financeira.",
+        "E": "Não reduz capital social. Fica no passivo como receita diferida."
+      }
+    },
+    {
+      "enunciado": "Sobre a classificação de aplicações financeiras pelo CPC 48, é correto afirmar que:",
+      "alternativas": {
+        "A": "Todas as aplicações são classificadas a valor justo por meio do resultado.",
+        "B": "As classificações possíveis são: custo amortizado, valor justo por meio de outros resultados abrangentes (VJORA) e valor justo por meio do resultado.",
+        "C": "Apenas custo amortizado é permitido no Brasil.",
+        "D": "Todas as aplicações são classificadas em VJORA.",
+        "E": "O CPC 48 foi revogado pelo CPC 26."
+      },
+      "gabarito": "B",
+      "fundamentacao_correta": "O CPC 48 (IFRS 9) classifica os ativos financeiros em três categorias, conforme o modelo de negócio e as características dos fluxos de caixa: (i) CUSTO AMORTIZADO (juros no resultado; não ajusta a valor justo); (ii) VJORA (juros no resultado; ajuste a valor justo no PL/ORA); (iii) VALOR JUSTO POR MEIO DO RESULTADO (juros e ajuste no resultado).",
+      "fundamentacao_erradas": {
+        "A": "Há três categorias, não apenas valor justo no resultado.",
+        "C": "Custo amortizado é apenas uma das categorias.",
+        "D": "VJORA é apenas uma das categorias.",
+        "E": "O CPC 48 não foi revogado pelo CPC 26. São normas distintas (instrumentos financeiros x apresentação de demonstrações)."
+      }
+    }
+  ]
+}
