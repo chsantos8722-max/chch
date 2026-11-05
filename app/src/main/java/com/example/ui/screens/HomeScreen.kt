@@ -41,6 +41,7 @@ import androidx.compose.material.icons.filled.BusinessCenter
 import androidx.compose.material.icons.filled.CheckCircle
 import com.example.ui.components.TimeAttackConfigDialog
 import androidx.compose.material.icons.filled.Close
+import androidx.compose.material.icons.filled.CloudDone
 import androidx.compose.material.icons.filled.Computer
 import androidx.compose.material.icons.filled.DarkMode
 import androidx.compose.material.icons.filled.FolderSpecial
@@ -55,6 +56,7 @@ import androidx.compose.material.icons.filled.Shield
 import androidx.compose.material.icons.filled.Home
 import androidx.compose.material.icons.filled.Menu
 import androidx.compose.foundation.layout.fillMaxHeight
+import androidx.compose.foundation.layout.wrapContentHeight
 import androidx.compose.material.icons.filled.RestartAlt
 import androidx.compose.material.icons.filled.Warning
 import androidx.compose.material.icons.filled.WbSunny
@@ -164,7 +166,8 @@ fun HomeScreen(
     onSyncOrVerifyOffline: () -> Unit = {},
     offlineSyncMessage: String? = null,
     onDismissOfflineSyncMessage: () -> Unit = {},
-    onOpenBancoQuestoes: () -> Unit = {}
+    onOpenBancoQuestoes: () -> Unit = {},
+    onOpenDesempenhoDashboard: () -> Unit = {}
 ) {
     var showThemeSelector by rememberSaveable { mutableStateOf(false) }
     var showPatenteCard by rememberSaveable { mutableStateOf(false) }
@@ -177,6 +180,7 @@ fun HomeScreen(
     var showQuadroMedalhasDialog by rememberSaveable { mutableStateOf(false) }
     var showModuleTrackerDialog by rememberSaveable { mutableStateOf(false) }
     var showTimeAttackConfigDialog by rememberSaveable { mutableStateOf(false) }
+    var showOfflinePersistenceDialog by rememberSaveable { mutableStateOf(false) }
     val drawerState = rememberDrawerState(initialValue = DrawerValue.Closed)
     val scope = rememberCoroutineScope()
 
@@ -401,6 +405,66 @@ fun HomeScreen(
                     modifier = Modifier
                         .padding(horizontal = 12.dp, vertical = 4.dp)
                         .testTag("drawer_vade_mecum_item")
+                )
+
+                // Dashboard de Desempenho (Regra dos 70%)
+                NavigationDrawerItem(
+                    icon = { Icon(Icons.Default.Analytics, contentDescription = null, tint = PoliceGold) },
+                    label = { Text("Dashboard de Desempenho", fontWeight = FontWeight.Bold) },
+                    badge = {
+                        Surface(
+                            shape = RoundedCornerShape(4.dp),
+                            color = PoliceSuccess.copy(alpha = 0.2f)
+                        ) {
+                            Text(
+                                text = "Gráficos 70%",
+                                style = MaterialTheme.typography.labelSmall.copy(
+                                    color = if (isDarkMode) PoliceGoldLight else PoliceGold,
+                                    fontWeight = FontWeight.Bold,
+                                    fontSize = 10.sp
+                                ),
+                                modifier = Modifier.padding(horizontal = 6.dp, vertical = 2.dp)
+                            )
+                        }
+                    },
+                    selected = false,
+                    onClick = {
+                        scope.launch { drawerState.close() }
+                        onOpenDesempenhoDashboard()
+                    },
+                    modifier = Modifier
+                        .padding(horizontal = 12.dp, vertical = 4.dp)
+                        .testTag("drawer_desempenho_dashboard_item")
+                )
+
+                // Persistência Local (Offline) no Menu Lateral
+                NavigationDrawerItem(
+                    icon = { Icon(Icons.Default.CloudDone, contentDescription = null, tint = if (offlineSummary.isFullyOfflineReady) PoliceSuccess else PoliceGold) },
+                    label = { Text("Persistência Local (Offline)", fontWeight = FontWeight.Bold) },
+                    badge = {
+                        Surface(
+                            shape = RoundedCornerShape(4.dp),
+                            color = if (offlineSummary.isFullyOfflineReady) PoliceSuccess.copy(alpha = 0.2f) else PoliceGold.copy(alpha = 0.2f)
+                        ) {
+                            Text(
+                                text = if (offlineSummary.isFullyOfflineReady) "100% Salvo" else "${offlineSummary.totalDownloadedQuestions} q.",
+                                style = MaterialTheme.typography.labelSmall.copy(
+                                    color = if (offlineSummary.isFullyOfflineReady) PoliceSuccess else if (isDarkMode) PoliceGoldLight else PoliceGold,
+                                    fontWeight = FontWeight.Bold,
+                                    fontSize = 10.sp
+                                ),
+                                modifier = Modifier.padding(horizontal = 6.dp, vertical = 2.dp)
+                            )
+                        }
+                    },
+                    selected = false,
+                    onClick = {
+                        scope.launch { drawerState.close() }
+                        showOfflinePersistenceDialog = true
+                    },
+                    modifier = Modifier
+                        .padding(horizontal = 12.dp, vertical = 4.dp)
+                        .testTag("drawer_persistencia_local_item")
                 )
 
                 // Pasta de Todas as Questões (Filtro por Assunto)
@@ -826,14 +890,6 @@ fun HomeScreen(
                     onOpenCaderno = onOpenCadernoDeErros,
                     onOpenFlashcards = onOpenErrorFlashcards,
                     isDarkMode = isDarkMode
-                )
-            }
-
-            // Status da Persistência de Questões Offline (Room SQLite)
-            item {
-                OfflinePersistenceStatusCard(
-                    summary = offlineSummary,
-                    onSyncOrVerify = onSyncOrVerifyOffline
                 )
             }
 
@@ -1331,6 +1387,61 @@ fun HomeScreen(
                 onOpenTimeAttack(discId, secs, count)
             }
         )
+    }
+
+    // Diálogo Modal: Persistência Local (Offline) no SQLite Room
+    if (showOfflinePersistenceDialog) {
+        androidx.compose.ui.window.Dialog(
+            onDismissRequest = { showOfflinePersistenceDialog = false },
+            properties = androidx.compose.ui.window.DialogProperties(usePlatformDefaultWidth = false)
+        ) {
+            Surface(
+                modifier = Modifier
+                    .fillMaxWidth(0.95f)
+                    .wrapContentHeight(),
+                shape = RoundedCornerShape(20.dp),
+                color = MaterialTheme.colorScheme.surface,
+                border = BorderStroke(1.dp, PoliceGold.copy(alpha = 0.5f))
+            ) {
+                Column(
+                    modifier = Modifier
+                        .fillMaxWidth()
+                        .padding(16.dp)
+                ) {
+                    Row(
+                        modifier = Modifier.fillMaxWidth(),
+                        horizontalArrangement = Arrangement.SpaceBetween,
+                        verticalAlignment = Alignment.CenterVertically
+                    ) {
+                        Row(
+                            verticalAlignment = Alignment.CenterVertically,
+                            horizontalArrangement = Arrangement.spacedBy(8.dp)
+                        ) {
+                            Icon(
+                                imageVector = Icons.Default.CloudDone,
+                                contentDescription = null,
+                                tint = PoliceGold,
+                                modifier = Modifier.size(24.dp)
+                            )
+                            Text(
+                                text = "Persistência Local (Offline)",
+                                style = MaterialTheme.typography.titleMedium.copy(fontWeight = FontWeight.Bold)
+                            )
+                        }
+                        IconButton(onClick = { showOfflinePersistenceDialog = false }) {
+                            Icon(Icons.Default.Close, contentDescription = "Fechar")
+                        }
+                    }
+
+                    Spacer(modifier = Modifier.height(10.dp))
+
+                    OfflinePersistenceStatusCard(
+                        summary = offlineSummary,
+                        onSyncOrVerify = onSyncOrVerifyOffline
+                    )
+                }
+            }
+        }
     }
 }
 
@@ -2034,6 +2145,109 @@ private fun ErrorNotebookBanner(
                             )
                         )
                     }
+                }
+            }
+        }
+    }
+}
+
+@Composable
+private fun DesempenhoDashboardBanner(
+    onOpenDashboard: () -> Unit,
+    isDarkMode: Boolean
+) {
+    Card(
+        modifier = Modifier
+            .fillMaxWidth()
+            .clickable(onClick = onOpenDashboard)
+            .testTag("banner_desempenho_dashboard"),
+        shape = RoundedCornerShape(16.dp),
+        colors = CardDefaults.cardColors(
+            containerColor = if (isDarkMode) TacticalSurface else Color.White
+        ),
+        border = BorderStroke(1.5.dp, PoliceSuccess.copy(alpha = 0.7f))
+    ) {
+        Row(
+            modifier = Modifier
+                .fillMaxWidth()
+                .padding(16.dp),
+            verticalAlignment = Alignment.CenterVertically,
+            horizontalArrangement = Arrangement.SpaceBetween
+        ) {
+            Row(
+                verticalAlignment = Alignment.CenterVertically,
+                modifier = Modifier.weight(1f)
+            ) {
+                Surface(
+                    modifier = Modifier.size(44.dp),
+                    shape = CircleShape,
+                    color = PoliceSuccess.copy(alpha = 0.2f)
+                ) {
+                    Box(contentAlignment = Alignment.Center) {
+                        Icon(
+                            imageVector = Icons.Default.Analytics,
+                            contentDescription = "Dashboard de Desempenho",
+                            tint = PoliceSuccess,
+                            modifier = Modifier.size(24.dp)
+                        )
+                    }
+                }
+
+                Spacer(modifier = Modifier.width(12.dp))
+
+                Column {
+                    Row(verticalAlignment = Alignment.CenterVertically) {
+                        Text(
+                            text = "Dashboard de Desempenho",
+                            style = MaterialTheme.typography.titleMedium.copy(
+                                fontWeight = FontWeight.Bold,
+                                color = if (isDarkMode) TextPrimary else Color(0xFF1E293B)
+                            )
+                        )
+                        Spacer(modifier = Modifier.width(6.dp))
+                        Surface(
+                            shape = RoundedCornerShape(4.dp),
+                            color = PoliceSuccess.copy(alpha = 0.2f)
+                        ) {
+                            Text(
+                                text = "GRÁFICOS 70%",
+                                modifier = Modifier.padding(horizontal = 6.dp, vertical = 2.dp),
+                                style = MaterialTheme.typography.labelSmall.copy(
+                                    fontWeight = FontWeight.ExtraBold,
+                                    color = PoliceSuccess,
+                                    fontSize = 10.sp
+                                )
+                            )
+                        }
+                    }
+
+                    Spacer(modifier = Modifier.height(2.dp))
+
+                    Text(
+                        text = "Gráficos de barras com linha de corte dos 70% por matéria",
+                        style = MaterialTheme.typography.bodySmall.copy(
+                            color = if (isDarkMode) TextSecondary else Color(0xFF64748B)
+                        ),
+                        maxLines = 1,
+                        overflow = TextOverflow.Ellipsis
+                    )
+                }
+            }
+
+            Spacer(modifier = Modifier.width(8.dp))
+
+            Surface(
+                shape = CircleShape,
+                color = PoliceSuccess,
+                modifier = Modifier.size(36.dp)
+            ) {
+                Box(contentAlignment = Alignment.Center) {
+                    Icon(
+                        imageVector = Icons.AutoMirrored.Filled.ArrowForward,
+                        contentDescription = "Abrir dashboard",
+                        tint = Color.Black,
+                        modifier = Modifier.size(20.dp)
+                    )
                 }
             }
         }

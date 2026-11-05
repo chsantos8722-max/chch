@@ -61,4 +61,5 @@ sealed class Screen {
         val initialDisciplineId: String? = null,
         val initialPhaseId: String? = null
     ) : Screen()
+    data object DesempenhoDashboard : Screen()
 }

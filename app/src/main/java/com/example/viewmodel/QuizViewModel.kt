@@ -653,6 +653,10 @@ class QuizViewModel(
         }
     }
 
+    fun openDesempenhoDashboard() {
+        _uiState.update { it.copy(screen = Screen.DesempenhoDashboard) }
+    }
+
     fun startCustomTopicStudy(
         disciplineId: String?,
         topicTitle: String,

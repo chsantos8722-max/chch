@@ -115,6 +115,9 @@ class MainActivity : ComponentActivity() {
                                     },
                                     onOpenBancoQuestoes = {
                                         viewModel.openBancoQuestoes()
+                                    },
+                                    onOpenDesempenhoDashboard = {
+                                        viewModel.openDesempenhoDashboard()
                                     }
                                 )
                             }
@@ -286,6 +289,23 @@ class MainActivity : ComponentActivity() {
                                     },
                                     onToggleBookmarkError = { question ->
                                         viewModel.toggleQuestionBookmark(question)
+                                    },
+                                    onBackClick = {
+                                        viewModel.backToHome()
+                                    }
+                                )
+                            }
+
+                            is Screen.DesempenhoDashboard -> {
+                                com.example.ui.screens.DesempenhoDashboardScreen(
+                                    disciplines = uiState.disciplines,
+                                    materiasAproveitamento = uiState.materiasAproveitamento,
+                                    regra70Stats = uiState.regra70Stats,
+                                    allPhases = uiState.allPhases,
+                                    allQuestions = uiState.allQuestions,
+                                    isDarkMode = isDarkMode,
+                                    onSelectDiscipline = { discId ->
+                                        viewModel.selectDiscipline(discId)
                                     },
                                     onBackClick = {
                                         viewModel.backToHome()
